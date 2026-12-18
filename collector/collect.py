@@ -1728,6 +1728,19 @@ def collect(now: datetime, max_enrich: int = 200, force: bool = False,
         except Exception as e:
             health.append({"source": "Enrichment", "ok": False, "error": str(e)[:140]})
 
+    # Every tracked deal must name both sides; drop incomplete ones instead of
+    # publishing blank acquirer/target fields (and failing the snapshot checks).
+    incomplete = [d for d in deals
+                  if not ((d.get("acquirer") or {}).get("name") and (d.get("target") or {}).get("name"))]
+    if incomplete:
+        bad_ids = {d["id"] for d in incomplete}
+        deals = [d for d in deals if d["id"] not in bad_ids]
+        health.append({
+            "source": "Party completeness", "ok": True, "items": len(incomplete),
+            "detail": f"dropped {len(incomplete)} deal(s) missing a named acquirer or target"
+                      + (f" (e.g. {incomplete[0].get('title','')[:70]})" if incomplete else ""),
+        })
+
     archived_count = sum(1 for d in deals if d.get("archived"))
     outlets = set()
     source_links = 0
