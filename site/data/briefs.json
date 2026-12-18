@@ -3717,6 +3717,801 @@
     ]
    },
    "_v": 9
+  },
+  "714957257328": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure",
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Hospitality & Leisure",
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "467a5c600b63": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sacramento-based Inszone enters Minnesota market through Empire Insurance Group deal",
+    "overview_source": "Insurance Business",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "11b3be65a7b4": {
+   "acquirer": {
+    "name": "Olin",
+    "role": "Acquirer / buyer",
+    "description": "Olin Corporation is a leading vertically integrated global manufacturer and distributor of chemical products and a leading U.S. manufacturer of ammunition. The chemical products produced include chlorine and caustic soda, vinyls, epoxies, chlorinated organics, bleach, hydrogen, and hydrochloric acid. Winchester's principal manufacturing facilities produce and distribute sporting ammunition, law enforcement ammunition, reloading components, small caliber military ammunition and components, industrial cartridges, and clay targets, along with contracted U.S. military project revenue. Visit www.olin.com for more info…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Huntsman",
+    "role": "Merger partner",
+    "description": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations. Our chemical products number in the thousands and are sold worldwide to manufacturers serving a broad and diverse range of consumer and industrial end markets. We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations. Visit www.huntsman.com for more information about Huntsman Corporation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Olin has completed its acquisition of Huntsman.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "/PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "361728652369": {
+   "acquirer": {
+    "name": "Tilray Brands",
+    "role": "Acquirer / buyer",
+    "description": "(\"Tilray\") (Nasdaq: TLRY; TSX: TLRY), is a leading global lifestyle and consumer packaged goods company with operations in Canada, the United States, Europe, Australia, and Latin America that is leading as a transformative force at the nexus of cannabis, beverage, wellness, and entertainment, elevating lives through moments of connection. Tilray's mission is to be a leading premium lifestyle company with a house of brands and innovative products that inspire joy and create memorable experiences. Tilray's unprecedented platform supports over 40 brands in over 20 countries, including comprehensive cannabis offering…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Carlsberg's Canadian Business",
+    "role": "Target / seller",
+    "description": "C. Jacobsen, the Carlsberg Group is one of the leading beverage companies in the world, with an attractive portfolio of beer, soft drinks and other beverage brands. With over 35,000 employees, and with a presence in more than 150 markets, the Group has a purpose of brewing for a better today and tomorrow. Doing business responsibly and sustainably supports that purpose - and drives the efforts to deliver value for employees, consumers, customers and society. For further information, visit carlsberggroup.com or follow the Carlsberg Group on LinkedIn.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Tilray Brands has agreed to acquire Carlsberg's Canadian Business.",
+     "price": "Price quoted in the sources: US$500 Million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "bebe26d70b23": {
+   "acquirer": {
+    "name": "Sterling",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "Birdsong Construction Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Real Estate & Construction"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sterling has agreed to acquire Birdsong Construction Company.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Sterling Infrastructure, Inc. (NasdaqGS: STRL) (\"Sterling\" or \"the Company\") today announced that it has signed a definitive agreement to...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/sterling-announces-agreement-acquire-birdsong-130000413.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "3ccd238040f8": {
+   "acquirer": {
+    "name": "Barclays",
+    "role": "Acquirer / buyer",
+    "description": "Barclays PLC is a British multinational universal bank, headquartered in London, England. Barclays operates as five divisions: the UK Consumer Bank, UK Corporate Bank, Private Bank and Wealth Management (PBWM), Investment Bank, and the US Consumer Bank.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Barclays",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Investec UK corporate broking and equities arm",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Barclays has agreed to acquire Investec UK corporate broking and equities arm.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal includes corporate broking and advisory services for listed companies, equity capital markets, equity research, and sales and trading.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/barclays-buy-investec-uk-corporate-102024622.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "4744aeec7b44": {
+   "acquirer": {
+    "name": "AIFU",
+    "role": "Acquirer / buyer",
+    "description": "(NASDAQ: AIFU) is a technology-driven diversified business group with operations spanning insurance and financial services, advanced materials, and longevity and health.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "TY Management",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AIFU has agreed to acquire TY Management.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 80% equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "80% equity",
+    "terms": [
+     {
+      "text": "The acquisition consideration will be satisfied entirely by the issuance of shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "text": "AIFU will issue 3,976,954 Class A ordinary shares to the Sellers at an issue price of US$3.00 per share, representing a total consideration of approximately US$11.93 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Mingxiu Luan, Chief Executive Officer of AIFU, commented: \"This acquisition represents an important step in expanding AIFU's presence in high-tech sectors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "text": "Mobile charging robots integrate intelligent manufacturing, robotics, and new energy vehicle charging applications, offering significant growth potential.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consideration shares are subject to a 60-months lock-up period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "text": "The transaction has been unanimously approved by the Company's Board of Directors and is expected to close in January 2027, subject to the satisfaction or waiver of customary closing conditions stipulated in the transaction agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/aifu-announces-proposed-acquisition-ty-130000479.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "2d517af96a58": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Automotive",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Qualcomm Completes aiMotive Acquisition To Boost ADAS And Self-Driving Technology",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Qualcomm completes its aiMotive acquisition from Stellantis, strengthening its Snapdragon Ride platform with AI, simulation and automated driving technologies.",
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681"
+     },
+     {
+      "text": "Qualcomm Technologies has completed its acquisition of aiMotive, an automated driving software, simulation and data company, from Stellantis, adding its tools to Qualcomm's existing Snapdragon Ride ADAS and automated driving platform.",
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "96d29b158306": {
+   "acquirer": {
+    "name": "Palo Alto Networks",
+    "role": "Acquirer / buyer",
+    "description": "Palo Alto Networks, Inc. is an American multinational cybersecurity company with headquarters in Santa Clara, California.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "cyber startup Clutch Security",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Palo Alto Networks has agreed to acquire cyber startup Clutch Security.",
+     "price": "Price quoted in the sources: $500 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will add technology for mapping AI agents' identities, credentials and access permissions to Palo Alto's security platforms.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "terms": [
+     {
+      "text": "American cybersecurity giant Palo Alto Networks announced Thursday its intention to acquire Israeli cybersecurity company Clutch Security, which develops technology for discovering, mapping and securing the digital identities used by AI agents.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     },
+     {
+      "text": "The announcement follows a November report by Calcalist that Palo Alto was negotiating to acquire Clutch for approximately $500 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Unit 8200 is not a positioning strategy",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     },
+     {
+      "text": "The acquisition will add technology for mapping AI agents' identities, credentials and access permissions to Palo Alto's security platforms.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/transmit-security-acquires-rainguard-ai-140000828.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "5da3aff235d9": {
+   "acquirer": {
+    "name": "Bass Pro Shops Parent",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Sportsman's Warehouse",
+    "role": "Target / seller",
+    "description": "Sportsman's Warehouse is an American outdoor sporting goods retailer which operates in 29 states across the United States. Sportsman's Warehouse sells apparel, footwear, and gear which caters to sportsmen and sportswomen with interests in hunting, shooting, reloading, camping, fi…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Sportsman's_Warehouse",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Bass Pro Shops Parent has agreed to acquire Sportsman's Warehouse.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Great American Outdoors Group, the parent company of Bass Pro Shops and Cabela's, has agreed to acquire Sportsman's Warehouse Holdings Inc. for",
+    "overview_source": "PYMNTS",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "(the \"Company\") entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with Great Outdoors Group, LLC, a Delaware limited liability company (\"Parent\"), and Summit Purchaser Sub, Inc., a Delaware corporation and an indirect wholly owned subsidiary of Parent (\"Purchaser\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Offer will initially be scheduled to remain open through the tenth business day following commencement, subject to extension under certain circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "Parent's and Purchaser's obligations to consummate the Offer are not subject to a condition that any financing be received by Parent or Purchaser for the consummation of the transactions contemplated by the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "53f63b94c64e": {
+   "acquirer": {
+    "name": "CGI bids",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology",
+     "Professional Services"
+    ]
+   },
+   "target": {
+    "name": "IT consulting competitor Aubay",
+    "role": "Target / seller",
+    "description": "Aubay executives and investors holding 44.3 per cent of the company are backing the deal, increasing the odds that an agreement makes it past the finish line.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Technology",
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "France"
+   ],
+   "sectors": [
+    "Technology",
+    "Professional Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CGI bids has made a takeover offer for IT consulting competitor Aubay. It is a bid, not a finished deal.",
+     "price": "Price quoted in the sources: $1.5-billion · $1.55B.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg. The deal will be submitted to France's Autorité des marchés financiers in the first quarter of next year for approval. _(The Logic)_",
+    "overview_source": "The Logic",
+    "stake": "",
+    "terms": [
+     {
+      "text": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "text": "CGI is offering €80 per share in cash for Aubay, a digital services company serving clients in banking, manufacturing, energy and other industries.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "![Image 1](https://thelogic.co/sponsored-content/accelerating-innovation/)",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "text": "GIB-A-T is pitching a takeover of French rival Aubay, its biggest deal in 14 years, as the Montreal-based multinational tries to broaden its reach across Europe amid booming demand for sovereign technology.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "![Image 8: Former CBC TV Dragons Den's Michael Wekerle arrives at the 2015 Canadian Screen Awards at the Four Seasons Centre for the Performing Arts on March 1, 2015 in Toronto, Canada.](https://thelogic.co/news/the-big-read/mogo-orion-shareholder-whistleblower-complaint/)",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "ec2b98cf224d": {
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Price quoted in the sources: $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "The Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/business/article318599418.html"
+     }
+    ]
+   },
+   "_v": 9
   }
  }
 }

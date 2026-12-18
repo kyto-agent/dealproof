@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-18T13:22:30Z",
+ "generated_at": "2026-12-18T13:23:07Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 52,
-  "recent_deals": 43,
+  "deals": 64,
+  "recent_deals": 55,
   "archived_deals": 9,
-  "source_links": 128,
+  "source_links": 154,
   "outlets": 45,
-  "official_deals": 31,
-  "news_only_deals": 21,
-  "leads_checked": 1043,
-  "relevance_filtered": 230,
-  "queries": 183
+  "official_deals": 36,
+  "news_only_deals": 28,
+  "leads_checked": 1034,
+  "relevance_filtered": 220,
+  "queries": 190
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 483,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 568,
+   "items": 567,
    "detail": "16/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 574,
+   "items": 576,
    "detail": "7/7 queries over 7d"
   },
   {
@@ -43,17 +43,589 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 230,
-   "detail": "1043 leads fetched, 230 M&A-relevant with allowed sources"
+   "items": 220,
+   "detail": "1034 leads fetched, 220 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 118,
-   "detail": "checked 123 single-source leads"
+   "items": 125,
+   "detail": "checked 130 single-source leads"
   }
  ],
  "deals": [
+  {
+   "id": "bebe26d70b23",
+   "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
+   "primary_url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T13:00:00Z",
+   "first_seen": "2026-12-18T05:00:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
+     "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
+     "published": "2026-12-18T13:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
+     "url": "https://finance.yahoo.com/real-estate/articles/sterling-announces-agreement-acquire-birdsong-130000413.html",
+     "published": "2026-12-18T05:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Sterling",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "Birdsong Construction Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Real Estate & Construction"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sterling has agreed to acquire Birdsong Construction Company.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Sterling Infrastructure, Inc. (NasdaqGS: STRL) (\"Sterling\" or \"the Company\") today announced that it has signed a definitive agreement to...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/sterling-announces-agreement-acquire-birdsong-130000413.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "714957257328",
+   "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+   "primary_url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T13:00:00Z",
+   "first_seen": "2026-12-18T05:00:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+     "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
+     "published": "2026-12-18T13:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+     "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html",
+     "published": "2026-12-18T05:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure",
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Hospitality & Leisure",
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "11b3be65a7b4",
+   "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+   "primary_url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-18T05:00:00Z",
+   "first_seen": "2026-12-18T05:00:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+     "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+     "published": "2026-12-18T05:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html",
+     "published": "2026-12-18T05:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Olin",
+    "role": "Acquirer / buyer",
+    "description": "Olin Corporation is a leading vertically integrated global manufacturer and distributor of chemical products and a leading U.S. manufacturer of ammunition. The chemical products produced include chlorine and caustic soda, vinyls, epoxies, chlorinated organics, bleach, hydrogen, and hydrochloric acid. Winchester's principal manufacturing facilities produce and distribute sporting ammunition, law enforcement ammunition, reloading components, small caliber military ammunition and components, industrial cartridges, and clay targets, along with contracted U.S. military project revenue. Visit www.olin.com for more info…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Huntsman",
+    "role": "Merger partner",
+    "description": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations. Our chemical products number in the thousands and are sold worldwide to manufacturers serving a broad and diverse range of consumer and industrial end markets. We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations. Visit www.huntsman.com for more information about Huntsman Corporation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Olin has completed its acquisition of Huntsman.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "/PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "4744aeec7b44",
+   "title": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T05:00:00Z",
+   "first_seen": "2026-12-18T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
+     "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm",
+     "published": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
+     "url": "https://finance.yahoo.com/technology/articles/aifu-announces-proposed-acquisition-ty-130000479.html",
+     "published": "2026-12-18T05:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AIFU",
+    "role": "Acquirer / buyer",
+    "description": "(NASDAQ: AIFU) is a technology-driven diversified business group with operations spanning insurance and financial services, advanced materials, and longevity and health.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "TY Management",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AIFU has agreed to acquire TY Management.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 80% equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "80% equity",
+    "terms": [
+     {
+      "text": "The acquisition consideration will be satisfied entirely by the issuance of shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "text": "AIFU will issue 3,976,954 Class A ordinary shares to the Sellers at an issue price of US$3.00 per share, representing a total consideration of approximately US$11.93 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Mingxiu Luan, Chief Executive Officer of AIFU, commented: \"This acquisition represents an important step in expanding AIFU's presence in high-tech sectors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "text": "Mobile charging robots integrate intelligent manufacturing, robotics, and new energy vehicle charging applications, offering significant growth potential.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consideration shares are subject to a 60-months lock-up period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "text": "The transaction has been unanimously approved by the Company's Board of Directors and is expected to close in January 2027, subject to the satisfaction or waiver of customary closing conditions stipulated in the transaction agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026130686/ea031586201ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/aifu-announces-proposed-acquisition-ty-130000479.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "361728652369",
+   "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
+   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt",
+   "primary_source": "Business Insider",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T05:00:00Z",
+   "first_seen": "2026-12-17T16:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "US$500 Million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt",
+     "published": "2026-12-18T05:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
+     "published": "2026-12-17T16:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Tilray Brands",
+    "role": "Acquirer / buyer",
+    "description": "(\"Tilray\") (Nasdaq: TLRY; TSX: TLRY), is a leading global lifestyle and consumer packaged goods company with operations in Canada, the United States, Europe, Australia, and Latin America that is leading as a transformative force at the nexus of cannabis, beverage, wellness, and entertainment, elevating lives through moments of connection. Tilray's mission is to be a leading premium lifestyle company with a house of brands and innovative products that inspire joy and create memorable experiences. Tilray's unprecedented platform supports over 40 brands in over 20 countries, including comprehensive cannabis offering…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Carlsberg's Canadian Business",
+    "role": "Target / seller",
+    "description": "C. Jacobsen, the Carlsberg Group is one of the leading beverage companies in the world, with an attractive portfolio of beer, soft drinks and other beverage brands. With over 35,000 employees, and with a presence in more than 150 markets, the Group has a purpose of brewing for a better today and tomorrow. Doing business responsibly and sustainably supports that purpose - and drives the efforts to deliver value for employees, consumers, customers and society. For further information, visit carlsberggroup.com or follow the Carlsberg Group on LinkedIn.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Tilray Brands has agreed to acquire Carlsberg's Canadian Business.",
+     "price": "Price quoted in the sources: US$500 Million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "467a5c600b63",
+   "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
+   "primary_url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T03:41:00Z",
+   "first_seen": "2026-12-17T07:15:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
+     "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html",
+     "published": "2026-12-17T07:15:00Z"
+    },
+    {
+     "name": "Insurance Business",
+     "domain": "insurancebusinessmag.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Inszone expands employee benefits reach with Minnesota acquisition",
+     "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx",
+     "published": "2026-12-18T03:41:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sacramento-based Inszone enters Minnesota market through Empire Insurance Group deal",
+    "overview_source": "Insurance Business",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     }
+    ]
+   }
+  },
   {
    "id": "8f06e8c01ff2",
    "title": "Enlight Renewable Energy To Buy 90% Stake In Erneuerbare Energien Fabrik",
@@ -65,10 +637,11 @@
    "first_seen": "2026-12-17T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 4,
+   "news_count": 6,
    "has_sec": true,
    "figures": [
-    "€370 million"
+    "€370 million",
+    "$400mn"
    ],
    "figure_conflict": true,
    "sources": [
@@ -116,6 +689,15 @@
      "title": "Enlight to buy 90% stake in German renewables platform EEF",
      "url": "https://renewablesnow.com/news/enlight-to-buy-90-percent-stake-in-german-renewables-platform-eef-1307019/",
      "published": "2026-12-18T03:38:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Enlight Renewable Energy climbs 8% amid agreement to acquire German developer",
+     "url": "https://seekingalpha.com/news/4683920-enlight-renewable-energy-climbs-8-percent-amid-agreement-to-acquire-german-developer",
+     "published": "2026-12-17T08:11:00Z"
     }
    ],
    "archived": false,
@@ -127,7 +709,8 @@
     "description_url": "https://en.wikipedia.org/wiki/Enlight_Renewable_Energy",
     "country": "Israel",
     "sectors": [
-     "Energy & Utilities"
+     "Energy & Utilities",
+     "Financial Services"
     ]
    },
    "target": {
@@ -256,6 +839,7 @@
     "description_url": "",
     "country": "Germany",
     "sectors": [
+     "Industrials & Manufacturing",
      "Technology"
     ]
    },
@@ -297,7 +881,7 @@
    "primary_source": "National Herald",
    "status": "bid",
    "kind": "Takeover bid",
-   "date": "2026-12-18T02:36:00Z",
+   "date": "2026-12-18T02:40:00Z",
    "first_seen": "2026-12-17T15:29:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
@@ -313,7 +897,7 @@
      "label": "News",
      "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
-     "published": "2026-12-18T02:36:00Z"
+     "published": "2026-12-18T02:40:00Z"
     },
     {
      "name": "National Herald",
@@ -388,6 +972,95 @@
      {
       "source": "Moneycontrol",
       "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3ccd238040f8",
+   "title": "Barclays to buy Investec UK corporate broking and equities arm",
+   "primary_url": "https://finance.yahoo.com/news/barclays-buy-investec-uk-corporate-102024622.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T02:20:00Z",
+   "first_seen": "2026-12-17T00:20:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Barclays to buy Investec UK corporate broking and equities arm",
+     "url": "https://finance.yahoo.com/news/barclays-buy-investec-uk-corporate-102024622.html",
+     "published": "2026-12-18T02:20:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Barclays To Acquire Investec's UK Corporate Broking And Equities Business",
+     "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx",
+     "published": "2026-12-17T00:20:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Barclays",
+    "role": "Acquirer / buyer",
+    "description": "Barclays PLC is a British multinational universal bank, headquartered in London, England. Barclays operates as five divisions: the UK Consumer Bank, UK Corporate Bank, Private Bank and Wealth Management (PBWM), Investment Bank, and the US Consumer Bank.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Barclays",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Investec UK corporate broking and equities arm",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Barclays has agreed to acquire Investec UK corporate broking and equities arm.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal includes corporate broking and advisory services for listed companies, equity capital markets, equity research, and sales and trading.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/barclays-buy-investec-uk-corporate-102024622.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
    }
@@ -558,7 +1231,8 @@
     "description_url": "",
     "country": "Sweden",
     "sectors": [
-     "Industrials & Manufacturing"
+     "Industrials & Manufacturing",
+     "Technology"
     ]
    },
    "target": {
@@ -838,7 +1512,7 @@
   },
   {
    "id": "5673d1dda461",
-   "title": "Positive Zero acquires majority stake in Oman solar plant",
+   "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
    "primary_url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
    "primary_source": "Zawya",
    "status": "announced",
@@ -1023,128 +1697,6 @@
    "archived": false
   },
   {
-   "id": "a0f31c9b4adb",
-   "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-17T15:10:00Z",
-   "first_seen": "2026-12-17T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-     "published": "2026-12-17T00:00:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "South Bow to acquire 50 per cent interest in Alberta pipeline from PetroChina",
-     "url": "https://www.thestar.com/business/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/article_d25e3fd5-02af-5159-a574-8c42227009b2.html",
-     "published": "2026-12-17T15:10:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "South Bow",
-    "role": "Acquirer / buyer",
-    "description": "South Bow safely operates 4,900 kilometres (3,045 miles) of crude oil pipeline infrastructure, connecting Alberta crude oil supplies to U.S. refining markets in Illinois, Oklahoma, and the U.S. Gulf Coast through our unrivalled market position. We take pride in what we do - providing safe and reliable transportation of crude oil to North America's highest demand markets. As an investment-grade entity based in Calgary, Alberta, South Bow's common shares trade on the Toronto Stock Exchange and the New York Stock Exchange under the symbol SOBO. To learn more, visit www.southbow.com. Contact information",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Canada",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "Grand Rapids Pipeline System",
-    "role": "Target / seller",
-    "description": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Canada",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Canada"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "South Bow has agreed to acquire Grand Rapids Pipeline System.",
-     "price": "Price quoted in the sources: $920 million. Stake covered: Remaining 50% Interest.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "CALGARY - South Bow Corp. has reached a deal to buy out its partner PetroChina's 50 per cent stake in the Grand Rapids Pipeline System for $920 million.",
-    "overview_source": "Toronto Star",
-    "stake": "Remaining 50% Interest",
-    "terms": [
-     {
-      "text": "(PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "In connection with the Transaction, South Bow and PetroChina have entered into commercial arrangements intended to optimize available capacity on GRP, creating opportunities for near-term, capitally efficient growth.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Full ownership will also provide South Bow with control over potential future development of GRP, including additional lateral connections and expansions to serve future Western Canadian Sedimentary Basin (WCSB) production growth.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "The Transaction is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/article_d25e3fd5-02af-5159-a574-8c42227009b2.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "ba7882e08df3",
    "title": "Kwality Wall's to buy Go Zero stake, build wellness ice cream scale",
    "primary_url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
@@ -1238,6 +1790,129 @@
    }
   },
   {
+   "id": "a0f31c9b4adb",
+   "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T14:00:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+     "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+     "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html",
+     "published": "2026-12-17T14:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "South Bow",
+    "role": "Acquirer / buyer",
+    "description": "South Bow safely operates 4,900 kilometres (3,045 miles) of crude oil pipeline infrastructure, connecting Alberta crude oil supplies to U.S. refining markets in Illinois, Oklahoma, and the U.S. Gulf Coast through our unrivalled market position. We take pride in what we do - providing safe and reliable transportation of crude oil to North America's highest demand markets. As an investment-grade entity based in Calgary, Alberta, South Bow's common shares trade on the Toronto Stock Exchange and the New York Stock Exchange under the symbol SOBO. To learn more, visit www.southbow.com. Contact information",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities",
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Grand Rapids Pipeline System",
+    "role": "Target / seller",
+    "description": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "South Bow has agreed to acquire Grand Rapids Pipeline System.",
+     "price": "Price quoted in the sources: $920 million. Stake covered: Remaining 50% Interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CALGARY - South Bow Corp. has reached a deal to buy out its partner PetroChina's 50 per cent stake in the Grand Rapids Pipeline System for $920 million.",
+    "overview_source": "Toronto Star",
+    "stake": "Remaining 50% Interest",
+    "terms": [
+     {
+      "text": "(PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In connection with the Transaction, South Bow and PetroChina have entered into commercial arrangements intended to optimize available capacity on GRP, creating opportunities for near-term, capitally efficient growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Full ownership will also provide South Bow with control over potential future development of GRP, including additional lateral connections and expansions to serve future Western Canadian Sedimentary Basin (WCSB) production growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "The Transaction is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/article_d25e3fd5-02af-5159-a574-8c42227009b2.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "c021ffda0109",
    "title": "Allient to Acquire Micronix USA, Hire Management Team",
    "primary_url": "https://www.marketwatch.com/story/allient-to-acquire-micronix-usa-hire-management-team-c74934ba",
@@ -1272,7 +1947,6 @@
      "published": "2026-12-17T05:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Allient",
     "role": "Acquirer / buyer",
@@ -1281,7 +1955,8 @@
     "description_url": "https://en.wikipedia.org/wiki/Allient",
     "country": "United States",
     "sectors": [
-     "Industrials & Manufacturing"
+     "Industrials & Manufacturing",
+     "Aerospace & Defense"
     ]
    },
    "target": {
@@ -1320,7 +1995,8 @@
       "url": "https://finance.yahoo.com/technology/articles/allient-acquire-micronix-usa-adding-213500880.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "931cd55cef28",
@@ -1500,6 +2176,139 @@
    }
   },
   {
+   "id": "53f63b94c64e",
+   "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
+   "primary_url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+   "primary_source": "The Logic",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T13:00:00Z",
+   "first_seen": "2026-12-17T04:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$1.5-billion",
+    "$1.55B"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI proposes about $1.5-billion takeover of French rival Aubay",
+     "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
+     "published": "2026-12-17T13:00:00Z"
+    },
+    {
+     "name": "The Logic",
+     "domain": "thelogic.co",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
+     "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+     "published": "2026-12-17T12:11:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI signs deal to acquire European firm Aubay valued at about one billion euros",
+     "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html",
+     "published": "2026-12-17T04:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "CGI bids",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology",
+     "Professional Services"
+    ]
+   },
+   "target": {
+    "name": "IT consulting competitor Aubay",
+    "role": "Target / seller",
+    "description": "Aubay executives and investors holding 44.3 per cent of the company are backing the deal, increasing the odds that an agreement makes it past the finish line.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Technology",
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "France"
+   ],
+   "sectors": [
+    "Technology",
+    "Professional Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CGI bids has made a takeover offer for IT consulting competitor Aubay. It is a bid, not a finished deal.",
+     "price": "Price quoted in the sources: $1.5-billion · $1.55B.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg. The deal will be submitted to France's Autorité des marchés financiers in the first quarter of next year for approval. _(The Logic)_",
+    "overview_source": "The Logic",
+    "stake": "",
+    "terms": [
+     {
+      "text": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "text": "CGI is offering €80 per share in cash for Aubay, a digital services company serving clients in banking, manufacturing, energy and other industries.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "![Image 1](https://thelogic.co/sponsored-content/accelerating-innovation/)",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "text": "GIB-A-T is pitching a takeover of French rival Aubay, its biggest deal in 14 years, as the Montreal-based multinational tries to broaden its reach across Europe amid booming demand for sovereign technology.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "![Image 8: Former CBC TV Dragons Den's Michael Wekerle arrives at the 2015 Canadian Screen Awards at the Four Seasons Centre for the Performing Arts on March 1, 2015 in Toronto, Canada.](https://thelogic.co/news/the-big-read/mogo-orion-shareholder-whistleblower-complaint/)",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ]
+   }
+  },
+  {
    "id": "a442ebb91ff5",
    "title": "First Majestic Announces Acquisition of Endeavour Silver",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm",
@@ -1556,7 +2365,8 @@
     "description_url": "",
     "country": "Mexico",
     "sectors": [
-     "Materials & Mining"
+     "Materials & Mining",
+     "Energy & Utilities"
     ]
    },
    "countries": [
@@ -1626,7 +2436,7 @@
   },
   {
    "id": "5f9217d051cf",
-   "title": "HIGH LINER FOODS RECEIVES FINAL COURT APPROVAL FOR ACQUISITION BY UMIOS",
+   "title": "Umios buys algae producer Mara Renwables; High Liner finalizes its acquisition",
    "primary_url": "https://www.seafoodsource.com/news/umios-buys-algae-producer-mara-renwables-high-liner-finalizes-its-acquisition",
    "primary_source": "SeafoodSource",
    "status": "completed",
@@ -1831,6 +2641,109 @@
    }
   },
   {
+   "id": "2d517af96a58",
+   "title": "Qualcomm Completes aiMotive Acquisition To Boost ADAS And Self-Driving Technology",
+   "primary_url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681",
+   "primary_source": "Times Now",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T10:04:00Z",
+   "first_seen": "2026-12-16T16:17:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Times Now",
+     "domain": "timesnownews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Qualcomm Completes aiMotive Acquisition To Boost ADAS And Self-Driving Technology",
+     "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681",
+     "published": "2026-12-17T10:04:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+     "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html",
+     "published": "2026-12-16T16:17:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Automotive",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Qualcomm Completes aiMotive Acquisition To Boost ADAS And Self-Driving Technology",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Qualcomm completes its aiMotive acquisition from Stellantis, strengthening its Snapdragon Ride platform with AI, simulation and automated driving technologies.",
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681"
+     },
+     {
+      "text": "Qualcomm Technologies has completed its acquisition of aiMotive, an automated driving software, simulation and data company, from Stellantis, adding its tools to Qualcomm's existing Snapdragon Ride ADAS and automated driving platform.",
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "92438687a1a5",
    "title": "ServiceNow Consultancy Naitiv Acquires MavenNext, Secures New Funding",
    "primary_url": "https://finance.yahoo.com/technology/ai/articles/servicenow-consultancy-naitiv-acquires-mavennext-130000031.html",
@@ -1865,6 +2778,7 @@
      "published": "2026-12-17T09:55:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "ServiceNow Consultancy Naitiv",
     "role": "Acquirer / buyer",
@@ -1873,7 +2787,8 @@
     "description_url": "",
     "country": "",
     "sectors": [
-     "Professional Services"
+     "Financial Services",
+     "Real Estate & Construction"
     ]
    },
    "target": {
@@ -1933,8 +2848,7 @@
       "url": "https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "bf628a09bc12",
@@ -1947,7 +2861,7 @@
    "first_seen": "2026-12-17T05:46:00Z",
    "verification": "Company release + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -1959,6 +2873,15 @@
      "label": "Company release",
      "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
      "url": "https://www.newswire.ca/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-874891964.html",
+     "published": "2026-12-17T05:46:00Z"
+    },
+    {
+     "name": "Financial Times",
+     "domain": "ft.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612170845PR_NEWS_USPRX____NY21380-1",
      "published": "2026-12-17T05:46:00Z"
     },
     {
@@ -1980,6 +2903,7 @@
     "description_url": "https://en.wikipedia.org/wiki/Newmark_Group",
     "country": "United States",
     "sectors": [
+     "Real Estate & Construction",
      "Financial Services"
     ]
    },
@@ -2018,6 +2942,120 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/real-estate/articles/newmark-acquires-canadian-advisory-firm-173555422.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "96d29b158306",
+   "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
+   "primary_url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+   "primary_source": "Calcalist",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T08:36:00Z",
+   "first_seen": "2026-12-17T06:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$500 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Calcalist",
+     "domain": "calcalistech.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
+     "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+     "published": "2026-12-17T08:36:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Transmit Security Acquires RainGuard AI and Launches Transmit Agentic Labs",
+     "url": "https://finance.yahoo.com/technology/ai/articles/transmit-security-acquires-rainguard-ai-140000828.html",
+     "published": "2026-12-17T06:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Palo Alto Networks",
+    "role": "Acquirer / buyer",
+    "description": "Palo Alto Networks, Inc. is an American multinational cybersecurity company with headquarters in Santa Clara, California.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "cyber startup Clutch Security",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Palo Alto Networks has agreed to acquire cyber startup Clutch Security.",
+     "price": "Price quoted in the sources: $500 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will add technology for mapping AI agents' identities, credentials and access permissions to Palo Alto's security platforms.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "terms": [
+     {
+      "text": "American cybersecurity giant Palo Alto Networks announced Thursday its intention to acquire Israeli cybersecurity company Clutch Security, which develops technology for discovering, mapping and securing the digital identities used by AI agents.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     },
+     {
+      "text": "The announcement follows a November report by Calcalist that Palo Alto was negotiating to acquire Clutch for approximately $500 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Unit 8200 is not a positioning strategy",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     },
+     {
+      "text": "The acquisition will add technology for mapping AI agents' identities, credentials and access permissions to Palo Alto's security platforms.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/transmit-security-acquires-rainguard-ai-140000828.html"
      }
     ]
    }
@@ -2088,7 +3126,6 @@
      "published": "2026-12-17T08:23:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Altria Consortium",
     "role": "Acquirer / buyer",
@@ -2122,6 +3159,95 @@
     "plain": {
      "what": "Imperial Brands has rejected a takeover approach from Altria Consortium.",
      "price": "Price quoted in the sources: $36 Billion · $37 billion · $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "The Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/business/article318599418.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "ec2b98cf224d",
+   "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+   "primary_url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+   "primary_source": "The Charlotte Observer",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T08:23:00Z",
+   "first_seen": "2026-12-16T18:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$36.74 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+     "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+     "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "name": "CSP Daily News",
+     "domain": "csnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Imperial Tobacco Rebuffs Three Takeover Bids From Altria & Japan Tobacco",
+     "url": "https://csnews.com/imperial-tobacco-rebuffs-three-takeover-bids-altria-japan-tobacco",
+     "published": "2026-12-17T08:23:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Price quoted in the sources: $36.74 billion.",
      "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
      "kind_plain": "This is recorded as a takeover bid."
     },
@@ -2277,7 +3403,6 @@
      "published": "2026-12-17T07:42:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Bullish",
     "role": "Acquirer / buyer",
@@ -2353,7 +3478,8 @@
       "url": "https://finance.yahoo.com/markets/crypto/articles/bullish-approved-4-2-billion-154100066.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "ed10a2582211",
@@ -2562,7 +3688,8 @@
     "description_url": "https://en.wikipedia.org/wiki/AstraZeneca",
     "country": "Sweden",
     "sectors": [
-     "Healthcare & Pharma"
+     "Healthcare & Pharma",
+     "Technology"
     ]
    },
    "target": {
@@ -2675,7 +3802,6 @@
      "published": "2026-12-17T06:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Rocket Lab",
     "role": "Acquirer / buyer",
@@ -2684,7 +3810,8 @@
     "description_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
     "country": "United States",
     "sectors": [
-     "Aerospace & Defense"
+     "Aerospace & Defense",
+     "Industrials & Manufacturing"
     ]
    },
    "target": {
@@ -2749,7 +3876,8 @@
       "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "06accafee10a",
@@ -2768,6 +3896,15 @@
    "figure_conflict": false,
    "sources": [
     {
+     "name": "Financial Times",
+     "domain": "ft.com",
+     "tier": "news",
+     "label": "News",
+     "title": "TG Offtakes Corp. Announces Increased Offer Price in respect of All-Cash Offer to Acquire a Maximum Aggregate of 4,147,754 Common Shares of Dynacor Group Inc.",
+     "url": "https://markets.ft.com/data/announce/full?dockey=600-202612170659CANADANWCANADAPR_C3432-1",
+     "published": "2026-12-17T03:59:00Z"
+    },
+    {
      "name": "RTTNews",
      "domain": "rttnews.com",
      "tier": "news",
@@ -2775,15 +3912,6 @@
      "title": "Dynacor Receives Increased Takeover Bid From TG Offtakes",
      "url": "https://www.rttnews.com/3724102/dynacor-receives-increased-takeover-bid-from-tg-offtakes.aspx",
      "published": "2026-12-17T05:27:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "TG Offtakes Corp. Announces Increased Offer Price in respect of All-Cash Offer to Acquire a Maximum Aggregate of 4,147,754 Common Shares of Dynacor Group Inc.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tg-offtakes-corp-announces-increased-115900040.html",
-     "published": "2026-12-17T03:59:00Z"
     }
    ],
    "archived": false,
@@ -2871,7 +3999,6 @@
      "published": "2026-12-17T04:59:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CGI",
     "role": "Acquirer / buyer",
@@ -2880,7 +4007,8 @@
     "description_url": "https://en.wikipedia.org/wiki/CGI_Inc.",
     "country": "Canada",
     "sectors": [
-     "Technology"
+     "Technology",
+     "Financial Services"
     ]
    },
    "target": {
@@ -2920,7 +4048,8 @@
       "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "7007818e8b50",
@@ -2959,7 +4088,6 @@
      "published": "2026-12-16T08:07:19Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Motherson",
     "role": "Acquirer / buyer",
@@ -2968,6 +4096,7 @@
     "description_url": "https://en.wikipedia.org/wiki/Samvardhana_Motherson",
     "country": "India",
     "sectors": [
+     "Industrials & Manufacturing",
      "Automotive"
     ]
    },
@@ -3018,7 +4147,8 @@
       "url": "https://www.thehindubusinessline.com/companies/motherson-to-acquire-imi-and-akebono-in-deals-valued-at-up-to-533-million/article71821632.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "4e2d9d6ed9f6",
@@ -3263,6 +4393,128 @@
    "archived": false
   },
   {
+   "id": "5da3aff235d9",
+   "title": "Bass Pro Shops Parent to Acquire Sportsman's Warehouse",
+   "primary_url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+   "primary_source": "PYMNTS",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T03:25:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC. (SPWH) - Form 8-K filing (Item 1.01, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm",
+     "published": "2026-12-14T00:00:00Z"
+    },
+    {
+     "name": "PYMNTS",
+     "domain": "pymnts.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Bass Pro Shops Parent to Acquire Sportsman's Warehouse",
+     "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+     "published": "2026-12-17T03:25:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Bass Pro Shops Parent",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Sportsman's Warehouse",
+    "role": "Target / seller",
+    "description": "Sportsman's Warehouse is an American outdoor sporting goods retailer which operates in 29 states across the United States. Sportsman's Warehouse sells apparel, footwear, and gear which caters to sportsmen and sportswomen with interests in hunting, shooting, reloading, camping, fi…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Sportsman's_Warehouse",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Bass Pro Shops Parent has agreed to acquire Sportsman's Warehouse.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Great American Outdoors Group, the parent company of Bass Pro Shops and Cabela's, has agreed to acquire Sportsman's Warehouse Holdings Inc. for",
+    "overview_source": "PYMNTS",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "(the \"Company\") entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with Great Outdoors Group, LLC, a Delaware limited liability company (\"Parent\"), and Summit Purchaser Sub, Inc., a Delaware corporation and an indirect wholly owned subsidiary of Parent (\"Purchaser\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Offer will initially be scheduled to remain open through the tenth business day following commencement, subject to extension under certain circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "Parent's and Purchaser's obligations to consummate the Offer are not subject to a condition that any financing be received by Parent or Purchaser for the consummation of the transactions contemplated by the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     }
+    ]
+   }
+  },
+  {
    "id": "c1193adc2a74",
    "title": "Korean Air completes merger with Asiana Airlines",
    "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
@@ -3273,7 +4525,7 @@
    "first_seen": "2026-12-16T19:43:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -3286,15 +4538,6 @@
      "title": "Korean Air completes merger with Asiana Airlines",
      "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
      "published": "2026-12-17T01:59:00Z"
-    },
-    {
-     "name": "The Financial News",
-     "domain": "en.fnnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Korean Air's Merger Strength Is Its Network, Not Fleet Size",
-     "url": "https://en.fnnews.com/news/202612161516291835",
-     "published": "2026-12-16T22:00:00Z"
     },
     {
      "name": "bne IntelliNews",
@@ -3377,7 +4620,7 @@
    "first_seen": "2026-12-16T13:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$1.4 Billion"
@@ -3401,6 +4644,15 @@
      "title": "GSK gains COPD drug in buyout of stealthy startup",
      "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html",
      "published": "2026-12-16T13:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "GSK agrees to buy lung disease biotech Clement in $1.4B deal",
+     "url": "https://seekingalpha.com/news/4683619-gsk-agrees-to-buy-lung-disease-biotech-clement-in-14b-deal",
+     "published": "2026-12-16T14:26:00Z"
     }
    ],
    "archived": false,
@@ -3412,7 +4664,8 @@
     "description_url": "https://en.wikipedia.org/wiki/GSK_plc",
     "country": "United Kingdom",
     "sectors": [
-     "Healthcare & Pharma"
+     "Healthcare & Pharma",
+     "Technology"
     ]
    },
    "target": {
@@ -3500,7 +4753,8 @@
     "description_url": "https://en.wikipedia.org/wiki/DoorDash",
     "country": "United States",
     "sectors": [
-     "Consumer & Retail"
+     "Consumer & Retail",
+     "Food & Agriculture"
     ]
    },
    "target": {
@@ -3609,7 +4863,6 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -3618,7 +4871,8 @@
     "description_url": "https://en.wikipedia.org/wiki/Barclays",
     "country": "United Kingdom",
     "sectors": [
-     "Financial Services"
+     "Financial Services",
+     "Consumer & Retail"
     ]
    },
    "target": {
@@ -3662,7 +4916,8 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d7338cf1001a",
@@ -3717,7 +4972,8 @@
     "description_url": "",
     "country": "United States",
     "sectors": [
-     "Energy & Utilities"
+     "Energy & Utilities",
+     "Automotive"
     ]
    },
    "target": {
@@ -3821,12 +5077,12 @@
      "published": "2026-12-17T00:00:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
      "title": "SRX Global and CER 1236 LLC Complete Acquisition of CERo Therapeutics",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420696/0/en/srx-global-and-cer-1236-llc-complete-acquisition-of-cero-therapeutics-vzbq6m",
+     "url": "https://finance.yahoo.com/healthcare/articles/srx-global-cer-1236-llc-133000305.html",
      "published": "2026-12-14T05:30:00Z"
     }
    ],
@@ -3839,7 +5095,8 @@
     "description_url": "",
     "country": "",
     "sectors": [
-     "Healthcare & Pharma"
+     "Healthcare & Pharma",
+     "Technology"
     ]
    },
    "target": {
@@ -3850,7 +5107,8 @@
     "description_url": "",
     "country": "",
     "sectors": [
-     "Healthcare & Pharma"
+     "Healthcare & Pharma",
+     "Industrials & Manufacturing"
     ]
    },
    "countries": [
@@ -3959,7 +5217,8 @@
     "description_url": "https://en.wikipedia.org/wiki/Trump_Media_%26_Technology_Group",
     "country": "United States",
     "sectors": [
-     "Media & Telecom"
+     "Media & Telecom",
+     "Technology"
     ]
    },
    "target": {
@@ -3970,7 +5229,8 @@
     "description_url": "https://en.wikipedia.org/wiki/TAE_Technologies",
     "country": "United States",
     "sectors": [
-     "Media & Telecom"
+     "Media & Telecom",
+     "Energy & Utilities"
     ]
    },
    "countries": [
@@ -4002,7 +5262,7 @@
   },
   {
    "id": "3586d4541470",
-   "title": "Sysco Completes Acquisition of Jetro Restaurant Depot",
+   "title": "Sysco Completes Acquisition of Jetro Restaurant",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
    "primary_source": "SEC EDGAR",
    "status": "completed",
@@ -4011,13 +5271,12 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
-    "$29.1B",
-    "$29B"
+    "$29.1B"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -4036,15 +5295,6 @@
      "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
      "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
      "published": "2026-12-16T15:03:00Z"
-    },
-    {
-     "name": "Law360",
-     "domain": "law360.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
-     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
-     "published": "2026-12-16T14:39:00Z"
     }
    ],
    "archived": false,
@@ -4056,7 +5306,8 @@
     "description_url": "https://en.wikipedia.org/wiki/Sysco",
     "country": "United States",
     "sectors": [
-     "Consumer & Retail"
+     "Consumer & Retail",
+     "Healthcare & Pharma"
     ]
    },
    "target": {
@@ -4180,7 +5431,8 @@
     "description_url": "https://en.wikipedia.org/wiki/AppLovin",
     "country": "United States",
     "sectors": [
-     "Technology"
+     "Technology",
+     "Media & Telecom"
     ]
    },
    "target": {
@@ -4191,7 +5443,8 @@
     "description_url": "https://en.wikipedia.org/wiki/Criteo",
     "country": "France",
     "sectors": [
-     "Technology"
+     "Technology",
+     "Media & Telecom"
     ]
    },
    "countries": [
@@ -4298,7 +5551,8 @@
     "description_url": "",
     "country": "United States",
     "sectors": [
-     "Technology"
+     "Technology",
+     "Industrials & Manufacturing"
     ]
    },
    "target": {
@@ -4404,12 +5658,12 @@
      "published": "2026-12-16T00:00:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
      "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
-     "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-acquire-neurelis-establishing-120000555.html",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez",
      "published": "2026-12-16T04:00:00Z"
     }
    ],
@@ -4535,16 +5789,16 @@
      "published": "2026-12-16T02:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Hausch & Company",
     "role": "Acquirer / buyer",
     "description": "Headquartered in Elgin, IL, Hausch & Co. (\"Hausch\") is a provider of outsourced insurance services, including third-party administration (\"TPA\") and claims adjusting. Hausch is focused on serving property & casualty (\"P&C\") insurance carriers and syndicates, including a strong presence with Lloyd's of London syndicates doing business in the United States. For more information, please visit: www.hauschco.com. View source version on businesswire.com: https://www.businesswire.com/news/home/20261215113130/en/",
     "description_source": "Linked sources",
     "description_url": "",
-    "country": "United Kingdom",
+    "country": "",
     "sectors": [
-     "Financial Services"
+     "Financial Services",
+     "Real Estate & Construction"
     ]
    },
    "target": {
@@ -4559,7 +5813,6 @@
     ]
    },
    "countries": [
-    "United Kingdom",
     "United States"
    ],
    "sectors": [
@@ -4588,7 +5841,8 @@
       "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/hausch-and-company-acquires-capstone-isg-in-lloyds-claims-push-601299.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "92b160236d9c",
@@ -4632,9 +5886,10 @@
     "description": "WEBUY GLOBAL LTD. (Nasdaq: WBUY) is a technology-enabled travel services company operating across Southeast Asia. The Company provides curated leisure travel experiences, cross-border tour services, premium travel offerings, customized travel solutions, and region-wide travel-related services for customers in Indonesia, Singapore, and international markets. Webuy is focused on developing an integrated travel platform incorporating AI, service excellence, and strong regional supplier relationships and operating capabilities. For more information, visit www.webuy.global.",
     "description_source": "Linked sources",
     "description_url": "",
-    "country": "Indonesia",
+    "country": "",
     "sectors": [
-     "Hospitality & Leisure"
+     "Hospitality & Leisure",
+     "Technology"
     ]
    },
    "target": {
@@ -4649,7 +5904,6 @@
     ]
    },
    "countries": [
-    "Indonesia",
     "Malaysia"
    ],
    "sectors": [
@@ -4837,6 +6091,7 @@
     "description_url": "",
     "country": "United States",
     "sectors": [
+     "Industrials & Manufacturing",
      "Chemicals"
     ]
    },
@@ -4848,14 +6103,16 @@
     "description_url": "",
     "country": "",
     "sectors": [
-     "Chemicals"
+     "Chemicals",
+     "Energy & Utilities"
     ]
    },
    "countries": [
     "United States"
    ],
    "sectors": [
-    "Chemicals"
+    "Chemicals",
+    "Materials & Mining"
    ],
    "brief": {
     "plain": {
@@ -4959,7 +6216,8 @@
     "description_url": "",
     "country": "Israel",
     "sectors": [
-     "Media & Telecom"
+     "Media & Telecom",
+     "Technology"
     ]
    },
    "countries": [
@@ -5063,7 +6321,7 @@
     "description": "Santacruz Silver Mining Ltd. is engaged in the operation, acquisition, exploration, and development of mineral properties across Latin America. In Bolivia, Santacruz operates the Bolivar, Porco, and Caballo Blanco mining complexes, with Caballo Blanco comprising the Tres Amigos and Colquechaquita mines. The Reserva mine, whose production is provided to the San Lucas ore sourcing and trading business, is also located in Bolivia. Additionally, Santacruz oversees the Soracaya exploration project. In Mexico, Santacruz operates the Zimapan mine. About Southern Silver Exploration Corp.",
     "description_source": "Linked sources",
     "description_url": "",
-    "country": "Mexico",
+    "country": "",
     "sectors": [
      "Materials & Mining"
     ]
@@ -5080,7 +6338,7 @@
     ]
    },
    "countries": [
-    "Mexico"
+    "Global / not stated"
    ],
    "sectors": [
     "Materials & Mining"
@@ -5187,7 +6445,8 @@
     "description_url": "",
     "country": "United States",
     "sectors": [
-     "Industrials & Manufacturing"
+     "Industrials & Manufacturing",
+     "Technology"
     ]
    },
    "target": {
@@ -5313,7 +6572,8 @@
     "description_url": "",
     "country": "",
     "sectors": [
-     "Healthcare & Pharma"
+     "Healthcare & Pharma",
+     "Technology"
     ]
    },
    "target": {
@@ -5324,7 +6584,8 @@
     "description_url": "",
     "country": "",
     "sectors": [
-     "Healthcare & Pharma"
+     "Healthcare & Pharma",
+     "Financial Services"
     ]
    },
    "countries": [
@@ -5446,7 +6707,8 @@
     "description_url": "",
     "country": "",
     "sectors": [
-     "Industrials & Manufacturing"
+     "Industrials & Manufacturing",
+     "Transport & Logistics"
     ]
    },
    "countries": [
@@ -5572,7 +6834,8 @@
     "description_url": "",
     "country": "United States",
     "sectors": [
-     "Energy & Utilities"
+     "Energy & Utilities",
+     "Transport & Logistics"
     ]
    },
    "countries": [
@@ -5690,7 +6953,7 @@
     "description": "S.-based mineral exploration company focused on advancing critical mineral opportunities in stable jurisdictions. On July 12, 2026, USFM entered into a merger agreement with Twin Vee PowerCats Co. (Nasdaq: VEEE). The combined company is expected to be listed on NYSE American or another national securities exchange.",
     "description_source": "Linked sources",
     "description_url": "",
-    "country": "United States",
+    "country": "",
     "sectors": [
      "Materials & Mining"
     ]
@@ -5707,7 +6970,6 @@
     ]
    },
    "countries": [
-    "United States",
     "Canada"
    ],
    "sectors": [
