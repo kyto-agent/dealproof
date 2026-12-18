@@ -1,0 +1,1657 @@
+{
+ "generated_at": "2026-12-18T10:56:57Z",
+ "window_days": 7,
+ "stats": {
+  "deals": 38,
+  "source_links": 98,
+  "outlets": 44,
+  "official_deals": 20,
+  "news_only_deals": 18,
+  "leads_checked": 1037,
+  "relevance_filtered": 228,
+  "queries": 182
+ },
+ "health": [
+  {
+   "source": "Bing News search",
+   "ok": true,
+   "items": 494,
+   "detail": "42/42 queries"
+  },
+  {
+   "source": "RSS feeds",
+   "ok": true,
+   "items": 568,
+   "detail": "16/16 feeds"
+  },
+  {
+   "source": "SEC EDGAR search",
+   "ok": true,
+   "items": 572,
+   "detail": "7/7 queries"
+  },
+  {
+   "source": "SEC EDGAR filings",
+   "ok": true,
+   "items": 120,
+   "detail": "primary documents parsed"
+  },
+  {
+   "source": "Relevance filter",
+   "ok": true,
+   "items": 228,
+   "detail": "1037 leads fetched, 228 M&A-relevant with allowed sources"
+  },
+  {
+   "source": "Corroboration search",
+   "ok": true,
+   "items": 117,
+   "detail": "checked 122 single-source leads"
+  }
+ ],
+ "deals": [
+  {
+   "id": "c0bc2c6c33a8",
+   "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+   "primary_url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+   "primary_source": "National Herald",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T02:36:00Z",
+   "first_seen": "2026-12-17T15:29:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
+     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+     "published": "2026-12-18T02:36:00Z"
+    },
+    {
+     "name": "National Herald",
+     "domain": "nationalheraldindia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+     "published": "2026-12-17T15:29:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ab950ab04857",
+   "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
+   "primary_url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
+   "primary_source": "Newswire Canada",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T01:41:00Z",
+   "first_seen": "2026-12-17T14:10:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "$149 million",
+    "$103.2",
+    "$149"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Newswire Canada",
+     "domain": "newswire.ca",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
+     "url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
+     "published": "2026-12-17T14:10:00Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Agrees to Buy Air Tindi, Discovery Mining Services for About $103.2M",
+     "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
+     "published": "2026-12-17T14:48:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation To Expand North With $149 Mln Acquisition Deal",
+     "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx",
+     "published": "2026-12-18T01:41:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
+     "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html",
+     "published": "2026-12-17T15:55:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
+     "url": "https://finance.yahoo.com/news/chorus-aviation-announces-agreement-acquire-221000319.html",
+     "published": "2026-12-17T14:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": "8e5ed6d98df0",
+   "title": "Beijer Alma acquires Hindle Gears",
+   "primary_url": "https://markets.ft.com/data/announce/detail?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA",
+   "primary_source": "Financial Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T01:06:00Z",
+   "first_seen": "2026-12-17T23:15:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Financial Times",
+     "domain": "ft.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Beijer Alma acquires Hindle Gears",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA",
+     "published": "2026-12-17T23:15:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Beijer Alma Agrees To Acquire UK Gear Manufacturer Hindle Gears",
+     "url": "https://www.rttnews.com/3724344/beijer-alma-agrees-to-acquire-uk-gear-manufacturer-hindle-gears.aspx",
+     "published": "2026-12-18T01:06:00Z"
+    }
+   ]
+  },
+  {
+   "id": "0df1a2d1a9cf",
+   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
+   "primary_source": "Yahoo Finance",
+   "status": "approved",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T21:16:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
+     "published": "2026-12-14T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+     "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
+     "published": "2026-12-17T13:01:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+     "published": "2026-12-17T21:16:00Z"
+    }
+   ]
+  },
+  {
+   "id": "5d2ae5a1d30d",
+   "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/rosemont-pharmaceuticals-completes-acquisition-aytu-140800484.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T18:40:00Z",
+   "first_seen": "2026-12-17T06:08:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+     "url": "https://finance.yahoo.com/healthcare/articles/rosemont-pharmaceuticals-completes-acquisition-aytu-140800484.html",
+     "published": "2026-12-17T06:08:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+     "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+     "published": "2026-12-17T18:40:00Z"
+    }
+   ]
+  },
+  {
+   "id": "5673d1dda461",
+   "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
+   "primary_url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
+   "primary_source": "Zawya",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T23:14:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Zawya",
+     "domain": "zawya.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
+     "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
+     "published": "2026-12-16T23:14:00Z"
+    },
+    {
+     "name": "MEED",
+     "domain": "meed.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Positive Zero acquires majority stake in Oman solar plant",
+     "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a0f31c9b4adb",
+   "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T15:10:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+     "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Bow to acquire 50 per cent interest in Alberta pipeline from PetroChina",
+     "url": "https://www.thestar.com/business/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/article_d25e3fd5-02af-5159-a574-8c42227009b2.html",
+     "published": "2026-12-17T15:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ba7882e08df3",
+   "title": "Kwality Wall's to buy Go Zero stake, build wellness ice cream scale",
+   "primary_url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
+   "primary_source": "The Hindu BusinessLine",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-17T14:12:13Z",
+   "first_seen": "2026-12-17T04:57:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "Rs 430 crore"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kwality Wall's to buy Go Zero stake, build wellness ice cream scale",
+     "url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
+     "published": "2026-12-17T14:12:13Z"
+    },
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kwality Wall's to acquire 63.67% stake in ice cream brand Go Zero for Rs 430 crore",
+     "url": "https://www.financialexpress.com/business/kwality-walls-to-acquire-63-67-stake-in-ice-cream-brand-go-zero-for-rs-430-crore-4413229/",
+     "published": "2026-12-17T04:57:00Z"
+    }
+   ]
+  },
+  {
+   "id": "c021ffda0109",
+   "title": "Allient to Acquire Micronix USA, Hire Management Team",
+   "primary_url": "https://www.marketwatch.com/story/allient-to-acquire-micronix-usa-hire-management-team-c74934ba",
+   "primary_source": "MarketWatch",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T14:00:00Z",
+   "first_seen": "2026-12-17T05:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Allient to Acquire Micronix USA, Hire Management Team",
+     "url": "https://www.marketwatch.com/story/allient-to-acquire-micronix-usa-hire-management-team-c74934ba",
+     "published": "2026-12-17T14:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Allient to Acquire MICRONIX USA, Adding Patented Piezo Technology for Quantum Computing and Other High-Growth Markets",
+     "url": "https://finance.yahoo.com/technology/articles/allient-acquire-micronix-usa-adding-213500880.html",
+     "published": "2026-12-17T05:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cd766f96028c",
+   "title": "Enlight makes €370 million German acquisition in major European expansion",
+   "primary_url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+   "primary_source": "Calcalist",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T13:38:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "€370 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Enlight Renewable Energy Ltd. (ENLT) - Form 6-K filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Calcalist",
+     "domain": "calcalistech.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Enlight makes €370 million German acquisition in major European expansion",
+     "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+     "published": "2026-12-17T02:46:00Z"
+    },
+    {
+     "name": "Renewables Now",
+     "domain": "renewablesnow.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Enlight to buy 90% stake in German renewables platform EEF",
+     "url": "https://renewablesnow.com/news/enlight-to-buy-90-percent-stake-in-german-renewables-platform-eef-1307019/",
+     "published": "2026-12-17T13:38:00Z"
+    }
+   ]
+  },
+  {
+   "id": "edf85dd1e4c1",
+   "title": "CohnReznick Completes Acquisition of Aldrich Group of Companies, Expanding West Coast Presence and Wealth Advisory Capabilities",
+   "primary_url": "https://finance.yahoo.com/small-business/articles/cohnreznick-completes-acquisition-aldrich-group-173300611.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T13:01:00Z",
+   "first_seen": "2026-12-17T09:33:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CohnReznick Completes Acquisition of Aldrich Group of Companies, Expanding West Coast Presence and Wealth Advisory Capabilities",
+     "url": "https://finance.yahoo.com/small-business/articles/cohnreznick-completes-acquisition-aldrich-group-173300611.html",
+     "published": "2026-12-17T09:33:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Aldrich, CohnReznick close merger",
+     "url": "https://www.bizjournals.com/portland/news/2026/12/17/aldrich-closes-w-cohnreznick.html",
+     "published": "2026-12-17T13:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": "418d4e31eb02",
+   "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
+   "primary_url": "https://www.prnewswire.com/news-releases/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi-302970253.html",
+   "primary_source": "PR Newswire",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T13:00:00Z",
+   "first_seen": "2026-12-17T03:30:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$1.5-billion",
+    "$1.55B"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
+     "url": "https://www.prnewswire.com/news-releases/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi-302970253.html",
+     "published": "2026-12-17T03:30:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI proposes about $1.5-billion takeover of French rival Aubay",
+     "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
+     "published": "2026-12-17T13:00:00Z"
+    },
+    {
+     "name": "The Logic",
+     "domain": "thelogic.co",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
+     "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+     "published": "2026-12-17T12:11:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI signs deal to acquire European firm Aubay valued at about one billion euros",
+     "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html",
+     "published": "2026-12-17T04:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a442ebb91ff5",
+   "title": "First Majestic Announces Acquisition of Endeavour Silver",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T12:06:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "US$2.6 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "First Majestic Announces Acquisition of Endeavour Silver",
+     "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "First Majestic Agrees to Acquire Endeavour Silver for Approximately US$2.6 Billion",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/EXK-N/pressreleases/9337241/first-majestic-agrees-to-acquire-endeavour-silver-for-approximately-us2-6-billion/",
+     "published": "2026-12-17T12:06:00Z"
+    }
+   ]
+  },
+  {
+   "id": "5f9217d051cf",
+   "title": "Umios buys algae producer Mara Renwables; High Liner finalizes its acquisition",
+   "primary_url": "https://www.seafoodsource.com/news/umios-buys-algae-producer-mara-renwables-high-liner-finalizes-its-acquisition",
+   "primary_source": "SeafoodSource",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T11:37:00Z",
+   "first_seen": "2026-12-16T14:47:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "C$27.00"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Newswire Canada",
+     "domain": "newswire.ca",
+     "tier": "official",
+     "label": "Company release",
+     "title": "HIGH LINER FOODS RECEIVES FINAL COURT APPROVAL FOR ACQUISITION BY UMIOS",
+     "url": "https://www.newswire.ca/news-releases/high-liner-foods-receives-final-court-approval-for-acquisition-by-umios-832742779.html",
+     "published": "2026-12-17T07:13:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "HIGH LINER FOODS RECEIVES FINAL COURT APPROVAL FOR ACQUISITION BY UMIOS",
+     "url": "https://finance.yahoo.com/news/high-liner-foods-receives-final-151300160.html",
+     "published": "2026-12-17T07:13:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "High Liner Foods Shareholders Approve C$27.00-Per-Share Acquisition by Umios",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/HLNFF/pressreleases/9319453/high-liner-foods-shareholders-approve-c2700-per-share-acquisition-by-umios/",
+     "published": "2026-12-16T14:47:00Z"
+    },
+    {
+     "name": "SeafoodSource",
+     "domain": "seafoodsource.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Umios buys algae producer Mara Renwables; High Liner finalizes its acquisition",
+     "url": "https://www.seafoodsource.com/news/umios-buys-algae-producer-mara-renwables-high-liner-finalizes-its-acquisition",
+     "published": "2026-12-17T11:37:00Z"
+    }
+   ]
+  },
+  {
+   "id": "d1c0ff4e15b0",
+   "title": "Pathstone to Acquire $2 Billion Texas Investment Advisor Firm",
+   "primary_url": "https://www.barrons.com/advisor/articles/pathstone-to-acquire-texas-ria-ea1e541f",
+   "primary_source": "Barron's",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T11:19:00Z",
+   "first_seen": "2026-12-17T06:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$2 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Barron's",
+     "domain": "barrons.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Pathstone to Acquire $2 Billion Texas Investment Advisor Firm",
+     "url": "https://www.barrons.com/advisor/articles/pathstone-to-acquire-texas-ria-ea1e541f",
+     "published": "2026-12-17T11:19:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Pathstone Expands Texas Presence Through Acquisition of Meridian Wealth Advisors",
+     "url": "https://finance.yahoo.com/small-business/articles/pathstone-expands-texas-presence-acquisition-140000136.html",
+     "published": "2026-12-17T06:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "2d517af96a58",
+   "title": "Qualcomm Completes aiMotive Acquisition To Boost ADAS And Self-Driving Technology",
+   "primary_url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681",
+   "primary_source": "Times Now",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T10:04:00Z",
+   "first_seen": "2026-12-16T16:17:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Times Now",
+     "domain": "timesnownews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Qualcomm Completes aiMotive Acquisition To Boost ADAS And Self-Driving Technology",
+     "url": "https://www.timesnownews.com/auto/qualcomm-completes-aimotive-acquisition-to-boost-adas-and-self-driving-technology-article-156686681",
+     "published": "2026-12-17T10:04:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+     "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html",
+     "published": "2026-12-16T16:17:00Z"
+    }
+   ]
+  },
+  {
+   "id": "bf628a09bc12",
+   "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
+   "primary_url": "https://www.newswire.ca/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-874891964.html",
+   "primary_source": "Newswire Canada",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T09:35:00Z",
+   "first_seen": "2026-12-17T05:46:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Newswire Canada",
+     "domain": "newswire.ca",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
+     "url": "https://www.newswire.ca/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-874891964.html",
+     "published": "2026-12-17T05:46:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Newmark Acquires Canadian Advisory Firm, Tenant-Focused Brokerage",
+     "url": "https://finance.yahoo.com/real-estate/articles/newmark-acquires-canadian-advisory-firm-173555422.html",
+     "published": "2026-12-17T09:35:00Z"
+    }
+   ]
+  },
+  {
+   "id": "47a937c57a65",
+   "title": "AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo",
+   "primary_url": "https://finance.yahoo.com/media-advertising/articles/applovin-buying-ad-tech-1-171342801.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T09:13:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$1.5 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Criteo S.A. (CRTO) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498582/d182849d425.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo",
+     "url": "https://finance.yahoo.com/media-advertising/articles/applovin-buying-ad-tech-1-171342801.html",
+     "published": "2026-12-17T09:13:00Z"
+    }
+   ]
+  },
+  {
+   "id": "00fd126e6e64",
+   "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+   "primary_url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7",
+   "primary_source": "The Wall Street Journal",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T08:23:00Z",
+   "first_seen": "2026-12-15T04:16:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 5,
+   "has_sec": false,
+   "figures": [
+    "$36 Billion",
+    "$37 billion",
+    "$36.74 billion"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+     "url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7",
+     "published": "2026-12-17T00:16:00Z"
+    },
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects latest $37 billion takeover bid",
+     "url": "https://www.reuters.com/legal/transactional/imperial-brands-rejects-38-per-share-takeover-proposal-altria-japan-tobacco-2026-12-17/",
+     "published": "2026-12-16T23:09:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+     "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+     "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "name": "The Kansas City Star",
+     "domain": "kansascity.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+     "url": "https://www.kansascity.com/news/business/article318568388.html",
+     "published": "2026-12-15T04:16:00Z"
+    },
+    {
+     "name": "CSP Daily News",
+     "domain": "csnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Imperial Tobacco Rebuffs Three Takeover Bids From Altria & Japan Tobacco",
+     "url": "https://csnews.com/imperial-tobacco-rebuffs-three-takeover-bids-altria-japan-tobacco",
+     "published": "2026-12-17T08:23:00Z"
+    }
+   ]
+  },
+  {
+   "id": "213ecda3f7a9",
+   "title": "Guidewire Completes Acquisition of hyperexponential",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T06:41:00Z",
+   "first_seen": "2026-12-15T23:04:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 2,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$1.7bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Guidewire Completes Acquisition of hyperexponential",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Guidewire Completes Acquisition of hyperexponential",
+     "url": "https://www.prnewswire.com/news-releases/guidewire-completes-acquisition-of-hyperexponential-302968948.html",
+     "published": "2026-12-15T23:04:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Guidewire completes $1.7bn acquisition of hyperexponential",
+     "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html",
+     "published": "2026-12-17T06:41:00Z"
+    }
+   ]
+  },
+  {
+   "id": "25d642ca8c71",
+   "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T06:37:00Z",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 5,
+   "has_sec": true,
+   "figures": [
+    "$11.2 Billion",
+    "$10.1 B"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+     "published": "2026-12-15T00:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Rhythm: Downgrading To 'Hold' - AstraZeneca Acquisition For $11.2 Billion Sets Floor",
+     "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor",
+     "published": "2026-12-17T06:37:00Z"
+    },
+    {
+     "name": "BioSpectrum Asia",
+     "domain": "biospectrumasia.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca acquires Rhythm Pharmaceuticals for $10.1 B expanding rare disease platform",
+     "url": "https://www.biospectrumasia.com/news/25/28816/astrazeneca-acquires-rhythm-pharmaceuticals-for-10-1-b-expanding-rare-disease-platform.html",
+     "published": "2026-12-16T16:00:00Z"
+    },
+    {
+     "name": "Contract Pharma",
+     "domain": "contractpharma.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca to Acquire Rhythm Pharmaceuticals for $10.1 Billion",
+     "url": "https://www.contractpharma.com/breaking-news/astrazeneca-to-acquire-rhythm-pharmaceuticals-for-10-1-billion/",
+     "published": "2026-12-16T11:18:00Z"
+    },
+    {
+     "name": "BioXconomy",
+     "domain": "bioxconomy.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca confirms $10.1bn Rhythm buy",
+     "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
+     "published": "2026-12-16T02:27:00Z"
+    },
+    {
+     "name": "Genetic Engineering & Biotechnology News",
+     "domain": "genengnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
+     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
+     "published": "2026-12-15T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "06accafee10a",
+   "title": "Dynacor Receives Increased Takeover Bid From TG Offtakes",
+   "primary_url": "https://www.rttnews.com/3724102/dynacor-receives-increased-takeover-bid-from-tg-offtakes.aspx",
+   "primary_source": "RTTNews",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T05:27:00Z",
+   "first_seen": "2026-12-17T03:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Dynacor Receives Increased Takeover Bid From TG Offtakes",
+     "url": "https://www.rttnews.com/3724102/dynacor-receives-increased-takeover-bid-from-tg-offtakes.aspx",
+     "published": "2026-12-17T05:27:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "TG Offtakes Corp. Announces Increased Offer Price in respect of All-Cash Offer to Acquire a Maximum Aggregate of 4,147,754 Common Shares of Dynacor Group Inc.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tg-offtakes-corp-announces-increased-115900040.html",
+     "published": "2026-12-17T03:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "7007818e8b50",
+   "title": "Motherson agrees to acquire Philippines' IMI and Japan's Akebono Brake",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/motherson-agrees-acquire-philippines-imi-125426859.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T04:54:00Z",
+   "first_seen": "2026-12-16T08:07:19Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$533 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Motherson agrees to acquire Philippines' IMI and Japan's Akebono Brake",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/motherson-agrees-acquire-philippines-imi-125426859.html",
+     "published": "2026-12-17T04:54:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Motherson to acquire IMI and Akebono in deals valued at up to $533 million",
+     "url": "https://www.thehindubusinessline.com/companies/motherson-to-acquire-imi-and-akebono-in-deals-valued-at-up-to-533-million/article71821632.ece",
+     "published": "2026-12-16T08:07:19Z"
+    }
+   ]
+  },
+  {
+   "id": "4e2d9d6ed9f6",
+   "title": "Reservoir Media to be taken private in $1.2bn acquisition deal",
+   "primary_url": "https://musically.com/2026/12/17/reservoir-media-to-be-taken-private-in-1-2bn-acquisition-deal/",
+   "primary_source": "Music Ally",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T04:30:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$1.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Reservoir Media, Inc. (RSVR) - Form 8-K filing (Item 1.01, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Music Ally",
+     "domain": "musically.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Reservoir Media to be taken private in $1.2bn acquisition deal",
+     "url": "https://musically.com/2026/12/17/reservoir-media-to-be-taken-private-in-1-2bn-acquisition-deal/",
+     "published": "2026-12-17T04:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "5da3aff235d9",
+   "title": "Bass Pro Shops Parent to Acquire Sportsman's Warehouse",
+   "primary_url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+   "primary_source": "PYMNTS",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T03:25:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC. (SPWH) - Form 8-K filing (Item 1.01, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm",
+     "published": "2026-12-14T00:00:00Z"
+    },
+    {
+     "name": "PYMNTS",
+     "domain": "pymnts.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Bass Pro Shops Parent to Acquire Sportsman's Warehouse",
+     "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+     "published": "2026-12-17T03:25:00Z"
+    }
+   ]
+  },
+  {
+   "id": "c1193adc2a74",
+   "title": "Korean Air completes merger with Asiana Airlines",
+   "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+   "primary_source": "UPI",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-17T01:59:00Z",
+   "first_seen": "2026-12-16T19:43:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "UPI",
+     "domain": "upi.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Korean Air completes merger with Asiana Airlines",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+     "published": "2026-12-17T01:59:00Z"
+    },
+    {
+     "name": "The Financial News",
+     "domain": "en.fnnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Korean Air's Merger Strength Is Its Network, Not Fleet Size",
+     "url": "https://en.fnnews.com/news/202612161516291835",
+     "published": "2026-12-16T22:00:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Korean Air completes Asiana merger in South Korea",
+     "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/",
+     "published": "2026-12-16T19:43:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ef1fd9386ed1",
+   "title": "GSK To Acquire Clement Therapeutics In $1.4 Billion Deal For Experimental Respiratory Drug",
+   "primary_url": "https://www.rttnews.com/3723959/gsk-to-acquire-clement-therapeutics-in-1-4-billion-deal-for-experimental-respiratory-drug.aspx",
+   "primary_source": "RTTNews",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T01:27:00Z",
+   "first_seen": "2026-12-16T13:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$1.4 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "GSK To Acquire Clement Therapeutics In $1.4 Billion Deal For Experimental Respiratory Drug",
+     "url": "https://www.rttnews.com/3723959/gsk-to-acquire-clement-therapeutics-in-1-4-billion-deal-for-experimental-respiratory-drug.aspx",
+     "published": "2026-12-17T01:27:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "GSK gains COPD drug in buyout of stealthy startup",
+     "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html",
+     "published": "2026-12-16T13:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "GSK agrees to buy lung disease biotech Clement in $1.4B deal",
+     "url": "https://seekingalpha.com/news/4683619-gsk-agrees-to-buy-lung-disease-biotech-clement-in-14b-deal",
+     "published": "2026-12-16T14:26:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ab341a8b9619",
+   "title": "Barclays buys Investec's UK broking and equities unit",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/barclays-buys-investecs-uk-broking-083324938.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T00:33:00Z",
+   "first_seen": "2026-12-17T00:20:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Barclays buys Investec's UK broking and equities unit",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-buys-investecs-uk-broking-083324938.html",
+     "published": "2026-12-17T00:33:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Barclays To Acquire Investec's UK Corporate Broking And Equities Business",
+     "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx",
+     "published": "2026-12-17T00:20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "d7338cf1001a",
+   "title": "Energy Services of America Announces Agreement to Acquire Pritchard Electric",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-16T14:11:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Energy Services of America Announces Agreement to Acquire Pritchard Electric",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Energy Services of America Agrees to Acquire Pritchard Electric",
+     "url": "https://www.marketwatch.com/story/energy-services-of-america-agrees-to-acquire-pritchard-electric-d3346feb",
+     "published": "2026-12-16T14:11:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Energy Services Of America To Buy Pritchard Electric",
+     "url": "https://www.rttnews.com/3723878/energy-services-of-america-to-buy-pritchard-electric.aspx",
+     "published": "2026-12-16T21:23:00Z"
+    }
+   ]
+  },
+  {
+   "id": "3cb1b6386107",
+   "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "approved",
+   "kind": "Acquisition",
+   "date": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-15T13:30:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html",
+     "published": "2026-12-15T13:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "99b1ed1b677d",
+   "title": "SRX Global and CER 1236 LLC Complete Acquisition of CERo Therapeutics",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-14T05:30:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "SRX Global and CER 1236 LLC Complete Acquisition of CERo Therapeutics",
+     "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/ex99-1.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SRX Global and CER 1236 LLC Complete Acquisition of CERo Therapeutics",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420696/0/en/srx-global-and-cer-1236-llc-complete-acquisition-of-cero-therapeutics-vzbq6m",
+     "published": "2026-12-14T05:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "c5fb4331bb35",
+   "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
+   "primary_url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
+   "primary_source": "MarketWatch",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-16T23:30:06Z",
+   "first_seen": "2026-12-14T15:06:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The New York Times",
+     "domain": "nytimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+     "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+     "published": "2026-12-16T23:30:06Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
+     "url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
+     "published": "2026-12-16T13:28:00Z"
+    },
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+     "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+     "published": "2026-12-14T15:06:00Z"
+    }
+   ]
+  },
+  {
+   "id": "3586d4541470",
+   "title": "Sysco Completes Acquisition of Jetro Restaurant",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-16T15:03:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$29.1B",
+    "$29B"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Sysco Completes Acquisition of Jetro Restaurant",
+     "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
+     "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
+     "published": "2026-12-16T15:03:00Z"
+    },
+    {
+     "name": "Law360",
+     "domain": "law360.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
+     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
+     "published": "2026-12-16T14:39:00Z"
+    }
+   ]
+  },
+  {
+   "id": "da6eac2022e6",
+   "title": "Glow Holdings Completes Acquisition of Quantum Stratos Mining Software and Intellectual Property Assets",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-16T04:53:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Glow Holdings Completes Acquisition of Quantum Stratos Mining Software and Intellectual Property Assets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Glow Holdings Completes Acquisition of Quantum Stratos Mining Software and Intellectual Property Assets",
+     "url": "https://finance.yahoo.com/technology/articles/glow-holdings-completes-acquisition-quantum-125333276.html",
+     "published": "2026-12-16T04:53:00Z"
+    }
+   ]
+  },
+  {
+   "id": "896b8e695a6b",
+   "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-16T04:00:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
+     "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-acquire-neurelis-establishing-120000555.html",
+     "published": "2026-12-16T04:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "2e1f0a2eee56",
+   "title": "Hausch & Company Acquires Capstone ISG Inc.",
+   "primary_url": "https://finance.yahoo.com/small-business/articles/hausch-company-acquires-capstone-isg-140000703.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-16T02:01:00Z",
+   "first_seen": "2026-12-15T06:01:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Hausch & Company Acquires Capstone ISG Inc.",
+     "url": "https://finance.yahoo.com/small-business/articles/hausch-company-acquires-capstone-isg-140000703.html",
+     "published": "2026-12-15T06:01:00Z"
+    },
+    {
+     "name": "Insurance Business",
+     "domain": "insurancebusinessmag.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Hausch & Company acquires Capstone ISG in Lloyd's claims push",
+     "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/hausch-and-company-acquires-capstone-isg-in-lloyds-claims-push-601299.aspx",
+     "published": "2026-12-16T02:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": "92b160236d9c",
+   "title": "WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-15T01:53:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
+     "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Detroit Free Press",
+     "domain": "freep.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Webuy Signs Agreement to Acquire 49% Stake in Malaysia's Hongly Group",
+     "url": "https://www.freep.com/press-release/story/283039/webuy-signs-agreement-to-acquire-49-stake-in-malaysias-hongly-group/",
+     "published": "2026-12-15T01:53:00Z"
+    }
+   ]
+  },
+  {
+   "id": "9b947d906e19",
+   "title": "GulfStar Group Announces the Acquisition of Gajeske by Core & Main",
+   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/15/3422123/0/en/gulfstar-group-announces-the-acquisition-of-gajeske-by-core-main-zppfrw",
+   "primary_source": "Business Insider",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-15T12:32:00Z",
+   "first_seen": "2026-12-15T12:32:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "GulfStar Group Announces the Acquisition of Gajeske by Core & Main",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/15/3422123/0/en/gulfstar-group-announces-the-acquisition-of-gajeske-by-core-main-zppfrw",
+     "published": "2026-12-15T12:32:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "GulfStar Group Announces the Acquisition of Gajeske by Core & Main",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/gulfstar-group-announces-acquisition-gajeske-203200894.html",
+     "published": "2026-12-15T12:32:00Z"
+    }
+   ]
+  }
+ ]
+}
