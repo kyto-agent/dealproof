@@ -1,56 +1,62 @@
 {
- "generated_at": "2026-12-18T16:52:58Z",
+ "generated_at": "2026-12-18T20:56:57Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 78,
-  "recent_deals": 69,
+  "deals": 82,
+  "recent_deals": 73,
   "archived_deals": 9,
-  "source_links": 188,
-  "outlets": 56,
-  "official_deals": 38,
-  "news_only_deals": 40,
-  "leads_checked": 1049,
-  "relevance_filtered": 218,
-  "queries": 187
+  "source_links": 198,
+  "outlets": 57,
+  "official_deals": 39,
+  "news_only_deals": 43,
+  "leads_checked": 1047,
+  "relevance_filtered": 216,
+  "queries": 182
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 498,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 568,
+   "items": 567,
    "detail": "16/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 577,
+   "items": 576,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 119,
+   "items": 120,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 218,
-   "detail": "1049 leads fetched, 218 M&A-relevant with allowed sources"
+   "items": 216,
+   "detail": "1047 leads fetched, 216 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 122,
-   "detail": "checked 127 single-source leads"
+   "items": 117,
+   "detail": "checked 122 single-source leads"
+  },
+  {
+   "source": "Party completeness",
+   "ok": true,
+   "items": 2,
+   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Takeover target Imperial should seek £52 a share or walk away, investo)"
   }
  ],
  "deals": [
@@ -62,10 +68,10 @@
    "status": "bid",
    "kind": "Takeover bid",
    "date": "2026-12-18T16:27:29Z",
-   "first_seen": "2026-12-18T07:09:00Z",
+   "first_seen": "2026-12-18T07:18:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 5,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -80,13 +86,31 @@
      "published": "2026-12-18T16:27:29Z"
     },
     {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+     "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+     "published": "2026-12-18T09:46:00Z"
+    },
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "RBI clears Kotak Mahindra Bank to acquire up to 9.99% stake in IndusInd Bank",
+     "url": "https://www.financialexpress.com/business/banking-finance/rbi-clears-kotak-mahindra-bank-to-acquire-up-to-9-99-stake-in-indusind-bank/4414417/",
+     "published": "2026-12-18T09:23:00Z"
+    },
+    {
      "name": "Business Today",
      "domain": "businesstoday.in",
      "tier": "news",
      "label": "News",
      "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18",
-     "published": "2026-12-18T07:25:00Z"
+     "published": "2026-12-18T07:41:00Z"
     },
     {
      "name": "The Economic Times",
@@ -96,15 +120,6 @@
      "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd Bank",
      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms",
      "published": "2026-12-18T07:18:00Z"
-    },
-    {
-     "name": "CNBC-TV18",
-     "domain": "cnbctv18.com",
-     "tier": "news",
-     "label": "News",
-     "title": "RBI allows Kotak Mahindra Bank to buy up to 9.99% stake in IndusInd Bank",
-     "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm",
-     "published": "2026-12-18T07:09:00Z"
     }
    ],
    "archived": false,
@@ -287,7 +302,6 @@
      "published": "2026-12-18T15:56:44Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "China's Geely",
     "role": "Acquirer / buyer",
@@ -384,7 +398,8 @@
       "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "bebe26d70b23",
@@ -724,17 +739,202 @@
    "archived": false
   },
   {
-   "id": "b5d38121e86c",
-   "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
-   "primary_url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-   "primary_source": "The Globe and Mail",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T08:37:00Z",
-   "first_seen": "2026-12-18T06:04:00Z",
+   "id": "11b3be65a7b4",
+   "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+   "primary_url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-18T12:37:00Z",
+   "first_seen": "2026-12-18T05:00:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+     "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+     "published": "2026-12-18T05:00:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Olin, Huntsman set January merger closing date, name 10-member board",
+     "url": "https://www.bizjournals.com/stlouis/news/2026/12/18/olin-huntsman-set-merger-closing-10-member-board.html",
+     "published": "2026-12-18T12:37:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Olin",
+    "role": "Acquirer / buyer",
+    "description": "Olin Corporation is a leading vertically integrated global manufacturer and distributor of chemical products and a leading U.S. manufacturer of ammunition.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Huntsman",
+    "role": "Merger partner",
+    "description": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Olin has completed its acquisition of Huntsman.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "/PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "January 4, 2027",
+      "quote": "Merger Expected to Close Monday, January 4, 2027",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "CLAYTON, Mo. and THE WOODLANDS, Texas, Dec. 18, 2026 /PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their merger of equals is expected to close on Monday, January 4, 2027, subject to the satisfaction of customary closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$6 billion",
+      "quote": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "6,000 associates",
+      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "25 countries",
+      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The companies also announced the expected composition of the OlinHuntsman board of directors, which will guide the combined company from day one.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "With regulatory approvals in hand and closing expected in early January, we are ready to execute with discipline and deliver the strategic and financial benefits of this combination,\" said Ken Lane, President and Chief Executive Officer of Olin and incoming President and Chief Executive Officer of OlinHuntsman.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "OlinHuntsman brings together complementary businesses and capabilities within a larger scale, vertically integrated operating model, becoming a company with greater flexibility to serve customers across attractive market segments, generate stronger cash flow through the cycle, and pursue opportunities that neither business could fully capture on its own,\" Lane continued.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "Backed by an experienced board, we are very confident about capturing the identified synergies, strengthening our company, and building sustainable long-term value for our shareholders.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced that the waiting period under the U.S. Hart-Scott-Rodino Antitrust...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "OlinHuntsman is expected to generate more than $400 million in identified synergies, supported by structural cost reductions, organizational simplification, operating efficiencies, and vertical supply opportunities.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "Since 2020, he has delivered over $300 million in annualized savings and completed over $3 billion in portfolio transactions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "As previously announced, OlinHuntsman will operate through four business segments following closing: Essential Chemicals, Polyurethanes, Advanced Solutions, and Winchester.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "Winchester's principal manufacturing facilities produce and distribute sporting ammunition, law enforcement ammunition, reloading components, small caliber military ammunition and components, industrial cartridges, and clay targets, along with contracted U.S. military project revenue.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fb7124f435cd",
+   "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
+   "primary_url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
+   "primary_source": "Seeking Alpha",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T12:02:00Z",
+   "first_seen": "2026-12-18T05:37:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 4,
    "has_sec": false,
    "figures": [
     "$100-million"
@@ -748,7 +948,7 @@
      "label": "News",
      "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-     "published": "2026-12-18T08:37:00Z"
+     "published": "2026-12-18T12:02:00Z"
     },
     {
      "name": "Toronto Star",
@@ -766,12 +966,21 @@
      "label": "News",
      "title": "Tilray to buy Carlsberg's business in Canada",
      "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-buy-carlsberg-business-canada-133757761.html",
-     "published": "2026-12-18T06:04:00Z"
+     "published": "2026-12-18T05:37:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
+     "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
+     "published": "2026-12-18T11:05:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Cannabis and alcohol company Tilray",
+    "name": "Tilray Brands declines 3% as it",
     "role": "Acquirer / buyer",
     "description": "",
     "description_source": "",
@@ -780,7 +989,7 @@
     "sectors": []
    },
    "target": {
-    "name": "Carlsberg's Canadian unit",
+    "name": "Carlsberg's Canadian business",
     "role": "Target / seller",
     "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
     "description_source": "Linked sources",
@@ -796,13 +1005,13 @@
    ],
    "brief": {
     "plain": {
-     "what": "Cannabis and alcohol company Tilray has agreed to acquire Carlsberg's Canadian unit.",
+     "what": "Carlsberg's Canadian business has rejected a takeover approach from Tilray Brands declines 3% as it.",
      "price": "Figures quoted in the sources: $100-million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
     },
-    "overview": "Tilray claims deal will make it the fourth-largest brewer in Canada",
-    "overview_source": "The Globe and Mail",
+    "overview": "Tilray Brands shares fall 7% as it agrees to acquire Carlsberg's Canadian business for C$100 million and a 20-year Carlsberg and Tuborg license.",
+    "overview_source": "Seeking Alpha",
     "stake": "",
     "numbers": [
      {
@@ -824,10 +1033,21 @@
       "note": ""
      }
     ],
-    "terms": [],
+    "terms": [
+     {
+      "text": "Cannabis and beverage company Tilray Brands (TLRY) shed 3% on Friday after it announced an agreement to acquire Carlsberg Group's Canadian business.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     }
+    ],
     "rationale": [],
     "next_steps": [],
     "details": [
+     {
+      "text": "Tilray agreed to pay C$100 million for the business, according to",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     },
      {
       "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
       "source": "The Globe and Mail",
@@ -837,212 +1057,100 @@
       "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
       "source": "The Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
-     },
-     {
-      "text": "Tilray Brands Inc. says it is purchasing beer brand Carlsberg's Canadian business for $100 million.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
-     },
-     {
-      "text": "100% Canadian Owned. © Copyright Toronto Star Newspapers Limited 1996 - 2026 The Toronto Star and thestar.com, each property of Toronto Star Newspapers Limited, 8 Spadina Avenue, 10th Floor, Toronto, ON M5V 0S8",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
      }
     ],
     "pages_read": [
      {
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
      },
      {
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
      }
     ]
    }
   },
   {
-   "id": "140e24de3ce8",
-   "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-   "primary_url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
-   "primary_source": "Nikkei Asia",
+   "id": "4097787b6daa",
+   "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
+   "primary_source": "The Economic Times",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-18T08:34:00Z",
-   "first_seen": "2026-12-15T16:00:00Z",
+   "date": "2026-12-18T11:30:00Z",
+   "first_seen": "2026-12-18T03:05:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
-    "$2.25bn",
-    "$2.3 b",
-    "$525m"
+    "₹899 crore"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
-     "name": "Nikkei Asia",
-     "domain": "asia.nikkei.com",
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
      "tier": "news",
      "label": "News",
-     "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-     "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
-     "published": "2026-12-18T08:34:00Z"
+     "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+     "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
+     "published": "2026-12-18T11:30:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
      "tier": "news",
      "label": "News",
-     "title": "Japan's Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
-     "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
-     "published": "2026-12-17T21:47:00Z"
-    },
-    {
-     "name": "Data Centre Dynamics",
-     "domain": "datacenterdynamics.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
-     "url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
-     "published": "2026-12-15T16:00:00Z"
+     "title": "Belrise Industries arm to acquire Spanish aerospace group for ₹899 crore in all-cash deal",
+     "url": "https://www.cnbctv18.com/market/stocks/belrise-industries-share-price-arm-to-acquire-spanish-aerospace-group-for-rs-899-crore-in-all-cash-deal-20057171.htm",
+     "published": "2026-12-18T03:05:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Japan's Renesas",
+    "name": "Belrise Industries",
     "role": "Acquirer / buyer",
     "description": "",
     "description_source": "",
     "description_url": "",
-    "country": "Japan",
-    "sectors": [
-     "Technology"
-    ]
+    "country": "",
+    "sectors": []
    },
    "target": {
-    "name": "chip software developer Aras",
+    "name": "Spain's AE Group",
     "role": "Target / seller",
-    "description": "Aras provides product lifecycle management and digital thread platforms that connect product data and engineering processes across design, manufacturing and other stages.",
-    "description_source": "Linked sources",
+    "description": "",
+    "description_source": "",
     "description_url": "",
-    "country": "Japan",
-    "sectors": [
-     "Technology"
-    ]
+    "country": "",
+    "sectors": []
    },
    "countries": [
-    "Japan",
-    "United States"
+    "Spain"
    ],
    "sectors": [
-    "Technology"
+    "Aerospace & Defense"
    ],
    "brief": {
     "plain": {
-     "what": "Japan's Renesas has agreed to acquire chip software developer Aras.",
-     "price": "Figures quoted in the sources: $2.25bn · $2.3 b · $525m.",
+     "what": "Belrise Industries has agreed to acquire Spain's AE Group.",
+     "price": "Figures quoted in the sources: ₹899 crore.",
      "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
+     "kind_plain": "This is recorded as a acquisition."
     },
-    "overview": "Chipmaker extends push into support tools to improve competitiveness",
-    "overview_source": "Nikkei Asia",
+    "overview": "",
+    "overview_source": "",
     "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$2.25bn",
-      "quote": "TOKYO -- Japanese chipmaker Renesas Electronics will purchase Aras, an American developer of software for semiconductor companies, for $2.25 billion under an agreement announced Friday, with an aim of improving competitiveness in the chip sector.",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$2.3 b",
-      "quote": "",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$525m",
-      "quote": "",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first half of 2027",
-      "quote": "The acquisition is expected to close in the first half of 2027, subject to regulatory approvals and other customary conditions.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "Renesas plans to fund the transaction with cash on hand.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
+    "numbers": [],
     "terms": [],
-    "rationale": [
-     {
-      "text": "Investing.com-- Renesas Electronics (TYO:6723) said on Friday it would acquire U.S.-based software company Aras Corporation for $2.25 billion in cash, expanding its capabilities in product lifecycle management and broadening its push into digital engineering.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
-     },
-     {
-      "text": "Aras provides product lifecycle management and digital thread platforms that connect product data and engineering processes across design, manufacturing and other stages.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
-     },
-     {
-      "text": "Renesas said the technology would complement its electronics design capabilities following its acquisition of Altium in 2024.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
-     },
-     {
-      "text": "The company plans initially to use Aras' platform to enhance electronics lifecycle management within Altium's portfolio, while eventually expanding its Renesas 365 ecosystem beyond electronics design.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
-     }
-    ],
+    "rationale": [],
     "next_steps": [],
-    "details": [
-     {
-      "text": "TOKYO -- Japanese chipmaker Renesas Electronics will purchase Aras, an American developer of software for semiconductor companies, for $2.25 billion under an agreement announced Friday, with an aim of improving competitiveness in the chip sector.",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
-     },
-     {
-      "text": "Altria, Japan Tobacco raise Imperial bid to $36.4bn after 2 rejections",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
-     }
-    ]
-   }
+    "details": [],
+    "pages_read": []
+   },
+   "enrich_error": "'NoneType' object has no attribute 'group'"
   },
   {
    "id": "a0f31c9b4adb",
@@ -1051,7 +1159,7 @@
    "primary_source": "SEC EDGAR",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-18T07:26:00Z",
+   "date": "2026-12-18T10:08:00Z",
    "first_seen": "2026-12-17T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
@@ -1070,15 +1178,6 @@
      "published": "2026-12-17T00:00:00Z"
     },
     {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "South Bow to acquire remaining 50% stake in Alberta pipeline from PetroChina",
-     "url": "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/",
-     "published": "2026-12-18T07:26:00Z"
-    },
-    {
      "name": "Toronto Star",
      "domain": "thestar.com",
      "tier": "news",
@@ -1086,6 +1185,15 @@
      "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
      "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html",
      "published": "2026-12-17T14:00:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "South Florida bank plans first acquisition in 26-year history, with job cuts expected",
+     "url": "https://www.bizjournals.com/southflorida/news/2026/12/18/optimumbank-first-merger-23-billion-total-assets.html",
+     "published": "2026-12-18T10:08:00Z"
     }
    ],
    "archived": false,
@@ -1316,6 +1424,487 @@
    }
   },
   {
+   "id": "97ff40a3014c",
+   "title": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
+   "primary_url": "https://www.reuters.com/legal/litigation/progressive-buy-fetch-pet-insurance-12-billion-2026-12-18/",
+   "primary_source": "Reuters",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T09:32:00Z",
+   "first_seen": "2026-12-18T06:06:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$1.2 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
+     "url": "https://www.reuters.com/legal/litigation/progressive-buy-fetch-pet-insurance-12-billion-2026-12-18/",
+     "published": "2026-12-18T06:06:00Z"
+    },
+    {
+     "name": "Insurance Business",
+     "domain": "insurancebusinessmag.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Progressive bets $1.2 billion on pet insurance with Fetch acquisition",
+     "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx",
+     "published": "2026-12-18T09:32:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Progressive",
+    "role": "Acquirer / buyer",
+    "description": "Fetch provides insurance covering more than 600,000 pets and has longstanding relationships with animal shelters and breeders, according to Progressive's announcement.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "pet insurer Fetch",
+    "role": "Target / seller",
+    "description": "Fetch operates as a managing general agent and is a leading tech-enabled pet insurance provider dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Progressive has agreed to acquire pet insurer Fetch.",
+     "price": "Figures quoted in the sources: $1.2 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Deal signals P&C giant's push for growth in one of the fastest-expanding lines in US insurance as pricing pressure bites elsewhere",
+    "overview_source": "Insurance Business",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$1.2 billion",
+      "quote": "Progressive has agreed to acquire Fetch Pet Insurance from private equity firm Warburg Pincus for approximately $1.2 billion in cash, moving to consolidate its position in a market where fewer than 5% of American pets are currently insured, according to the North American Pet Health Insurance Association.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The Ohio-based insurer announced the definitive agreement on December 18, saying the acquisition is subject to customary closing conditions including receipt of certain required regulatory approvals.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Fetch operates as a managing general agent and is a leading tech-enabled pet insurance provider dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "Dan Witalec, Progressive's chief strategy officer, said the acquisition advances \"our vision of becoming consumers', agents', and business owners' number one destination\" for insurance and other financial needs, adding that customers holding multiple policies tend to stay with the company longer.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "S&P Global Market Intelligence logged a record $1.53 billion in US direct pet premiums in the first quarter of 2026 alone, with analysts expecting full-year premiums to climb a further 17% to approximately $6.4 billion - making pet the fastest-growing line in US property and casualty.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "It subsequently entered a partnership with animal-focused media platform The Dodo in 2022, before rebranding as Fetch.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "It also offers 100% reimbursement on thousands of qualifying medications through Fetch Pet Rx and savings on brands through its exclusive Fetch Deals program.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "According to NAPHIA's 2026 State of the Industry Report, US pet insurance gross written premium climbed 20.8% to $5.2 billion, with North America reaching 7.6 million covered animals.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "In the US, just 4.27% of pets hold insurance policies.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "Acquiring Fetch adds a meaningfully different capability: a dedicated MGA with its own brand, proprietary technology, pharmacy benefit, and established distribution through animal shelters and breeders.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "At the time of Warburg Pincus's acquisition, the company was generating approximately $130 million in annual revenue.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "The US pet insurance market has expanded by more than 10% annually since at least 2018, according to the Insurance Information Institute, with most major carriers posting double-digit premium growth in the past year.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b5d38121e86c",
+   "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
+   "primary_url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+   "primary_source": "The Globe and Mail",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T08:37:00Z",
+   "first_seen": "2026-12-18T06:04:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$100-million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
+     "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+     "published": "2026-12-18T08:37:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray buying Carlsberg's Canadian business for $100 million",
+     "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html",
+     "published": "2026-12-18T08:26:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray to buy Carlsberg's business in Canada",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-buy-carlsberg-business-canada-133757761.html",
+     "published": "2026-12-18T06:04:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "Cannabis and alcohol company Tilray",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Carlsberg's Canadian unit",
+    "role": "Target / seller",
+    "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cannabis and alcohol company Tilray has agreed to acquire Carlsberg's Canadian unit.",
+     "price": "Figures quoted in the sources: $100-million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Tilray claims deal will make it the fourth-largest brewer in Canada",
+    "overview_source": "The Globe and Mail",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$100-million",
+      "quote": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027 but is subject to conditions and regulatory approvals.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "text": "Tilray Brands Inc. says it is purchasing beer brand Carlsberg's Canadian business for $100 million.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
+     },
+     {
+      "text": "100% Canadian Owned. © Copyright Toronto Star Newspapers Limited 1996 - 2026 The Toronto Star and thestar.com, each property of Toronto Star Newspapers Limited, 8 Spadina Avenue, 10th Floor, Toronto, ON M5V 0S8",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "140e24de3ce8",
+   "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+   "primary_url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+   "primary_source": "Nikkei Asia",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T08:34:00Z",
+   "first_seen": "2026-12-15T16:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$2.25bn",
+    "$2.3 b",
+    "$525m"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "domain": "asia.nikkei.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+     "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+     "published": "2026-12-18T08:34:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Japan's Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
+     "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
+     "published": "2026-12-17T21:47:00Z"
+    },
+    {
+     "name": "Data Centre Dynamics",
+     "domain": "datacenterdynamics.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+     "url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+     "published": "2026-12-15T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Japan's Renesas",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "chip software developer Aras",
+    "role": "Target / seller",
+    "description": "Aras provides product lifecycle management and digital thread platforms that connect product data and engineering processes across design, manufacturing and other stages.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Japan's Renesas has agreed to acquire chip software developer Aras.",
+     "price": "Figures quoted in the sources: $2.25bn · $2.3 b · $525m.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Chipmaker extends push into support tools to improve competitiveness",
+    "overview_source": "Nikkei Asia",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.25bn",
+      "quote": "TOKYO -- Japanese chipmaker Renesas Electronics will purchase Aras, an American developer of software for semiconductor companies, for $2.25 billion under an agreement announced Friday, with an aim of improving competitiveness in the chip sector.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.3 b",
+      "quote": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$525m",
+      "quote": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "The acquisition is expected to close in the first half of 2027, subject to regulatory approvals and other customary conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Renesas plans to fund the transaction with cash on hand.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Investing.com-- Renesas Electronics (TYO:6723) said on Friday it would acquire U.S.-based software company Aras Corporation for $2.25 billion in cash, expanding its capabilities in product lifecycle management and broadening its push into digital engineering.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     },
+     {
+      "text": "Aras provides product lifecycle management and digital thread platforms that connect product data and engineering processes across design, manufacturing and other stages.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     },
+     {
+      "text": "Renesas said the technology would complement its electronics design capabilities following its acquisition of Altium in 2024.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     },
+     {
+      "text": "The company plans initially to use Aras' platform to enhance electronics lifecycle management within Altium's portfolio, while eventually expanding its Renesas 365 ecosystem beyond electronics design.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "TOKYO -- Japanese chipmaker Renesas Electronics will purchase Aras, an American developer of software for semiconductor companies, for $2.25 billion under an agreement announced Friday, with an aim of improving competitiveness in the chip sector.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+     },
+     {
+      "text": "Altria, Japan Tobacco raise Imperial bid to $36.4bn after 2 rejections",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "5f2102e78ad0",
    "title": "Iberdrola agrees to acquire 403 MW of onshore wind in Greece, raising its capacity in the country to 847 MW.",
    "primary_url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/",
@@ -1326,7 +1915,7 @@
    "first_seen": "2026-12-18T01:38:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -1339,6 +1928,15 @@
      "title": "Iberdrola agrees to acquire 403 MW of onshore wind in Greece, raising its capacity in the country to 847 MW.",
      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/",
      "published": "2026-12-18T07:18:00Z"
+    },
+    {
+     "name": "Renewables Now",
+     "domain": "renewablesnow.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Iberdrola to buy 403 MW of Greek wind assets from Aer Soleir",
+     "url": "https://renewablesnow.com/news/iberdrola-to-buy-403-mw-of-greek-wind-assets-from-aer-soleir-1307011/",
+     "published": "2026-12-18T03:02:00Z"
     },
     {
      "name": "ESG Today",
@@ -1504,7 +2102,6 @@
      "published": "2026-12-18T07:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Stonepeak and Bernhard",
     "role": "Acquirer / buyer",
@@ -1659,7 +2256,8 @@
       "url": "https://finance.yahoo.com/energy/articles/stonepeak-bernhard-complete-acquisition-cleco-150000845.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "bb4bb4e888eb",
@@ -1880,7 +2478,6 @@
      "published": "2026-12-18T07:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Tidewater Midstream",
     "role": "Acquirer / buyer",
@@ -2003,7 +2600,8 @@
       "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "467a5c600b63",
@@ -2040,7 +2638,6 @@
      "published": "2026-12-18T06:28:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Inszone Insurance Services",
     "role": "Acquirer / buyer",
@@ -2146,7 +2743,8 @@
       "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "76dfaffef780",
@@ -2183,7 +2781,6 @@
      "published": "2026-12-18T05:45:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Data Storage Corporation",
     "role": "Acquirer / buyer",
@@ -2295,159 +2892,163 @@
       "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424362/0/en/data-storage-corporation-signs-definitive-agreement-to-acquire-nodeware-an-ai-driven-cybersecurity-company-y9rii9"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
-   "id": "f40e7bdbccc0",
-   "title": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of acquired workforce",
-   "primary_url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8",
-   "primary_source": "Calcalist",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T05:29:00Z",
-   "first_seen": "2026-12-18T05:26:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
+   "id": "0df1a2d1a9cf",
+   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+   "primary_source": "BioSpace",
+   "status": "approved",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T05:30:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
    "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$2.4B"
-   ],
+   "has_sec": true,
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "Calcalist",
-     "domain": "calcalistech.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of acquired workforce",
-     "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8",
-     "published": "2026-12-18T05:26:00Z"
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
+     "published": "2026-12-14T00:00:00Z"
     },
     {
-     "name": "The Register",
-     "domain": "theregister.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
+     "published": "2026-12-18T05:30:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-     "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-     "published": "2026-12-18T05:29:00Z"
+     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+     "published": "2026-12-18T04:07:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of",
+    "name": "Ambros Therapeutics",
     "role": "Acquirer / buyer",
-    "description": "The announcement is a notable change from the company's position at the time of the acquisition, when Qualcomm said it did not expect material reductions in Alphawave's headcount or significant changes to the balance of skills and functions across the business.",
+    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
     "description_source": "Linked sources",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Technology"
+     "Healthcare & Pharma"
     ]
    },
    "target": {
-    "name": "workforce",
+    "name": "Werewolf Therapeutics",
     "role": "Target / seller",
-    "description": "",
-    "description_source": "",
+    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
+    "description_source": "Linked sources",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Technology"
+     "Healthcare & Pharma"
     ]
    },
    "countries": [
-    "United Kingdom"
+    "Global / not stated"
    ],
    "sectors": [
-    "Technology"
+    "Healthcare & Pharma"
    ],
    "brief": {
     "plain": {
-     "what": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of has agreed to acquire workforce.",
-     "price": "Figures quoted in the sources: $2.4B.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
+     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a takeover bid."
     },
-    "overview": "The chipmaker is reducing jobs at the British semiconductor designer it bought for $2.3 billion last year, reversing its earlier expectation that the acquisition would not lead to material headcount reductions.",
-    "overview_source": "Calcalist",
+    "overview": "",
+    "overview_source": "",
     "stake": "",
     "numbers": [
      {
-      "label": "Figure quoted in headlines",
-      "value": "$2.4B",
-      "quote": "Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi.",
-      "source": "The Register",
-      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "label": "Expected close",
+      "value": "December 28, 2026",
+      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
       "computed": false,
       "note": ""
      }
     ],
-    "terms": [],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
     "rationale": [
      {
-      "text": "The announcement is a notable change from the company's position at the time of the acquisition, when Qualcomm said it did not expect material reductions in Alphawave's headcount or significant changes to the balance of skills and functions across the business.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
      },
      {
-      "text": "Amon said the company needed to align its workforce with changing business priorities and the skills required as it expands into new markets.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
      },
      {
-      "text": "The reductions are taking place as Qualcomm faces pressure in its traditional smartphone business while trying to build new growth engines in areas including data centers, automotive and personal computing.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
      },
      {
-      "text": "The company has pointed to rising memory prices and weaker consumer-electronics demand as challenges for the handset market, while warning that revenue from Apple-related products would decline as the iPhone maker increasingly relies on its own modem technology.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
      }
     ],
-    "next_steps": [],
-    "details": [
+    "next_steps": [
      {
-      "text": "The chipmaker is reducing jobs at the British semiconductor designer it bought for $2.3 billion last year, reversing its earlier expectation that the acquisition would not lead to material headcount reductions.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
      },
      {
-      "text": "Qualcomm is extending its workforce reductions to Alphawave, the British semiconductor designer it acquired for $2.3 billion last year, marking a shift in the company's plans for the business as it restructures its global operations.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
-     },
-     {
-      "text": "In a regulatory disclosure related to the acquisition, Qualcomm said it now expects to reduce the workforce among Alphawave employees who joined the company by approximately 5%.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
-     },
-     {
-      "text": "It did not disclose how many employees would be affected.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
-     },
-     {
-      "text": "The company has not provided a total number of employees expected to lose their jobs or a breakdown of the cuts by division or location.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
-     },
-     {
-      "text": "CEO Cristiano Amon outlined the broader reductions in an internal memo to employees in October, describing them as a \"performance-focused reduction.\" The cuts were expected to follow the company's annual employee reviews, with notifications due to begin in November.",
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
      }
     ],
+    "details": [],
     "pages_read": [
      {
-      "source": "Calcalist",
-      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
      },
      {
-      "source": "The Register",
-      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696"
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
      }
     ]
    }
@@ -2618,6 +3219,161 @@
    }
   },
   {
+   "id": "f40e7bdbccc0",
+   "title": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of acquired workforce",
+   "primary_url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8",
+   "primary_source": "Calcalist",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T05:29:00Z",
+   "first_seen": "2026-12-18T05:26:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$2.4B"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Calcalist",
+     "domain": "calcalistech.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of acquired workforce",
+     "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8",
+     "published": "2026-12-18T05:26:00Z"
+    },
+    {
+     "name": "The Register",
+     "domain": "theregister.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+     "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+     "published": "2026-12-18T05:29:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of",
+    "role": "Acquirer / buyer",
+    "description": "The announcement is a notable change from the company's position at the time of the acquisition, when Qualcomm said it did not expect material reductions in Alphawave's headcount or significant changes to the balance of skills and functions across the business.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "workforce",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of has agreed to acquire workforce.",
+     "price": "Figures quoted in the sources: $2.4B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The chipmaker is reducing jobs at the British semiconductor designer it bought for $2.3 billion last year, reversing its earlier expectation that the acquisition would not lead to material headcount reductions.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.4B",
+      "quote": "Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi.",
+      "source": "The Register",
+      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The announcement is a notable change from the company's position at the time of the acquisition, when Qualcomm said it did not expect material reductions in Alphawave's headcount or significant changes to the balance of skills and functions across the business.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "Amon said the company needed to align its workforce with changing business priorities and the skills required as it expands into new markets.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "The reductions are taking place as Qualcomm faces pressure in its traditional smartphone business while trying to build new growth engines in areas including data centers, automotive and personal computing.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "The company has pointed to rising memory prices and weaker consumer-electronics demand as challenges for the handset market, while warning that revenue from Apple-related products would decline as the iPhone maker increasingly relies on its own modem technology.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The chipmaker is reducing jobs at the British semiconductor designer it bought for $2.3 billion last year, reversing its earlier expectation that the acquisition would not lead to material headcount reductions.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "Qualcomm is extending its workforce reductions to Alphawave, the British semiconductor designer it acquired for $2.3 billion last year, marking a shift in the company's plans for the business as it restructures its global operations.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "In a regulatory disclosure related to the acquisition, Qualcomm said it now expects to reduce the workforce among Alphawave employees who joined the company by approximately 5%.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "It did not disclose how many employees would be affected.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "The company has not provided a total number of employees expected to lose their jobs or a breakdown of the cuts by division or location.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "CEO Cristiano Amon outlined the broader reductions in an internal memo to employees in October, describing them as a \"performance-focused reduction.\" The cuts were expected to follow the company's annual employee reviews, with notifications due to begin in November.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "source": "The Register",
+      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
    "id": "863162150f4f",
    "title": "Addtronics Expands Packaging Automation Capabilities with Acquisition of Starview Packaging Machinery",
    "primary_url": "https://www.prnewswire.com/news-releases/addtronics-expands-packaging-automation-capabilities-with-acquisition-of-starview-packaging-machinery-302971348.html",
@@ -2652,7 +3408,6 @@
      "published": "2026-12-18T05:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Addtronics",
     "role": "Acquirer / buyer",
@@ -2734,7 +3489,8 @@
       "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "4744aeec7b44",
@@ -2929,191 +3685,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "11b3be65a7b4",
-   "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
-   "primary_url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-   "primary_source": "PR Newswire",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-18T05:00:00Z",
-   "first_seen": "2026-12-18T05:00:00Z",
-   "verification": "Company release + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
-     "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-     "published": "2026-12-18T05:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html",
-     "published": "2026-12-18T05:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Olin",
-    "role": "Acquirer / buyer",
-    "description": "Olin Corporation is a leading vertically integrated global manufacturer and distributor of chemical products and a leading U.S. manufacturer of ammunition.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "target": {
-    "name": "Huntsman",
-    "role": "Merger partner",
-    "description": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Olin has completed its acquisition of Huntsman.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "/PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their...",
-    "overview_source": "PR Newswire",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "January 4, 2027",
-      "quote": "Merger Expected to Close Monday, January 4, 2027",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Regulatory approval (step cleared)",
-      "quote": "CLAYTON, Mo. and THE WOODLANDS, Texas, Dec. 18, 2026 /PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their merger of equals is expected to close on Monday, January 4, 2027, subject to the satisfaction of customary closing conditions.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "$6 billion",
-      "quote": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "6,000 associates",
-      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Footprint mentioned",
-      "value": "25 countries",
-      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "The companies also announced the expected composition of the OlinHuntsman board of directors, which will guide the combined company from day one.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     },
-     {
-      "text": "With regulatory approvals in hand and closing expected in early January, we are ready to execute with discipline and deliver the strategic and financial benefits of this combination,\" said Ken Lane, President and Chief Executive Officer of Olin and incoming President and Chief Executive Officer of OlinHuntsman.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     },
-     {
-      "text": "OlinHuntsman brings together complementary businesses and capabilities within a larger scale, vertically integrated operating model, becoming a company with greater flexibility to serve customers across attractive market segments, generate stronger cash flow through the cycle, and pursue opportunities that neither business could fully capture on its own,\" Lane continued.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     },
-     {
-      "text": "Backed by an experienced board, we are very confident about capturing the identified synergies, strengthening our company, and building sustainable long-term value for our shareholders.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced that the waiting period under the U.S. Hart-Scott-Rodino Antitrust...",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "OlinHuntsman is expected to generate more than $400 million in identified synergies, supported by structural cost reductions, organizational simplification, operating efficiencies, and vertical supply opportunities.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     },
-     {
-      "text": "Since 2020, he has delivered over $300 million in annualized savings and completed over $3 billion in portfolio transactions.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     },
-     {
-      "text": "As previously announced, OlinHuntsman will operate through four business segments following closing: Essential Chemicals, Polyurethanes, Advanced Solutions, and Winchester.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     },
-     {
-      "text": "Winchester's principal manufacturing facilities produce and distribute sporting ammunition, law enforcement ammunition, reloading components, small caliber military ammunition and components, industrial cartridges, and clay targets, along with contracted U.S. military project revenue.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "361728652369",
@@ -3757,7 +4328,6 @@
      "published": "2026-12-17T21:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Belrise Industries arm",
     "role": "Acquirer / buyer",
@@ -3798,7 +4368,8 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   }
+   },
+   "archived": false
   },
   {
    "id": "3ccd238040f8",
@@ -3966,7 +4537,7 @@
    "first_seen": "2026-12-17T14:10:00Z",
    "verification": "Company release + news",
    "official_count": 1,
-   "news_count": 4,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$149 million",
@@ -4009,15 +4580,6 @@
      "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html",
      "published": "2026-12-17T15:55:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
-     "url": "https://finance.yahoo.com/news/chorus-aviation-announces-agreement-acquire-221000319.html",
-     "published": "2026-12-17T14:10:00Z"
     }
    ],
    "archived": false,
@@ -4330,164 +4892,6 @@
    }
   },
   {
-   "id": "0df1a2d1a9cf",
-   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-   "primary_url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-   "primary_source": "Yahoo Finance",
-   "status": "approved",
-   "kind": "Takeover bid",
-   "date": "2026-12-17T21:16:00Z",
-   "first_seen": "2026-12-14T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
-     "published": "2026-12-14T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-     "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-     "published": "2026-12-17T13:01:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-     "published": "2026-12-17T21:16:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Ambros Therapeutics",
-    "role": "Acquirer / buyer",
-    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Werewolf Therapeutics",
-    "role": "Target / seller",
-    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "December 28, 2026",
-      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.0001 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     },
-     {
-      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "5d2ae5a1d30d",
    "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
    "primary_url": "https://finance.yahoo.com/healthcare/articles/rosemont-pharmaceuticals-completes-acquisition-aytu-140800484.html",
@@ -4639,162 +5043,6 @@
      {
       "source": "BioSpace",
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
-     }
-    ]
-   }
-  },
-  {
-   "id": "217d951f895f",
-   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T02:12:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$4.2bn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-     "published": "2026-12-16T02:12:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
-     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "CVR Energy",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "two Marathon refineries",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
-     "price": "Figures quoted in the sources: $4.2bn.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$4.2bn",
-      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
      }
     ]
    }
@@ -4986,130 +5234,6 @@
    }
   },
   {
-   "id": "46c4a4205030",
-   "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
-   "primary_url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
-   "primary_source": "Zawya",
-   "status": "announced",
-   "kind": "Stake purchase",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T23:34:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Zawya",
-     "domain": "zawya.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
-     "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
-     "published": "2026-12-16T23:34:00Z"
-    },
-    {
-     "name": "MEED",
-     "domain": "meed.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Positive Zero acquires majority stake in Oman solar plant",
-     "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Positive Zero",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "Marubeni stake in Oman solar power company",
-    "role": "Target / seller",
-    "description": "Through this plant, AREC supplies renewable electricity to Petroleum Development Oman (PDO) under a long-term power purchase agreement.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Oman",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Oman"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Positive Zero has agreed to acquire Marubeni stake in Oman solar power company.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: majority stake.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a stake purchase."
-    },
-    "overview": "The solar plant, located near Nimr, 300km northeast of Salalah, represents Positive Zero's largest individual solar asset acquisition",
-    "overview_source": "Zawya",
-    "stake": "majority stake",
-    "numbers": [],
-    "terms": [
-     {
-      "text": "Positive Zero, the GCC's leading energy transition platform, has acquired a majority stake in Amin Renewable Energy Company (AREC), the owner and operator of a 125MWp solar plant in Oman, from Japan's Marubeni Corporation, thus expanding its renewable energy portfolio in the region.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
-     },
-     {
-      "text": "Through this plant, AREC supplies renewable electricity to Petroleum Development Oman (PDO) under a long-term power purchase agreement.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
-     },
-     {
-      "text": "INVESTMENT VIDEO: Investment Corporation of Dubai transfers entire Emaar stake to Dubai Holding unit",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
-     },
-     {
-      "text": "The 125MWp Amin solar plant supplies electricity to Petroleum Development Oman under a 23-year power-purchase agreement",
-      "source": "MEED",
-      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Under the deal, Positive Zero will take a leading role in AREC's management and strategic oversight, working with the other shareholders to support the plant's operations and long-term performance.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "POWER Oman extends qualification deadline for $3.65bln hydrogen-ready independent power projects",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
-     },
-     {
-      "source": "MEED",
-      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
-     }
-    ]
-   }
-  },
-  {
    "id": "5673d1dda461",
    "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
    "primary_url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
@@ -5144,6 +5268,7 @@
      "published": "2026-12-17T16:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Positive Zero",
     "role": "Acquirer / buyer",
@@ -5280,6 +5405,285 @@
       "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
      }
     ]
+   }
+  },
+  {
+   "id": "217d951f895f",
+   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T02:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$4.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+     "published": "2026-12-16T02:12:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
+     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$4.2bn",
+      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "46c4a4205030",
+   "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
+   "primary_url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
+   "primary_source": "Zawya",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T23:34:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Zawya",
+     "domain": "zawya.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
+     "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
+     "published": "2026-12-16T23:34:00Z"
+    },
+    {
+     "name": "MEED",
+     "domain": "meed.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Positive Zero acquires majority stake in Oman solar plant",
+     "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "Positive Zero",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Marubeni stake in Oman solar power company",
+    "role": "Target / seller",
+    "description": "Through this plant, AREC supplies renewable electricity to Petroleum Development Oman (PDO) under a long-term power purchase agreement.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Oman",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Oman"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Positive Zero has agreed to acquire Marubeni stake in Oman solar power company.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: majority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "The solar plant, located near Nimr, 300km northeast of Salalah, represents Positive Zero's largest individual solar asset acquisition",
+    "overview_source": "Zawya",
+    "stake": "majority stake",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "Positive Zero, the GCC's leading energy transition platform, has acquired a majority stake in Amin Renewable Energy Company (AREC), the owner and operator of a 125MWp solar plant in Oman, from Japan's Marubeni Corporation, thus expanding its renewable energy portfolio in the region.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "text": "Through this plant, AREC supplies renewable electricity to Petroleum Development Oman (PDO) under a long-term power purchase agreement.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "text": "INVESTMENT VIDEO: Investment Corporation of Dubai transfers entire Emaar stake to Dubai Holding unit",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "text": "The 125MWp Amin solar plant supplies electricity to Petroleum Development Oman under a 23-year power-purchase agreement",
+      "source": "MEED",
+      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Under the deal, Positive Zero will take a leading role in AREC's management and strategic oversight, working with the other shareholders to support the plant's operations and long-term performance.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "POWER Oman extends qualification deadline for $3.65bln hydrogen-ready independent power projects",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "source": "MEED",
+      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
+     }
+    ]
    },
    "archived": false
   },
@@ -5291,12 +5695,14 @@
    "status": "announced",
    "kind": "Stake purchase",
    "date": "2026-12-17T14:12:13Z",
-   "first_seen": "2026-12-16T10:04:00Z",
+   "first_seen": "2026-12-17T04:57:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
    "has_sec": false,
-   "figures": [],
+   "figures": [
+    "Rs 430 crore"
+   ],
    "figure_conflict": false,
    "sources": [
     {
@@ -5309,13 +5715,13 @@
      "published": "2026-12-17T14:12:13Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
      "tier": "news",
      "label": "News",
-     "title": "Kwality Wall's (India) Limited signs definitive agreements to acquire Go Zero in India",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/16/3423023/0/en/kwality-wall-s-india-limited-signs-definitive-agreements-to-acquire-go-zero-in-india-l3ipjl",
-     "published": "2026-12-16T10:04:00Z"
+     "title": "Kwality Wall's to acquire 63.67% stake in ice cream brand Go Zero for Rs 430 crore",
+     "url": "https://www.financialexpress.com/business/kwality-walls-to-acquire-63-67-stake-in-ice-cream-brand-go-zero-for-rs-430-crore-4413229/",
+     "published": "2026-12-17T04:57:00Z"
     }
    ],
    "archived": false,
@@ -5855,27 +6261,18 @@
    "primary_source": "The Logic",
    "status": "bid",
    "kind": "Takeover bid",
-   "date": "2026-12-17T13:00:00Z",
+   "date": "2026-12-17T12:11:00Z",
    "first_seen": "2026-12-17T04:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 3,
    "has_sec": false,
    "figures": [
-    "$1.5-billion",
-    "$1.55B"
+    "$1.55B",
+    "$1.5-billion"
    ],
    "figure_conflict": true,
    "sources": [
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CGI proposes about $1.5-billion takeover of French rival Aubay",
-     "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
-     "published": "2026-12-17T13:00:00Z"
-    },
     {
      "name": "The Logic",
      "domain": "thelogic.co",
@@ -5884,6 +6281,15 @@
      "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
      "published": "2026-12-17T12:11:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI proposes about $1.5-billion takeover of French rival Aubay",
+     "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
+     "published": "2026-12-17T05:32:00Z"
     },
     {
      "name": "Toronto Star",
@@ -6372,7 +6778,6 @@
      "published": "2026-12-17T11:37:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Umios",
     "role": "Acquirer / buyer",
@@ -6505,7 +6910,8 @@
       "url": "https://finance.yahoo.com/news/high-liner-foods-receives-final-151300160.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d1c0ff4e15b0",
@@ -7946,6 +8352,7 @@
      "published": "2026-12-17T06:41:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Guidewire",
     "role": "Acquirer / buyer",
@@ -8124,8 +8531,7 @@
       "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "25d642ca8c71",
@@ -10993,13 +11399,12 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
-    "$29.1B",
-    "$29B"
+    "$29.1B"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -11018,15 +11423,6 @@
      "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
      "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
      "published": "2026-12-16T15:03:00Z"
-    },
-    {
-     "name": "Law360",
-     "domain": "law360.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
-     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
-     "published": "2026-12-16T14:39:00Z"
     }
    ],
    "archived": false,
@@ -11228,7 +11624,6 @@
      "published": "2026-12-16T13:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AppLovin",
     "role": "Acquirer / buyer",
@@ -11412,7 +11807,8 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "da6eac2022e6",
@@ -11968,6 +12364,236 @@
    "archived": false
   },
   {
+   "id": "ed9b7d2057c0",
+   "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html",
+   "primary_source": "Yahoo Finance",
+   "status": "approved",
+   "kind": "Merger",
+   "date": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-15T13:30:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Company Announces Appointment of Aviv Argaman to Board of Directors and Establishment of Special Committee to Evaluate a Strategic Merger",
+     "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html",
+     "published": "2026-12-15T13:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "HomeTrust Bancshares, Inc",
+    "role": "Acquirer / buyer",
+    "description": "HomeTrust Bancshares, Inc., headquartered in Asheville, North Carolina, is the holding company for HomeTrust Bank, a state-chartered community bank operating over 30 locations across North Carolina, South Carolina, East Tennessee, Southwest Virginia, and Georgia.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Blue Ridge Bankshares",
+    "role": "Merger partner",
+    "description": "Blue Ridge Bankshares, Inc. is the holding company for Blue Ridge Bank, N.A. and BRB Financial Group, Inc. Blue Ridge, through its subsidiaries and affiliates, provides a wide range of financial services including retail and commercial banking, and retail mortgage lending. Blue Ridge also provides investment and wealth management services and management services for personal and corporate trusts, including estate planning and trust administration. Visit Blue Ridge's website at www.mybrb.com.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "HomeTrust Bancshares, Inc's proposed deal with Blue Ridge Bankshares has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$5.50 per share",
+      "quote": "The financing consists of purchases of NEXGEL common stock at a fixed purchase price of $5.50 per share, together with 100% warrant coverage at an exercise price of $10.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "5.50 shares",
+      "quote": "The financing consists of purchases of NEXGEL common stock at a fixed purchase price of $5.50 per share, together with 100% warrant coverage at an exercise price of $10.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "Closed",
+      "quote": "The Company has closed on an additional $1.11 million of financing, bringing total financing closed to date to approximately $2.31 million, with total commitments of approximately $2.39 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "As described in the Company's Current Report on Form 8-K, NEXGEL has also entered into a short-term loan with Fountainhead, a related party, in the amount of $1.11 million, in order to support the potential integration and transaction expenses associated with the contemplated transaction between the two companies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The Company's ability to close the contemplated strategic merger, or any strategic merger at all, remains subject to the negotiation and execution of definitive agreements, applicable corporate and regulatory approvals and other customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "30 locations",
+      "quote": "HomeTrust Bancshares, Inc., headquartered in Asheville, North Carolina, is the holding company for HomeTrust Bank, a state-chartered community bank operating over 30 locations across North Carolina, South Carolina, East Tennessee, Southwest Virginia, and Georgia.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Spilman as directors of HomeTrust, to be effective at the effective time of the Company's proposed merger of Blue Ridge with and into HomeTrust pursuant to the companies' Merger Agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     },
+     {
+      "text": "The occurrence of any event, change or other circumstances that could give rise to the right of HomeTrust, Blue Ridge or both to terminate the merger agreement;",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Company previously announced that holders representing approximately $14.13 million of the Company's $14.89 million of outstanding convertible note principal, or approximately 95%, had executed conversion agreements, subject to completion of a strategic merger and satisfaction of other applicable conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The Special Committee is separate from the Special Committee for Strategic Review and Value Creation previously formed by the Board.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Since announcing our recapitalization, we have continued to make meaningful progress across both our capital structure and strategic review process,\" said Kevin Harris, Chair of the Special Committee for Strategic Review and Value Creation and a director of NEXGEL.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The Company is currently considering a strategic merger with Fountainhead LifeSciences and its affiliates, including Sequence and NVISION Biomedical Technologies, Inc., which would be a related party transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "If the merger is not completed by March 31, 2027 (subject to extension), the noteholder conversions referenced above will not occur and the notes will remain outstanding, and shares purchased in the new capital financing will be exchanged for convertible notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The transaction is expected to close on or around January 1, 2027, pending satisfaction of customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     },
+     {
+      "text": "Because forward-looking statements relate to the future, they are subject to inherent uncertainties, risks and changes in circumstances that are difficult to predict and many of which are outside of HomeTrust's or Blue Ridge's control, and actual results and financial condition may differ materially from those indicated in the forward-looking statements.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     },
+     {
+      "text": "The timing and completion of the proposed merger transaction is dependent on the satisfaction of customary closing conditions, and various other factors that cannot be predicted with precision at this point;",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "NEXGEL Announces Additional Closing of $1.11 Million Private Placement and Establishment of Special Committee",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Private Placement Closings Reach $2.31 Million, with Approximately $2.39 Million in Total Commitments",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The additional funding builds upon the financing announced by the Company on November 11, 2026, when NEXGEL reported approximately $1.20 million funded against approximately $1.28 million of total commitments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Of the additional $1.11 million in funding, $114,813, or approximately 10%, was provided by Sequence LifeScience™, an affiliate of Brian Kieser, NEXGEL's Interim Chief Executive Officer and a director, with the remaining $1.00 million provided by other investors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The additional $1.11 million of funding brings the financing closed by NEXGEL to approximately $2.31 million as we continue this process.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Bionx has a strong offering of products including Biovance (human amniotic membrane allograft), Biovance 3L (tri-layer human amniotic membrane allograft), Interfyl (human connective tissue matrix), SilverSeal (antimicrobial hydrogel wound dressing), and an expansive ophthalmic portfolio of placental derived ocular allografts (LUCENT, single layer, RADIANT, dual layer, and VIVID, triple layer).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "92b160236d9c",
    "title": "WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
@@ -12188,7 +12814,6 @@
      "published": "2026-12-15T12:32:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Core & Main",
     "role": "Acquirer / buyer",
@@ -12297,7 +12922,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/gulfstar-group-announces-acquisition-gajeske-203200894.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "09c82ec72ffd",

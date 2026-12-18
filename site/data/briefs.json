@@ -11153,6 +11153,678 @@
     ]
    },
    "_v": 13
+  },
+  "7b7193e2e466": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Sweden",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Takeover target Imperial should seek £52 a share or walk away, investor says",
+     "price": "Figures quoted in the sources: £52.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "LONDON/STOCKHOLM, Dec 18 : Imperial Brands should push for a price of around £52 per share or more from Altria and Japan Tobacco or walk away from their takeover bid, Framtiden Holdings, a top 100 shareholder, said in a letter to Imperial's board seen by Reuters.The British tobacco group has rejected three",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "£52 per share",
+      "quote": "LONDON/STOCKHOLM, Dec 18 : Imperial Brands should push for a price of around £52 per share or more from Altria and Japan Tobacco or walk away from their takeover bid, Framtiden Holdings, a top 100 shareholder, said in a letter to Imperial's board seen by Reuters.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "52 shares",
+      "quote": "LONDON/STOCKHOLM, Dec 18 : Imperial Brands should push for a price of around £52 per share or more from Altria and Japan Tobacco or walk away from their takeover bid, Framtiden Holdings, a top 100 shareholder, said in a letter to Imperial's board seen by Reuters.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Some analysts and investors expect a deal at around £40 ($51) per share.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+     },
+     {
+      "text": "Framtiden Holdings said in the letter dated December 17 that it viewed around £52 per share as a minimum price per Imperial share based on metrics including shareholder returns and the rarity of the assets the company offers to buyers.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+     },
+     {
+      "text": "It also reflected a premium to Imperial's historical peak share price of 9.6 times earnings, said Jefferies analyst Andrei Andon-Ionita, who expects an offer worth up to £41 per share to be accepted, given the absence of another buyer or other drivers to catalyse Imperial stock.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+     },
+     {
+      "text": "LONDON/STOCKHOLM, - Imperial Brands should push for a price of around £52 per share or more from Altria and Japan Tobacco or walk away from their takeover bid, Framtiden Holdings, a top 100 shareholder, said in a letter to Imperial's board seen by Reuters.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/takeover-target-imperial-should-seek-52-a-share-or-walk-away-investor-says-11797620128101.html"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "That would value the company at around £39 billion.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+     },
+     {
+      "text": "Framtiden's minimum price is based on free cash flow attributable to shareholders worth £2.6 billion annually in the past two years, as well as metrics such as Imperial's earnings yield and borrowing costs, according to the letter and Framtiden executives.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+     },
+     {
+      "text": "Some analysts and investors expect a deal at around £40 per share.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/takeover-target-imperial-should-seek-52-a-share-or-walk-away-investor-says-11797620128101.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/takeover-target-imperial-should-seek-52-a-share-or-walk-away-investor-says-11797620128101.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "cf26e2b1993b": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "St. Paul Park and Mandan Refineries and",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "St. Paul Park and Mandan Refineries and is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CVR Energy has closed its deal to buy two refineries in the northern Midwest from subsidiaries of Marathon Petroleum and MPLX.",
+    "overview_source": "bne IntelliNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$4.2 billion",
+      "quote": "The total purchase price was approximately $4.2 billion, plus inventory value and net working capital of approximately $644 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "$2.8 billion of secured debt financing through $1.25 billion of 9.250% Senior Secured Notes due 2032 (the \"2032 Notes\"), a $1.0 billion senior secured term loan B facility (the \"Term Loan B\"), and a draw on its upsized $1.1 billion asset-based revolving credit facility of approximately $550 million;",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "CVR Energy funded the purchase price, the redemption of its 2028 Notes (defined below) and the related fees and expenses with:",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Approximately 85% of the production from these two refineries is sold in the marketing business.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html"
+     },
+     {
+      "text": "These forward-looking statements include, but are not limited to, statements regarding the integration of the Acquired Business, including the anticipated benefits, synergies and cost savings of the Acquisition, and our financing and leverage reduction plans; expected cash flow generation; margin uplift; potential acquisitions; margin improvement; synergies; continued safe and reliable operations; and other matters.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "In connection with the closing, CVR Energy's 7.500% Senior Notes due 2031 and 7.875% Senior Notes due 2034 are now secured equally and ratably with the 2032 Notes and the Term Loan B, and its 5.750% Senior Notes due 2028 (the \"2028 Notes\") were redeemed on December 15, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "ed9b7d2057c0": {
+   "acquirer": {
+    "name": "HomeTrust Bancshares, Inc",
+    "role": "Acquirer / buyer",
+    "description": "HomeTrust Bancshares, Inc., headquartered in Asheville, North Carolina, is the holding company for HomeTrust Bank, a state-chartered community bank operating over 30 locations across North Carolina, South Carolina, East Tennessee, Southwest Virginia, and Georgia.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Blue Ridge Bankshares",
+    "role": "Merger partner",
+    "description": "Blue Ridge Bankshares, Inc. is the holding company for Blue Ridge Bank, N.A. and BRB Financial Group, Inc. Blue Ridge, through its subsidiaries and affiliates, provides a wide range of financial services including retail and commercial banking, and retail mortgage lending. Blue Ridge also provides investment and wealth management services and management services for personal and corporate trusts, including estate planning and trust administration. Visit Blue Ridge's website at www.mybrb.com.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "HomeTrust Bancshares, Inc's proposed deal with Blue Ridge Bankshares has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$5.50 per share",
+      "quote": "The financing consists of purchases of NEXGEL common stock at a fixed purchase price of $5.50 per share, together with 100% warrant coverage at an exercise price of $10.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "5.50 shares",
+      "quote": "The financing consists of purchases of NEXGEL common stock at a fixed purchase price of $5.50 per share, together with 100% warrant coverage at an exercise price of $10.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "Closed",
+      "quote": "The Company has closed on an additional $1.11 million of financing, bringing total financing closed to date to approximately $2.31 million, with total commitments of approximately $2.39 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "As described in the Company's Current Report on Form 8-K, NEXGEL has also entered into a short-term loan with Fountainhead, a related party, in the amount of $1.11 million, in order to support the potential integration and transaction expenses associated with the contemplated transaction between the two companies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The Company's ability to close the contemplated strategic merger, or any strategic merger at all, remains subject to the negotiation and execution of definitive agreements, applicable corporate and regulatory approvals and other customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "30 locations",
+      "quote": "HomeTrust Bancshares, Inc., headquartered in Asheville, North Carolina, is the holding company for HomeTrust Bank, a state-chartered community bank operating over 30 locations across North Carolina, South Carolina, East Tennessee, Southwest Virginia, and Georgia.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Spilman as directors of HomeTrust, to be effective at the effective time of the Company's proposed merger of Blue Ridge with and into HomeTrust pursuant to the companies' Merger Agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     },
+     {
+      "text": "The occurrence of any event, change or other circumstances that could give rise to the right of HomeTrust, Blue Ridge or both to terminate the merger agreement;",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Company previously announced that holders representing approximately $14.13 million of the Company's $14.89 million of outstanding convertible note principal, or approximately 95%, had executed conversion agreements, subject to completion of a strategic merger and satisfaction of other applicable conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The Special Committee is separate from the Special Committee for Strategic Review and Value Creation previously formed by the Board.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Since announcing our recapitalization, we have continued to make meaningful progress across both our capital structure and strategic review process,\" said Kevin Harris, Chair of the Special Committee for Strategic Review and Value Creation and a director of NEXGEL.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The Company is currently considering a strategic merger with Fountainhead LifeSciences and its affiliates, including Sequence and NVISION Biomedical Technologies, Inc., which would be a related party transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "If the merger is not completed by March 31, 2027 (subject to extension), the noteholder conversions referenced above will not occur and the notes will remain outstanding, and shares purchased in the new capital financing will be exchanged for convertible notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The transaction is expected to close on or around January 1, 2027, pending satisfaction of customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     },
+     {
+      "text": "Because forward-looking statements relate to the future, they are subject to inherent uncertainties, risks and changes in circumstances that are difficult to predict and many of which are outside of HomeTrust's or Blue Ridge's control, and actual results and financial condition may differ materially from those indicated in the forward-looking statements.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     },
+     {
+      "text": "The timing and completion of the proposed merger transaction is dependent on the satisfaction of customary closing conditions, and various other factors that cannot be predicted with precision at this point;",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "NEXGEL Announces Additional Closing of $1.11 Million Private Placement and Establishment of Special Committee",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Private Placement Closings Reach $2.31 Million, with Approximately $2.39 Million in Total Commitments",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The additional funding builds upon the financing announced by the Company on November 11, 2026, when NEXGEL reported approximately $1.20 million funded against approximately $1.28 million of total commitments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Of the additional $1.11 million in funding, $114,813, or approximately 10%, was provided by Sequence LifeScience™, an affiliate of Brian Kieser, NEXGEL's Interim Chief Executive Officer and a director, with the remaining $1.00 million provided by other investors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "The additional $1.11 million of funding brings the financing closed by NEXGEL to approximately $2.31 million as we continue this process.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "text": "Bionx has a strong offering of products including Biovance (human amniotic membrane allograft), Biovance 3L (tri-layer human amniotic membrane allograft), Interfyl (human connective tissue matrix), SilverSeal (antimicrobial hydrogel wound dressing), and an expansive ophthalmic portfolio of placental derived ocular allografts (LUCENT, single layer, RADIANT, dual layer, and VIVID, triple layer).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "fb7124f435cd": {
+   "acquirer": {
+    "name": "Tilray Brands declines 3% as it",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Carlsberg's Canadian business",
+    "role": "Target / seller",
+    "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Carlsberg's Canadian business has rejected a takeover approach from Tilray Brands declines 3% as it.",
+     "price": "Figures quoted in the sources: $100-million.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Tilray Brands shares fall 7% as it agrees to acquire Carlsberg's Canadian business for C$100 million and a 20-year Carlsberg and Tuborg license.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$100-million",
+      "quote": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027 but is subject to conditions and regulatory approvals.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cannabis and beverage company Tilray Brands (TLRY) shed 3% on Friday after it announced an agreement to acquire Carlsberg Group's Canadian business.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Tilray agreed to pay C$100 million for the business, according to",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     },
+     {
+      "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "4097787b6daa": {
+   "acquirer": {
+    "name": "Belrise Industries",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Spain's AE Group",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Spain"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Belrise Industries has agreed to acquire Spain's AE Group.",
+     "price": "Figures quoted in the sources: ₹899 crore.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   },
+   "enrich_error": "'NoneType' object has no attribute 'group'",
+   "_v": 13
+  },
+  "97ff40a3014c": {
+   "acquirer": {
+    "name": "Progressive",
+    "role": "Acquirer / buyer",
+    "description": "Fetch provides insurance covering more than 600,000 pets and has longstanding relationships with animal shelters and breeders, according to Progressive's announcement.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "pet insurer Fetch",
+    "role": "Target / seller",
+    "description": "Fetch operates as a managing general agent and is a leading tech-enabled pet insurance provider dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Progressive has agreed to acquire pet insurer Fetch.",
+     "price": "Figures quoted in the sources: $1.2 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Deal signals P&C giant's push for growth in one of the fastest-expanding lines in US insurance as pricing pressure bites elsewhere",
+    "overview_source": "Insurance Business",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$1.2 billion",
+      "quote": "Progressive has agreed to acquire Fetch Pet Insurance from private equity firm Warburg Pincus for approximately $1.2 billion in cash, moving to consolidate its position in a market where fewer than 5% of American pets are currently insured, according to the North American Pet Health Insurance Association.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The Ohio-based insurer announced the definitive agreement on December 18, saying the acquisition is subject to customary closing conditions including receipt of certain required regulatory approvals.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Fetch operates as a managing general agent and is a leading tech-enabled pet insurance provider dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "Dan Witalec, Progressive's chief strategy officer, said the acquisition advances \"our vision of becoming consumers', agents', and business owners' number one destination\" for insurance and other financial needs, adding that customers holding multiple policies tend to stay with the company longer.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "S&P Global Market Intelligence logged a record $1.53 billion in US direct pet premiums in the first quarter of 2026 alone, with analysts expecting full-year premiums to climb a further 17% to approximately $6.4 billion - making pet the fastest-growing line in US property and casualty.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "It subsequently entered a partnership with animal-focused media platform The Dodo in 2022, before rebranding as Fetch.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "It also offers 100% reimbursement on thousands of qualifying medications through Fetch Pet Rx and savings on brands through its exclusive Fetch Deals program.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "According to NAPHIA's 2026 State of the Industry Report, US pet insurance gross written premium climbed 20.8% to $5.2 billion, with North America reaching 7.6 million covered animals.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "In the US, just 4.27% of pets hold insurance policies.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "Acquiring Fetch adds a meaningfully different capability: a dedicated MGA with its own brand, proprietary technology, pharmacy benefit, and established distribution through animal shelters and breeders.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "At the time of Warburg Pincus's acquisition, the company was generating approximately $130 million in annual revenue.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     },
+     {
+      "text": "The US pet insurance market has expanded by more than 10% annually since at least 2018, according to the Insurance Information Institute, with most major carriers posting double-digit premium growth in the past year.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
