@@ -498,6 +498,11 @@
       if (e.target.closest("#emptyClear")) { resetFilters(); return; }
       const dealBtn = e.target.closest("[data-open-deal]");
       if (dealBtn) { openDeal(dealBtn.dataset.openDeal); return; }
+      // Clicking anywhere else on a card opens the in-app breakdown. Real
+      // links and controls keep their own behavior.
+      if (e.target.closest("a, summary, input, select, textarea, label")) return;
+      const card = e.target.closest(".deal-card[data-id]");
+      if (card) { openDeal(card.dataset.id); return; }
       const fbtn = e.target.closest("[data-filter]");
       if (fbtn) { setFilter(fbtn.dataset.filter); return; }
       const opener = e.target.closest("[data-open]");
@@ -542,7 +547,7 @@
     window.addEventListener("offline", () => { if (state.data) { state.source = "offline"; render(); } });
     if ("serviceWorker" in navigator && location.protocol === "https:") {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("sw.js").catch(() => {});
+        navigator.serviceWorker.register("sw.js?v=5").catch(() => {});
       });
     }
     setInterval(() => { if (state.data) render(); }, 60000);

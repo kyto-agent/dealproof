@@ -104,7 +104,7 @@ button{cursor:pointer}
 .dot-sep{opacity:.5}
 .data-warning{margin:0 0 16px;border:1px solid rgba(224,188,126,.35);background:rgba(224,188,126,.08);color:#edd3a8;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.5}
 .deals-list{display:flex;flex-direction:column;gap:14px}
-.deal-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:21px 22px 18px;transition:border-color .2s;animation:rise .4s ease both;animation-delay:calc(var(--i,0) * 24ms)}
+.deal-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:21px 22px 18px;transition:border-color .2s;animation:rise .4s ease both;animation-delay:calc(var(--i,0) * 24ms);cursor:pointer}
 .deal-card:hover{border-color:var(--line-2)}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 .card-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}

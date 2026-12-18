@@ -1,4 +1,4 @@
-const CACHE = 'dealproof-v4';
+const CACHE = 'dealproof-v5';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'data/deals.json'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -23,8 +23,10 @@ self.addEventListener('fetch', (event) => {
     }).catch(() => caches.match(req).then((hit) => hit || caches.match('data/deals.json'))));
     return;
   }
-  event.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+  // Network-first for the app shell so a new deploy cannot get stuck behind an
+  // old cache; fall back to the cached copy when offline.
+  event.respondWith(fetch(req).then((res) => {
     if (res && res.status === 200) { const copy = res.clone(); caches.open(CACHE).then((cache) => cache.put(req, copy)); }
     return res;
-  })));
+  }).catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req))));
 });
