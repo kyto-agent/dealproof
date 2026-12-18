@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-18T10:56:57Z",
+ "generated_at": "2026-12-18T11:03:05Z",
  "window_days": 7,
  "stats": {
-  "deals": 38,
+  "deals": 40,
   "source_links": 98,
-  "outlets": 44,
+  "outlets": 42,
   "official_deals": 20,
-  "news_only_deals": 18,
-  "leads_checked": 1037,
-  "relevance_filtered": 228,
-  "queries": 182
+  "news_only_deals": 20,
+  "leads_checked": 1032,
+  "relevance_filtered": 221,
+  "queries": 181
  },
  "health": [
   {
@@ -39,14 +39,14 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 228,
-   "detail": "1037 leads fetched, 228 M&A-relevant with allowed sources"
+   "items": 221,
+   "detail": "1032 leads fetched, 221 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 117,
-   "detail": "checked 122 single-source leads"
+   "items": 116,
+   "detail": "checked 120 single-source leads"
   }
  ],
  "deals": [
@@ -417,6 +417,42 @@
    ]
   },
   {
+   "id": "931cd55cef28",
+   "title": "Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise",
+   "primary_url": "https://www.businesswire.com/news/home/20261217316564/en/Perficient-Acquires-Full-Spectrum-Software-Deepening-Healthcare-and-Medical-Device-Expertise",
+   "primary_source": "Business Wire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T13:45:00Z",
+   "first_seen": "2026-12-17T08:45:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Wire",
+     "domain": "businesswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise",
+     "url": "https://www.businesswire.com/news/home/20261217316564/en/Perficient-Acquires-Full-Spectrum-Software-Deepening-Healthcare-and-Medical-Device-Expertise",
+     "published": "2026-12-17T08:45:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise",
+     "url": "https://finance.yahoo.com/healthcare/articles/perficient-acquires-full-spectrum-software-214500533.html",
+     "published": "2026-12-17T13:45:00Z"
+    }
+   ]
+  },
+  {
    "id": "cd766f96028c",
    "title": "Enlight makes €370 million German acquisition in major European expansion",
    "primary_url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
@@ -496,63 +532,6 @@
      "title": "Aldrich, CohnReznick close merger",
      "url": "https://www.bizjournals.com/portland/news/2026/12/17/aldrich-closes-w-cohnreznick.html",
      "published": "2026-12-17T13:01:00Z"
-    }
-   ]
-  },
-  {
-   "id": "418d4e31eb02",
-   "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
-   "primary_url": "https://www.prnewswire.com/news-releases/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi-302970253.html",
-   "primary_source": "PR Newswire",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-17T13:00:00Z",
-   "first_seen": "2026-12-17T03:30:00Z",
-   "verification": "Company release + news",
-   "official_count": 1,
-   "news_count": 3,
-   "has_sec": false,
-   "figures": [
-    "$1.5-billion",
-    "$1.55B"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
-     "url": "https://www.prnewswire.com/news-releases/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi-302970253.html",
-     "published": "2026-12-17T03:30:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CGI proposes about $1.5-billion takeover of French rival Aubay",
-     "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
-     "published": "2026-12-17T13:00:00Z"
-    },
-    {
-     "name": "The Logic",
-     "domain": "thelogic.co",
-     "tier": "news",
-     "label": "News",
-     "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
-     "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
-     "published": "2026-12-17T12:11:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CGI signs deal to acquire European firm Aubay valued at about one billion euros",
-     "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html",
-     "published": "2026-12-17T04:59:00Z"
     }
    ]
   },
@@ -725,6 +704,42 @@
    ]
   },
   {
+   "id": "92438687a1a5",
+   "title": "ServiceNow Consultancy Naitiv Acquires MavenNext, Secures New Funding",
+   "primary_url": "https://finance.yahoo.com/technology/ai/articles/servicenow-consultancy-naitiv-acquires-mavennext-130000031.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T09:55:00Z",
+   "first_seen": "2026-12-17T05:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "ServiceNow Consultancy Naitiv Acquires MavenNext, Secures New Funding",
+     "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-consultancy-naitiv-acquires-mavennext-130000031.html",
+     "published": "2026-12-17T05:00:00Z"
+    },
+    {
+     "name": "CRN",
+     "domain": "crn.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Naitiv Acquires MavenNext For ServiceNow Delivery Scale, Nearshore Capacity: CEO",
+     "url": "https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo",
+     "published": "2026-12-17T09:55:00Z"
+    }
+   ]
+  },
+  {
    "id": "bf628a09bc12",
    "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
    "primary_url": "https://www.newswire.ca/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-874891964.html",
@@ -761,44 +776,6 @@
    ]
   },
   {
-   "id": "47a937c57a65",
-   "title": "AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo",
-   "primary_url": "https://finance.yahoo.com/media-advertising/articles/applovin-buying-ad-tech-1-171342801.html",
-   "primary_source": "Yahoo Finance",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-17T09:13:00Z",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$1.5 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Criteo S.A. (CRTO) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498582/d182849d425.htm",
-     "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo",
-     "url": "https://finance.yahoo.com/media-advertising/articles/applovin-buying-ad-tech-1-171342801.html",
-     "published": "2026-12-17T09:13:00Z"
-    }
-   ]
-  },
-  {
    "id": "00fd126e6e64",
    "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
    "primary_url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7",
@@ -806,10 +783,10 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-17T08:23:00Z",
-   "first_seen": "2026-12-15T04:16:00Z",
+   "first_seen": "2026-12-16T18:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 5,
+   "news_count": 4,
    "has_sec": false,
    "figures": [
     "$36 Billion",
@@ -846,15 +823,6 @@
      "published": "2026-12-16T18:59:00Z"
     },
     {
-     "name": "The Kansas City Star",
-     "domain": "kansascity.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-     "url": "https://www.kansascity.com/news/business/article318568388.html",
-     "published": "2026-12-15T04:16:00Z"
-    },
-    {
      "name": "CSP Daily News",
      "domain": "csnews.com",
      "tier": "news",
@@ -866,16 +834,99 @@
    ]
   },
   {
-   "id": "213ecda3f7a9",
+   "id": "a6b5807dd8f7",
+   "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
+   "primary_url": "https://www.calcalistech.com/ctechnews/article/1hystrdb2",
+   "primary_source": "Calcalist",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T08:00:00Z",
+   "first_seen": "2026-12-17T06:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Calcalist",
+     "domain": "calcalistech.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
+     "url": "https://www.calcalistech.com/ctechnews/article/1hystrdb2",
+     "published": "2026-12-17T08:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Transmit Security Acquires RainGuard AI and Launches Transmit Agentic Labs",
+     "url": "https://finance.yahoo.com/technology/ai/articles/transmit-security-acquires-rainguard-ai-140000828.html",
+     "published": "2026-12-17T06:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "3cb1b6386107",
+   "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "approved",
+   "kind": "Acquisition",
+   "date": "2026-12-17T07:42:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$4.2 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Bullish Approved For $4.2 Billion Equiniti Acquisition",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bullish-approved-4-2-billion-154100066.html",
+     "published": "2026-12-17T07:42:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423354/0/en/bullish-receives-required-regulatory-approvals-for-equiniti-deal-expects-to-complete-acquisition-on-january-6-2027-510ty6",
+     "published": "2026-12-17T03:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ed10a2582211",
    "title": "Guidewire Completes Acquisition of hyperexponential",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm",
    "primary_source": "SEC EDGAR",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-17T06:41:00Z",
-   "first_seen": "2026-12-15T23:04:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
-   "official_count": 2,
+   "official_count": 1,
    "news_count": 1,
    "has_sec": true,
    "figures": [
@@ -891,15 +942,6 @@
      "title": "Guidewire Completes Acquisition of hyperexponential",
      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm",
      "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Guidewire Completes Acquisition of hyperexponential",
-     "url": "https://www.prnewswire.com/news-releases/guidewire-completes-acquisition-of-hyperexponential-302968948.html",
-     "published": "2026-12-15T23:04:00Z"
     },
     {
      "name": "Yahoo Finance",
@@ -923,7 +965,7 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 5,
+   "news_count": 6,
    "has_sec": true,
    "figures": [
     "$11.2 Billion",
@@ -1020,6 +1062,42 @@
      "title": "TG Offtakes Corp. Announces Increased Offer Price in respect of All-Cash Offer to Acquire a Maximum Aggregate of 4,147,754 Common Shares of Dynacor Group Inc.",
      "url": "https://finance.yahoo.com/markets/stocks/articles/tg-offtakes-corp-announces-increased-115900040.html",
      "published": "2026-12-17T03:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "04368e69410e",
+   "title": "CGI Agrees to Buy French IT Services Firm Aubay in Roughly EUR1 Billion Deal",
+   "primary_url": "https://www.marketwatch.com/story/cgi-agrees-to-buy-french-it-services-firm-aubay-in-roughly-eur1-billion-f299b86a",
+   "primary_source": "MarketWatch",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T04:59:00Z",
+   "first_seen": "2026-12-17T03:33:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI Agrees to Buy French IT Services Firm Aubay in Roughly EUR1 Billion Deal",
+     "url": "https://www.marketwatch.com/story/cgi-agrees-to-buy-french-it-services-firm-aubay-in-roughly-eur1-billion-f299b86a",
+     "published": "2026-12-17T03:33:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI signs deal to acquire European firm Aubay valued at about one billion euros",
+     "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html",
+     "published": "2026-12-17T04:59:00Z"
     }
    ]
   },
@@ -1191,7 +1269,7 @@
    "first_seen": "2026-12-16T13:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$1.4 Billion"
@@ -1215,15 +1293,6 @@
      "title": "GSK gains COPD drug in buyout of stealthy startup",
      "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html",
      "published": "2026-12-16T13:00:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "GSK agrees to buy lung disease biotech Clement in $1.4B deal",
-     "url": "https://seekingalpha.com/news/4683619-gsk-agrees-to-buy-lung-disease-biotech-clement-in-14b-deal",
-     "published": "2026-12-16T14:26:00Z"
     }
    ]
   },
@@ -1305,42 +1374,6 @@
      "title": "Energy Services Of America To Buy Pritchard Electric",
      "url": "https://www.rttnews.com/3723878/energy-services-of-america-to-buy-pritchard-electric.aspx",
      "published": "2026-12-16T21:23:00Z"
-    }
-   ]
-  },
-  {
-   "id": "3cb1b6386107",
-   "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "approved",
-   "kind": "Acquisition",
-   "date": "2026-12-17T00:00:00Z",
-   "first_seen": "2026-12-15T13:30:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
-     "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
-     "published": "2026-12-17T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html",
-     "published": "2026-12-15T13:30:00Z"
     }
    ]
   },
@@ -1474,6 +1507,82 @@
    ]
   },
   {
+   "id": "bebca00387d4",
+   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+   "primary_url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+   "primary_source": "Yahoo Finance",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-16T13:03:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$1.5 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Criteo S.A. (CRTO) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+     "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+     "published": "2026-12-16T13:03:00Z"
+    }
+   ]
+  },
+  {
+   "id": "896b8e695a6b",
+   "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-16T09:44:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$1.14bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Harmony enters epilepsy fray with $1.14bn Neurelis acquisition",
+     "url": "https://finance.yahoo.com/healthcare/articles/harmony-enters-epilepsy-fray-1-174436434.html",
+     "published": "2026-12-16T09:44:00Z"
+    }
+   ]
+  },
+  {
    "id": "da6eac2022e6",
    "title": "Glow Holdings Completes Acquisition of Quantum Stratos Mining Software and Intellectual Property Assets",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm",
@@ -1506,78 +1615,6 @@
      "title": "Glow Holdings Completes Acquisition of Quantum Stratos Mining Software and Intellectual Property Assets",
      "url": "https://finance.yahoo.com/technology/articles/glow-holdings-completes-acquisition-quantum-125333276.html",
      "published": "2026-12-16T04:53:00Z"
-    }
-   ]
-  },
-  {
-   "id": "896b8e695a6b",
-   "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-16T04:00:00Z",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
-     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-     "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
-     "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-acquire-neurelis-establishing-120000555.html",
-     "published": "2026-12-16T04:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "2e1f0a2eee56",
-   "title": "Hausch & Company Acquires Capstone ISG Inc.",
-   "primary_url": "https://finance.yahoo.com/small-business/articles/hausch-company-acquires-capstone-isg-140000703.html",
-   "primary_source": "Yahoo Finance",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-16T02:01:00Z",
-   "first_seen": "2026-12-15T06:01:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Hausch & Company Acquires Capstone ISG Inc.",
-     "url": "https://finance.yahoo.com/small-business/articles/hausch-company-acquires-capstone-isg-140000703.html",
-     "published": "2026-12-15T06:01:00Z"
-    },
-    {
-     "name": "Insurance Business",
-     "domain": "insurancebusinessmag.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Hausch & Company acquires Capstone ISG in Lloyd's claims push",
-     "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/hausch-and-company-acquires-capstone-isg-in-lloyds-claims-push-601299.aspx",
-     "published": "2026-12-16T02:01:00Z"
     }
    ]
   },
