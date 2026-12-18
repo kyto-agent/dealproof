@@ -186,7 +186,7 @@
       ${conflictBox}
       <div class="card-actions">
         <button type="button" class="deal-open-btn" data-open-deal="${esc(deal.id)}">${hasBrief ? "Read full breakdown" : "Open deal"} <span aria-hidden="true">→</span></button>
-        <span class="card-action-note">Both sides, price, status and next steps in plain English</span>
+        <span class="card-action-note">Both sides, numbers, terms, sources and next steps</span>
       </div>
       <div class="receipts">
         <div class="receipts-head"><span>Receipts</span><span class="receipt-count">${sources.length} source${sources.length === 1 ? "" : "s"}</span></div>
@@ -314,6 +314,36 @@
     </section>`;
   }
 
+  function numbersSection(brief) {
+    const rows = Array.isArray(brief.numbers) ? brief.numbers : [];
+    if (!rows.length) {
+      return `<section class="brief-section">
+        <h3>Numbers, terms and structure</h3>
+        <p class="brief-section-sub">Every figure below comes from a linked source, unless marked calculated.</p>
+        <div class="brief-empty">The linked sources do not quote a price, stake, per-share value or closing figure for this deal yet. Check the receipts below for updates.</div>
+      </section>`;
+    }
+    const html = rows.map((n) => {
+      const quote = n.quote ? `<p class="num-quote">“${esc(n.quote)}”</p>` : "";
+      const src = n.quote && n.url
+        ? `<p class="num-src"><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer">${esc(n.source || "Source")} ↗</a></p>`
+        : "";
+      const note = n.note ? `<p class="num-note">${esc(n.note)}</p>` : "";
+      return `<div class="num-item${n.computed ? " computed" : ""}">
+        <div class="num-label">${esc(n.label || "Detail")}</div>
+        <div class="num-main">
+          <div class="num-value">${esc(n.value || "")}</div>
+          ${note}${quote}${src}
+        </div>
+      </div>`;
+    }).join("");
+    return `<section class="brief-section">
+      <h3>Numbers, terms and structure</h3>
+      <p class="brief-section-sub">Every figure below comes from a linked source, unless marked calculated. Nothing is converted or guessed.</p>
+      <div class="numbers-list">${html}</div>
+    </section>`;
+  }
+
   function renderDealDialog(deal) {
     const st = STATUS[deal.status] || { label: deal.status || "Update", cls: "announced" };
     const brief = deal.brief || {};
@@ -331,10 +361,12 @@
     const facts = [
       fact("Status", st.label),
       fact("Deal type", deal.kind || "Deal"),
-      fact("Price quoted", figures.length ? figures.slice(0, 4).join(" · ") : "Not quoted in the verified sources"),
+      fact("Figures quoted in headlines", figures.length ? figures.slice(0, 4).join(" · ") : "Not quoted in the verified sources"),
+      fact("Number conflict", deal.figure_conflict ? "Sources quote different figures; none are averaged" : ""),
       fact("Stake covered", brief.stake || ""),
       fact("Country / region mentioned", countries.length ? countries.join(", ") : ""),
       fact("Sector", sectors.length ? sectors.join(", ") : ""),
+      fact("Sources checked", sources.length ? `${sources.length} (${Number(deal.official_count || 0)} official, ${Number(deal.news_count || 0)} news)` : ""),
       fact("Latest update", fmtDate(deal.date, true)),
       fact("First reported", fmtDate(deal.first_seen || deal.date, true)),
       fact("Verification", deal.verification || ""),
@@ -345,12 +377,16 @@
       <h3>What the sources say</h3>
       <blockquote class="source-quote"><p>“${esc(brief.overview)}”</p><cite>${esc(brief.overview_source || "Linked source")}</cite></blockquote>
     </section>` : "";
-    const termsHtml = (brief.terms && brief.terms.length) ? quoteSection("Deal terms mentioned in the filing or release", "Quoted directly from the source. Figures are not converted or estimated.", brief.terms) : "";
+    const numbersHtml = numbersSection(brief);
+    const termsHtml = (brief.terms && brief.terms.length) ? quoteSection("Terms and structure in the filing or release", "Quoted directly from the source. Figures are not converted or estimated.", brief.terms) : "";
     const nextQuotes = brief.next_steps || [];
     const nextHtml = nextQuotes.length
       ? quoteSection("What happens next", "Timing, approvals and closing conditions mentioned in the sources.", nextQuotes)
       : `<section class="brief-section"><h3>What happens next</h3><div class="brief-empty">${esc(plain.status_plain || "The sources do not list a closing date or next step yet.")}</div></section>`;
     const rationaleHtml = quoteSection("Why they say they're doing it", "Quoted from the companies or the reporting. No motive is invented.", brief.rationale, "The linked sources reviewed do not state a strategic rationale yet. The facts above are what they do say.");
+    const detailsHtml = (brief.details && brief.details.length)
+      ? quoteSection("More detail from the sources", "Extra facts from the same pages, including financial figures, background and deal mechanics.", brief.details)
+      : "";
 
     $("#dealDialogBody").innerHTML = `
       <section class="brief-verdict">
@@ -368,6 +404,8 @@
         </div>
       </section>
 
+      ${numbersHtml}
+
       <section class="brief-section">
         <h3>Deal snapshot</h3>
         <div class="fact-grid">${facts}</div>
@@ -377,6 +415,7 @@
       ${termsHtml}
       ${rationaleHtml}
       ${nextHtml}
+      ${detailsHtml}
 
       <section class="brief-section">
         <h3>Receipts</h3>
@@ -547,7 +586,7 @@
     window.addEventListener("offline", () => { if (state.data) { state.source = "offline"; render(); } });
     if ("serviceWorker" in navigator && location.protocol === "https:") {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("sw.js?v=5").catch(() => {});
+        navigator.serviceWorker.register("sw.js?v=6").catch(() => {});
       });
     }
     setInterval(() => { if (state.data) render(); }, 60000);

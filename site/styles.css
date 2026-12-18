@@ -312,6 +312,18 @@ dialog.sheet[open]{display:flex;flex-direction:column}
 .source-quote cite{font-style:normal;font-size:12px;color:var(--dim)}
 .source-quote cite a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:2px}
 .brief-empty{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-size:13.5px;color:var(--muted);line-height:1.55}
+.numbers-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.num-item{display:grid;grid-template-columns:minmax(140px,190px) 1fr;gap:4px 18px;padding:13px 0;border-bottom:1px solid var(--line)}
+.num-item.computed{background:rgba(243,240,232,.025);margin:0 -10px;padding:12px 10px;border-radius:10px;border-bottom-color:transparent}
+.num-label{font-size:12.5px;color:var(--dim);line-height:1.4}
+.num-main{min-width:0}
+.num-value{font-size:15px;font-weight:600;color:var(--ink);line-height:1.35;letter-spacing:-.01em;overflow-wrap:anywhere}
+.num-item.computed .num-value{color:var(--accent)}
+.num-note{font-size:12.5px;color:var(--dim);line-height:1.5;margin:5px 0 0}
+.num-quote{font-size:13px;line-height:1.58;color:var(--muted);margin:6px 0 0}
+.num-src{font-size:12px;color:var(--dim);margin:4px 0 0}
+.num-src a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:2px}
+.num-src a:hover{color:#fff}
 .receipt-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
 .receipt-link{display:flex;flex-direction:column;gap:3px;padding-top:10px;border-top:1px solid var(--line)}
 .receipt-link a{font-size:13.5px;color:#e2ddd3;text-decoration:none;line-height:1.45}
@@ -327,6 +339,7 @@ dialog.sheet[open]{display:flex;flex-direction:column}
   .brief-verdict{padding:15px}
   .brief-line{font-size:19px}
   .party-grid,.fact-grid{grid-template-columns:1fr}
+  .num-item{grid-template-columns:1fr;gap:4px}
   .source-quote{padding-left:12px}
   .card-action-note{display:none}
   .deal-open-btn{width:100%;justify-content:space-between;font-size:13.5px;padding:10px 12px}

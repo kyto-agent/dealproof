@@ -59,6 +59,17 @@ class DataTests(unittest.TestCase):
                 self.assertNotEqual(c.source_meta(s["url"])["kind"], None)
             if not official:
                 self.assertNotEqual(d["status"], "reported", d["title"])
+            brief = d.get("brief") or {}
+            self.assertIsInstance(brief.get("numbers"), list, d["title"])
+            self.assertTrue((d.get("acquirer") or {}).get("name"), d["title"])
+            self.assertTrue((d.get("target") or {}).get("name"), d["title"])
+            for n in brief.get("numbers") or []:
+                self.assertTrue(n.get("label") and n.get("value"), d["title"])
+                if n.get("computed"):
+                    self.assertTrue(n.get("note"), d["title"])
+            blob = json.dumps(brief)
+            self.assertNotIn("Jabil Boosts", blob, d["title"])
+            self.assertNotIn("Marcus Corporation Expands", blob, d["title"])
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

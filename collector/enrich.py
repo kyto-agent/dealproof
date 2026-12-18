@@ -15,7 +15,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 from pathlib import Path
 
-VERSION = 9
+import details as details_mod
+
+VERSION = 13
 NAME_FIX = {
     "wesbild and richmond hill": "Wesbild and Richmond Hill",
     "affiliates of lkcm headwater investments": "Affiliates of LKCM Headwater Investments",
@@ -47,7 +49,7 @@ UA_BROWSER = (
 UA_SEC = "DealProof/1.0 (M&A source verification; contact kyto@agentmail.to)"
 
 MONEY_RE = re.compile(
-    r"(?:(?:US|U|C|A|S|HK|NZ)\$|[$€£₹¥]|Rs\.?)\s?\d[\d,]*(?:\.\d+)?"
+    r"(?:(?:US|U|C|A|S|HK|NZ)\$|[$€£₹¥]|(?<![A-Za-z])Rs\.?)\s?\d[\d,]*(?:\.\d+)?"
     r"(?:\s?[- ]?\s?(?:billion|bn|million|mn|trillion|b|crore|cr|lakh|m))?",
     re.I,
 )
@@ -275,8 +277,8 @@ def parse_parties(title: str):
     t = re.sub(r"^(?:update\s*\d+\s*[-:]\s*)", "", t, flags=re.I).strip()
 
     def out(buyer="", target="", role_note=""):
-        b = _trim_buyer(buyer) if buyer else ""
-        tg = _trim_target(target) if target else ""
+        b = (_trim_buyer(buyer) if buyer else "").strip(' "\'“”')
+        tg = (_trim_target(target) if target else "").strip(' "\'“”')
         if b and re.search(r"(?i)['’]s$", b) and b.lower() not in {"kwality wall's", "lowe's", "macy's", "mcdonald's", "tiffany's", "trader joe's", "jimmy john's", "carl's jr", "hardee's", "wendy's", "applebee's", "chili's", "denny's", "ben & jerry's", "harry's"}:
             b = re.sub(r"(?i)['’]s$", "", b).strip()
         return {
@@ -315,7 +317,10 @@ def parse_parties(title: str):
     m = re.match(r"(?i)^(.+?)\s+(?:receives?|received|wins?|won)\s+(?:required\s+|regulatory\s+|shareholder\s+)*approvals?\s+for\s+(.+?)(?:\s+(?:deal|acquisition|merger|transaction))?$", t)
     if m:
         return out(m.group(1), m.group(2))
-    m = re.match(r"(?i)^(.+?)\s+(?:completes?|closes?)\s+(.+?)\s+acquisition\b(?:,|$)", t)
+    m = re.match(r"(?i)^(.+?)\s+(?:completes?|closes?)\s+(.+?)\s+acquisition\b(?:,|\s+to\b|$)", t)
+    if m:
+        return out(m.group(1), m.group(2))
+    m = re.match(r"(?i)^(.+?)\s+enters?\s+.*?\bwith\s+(?:the\s+)?(?:acquisition|purchase)\s+of\s+(.+)$", t)
     if m:
         return out(m.group(1), m.group(2))
     m = re.match(r"(?i)^(.+?)\s+(?:completes?|closes?)\s+(?:its\s+)?(?:going-private\s+)?(?:\$?[\d.,]+\s*(?:bn|billion|million|m)?\s+)?(?:purchase|acquisition|buyout)\s+of\s+(.+)$", t)
@@ -333,6 +338,12 @@ def parse_parties(title: str):
     m = re.match(r"(?i)^(.+?)\s+(?:announces?|announced|completes?|completed|finalizes?|finalized|closes?|closed)\s+(?:the\s+|its\s+)?(?:(?:second|third|fourth|latest|strategic|proposed|landmark|going-private)\s+)?(?:acquisition|merger|purchase)\s+of\s+(.+)$", t)
     if m:
         return out(m.group(1), m.group(2))
+    m = re.match(r"(?i)^(.+?)\s+(?:expands?|grows?|strengthens?|deepens?|enters?)\b[^.]*?\bwith\s+(?:its\s+)?(?:first\s+)?(?:(?:[\w&'-]+\s+){0,4})?(?:acquisition|purchase)\s+of\s+(.+)$", t)
+    if m:
+        return out(m.group(1), m.group(2))
+    m = re.match(r"(?i)^(.+?)\s+(?:expands?|grows?|strengthens?|deepens?)\b[^.]*?\bwith\s+(?:its\s+)?(?:first\s+)?(?:(?:[\w&'-]+\s+){0,4})?acquisition\s*$", t)
+    if m:
+        return out(m.group(1), "")
     m = re.match(r"(?i)^(.+?)\s+(?:expands?|grows?|strengthens?|deepens?)\b.*?\bwith\s+(?:the\s+)?(?:acquisition|purchase)\s+of\s+(.+)$", t)
     if m:
         return out(m.group(1), m.group(2))
@@ -584,10 +595,15 @@ def fetch_page(url: str, allow_jina: bool = True):
 
 def split_sentences(text: str):
     text = clean(text)
-    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'(])", text)
+    abbr_re = re.compile(
+        r"(?i)\b(?:U\.S|U\.K|E\.U|Inc|Corp|Ltd|Co|Jr|Sr|Mr|Mrs|Ms|Dr|St|No|"
+        r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\."
+    )
+    protected = abbr_re.sub(lambda m: m.group(0).replace(".", "\uE000"), text)
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'(])", protected)
     out = []
     for s in parts:
-        s = clean(s).strip(' "\'“”')
+        s = clean(s.replace("\uE000", ".")).strip(" \"'“”•●").strip()
         if 35 <= len(s) <= 420 and not re.match(r"(?i)^(?:forward[- ]looking|this (?:press|news) release|about dealproof|caption|image)", s):
             out.append(s)
     return out
@@ -812,14 +828,15 @@ def enrich_deal(deal: dict) -> dict:
             continue
         if via_jina:
             tried_jina = True
-        if not desc and len(blocks) < 4:
+        cblocks = details_mod.content_blocks(blocks)
+        if not desc and len(cblocks) < 2:
             continue
-        pages.append({"source": s.get("name") or s.get("domain") or "Source", "url": url, "desc": clean(desc), "blocks": blocks,
+        pages.append({"source": s.get("name") or s.get("domain") or "Source", "url": url, "desc": clean(desc), "blocks": cblocks,
                       "official": s.get("tier") == "official"})
         # enough material once we have an official page plus one more, or 2 rich pages
         if len(pages) >= 3 and any(p["official"] for p in pages):
             break
-        if len(pages) >= 2 and sum(1 for p in pages if len(p["blocks"]) >= 8) >= 2:
+        if len(pages) >= 2 and sum(1 for p in pages if len(p["blocks"]) >= 5) >= 2:
             break
 
     # If the headline did not name both sides, look for a clear "A to be acquired by B"
@@ -839,6 +856,15 @@ def enrich_deal(deal: dict) -> dict:
                     break
             if buyer and target:
                 break
+    if not buyer or not target:
+        cb_pool = [b for p in pages for b in p["blocks"][:120]]
+        nb, nt = details_mod.guess_missing_parties(cb_pool, buyer, target)
+        buyer = buyer or nb
+        target = target or nt
+    buyer = clean(buyer).strip(' "\'“”')
+    target = clean(target).strip(' "\'“”')
+
+    party_toks = company_tokens(buyer or "") + company_tokens(target or "")
 
     # Overview: a clean page description that actually mentions the deal or a party.
     def relevant_desc(d):
@@ -847,7 +873,6 @@ def enrich_deal(deal: dict) -> dict:
         low = norm(d)
         if re.search(r"(?i)^(?:the latest company information|detailed price information|find the latest|access denied|page not found|subscribe|sign in|enable javascript|read more|stock quote)", d):
             return False
-        party_toks = company_tokens(buyer or "") + company_tokens(target or "")
         return bool(re.search(r"(?i)\b(?:acquir|buy|bought|merg|stake|deal|takeover|offer|purchase|invest|combine|sale|sells|sold)\b", d)
                     or any(t in low for t in party_toks))
 
@@ -858,18 +883,68 @@ def enrich_deal(deal: dict) -> dict:
             overview = p["desc"][:420]
             overview_source = p["source"]
             break
+    if not overview:
+        for p in pages:
+            for b in p["blocks"][:120]:
+                if 55 <= len(b) <= 420 and not re.search(r"(?i)^(?:about\s|forward[- ]looking|this press release|media contact|investor contact)", b):
+                    low = b.lower()
+                    if re.search(r"(?i)\b(?:acquir|buy|merg|stake|deal|takeover|purchase)\b", b) and (not party_toks or any(t in low for t in party_toks)):
+                        overview = b[:420]
+                        overview_source = p["source"]
+                        break
+            if overview:
+                break
 
     about_blocks = []
     sentences = []
     paragraphs = []
+    sidebar_sent_re = re.compile(
+        r"(?i)(?:\b(?:ET|EST|EDT|AM|PM)\s+\d{1,2}:\d{2}|"
+        r"\bshares? (?:spike|surge|jump|fall|slide|rise|drop)\b|"
+        r"\bstock (?:rises|falls|surges|drops)\b|\bfiles? RHP\b|\bIPO of\b|"
+        r"\bQ[1-4] (?:profit|outlook)\b|\bto (?:discuss|present at)\b|"
+        r"\bconference call\b|\bappoints?\b|\bdeclares? dividend\b|"
+        r"\bwins? (?:contract|award)\b)"
+    )
+    party_probe = [t for t in party_toks if len(t) >= 3]
+
+    def keep_sentence(s, is_official):
+        if sidebar_sent_re.search(s):
+            return False
+        if is_official:
+            return True
+        low = norm(s)
+        if any(t in low for t in party_probe):
+            return True
+        if re.search(
+            r"(?i)\b(?:the deal|the transaction|the acquisition|the merger|the company|the buyer|"
+            r"the seller|purchase price|per share|shareholders|stockholders|regulatory approval|"
+            r"closing|financing|stake|offer price|tender offer)\b", s
+        ):
+            if re.search(
+                r"(?i)\b(?:expands?|acquires?|buys?|launches?|partners?|files?|joins?|reports?)\b.{0,80}"
+                r"\b(?:deal|acquisition|partnership|outlook|profit|shares)\b", s
+            ):
+                return False
+            return True
+        return False
+
+    seen_sents = set()
     for p in pages:
         ab = build_about_blocks(p["blocks"])
         about_blocks.extend([(n, t, p["source"]) for n, t in ab])
-        paragraphs.extend(p["blocks"][:45])
-        for b in p["blocks"][:55]:
-            sentences.extend(split_sentences(b))
+        paragraphs.extend(p["blocks"][:140])
+        for b in p["blocks"][:140]:
+            for s in split_sentences(b):
+                if not keep_sentence(s, p["official"]):
+                    continue
+                k = norm(s)[:120]
+                if k in seen_sents:
+                    continue
+                seen_sents.add(k)
+                sentences.append(s)
     # cap sentence list and drop headline copies so quotes add real detail
-    sentences = sentences[:180]
+    sentences = sentences[:320]
     title_norms = {norm(title)} | {norm(s.get("title") or "") for s in sources}
     title_norms.discard("")
 
@@ -984,31 +1059,34 @@ def enrich_deal(deal: dict) -> dict:
     # Quoted money and stake (headline figures first; page overview only if needed)
     figures = [clean(f) for f in (deal.get("figures") or []) if clean(f)]
     if not figures and overview:
-        for f in MONEY_RE.findall(overview):
-            f = clean(f)
+        for m in MONEY_RE.finditer(overview):
+            f = clean(m.group(0))
             if not f or re.match(r"^\D*0\.\d+$", f):
                 continue
+            if m.end() >= len(overview) - 1:
+                continue  # overview was truncated mid-number
             if not any(norm(f) == norm(x) for x in figures):
                 figures.append(f)
             if len(figures) >= 3:
                 break
     stake = extract_stake(" ".join([title, overview]))
     if not stake:
-        for s in sentences[:40]:
-            if re.search(r"(?i)\b(?:acquire|acquiring|stake|interest|merger agreement|definitive agreement)\b", s):
-                st = extract_stake(s)
-                if st:
-                    stake = st
-                    break
+        for s in sentences[:60]:
+            if not re.search(r"(?i)\b(?:acquire|acquiring|acquisition|stake|interest|merger agreement|definitive agreement|purchase)\b", s):
+                continue
+            if re.search(r"(?i)100%\s+interest\s+in\s+(?:three|two|its|the|a|an|\d+)\b.*\b(?:mines?|projects?|properties|facilities)\b", s):
+                continue
+            st = extract_stake(s)
+            if st:
+                stake = st
+                break
 
-    # Key source sentences, preferring official pages (sentences came from official first via `ordered`)
-    terms = _pick_quotes(sentences, r"\b(?:definitive agreement|merger agreement|all[- ]cash|all[- ]stock|cash consideration|per share|enterprise value|equity value|purchase price|consideration|tender offer|exchange ratio|will acquire|agreed to acquire|to acquire)\b", 2)
-    rationale = _pick_quotes(sentences, r"\b(?:accelerat|expand|strengthen|complement|transform|position|enhanc|strateg|scale|synerg|deepen|broaden|platform|leading|growth|create a|creates a|combined company|complementary|world-class|best-in-class|milestone)\w*", 2)
-    next_steps = _pick_quotes(sentences, r"\b(?:expected to (?:close|complete)|anticipates? (?:closing|completion)|subject to|regulatory approv|shareholder|stockholder|antitrust|\bHSR\b|closing is expected|close in (?:the )?(?:first|second|third|fourth)|complete in (?:the )?(?:first|second|third|fourth)|completion of the transaction|satisfaction of customary|required approvals?)\b", 2)
+    status = deal.get("status") or "announced"
+    kind = deal.get("kind") or "Deal"
 
     def src_for(sentence):
         for p in pages:
-            for b in p["blocks"][:60]:
+            for b in p["blocks"]:
                 if sentence in b:
                     return p["source"], p["url"]
         return (sources[0].get("name") if sources else "Source"), (sources[0].get("url") if sources else "")
@@ -1020,7 +1098,51 @@ def enrich_deal(deal: dict) -> dict:
             out.append({"text": clean(s), "source": sn, "url": su})
         return out
 
-    status = deal.get("status") or "announced"
+    # Structured numbers + key source quotes. Numbers are extracted first so
+    # quote sections avoid repeating the exact same sentences.
+    number_rows, used_number_keys = details_mod.extract_numbers(sentences, figures, stake, status=status)
+    numbers_q = []
+    for nr in number_rows:
+        q = clean(nr.get("quote") or "")
+        if q:
+            sn, su = src_for(q)
+        else:
+            sn, su = (sources[0].get("name") if sources else "Source"), (sources[0].get("url") if sources else "")
+        numbers_q.append({
+            "label": nr["label"], "value": nr["value"], "quote": q,
+            "source": sn, "url": su, "computed": bool(nr.get("computed")),
+            "note": nr.get("note") or "",
+        })
+
+    used_all = set(used_number_keys or set())
+
+    def pick_fresh(patterns, limit):
+        rx = re.compile(patterns, re.I)
+        out = []
+        for s in sentences:
+            k = details_mod._dedupe_key(s)
+            if k in used_all:
+                continue
+            if not rx.search(s):
+                continue
+            if re.search(r"(?i)^(?:forward[- ]looking|this press release|for more information|investor relations|media contact|about dealproof|risks? and uncertainties|certain statements)", s):
+                continue
+            if re.match(r"^[(\[]", s) or not re.match(r"^[A-Z0-9\"“]", s):
+                continue
+            if re.match(r"^\d{1,2},\s+20\d\d\b", s):
+                continue
+            out.append(s)
+            used_all.add(k)
+            if len(out) >= limit:
+                break
+        return out
+
+    # Key source sentences, preferring official pages (sentences came from official first via `ordered`)
+    terms = pick_fresh(r"\b(?:definitive agreement|merger agreement|plan of arrangement|arrangement agreement|share purchase agreement|purchase agreement|all[- ]cash|all[- ]stock|cash consideration|stock consideration|per share|enterprise value|equity value|purchase price|consideration|tender offer|exchange ratio|stake|ownership|lock-?up|earn-?out|go-?shop|will acquire|agreed to acquire|to acquire)\b", 4)
+    rationale = pick_fresh(r"\b(?:accelerat|expand|strengthen|complement|transform|position|enhanc|strateg|scale|synerg|deepen|broaden|platform|leading|growth|creat\w* a|combined company|complementary|world-class|best-in-class|milestone|opportunit|market|customer|innovat|value creation)\w*", 4)
+    next_steps = pick_fresh(r"\b(?:expected to (?:close|complete)|anticipated to (?:close|complete)|anticipates? (?:closing|completion)|subject to|regulatory approv|shareholder|stockholder|antitrust|\bHSR\b|closing is expected|close in (?:the )?(?:first|second|third|fourth)|complete in (?:the )?(?:first|second|third|fourth)|satisfaction of customary|required approvals?|tender offer|shareholder vote|stockholder vote|special meeting|shareholder meeting|stockholder meeting|court approv|closing conditions?)\b", 4)
+    extra_detail_sentences = details_mod.extra_details(sentences, used_all, limit=6)
+
     kind = deal.get("kind") or "Deal"
     b = buyer or ""
     t = target or ""
@@ -1049,7 +1171,7 @@ def enrich_deal(deal: dict) -> dict:
 
     price_line = ""
     if figures:
-        price_line = "Price quoted in the sources: " + " · ".join(figures[:4]) + "."
+        price_line = "Figures quoted in the sources: " + " · ".join(figures[:4]) + "."
     else:
         price_line = "The verified sources do not quote a deal price yet."
     if stake:
@@ -1058,6 +1180,7 @@ def enrich_deal(deal: dict) -> dict:
     rationale_q = quote_objs(rationale)
     terms_q = quote_objs(terms)
     next_q = quote_objs(next_steps)
+    detail_q = quote_objs(extra_detail_sentences)
 
     customer_friendly = {
         "what": line,
@@ -1105,9 +1228,11 @@ def enrich_deal(deal: dict) -> dict:
             "overview": overview,
             "overview_source": overview_source,
             "stake": stake,
+            "numbers": numbers_q,
             "terms": terms_q,
             "rationale": rationale_q,
             "next_steps": next_q,
+            "details": detail_q,
             "pages_read": [{"source": p["source"], "url": p["url"]} for p in pages],
         },
     }
@@ -1149,7 +1274,7 @@ def fallback_enrich(deal: dict) -> dict:
         line = f"{buyer} is the buyer in this {kind.lower()}; the other side is not named in the verified headlines."
     else:
         line = f"The verified sources describe this deal as: {title}"
-    price_line = "Price quoted in the sources: " + " · ".join(figures[:4]) + "." if figures else "The verified sources do not quote a deal price yet."
+    price_line = "Figures quoted in the sources: " + " · ".join(figures[:4]) + "." if figures else "The verified sources do not quote a deal price yet."
     return {
         "acquirer": {"name": buyer, "role": "Acquirer / buyer", "description": buyer_desc, "description_source": "Wikipedia" if buyer_desc else "", "description_url": (wa or {}).get("url") or "", "country": buyer_country, "sectors": []},
         "target": {"name": target, "role": "Merger partner" if kind == "Merger" else "Target / seller", "description": target_desc, "description_source": "Wikipedia" if target_desc else "", "description_url": (wt or {}).get("url") or "", "country": target_country, "sectors": []},
@@ -1162,7 +1287,8 @@ def fallback_enrich(deal: dict) -> dict:
                 "kind_plain": f"This is recorded as a {kind.lower()}." if kind else "",
             },
             "overview": "", "overview_source": "", "stake": "",
-            "terms": [], "rationale": [], "next_steps": [], "pages_read": [],
+            "numbers": [],
+            "terms": [], "rationale": [], "next_steps": [], "details": [], "pages_read": [],
         },
     }
 
