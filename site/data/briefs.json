@@ -10415,6 +10415,744 @@
     ]
    },
    "_v": 13
+  },
+  "863162150f4f": {
+   "acquirer": {
+    "name": "Addtronics",
+    "role": "Acquirer / buyer",
+    "description": "Addtronics is an aggregator of high-quality, niche automation technology and solution providers innovating for the life sciences and other industries. Addtronics seeks to be the acquirer of choice in these sectors by allowing its operating companies to retain their entrepreneurial spirit while benefiting from the scale, resources, and collaboration of the broader Addtronics platform. With the support of its lead investor, Viking Global Investors, Addtronics continues to expand both organically and through acquisitions. For more information, please visit www.addtronics.com.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Starview Packaging Machinery",
+    "role": "Target / seller",
+    "description": "Headquartered in Dorval, Quebec, Starview offers one of the most complete lines of standard and custom packaging systems in the industry, ranging from manual shuttle and semi-automatic rotary sealers to fully automatic rotary, carousel, inline, and integrated automation systems.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Addtronics has agreed to acquire Starview Packaging Machinery.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Addtronics, LP (\"Addtronics\"), an aggregator of high-quality, niche automation technology and solution providers innovating for the life sciences and other industries, announced today that it has acquired Starview Packaging Machinery, Inc. (\"Starview\"), a leading designer and manufacturer of high-visibility packaging machinery including blister, clamshell, medical device, pharmaceutical, and skin packaging systems.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Founded in 1991, Starview serves medical device, pharmaceutical, consumer products, and food packaging customers worldwide.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
+     },
+     {
+      "text": "Eric Carlomusto, previously Vice President of Sales and Marketing, has been appointed President of Starview and will work closely with the Addtronics leadership team.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
+     },
+     {
+      "text": "For 35 years, Starview has built its reputation on innovative, flexible machine designs and superior service.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
+     },
+     {
+      "text": "Together, we will accelerate innovation across the Starview and Visual Packaging lines and deliver even greater value to our customers and distributors worldwide.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Headquartered in Dorval, Quebec, Starview offers one of the most complete lines of standard and custom packaging systems in the industry, ranging from manual shuttle and semi-automatic rotary sealers to fully automatic rotary, carousel, inline, and integrated automation systems.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
+     },
+     {
+      "text": "About Starview:Founded in 1991 and headquartered in Dorval, Quebec, with a second production facility in Grand Prairie, Texas, Starview Packaging Machinery, Inc. designs and manufactures high-visibility packaging machinery, including blister, clamshell, medical device, pharmaceutical, and skin packaging systems.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/addtronics-expands-packaging-automation-capabilities-130700805.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "f40e7bdbccc0": {
+   "acquirer": {
+    "name": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of",
+    "role": "Acquirer / buyer",
+    "description": "The announcement is a notable change from the company's position at the time of the acquisition, when Qualcomm said it did not expect material reductions in Alphawave's headcount or significant changes to the balance of skills and functions across the business.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "workforce",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of has agreed to acquire workforce.",
+     "price": "Figures quoted in the sources: $2.4B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The chipmaker is reducing jobs at the British semiconductor designer it bought for $2.3 billion last year, reversing its earlier expectation that the acquisition would not lead to material headcount reductions.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.4B",
+      "quote": "Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi.",
+      "source": "The Register",
+      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The announcement is a notable change from the company's position at the time of the acquisition, when Qualcomm said it did not expect material reductions in Alphawave's headcount or significant changes to the balance of skills and functions across the business.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "Amon said the company needed to align its workforce with changing business priorities and the skills required as it expands into new markets.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "The reductions are taking place as Qualcomm faces pressure in its traditional smartphone business while trying to build new growth engines in areas including data centers, automotive and personal computing.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "The company has pointed to rising memory prices and weaker consumer-electronics demand as challenges for the handset market, while warning that revenue from Apple-related products would decline as the iPhone maker increasingly relies on its own modem technology.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The chipmaker is reducing jobs at the British semiconductor designer it bought for $2.3 billion last year, reversing its earlier expectation that the acquisition would not lead to material headcount reductions.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "Qualcomm is extending its workforce reductions to Alphawave, the British semiconductor designer it acquired for $2.3 billion last year, marking a shift in the company's plans for the business as it restructures its global operations.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "In a regulatory disclosure related to the acquisition, Qualcomm said it now expects to reduce the workforce among Alphawave employees who joined the company by approximately 5%.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "It did not disclose how many employees would be affected.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "The company has not provided a total number of employees expected to lose their jobs or a breakdown of the cuts by division or location.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "text": "CEO Cristiano Amon outlined the broader reductions in an internal memo to employees in October, describing them as a \"performance-focused reduction.\" The cuts were expected to follow the company's annual employee reviews, with notifications due to begin in November.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8"
+     },
+     {
+      "source": "The Register",
+      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "a0ef49a6b304": {
+   "acquirer": {
+    "name": "China's Geely",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "China",
+    "sectors": []
+   },
+   "target": {
+    "name": "two Volvo Cars factories",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "China",
+    "sectors": []
+   },
+   "countries": [
+    "China"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "China's Geely has completed its acquisition of two Volvo Cars factories.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 75% stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Volvo Cars hands over two factories to Geely, expanding European production and funding new models amid weak demand. Read more at straitstimes.com.",
+    "overview_source": "The Straits Times",
+    "stake": "75% stake",
+    "numbers": [
+     {
+      "label": "Equity value",
+      "value": "€343 million",
+      "quote": "Volvo Cars will sell a 75% stake in the Ghent plant to Geely and form a joint venture to run the plant, for a preliminary equity value of €343 million (S$477 million).",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "6,000 employees",
+      "quote": "Most of the plant's more than 6,000 employees will be transferred to the venture, Volvo said.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "€457.33 million",
+      "quote": "",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/volvo-cars-divest-chengdu-plant-geely-auto-2026-12-18/",
+      "computed": true,
+      "note": "DealProof calculation: €343 million quoted for a 75% stake, divided by 75% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Swedish-based carmaker Volvo Cars will sell a 75% stake in its Belgian plant to its Chinese parent, Geely.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
+     },
+     {
+      "text": "Volvo Cars will hand control of its Ghent factory in Belgium to Geely and sell a 75% stake for €343 million, while keeping most workers in a joint venture.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The proceeds from selling the Chengdu plant, meanwhile, will help Volvo to develop cars for China, where it plans to build six models based on Geely platforms.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Volvo will also divest its Chengdu plant to Geely Auto for around 1.428 billion yuan (S$277 million) and will continue to make cars there under contract.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "140e24de3ce8": {
+   "acquirer": {
+    "name": "Japan's Renesas",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "chip software developer Aras",
+    "role": "Target / seller",
+    "description": "Aras provides product lifecycle management and digital thread platforms that connect product data and engineering processes across design, manufacturing and other stages.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Japan's Renesas has agreed to acquire chip software developer Aras.",
+     "price": "Figures quoted in the sources: $2.25bn · $2.3 b · $525m.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Chipmaker extends push into support tools to improve competitiveness",
+    "overview_source": "Nikkei Asia",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.25bn",
+      "quote": "TOKYO -- Japanese chipmaker Renesas Electronics will purchase Aras, an American developer of software for semiconductor companies, for $2.25 billion under an agreement announced Friday, with an aim of improving competitiveness in the chip sector.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.3 b",
+      "quote": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$525m",
+      "quote": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "The acquisition is expected to close in the first half of 2027, subject to regulatory approvals and other customary conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Renesas plans to fund the transaction with cash on hand.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Investing.com-- Renesas Electronics (TYO:6723) said on Friday it would acquire U.S.-based software company Aras Corporation for $2.25 billion in cash, expanding its capabilities in product lifecycle management and broadening its push into digital engineering.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     },
+     {
+      "text": "Aras provides product lifecycle management and digital thread platforms that connect product data and engineering processes across design, manufacturing and other stages.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     },
+     {
+      "text": "Renesas said the technology would complement its electronics design capabilities following its acquisition of Altium in 2024.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     },
+     {
+      "text": "The company plans initially to use Aras' platform to enhance electronics lifecycle management within Altium's portfolio, while eventually expanding its Renesas 365 ecosystem beyond electronics design.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "TOKYO -- Japanese chipmaker Renesas Electronics will purchase Aras, an American developer of software for semiconductor companies, for $2.25 billion under an agreement announced Friday, with an aim of improving competitiveness in the chip sector.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+     },
+     {
+      "text": "Altria, Japan Tobacco raise Imperial bid to $36.4bn after 2 rejections",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "b5d38121e86c": {
+   "acquirer": {
+    "name": "Cannabis and alcohol company Tilray",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Carlsberg's Canadian unit",
+    "role": "Target / seller",
+    "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cannabis and alcohol company Tilray has agreed to acquire Carlsberg's Canadian unit.",
+     "price": "Figures quoted in the sources: $100-million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Tilray claims deal will make it the fourth-largest brewer in Canada",
+    "overview_source": "The Globe and Mail",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$100-million",
+      "quote": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027 but is subject to conditions and regulatory approvals.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "text": "Tilray Brands Inc. says it is purchasing beer brand Carlsberg's Canadian business for $100 million.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
+     },
+     {
+      "text": "100% Canadian Owned. © Copyright Toronto Star Newspapers Limited 1996 - 2026 The Toronto Star and thestar.com, each property of Toronto Star Newspapers Limited, 8 Spadina Avenue, 10th Floor, Toronto, ON M5V 0S8",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "76dfaffef780": {
+   "acquirer": {
+    "name": "Data Storage Corporation",
+    "role": "Acquirer / buyer",
+    "description": "Today, the Company is developing its AI Continuity Control Platform, intended to support recovery, resiliency and compliance for sovereign AI and AI Factory environments in regulated industries, and, through its subsidiary Nexxis Inc., provides VoIP, internet access, SD-WAN and data transport services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Nodeware®",
+    "role": "Target / seller",
+    "description": "The Nodeware acquisition is expected to extend that heritage into cybersecurity and is the first major step in the strategy the Company set out after the sale of CloudFirst.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Data Storage Corporation has agreed to acquire Nodeware®.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Nodeware expected to extend DTST's continuity and compliance heritage into cybersecurity; purchase consideration is primarily tied to post-closing performance",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The acquisition is expected to close during the first quarter of 2027, subject to customary closing conditions, including delivery of audited financial statements, approval by Infinite Group's stockholders and any necessary lien releases.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Nodeware expected to extend DTST's continuity and compliance heritage into cybersecurity; purchase consideration is primarily tied to post-closing performance",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "NEW YORK, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Data Storage Corporation (Nasdaq: DTST) (\"DTST\" or the \"Company\") today announced that it has entered into a definitive agreement to acquire all of the assets of Nodeware®, an AI-driven continuous vulnerability and threat exposure management platform and a cybersecurity consulting practice, from Infinite Group, Inc. (OTC: IMCI).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "Pay-for-performance structure: most of the purchase price is paid only if Nodeware meets booked sales and net income targets over the 12 months after closing",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "We structured the purchase price so that most of it is paid only if Nodeware performs, which aligns the transaction with shareholder interests.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Nodeware acquisition is expected to extend that heritage into cybersecurity and is the first major step in the strategy the Company set out after the sale of CloudFirst.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "The Company believes Nodeware is well positioned for rising enterprise security spending, evolving regulatory requirements and the new security risks that come with AI adoption.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "Nodeware is anticipated to bring a dedicated continuous vulnerability management platform that gives organizations greater visibility into their threat exposure, helping them identify vulnerabilities, prioritize remediation, and make more informed security decisions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "We plan to invest in Nodeware's sales team and marketing to bring on more MSPs and grow direct sales to mid-sized companies, while we continue to develop our AI Continuity Control Platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 2001, Data Storage Corporation (Nasdaq: DTST) built its business on business continuity and compliance solutions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424362/0/en/data-storage-corporation-signs-definitive-agreement-to-acquire-nodeware-an-ai-driven-cybersecurity-company-y9rii9"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "46c4a4205030": {
+   "acquirer": {
+    "name": "Positive Zero",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Marubeni stake in Oman solar power company",
+    "role": "Target / seller",
+    "description": "Through this plant, AREC supplies renewable electricity to Petroleum Development Oman (PDO) under a long-term power purchase agreement.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Oman",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Oman"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Positive Zero has agreed to acquire Marubeni stake in Oman solar power company.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: majority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "The solar plant, located near Nimr, 300km northeast of Salalah, represents Positive Zero's largest individual solar asset acquisition",
+    "overview_source": "Zawya",
+    "stake": "majority stake",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "Positive Zero, the GCC's leading energy transition platform, has acquired a majority stake in Amin Renewable Energy Company (AREC), the owner and operator of a 125MWp solar plant in Oman, from Japan's Marubeni Corporation, thus expanding its renewable energy portfolio in the region.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "text": "Through this plant, AREC supplies renewable electricity to Petroleum Development Oman (PDO) under a long-term power purchase agreement.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "text": "INVESTMENT VIDEO: Investment Corporation of Dubai transfers entire Emaar stake to Dubai Holding unit",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "text": "The 125MWp Amin solar plant supplies electricity to Petroleum Development Oman under a 23-year power-purchase agreement",
+      "source": "MEED",
+      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Under the deal, Positive Zero will take a leading role in AREC's management and strategic oversight, working with the other shareholders to support the plant's operations and long-term performance.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "POWER Oman extends qualification deadline for $3.65bln hydrogen-ready independent power projects",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301"
+     },
+     {
+      "source": "MEED",
+      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
