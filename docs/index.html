@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#020203">
+  <meta name="description" content="DealProof tracks global M&A deals that are backed by multiple credible sources or an official filing plus news. Every headline and figure is quoted, never AI-written.">
+  <title>DealProof — M&amp;A, with receipts.</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="DealProof home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M7 4h8.2c6.6 0 10.8 4.6 10.8 12S21.8 28 15.2 28H7V4Zm5 4.6v14.8h3c3.6 0 5.8-2.7 5.8-7.4s-2.2-7.4-5.8-7.4h-3Z" fill="currentColor"/><path d="m19.4 11.4 1.7 1.7 3.5-3.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-copy">
+        <span class="brand-word">DealProof</span>
+        <span class="brand-sub">M&amp;A, with receipts</span>
+      </span>
+    </a>
+
+    <div class="topbar-mid" aria-live="polite">
+      <span class="live-pill" id="livePill"><span class="pulse-dot"></span><span id="liveText">checking sources…</span></span>
+    </div>
+
+    <div class="topbar-actions">
+      <button class="icon-btn install-top" id="installTop" type="button" aria-label="Install app" data-open="installDialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 19.5h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Install</span>
+      </button>
+      <button class="icon-btn" id="refreshBtn" type="button" aria-label="Refresh deals">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="sr-only">Refresh</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="wire-strip" aria-hidden="true">
+    <div class="wire-track">
+      <span>SEC EDGAR</span><i></i><span>PR NEWSWIRE</span><i></i><span>REUTERS</span><i></i><span>BLOOMBERG</span><i></i><span>FINANCIAL TIMES</span><i></i><span>CNBC</span><i></i><span>THE GLOBE AND MAIL</span><i></i><span>NIKKEI ASIA</span><i></i><span>ECONOMIC TIMES</span><i></i><span>AFR</span><i></i><span>TRADE PRESS</span><i></i><span>SEC EDGAR</span><i></i><span>PR NEWSWIRE</span><i></i><span>REUTERS</span><i></i><span>BLOOMBERG</span><i></i><span>FINANCIAL TIMES</span><i></i><span>CNBC</span><i></i><span>THE GLOBE AND MAIL</span><i></i><span>NIKKEI ASIA</span><i></i><span>ECONOMIC TIMES</span><i></i><span>AFR</span><i></i><span>TRADE PRESS</span><i></i>
+    </div>
+  </div>
+
+  <div class="shell">
+    <aside class="rail">
+      <section class="hero">
+        <p class="eyebrow"><span class="mini-dot"></span>VERIFIED M&amp;A FEED</p>
+        <h1>Every deal<br>comes with <span class="chrome-text">receipts.</span></h1>
+        <p class="hero-copy">Global mergers and acquisitions backed by an official filing plus news, or by multiple credible outlets. No single-source tips. No AI-written numbers.</p>
+      </section>
+
+      <section class="stats-panel" aria-label="Feed stats">
+        <div class="stat"><strong id="statDeals">—</strong><span>verified deals</span></div>
+        <div class="stat"><strong id="statSources">—</strong><span>source links</span></div>
+        <div class="stat"><strong id="statOutlets">—</strong><span>outlets cited</span></div>
+        <div class="stat"><strong id="statOfficial">—</strong><span>with official docs</span></div>
+        <div class="stats-foot"><span id="statsWindow">Last 7 days</span><span id="statsChecked">— leads checked</span></div>
+      </section>
+
+      <section class="filter-panel" aria-label="Filter deals">
+        <div class="panel-label">FILTER BY STATUS</div>
+        <div class="filter-list" id="filterList">
+          <button type="button" class="filter-btn active" data-filter="all"><span>All deals</span><b id="countAll">0</b></button>
+          <button type="button" class="filter-btn" data-filter="announced"><span>Announced</span><b id="countAnnounced">0</b></button>
+          <button type="button" class="filter-btn" data-filter="completed"><span>Completed</span><b id="countCompleted">0</b></button>
+          <button type="button" class="filter-btn" data-filter="approved"><span>Approvals</span><b id="countApproved">0</b></button>
+          <button type="button" class="filter-btn" data-filter="bids"><span>Bids &amp; rejections</span><b id="countBids">0</b></button>
+          <button type="button" class="filter-btn" data-filter="official"><span>Official-backed only</span><b id="countOfficial">0</b></button>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="Search company, buyer, source…" autocomplete="off" aria-label="Search deals">
+          <button type="button" id="searchClear" class="search-clear" aria-label="Clear search" hidden>×</button>
+        </label>
+      </section>
+
+      <section class="proof-card">
+        <div class="proof-head"><span class="proof-seal" aria-hidden="true">✓</span><span>THE TWO-SOURCE RULE</span></div>
+        <p>Every row needs <strong>either</strong> an official filing or company release <strong>plus</strong> credible news, <strong>or</strong> two independent credible outlets naming the same transaction.</p>
+        <button type="button" class="text-link" data-open="howDialog">How DealProof verifies →</button>
+      </section>
+
+      <section class="app-card">
+        <div class="app-card-title">Take DealProof with you</div>
+        <p>Install the mobile app for a full-screen, offline-ready feed.</p>
+        <button type="button" class="chrome-btn" id="installRail" data-open="installDialog">Install app</button>
+      </section>
+    </aside>
+
+    <main class="feed" id="top">
+      <div class="mobile-hero">
+        <p class="eyebrow"><span class="mini-dot"></span>VERIFIED M&amp;A FEED</p>
+        <h1>Every deal comes<br>with <span class="chrome-text">receipts.</span></h1>
+        <p class="hero-copy">M&amp;A backed by official filings + news, or multiple credible outlets. No single-source tips. No AI-written numbers.</p>
+        <div class="mobile-stats">
+          <span><b id="mStatDeals">—</b> deals</span>
+          <span><b id="mStatSources">—</b> sources</span>
+          <span><b id="mStatOutlets">—</b> outlets</span>
+        </div>
+      </div>
+
+      <div class="mobile-tools">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="mobileSearchInput" type="search" placeholder="Search company, buyer, source…" autocomplete="off" aria-label="Search deals">
+          <button type="button" id="mobileSearchClear" class="search-clear" aria-label="Clear search" hidden>×</button>
+        </label>
+        <div class="mobile-chips" id="mobileChips" aria-label="Filter deals">
+          <button type="button" class="m-chip active" data-filter="all">All <b id="mCountAll">0</b></button>
+          <button type="button" class="m-chip" data-filter="announced">Announced</button>
+          <button type="button" class="m-chip" data-filter="completed">Completed</button>
+          <button type="button" class="m-chip" data-filter="approved">Approvals</button>
+          <button type="button" class="m-chip" data-filter="bids">Bids</button>
+          <button type="button" class="m-chip" data-filter="official">Official</button>
+        </div>
+      </div>
+
+      <div class="feed-head">
+        <div>
+          <div class="feed-kicker">LIVE DEAL LEDGER</div>
+          <h2 id="feedTitle">Latest verified deals</h2>
+        </div>
+        <div class="feed-meta"><span id="resultCount">—</span><span class="dot-sep">·</span><span id="lastUpdated">syncing…</span></div>
+      </div>
+
+      <div id="dataWarning" class="data-warning" hidden></div>
+      <div id="dealsList" class="deals-list" aria-live="polite">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="footer-brand"><span class="footer-seal" aria-hidden="true">✓</span> DealProof</div>
+        <p>Auto-refreshed every 30 minutes from SEC EDGAR, PR Newswire and 60+ curated newsrooms. Headline-level verification, not investment or legal advice. Always open the original filings and articles.</p>
+        <div class="footer-links">
+          <button type="button" class="text-link" data-open="howDialog">Methodology</button>
+          <a href="https://github.com/kyto-agent/dealproof" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+          <a href="mailto:kyto@agentmail.to?subject=DealProof%20correction">Report an error</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <button type="button" class="bn-item active" data-filter="all">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      <span>Deals</span>
+    </button>
+    <button type="button" class="bn-item" data-filter="official">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.4c0 4.5 3.1 7.6 7.5 9.6 4.4-2 7.5-5.1 7.5-9.6V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.7 12 2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Official</span>
+    </button>
+    <button type="button" class="bn-item" data-filter="bids">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17 17 4l3 3L7 20H4v-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m13 8 3 3" stroke="currentColor" stroke-width="1.8"/></svg>
+      <span>Bids</span>
+    </button>
+    <button type="button" class="bn-item" data-open="howDialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5m0-8.2v.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Method</span>
+    </button>
+  </nav>
+
+  <dialog id="howDialog" class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-kicker">THE RECEIPTS METHOD</div>
+        <h2>How a deal gets on DealProof</h2>
+      </div>
+      <button type="button" class="sheet-close" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="sheet-body">
+      <div class="rule-grid">
+        <div class="rule"><span class="rule-num">01</span><h3>Collect leads, not conclusions</h3><p>Every half hour DealProof sweeps SEC EDGAR full-text search, PR Newswire, global business RSS feeds and targeted news searches. Headlines are collected as-is.</p></div>
+        <div class="rule"><span class="rule-num">02</span><h3>Cluster the same transaction</h3><p>Stories are grouped only when they share at least two distinctive company or target terms. One-word overlaps do not count. Unrelated deals are kept apart.</p></div>
+        <div class="rule"><span class="rule-num">03</span><h3>Apply the two-source rule</h3><p>A deal is published only with <strong>an official filing or company release plus credible news</strong>, or <strong>two or more credible news outlets</strong>. Single-source leads get one targeted second search; if nothing credible confirms them, they are dropped.</p></div>
+        <div class="rule"><span class="rule-num">04</span><h3>Quote, never invent</h3><p>Headlines, company names and figures are copied verbatim from the sources. DealProof does not write summaries, convert currencies or estimate values. If sources quote different numbers, both are shown with a warning.</p></div>
+      </div>
+      <h3 class="sheet-sub">What is deliberately left out</h3>
+      <ul class="exclude-list">
+        <li>Single-source tips and anonymous rumour posts</li>
+        <li>Speculation words such as “reportedly”, “weighs”, “explores” or “considers”, unless an official filing exists</li>
+        <li>Share buybacks, offerings, financing, procurement, sponsorship and naming-rights deals</li>
+        <li>Sports-league takeovers, university mergers, opinion pieces, stock-move stories and market recaps</li>
+        <li>Non-binding letters of intent and memoranda of understanding</li>
+      </ul>
+      <h3 class="sheet-sub">Credible newsrooms only</h3>
+      <p class="sheet-copy">News sources are limited to a curated list of global wires and financial press (Reuters, Bloomberg, WSJ, FT, AP, CNBC, Nikkei Asia, The Globe and Mail, Economic Times, AFR and others), established national business desks, and recognised specialist trade press. PR Newswire, Business Wire, GlobeNewswire, Newswire Canada and Newsfile count as company releases, not independent reporting.</p>
+      <h3 class="sheet-sub">Limits you should know</h3>
+      <p class="sheet-copy">This is headline-level source verification, not due diligence. A verified card means multiple credible sources agree that the transaction was announced or completed; it does not verify the terms, financing or legality. Always open the linked filing or article. DealProof is not investment advice.</p>
+      <div class="sheet-stats" id="methodStats"></div>
+      <div class="sheet-foot">
+        <a class="chrome-btn" href="mailto:kyto@agentmail.to?subject=DealProof%20correction">Report a correction</a>
+        <button type="button" class="ghost-btn" data-close-dialog>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="installDialog" class="sheet small-sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-kicker">MOBILE APP</div>
+        <h2>Install DealProof</h2>
+      </div>
+      <button type="button" class="sheet-close" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="sheet-body">
+      <p class="sheet-copy">DealProof is a progressive web app. Once installed it opens full-screen and keeps the last verified snapshot available offline.</p>
+      <div class="install-steps">
+        <div><b>iPhone</b><span>Open in Safari → Share → Add to Home Screen</span></div>
+        <div><b>Android</b><span>Open in Chrome → ⋮ menu → Install app</span></div>
+        <div><b>Desktop</b><span>Click the install icon in the address bar</span></div>
+      </div>
+      <button type="button" class="chrome-btn wide" id="nativeInstallBtn" hidden>Install now</button>
+      <p class="sheet-note" id="installNote">Some in-app previews block installation. If no prompt appears, open the hosted app directly or use the Android download below.</p>
+      <div class="sheet-foot">
+        <a class="ghost-btn" href="android/dealproof.apk" download>Android APK</a>
+        <a class="ghost-btn" href="https://kyto-agent.github.io/dealproof/" target="_blank" rel="noopener noreferrer">Open hosted app</a>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

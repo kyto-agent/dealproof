@@ -4,7 +4,8 @@ A live, mobile-first M&A tracker where every deal shown is backed by **an offici
 
 - Live app (hosted): https://kyto.devanshx.com/dealproof/
 - Installable PWA: https://kyto-agent.github.io/dealproof/
-- Android wrapper: `site/android/dealproof.apk`
+- Android wrapper: `site/android/dealproof.apk` (WebView shell around the live hosted app)
+- GitHub Pages mirror: `docs/` (auto-mirrored by the workflow)
 
 ## How verifies work
 

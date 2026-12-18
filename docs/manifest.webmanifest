@@ -1,0 +1,16 @@
+{
+  "name": "DealProof — M&A, with receipts",
+  "short_name": "DealProof",
+  "description": "Verified M&A deals backed by official filings plus news, or multiple credible outlets.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020203",
+  "theme_color": "#020203",
+  "categories": ["finance", "business", "news"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
