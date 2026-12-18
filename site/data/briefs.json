@@ -9360,6 +9360,1061 @@
     ]
    },
    "_v": 13
+  },
+  "a541c8817834": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Indonesia"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Agreement is the company at the centre of this merger.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "means the Conditional Asset Purchase Agreement for Hotels, GYS No. 114/HUK-00/GYS-12/2026 and HIN No. 0124/PERJ/DZ/HIN/XII/2026, dated 15 December 2026, entered into between GYS and HIN in relation to the GYS Transferred Assets.",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "means the transactions comprising (i) the sale and transfer of the GYS Transferred Assets by GYS to HIN; and (ii) the sale and transfer of the GSDm Transferred Assets by GSDm to HIN, in each case by way of a direct asset sale and purchase for cash consideration.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "The authorized capital is divided into 390,000,000,000 shares, with a nominal value of Rp50 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "IF YOU HAVE DIFFICULTY UNDERSTANDING THE INFORMATION CONTAINED IN THIS DISCLOSURE OF INFORMATION OR ARE UNCERTAIN ABOUT MAKING A DECISION, YOU SHOULD CONSULT A SECURITIES BROKER, INVESTMENT MANAGER, LEGAL ADVISER, ACCOUNTANT, FINANCIAL ADVISER OR OTHER PROFESSIONAL.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "In connection with the Hotel Asset Transfers, GYS and GSDm each entered into a Conditional Asset Purchase Agreement with HIN on 15 December 2026, reflecting the parties' final commitment to the hotel asset sale and purchase scheme for cash consideration and the respective transaction values.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "The Hotel Asset Transfers will be carried out by way of direct asset transfers or sales and purchases for cash consideration.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "HIN will pay the respective asset transferors, GYS and GSDm, the agreed consideration for each transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "The Company's group structure is illustrated in the following ownership diagram:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Supporting the SOE hotel consolidation programme within the HIN ecosystem, in accordance with DAM's directives and the shareholders' strategic agenda.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "Fitch Ratings, in a commentary dated December 17, 2026, said the transaction could ease competitive intensity in a fragmented market by reducing the number of active insurers - but cautioned that greater scale would not translate immediately into competitive advantage while integration of portfolios, underwriting practices, and distribution networks remains under way.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/indonesia-insurance-merger-narrows-gap-with-nonlife-market-leader-601642.aspx"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Accordingly, the aggregate value of the Hotel Asset Transfers is Rp394,672,900,000 (three hundred and ninety-four billion six hundred and seventy-two million nine hundred thousand Rupiah), equivalent to 0.2935% of the Company's equity based on its consolidated financial statements as at 30 June 2026, which were subject to a limited review by a public accountant.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "According to the Monthly Securities Holder Registration Report maintained by PT Datindo Entrycom, the Company's Securities Administration Bureau, the Company's shareholder composition as at 30 September 2026 is as follows:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "The assets subject to the Affiliated-Party Transaction comprise:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "The merger was announced on November 27, 2026, and is targeted to take effect on January 1, 2027, subject to regulatory approvals.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/indonesia-insurance-merger-narrows-gap-with-nonlife-market-leader-601642.aspx"
+     }
+    ],
+    "details": [
+     {
+      "text": "This amount is below 20% (twenty per cent) of the Company's equity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "Pettarani No. 4, Makassar, including their attached facilities, furniture, fixtures, equipment and other movable property owned by GYS and associated with the two hotels, as detailed in the GYS CAPA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "Juanda No. 392 - 394, Bandung, together with its attached facilities, furniture, fixtures, equipment and other movable property owned by GSDm and associated with the hotel, as detailed in the GSDm CAPA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "PT Aviasi Pariwisata Indonesia (Persero) (InJourney) (99.99988%)",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "Hotel (buildings and ancillary facilities, machinery and equipment, and hotel equipment) located at Jalan Supratman No. 66 - 68, Cihaur Geulis Urban Village, Cibeunying Kaler District, Bandung, West Java Province; and",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "text": "BRINS and JRP signed the conditional merger agreement on 25 November 2026 alongside IFG, PT Bank Rakyat Indonesia (Persero) Tbk, and PT Jasa Raharja (Persero).",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/indonesia-insurance-merger-narrows-gap-with-nonlife-market-leader-601642.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/tmb-20261217x6k.htm"
+     },
+     {
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/indonesia-insurance-merger-narrows-gap-with-nonlife-market-leader-601642.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "c5087a6e24a5": {
+   "acquirer": {
+    "name": "Stonepeak and Bernhard",
+    "role": "Acquirer / buyer",
+    "description": "About StonepeakStonepeak is a leading alternative investment firm specializing in infrastructure with approximately $98 billion of assets under management.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cleco",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Stonepeak and Bernhard has completed its acquisition of Cleco.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: majority interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Stonepeak and Bernhard Capital Partners (\"Bernhard\") today announced that they have completed the acquisition of Cleco Group LLC (\"Cleco\" or...",
+    "overview_source": "PR Newswire",
+    "stake": "majority interest",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The closing follows unanimous approval of the acquisition by the Louisiana Public Service Commission on November 18.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Greenhill, a Mizuho affiliate, served as financial advisor to Stonepeak, and Simpson Thacher & Bartlett LLP served as legal counsel to Stonepeak and the buyer consortium.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "1,200 employees",
+      "quote": "Cleco remains headquartered in Pineville, Louisiana, serving nearly 300,000 customers with 1,200 employees across the state.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "300,000 customers",
+      "quote": "Cleco remains headquartered in Pineville, Louisiana, serving nearly 300,000 customers with 1,200 employees across the state.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Over the last decade, Cleco and its ownership have invested in resilience-focused grid modernization projects which support economic development, connect people to jobs and opportunities and help communities deliver critical services.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Our customers count on Cleco every day, and our employees know what it takes to deliver for them,\" said Bill Fontenot, President and Chief Executive Officer of Cleco.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "With the backing of Stonepeak and Bernhard, and the continued dedication of our employees, we are well positioned to build on the progress we have made, strengthen our system, and support the evolving needs of Louisiana communities.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "We are grateful to our employees, customers, regulators, and community partners for their continued support, and we look forward to the path ahead.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "We are excited to collaborate closely with the Bernhard and Cleco teams to support Cleco's role as a provider of critical energy infrastructure and a driver of regional economic growth,\" said Rob Kupchak, Senior Managing Director at Stonepeak.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In addition, if this media release relates to an investment (a) each investor is subject to investment risk including possible delays in repayment and loss of income and principal invested and (b) none of Macquarie Bank or any other Macquarie Group company guarantees any particular rate of return on or the performance of the investment, nor do they guarantee repayment of capital in respect of the investment.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "NEW YORK and BATON ROUGE, La. and PINEVILLE, La. and VICTORIA, BC , Dec. 18, 2026 /PRNewswire/ -- Stonepeak and Bernhard Capital Partners (\"Bernhard\") today announced that they have completed the acquisition of Cleco Group LLC (\"Cleco\" or the \"Company\") from a consortium comprised of Macquarie Asset Management, British Columbia Investment Management Corporation (\"BCI\") and Manulife Investment Management.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "About Cleco Cleco Corporate Holdings LLC is a regional energy holding company that conducts its business operations through Cleco Power LLC, a regulated electric utility company that owns eight generating units with a rated capacity of 2,676 MWs and serves approximately 298,000 customers in Louisiana through its retail business and supplies wholesale power in Louisiana.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "About StonepeakStonepeak is a leading alternative investment firm specializing in infrastructure with approximately $98 billion of assets under management.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "Through its investment in defensive, hard-asset businesses globally, Stonepeak aims to create value for its investors and portfolio companies, with a focus on downside protection and strong risk-adjusted returns.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "Stonepeak is headquartered in New York with offices in Houston, Washington, D.C., London, Hong Kong, Seoul, Singapore, Sydney, Tokyo, Abu Dhabi, and Riyadh.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "About Macquarie Asset Management Macquarie Asset Management (MAM) is a leading global asset manager, trusted by institutions, individuals and communities to responsibly manage $US515.9 billion in assets.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/stonepeak-bernhard-complete-acquisition-cleco-150000845.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d8fc296fe3c7": {
+   "acquirer": {
+    "name": "Belrise Industries arm",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Spanish aerospace group for ₹899 crore in all-cash deal",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Spain"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Belrise Industries arm has agreed to acquire Spanish aerospace group for ₹899 crore in all-cash deal.",
+     "price": "Figures quoted in the sources: ₹899 crore.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   },
+   "enrich_error": "'NoneType' object has no attribute 'group'",
+   "_v": 13
+  },
+  "5f2102e78ad0": {
+   "acquirer": {
+    "name": "Iberdrola",
+    "role": "Acquirer / buyer",
+    "description": "_Iberdrola, which operates in the US through Avangrid, is to acquire a 403-MW wind portfolio in Greece, raising its capacity there to 847 MW._",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Greece",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "403 MW of onshore wind in Greece",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Greece",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Greece"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Iberdrola has agreed to acquire 403 MW of onshore wind in Greece.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "· 15-year power purchase agreements with a technology company provide visibility into the portfolio's long-term revenues.",
+    "overview_source": "Milwaukee Journal Sentinel",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The acquisition is subject to customary closing conditions.",
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in Greece from European renewable energy development and operating company Aer Soléir.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "If completed, it will reinforce Iberdrola's strategy of investing in renewable assets backed by long-term contracts.",
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/"
+     },
+     {
+      "text": "Encompassing 403 MW of assets, including 360 MW already in operation and 43 MW under construction, the new acquisition will nearly double Iberdrola's capacity in Greece to 847 MW, and position the company as the country's second-largest wind power producer by installed capacity.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Under Iberdrola's Strategic Plan 2025-2028, the company anticipates allocating €21 billion to its renewables business, with a focus on markets with high credit quality.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Iberdrola noted that the portfolio benefits from 15-year power purchase agreements (PPAs) with one of a leading global technology company, providing long-term revenue visibility.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Panachaiko III, the portfolio's fourth wind farm, has a capacity of 43 MW and is under construction.",
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/"
+     },
+     {
+      "text": "By technology, the company anticipates allocating more than 60% of its renewables investments to offshore and onshore wind.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "The assets under the new acquisition agreement include three operational windfarms, Vermio (293 MW), Mesokorfi (36 MW) and Koukouras (31 MW), and a fourth 43 MW windfarm currently under construction, Panachaiko III, expected to enter commercial operation in 2028.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Eight States Sue Trump Administration Over $1.1 Billion Deal to Scrap NY Offshore Wind Project",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/"
+     },
+     {
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "0419215bc397": {
+   "acquirer": {
+    "name": "Tidewater Midstream",
+    "role": "Acquirer / buyer",
+    "description": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Tidewater Renewables",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Tidewater Midstream has completed its acquisition of Tidewater Renewables.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "In connection with the Transaction, Midstream has obtained an increase in its senior secured committed credit facilities provided by a syndicate of Canadian financial institutions to an aggregate of $350 million, comprised of $250 million aggregate revolving credit facilities (reducing to $220 million by March 31, 2027) and a $100 million non-revolving, amortizing term credit facility.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$330 million",
+      "quote": "Tidewater is pleased to announce its 2027 financial guidance for the combined company, with adjusted EBITDA expected to range between $330 million and $360 million, supported by continued improvements in operational performance.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Registered Renewables shareholders who have not already done so should submit their certificate(s) or DRS Advice representing their TWR Shares, along with a completed letter of transmittal, to the depositary, TSX Trust Company, in order to receive their Consideration.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "2026 was a transformational year for Tidewater.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's business objective is to build a diversified midstream and infrastructure company across the North American renewable fuels, petroleum refining, gas processing, and natural gas liquids (\"NGL\") markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's strategy is to profitably grow and create shareholder value by acquiring and building high quality, strategically located infrastructure.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "At the closing of the Transaction, Midstream issued an aggregate of 12,852,158 TWM Shares, with existing Midstream shareholders now holding approximately 64% of the outstanding TWM Shares and former Renewables shareholders holding approximately 36% of the outstanding TWM Shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "The credit facilities will be used to refinance amounts under Midstream's pre-existing credit agreement, to repay subsidiary debt, to pay fees and expenses in connection with the Transaction and for general corporate purposes.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's 2027 capital program is expected to range between $35 million and $45 million, including $16 million to $26 million of annual maintenance capital, with the balance directed toward 2028 turnaround preparation, one-time capital projects and minor expansion initiatives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "For 2027, Tidewater expects HDRD utilization to average approximately 107% of nameplate capacity.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's key assets within the Midstream business are the Brazeau River Complex and Fractionation Facility (\"BRC\"), the Ram River Gas Plant (\"Ram River\") and the two ethane extraction facilities (\"EEPs\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "For 2027, Tidewater expects total capital expenditures of $35 million to $45 million, including $16 million to $26 million of annual maintenance capital.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "3348f5fcd694": {
+   "acquirer": {
+    "name": "RBI clears Kotak Mahindra Bank's proposal",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "up to 9.99% stake in IndusInd Bank",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "RBI clears Kotak Mahindra Bank's proposal has made a takeover offer for up to 9.99% stake in IndusInd Bank. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 9.99% stake.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "IndusInd Bank said the banking regulator communicated its approval through a letter dated December 18, 2026, following an application submitted by Kotak Mahindra Bank.",
+    "overview_source": "Business Today",
+    "stake": "9.99% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "9.99% stake",
+      "quote": "ReutersA man walks past the Kotak Mahindra Bank logo as bank secures RBI approval to acquire up to 9.99% stake in IndusInd Bank",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Reserve Bank of India (RBI) has granted approval to Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% in IndusInd Bank, according to a regulatory filing by the latter on Friday, December 18.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The regulatory clearance allows the Uday Kotak-backed lender to acquire up to 9.99% of IndusInd Bank's paid-up share capital or voting rights, subject to compliance with applicable regulatory requirements.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "RBI sets conditions for stake acquisition",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "If its aggregate holding subsequently falls below 5%, the lender will have to seek fresh approval from the RBI before increasing its stake to 5% or above.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "DO READ: IndusInd Bank: Lender banks on P.A.C.E framework for growth; MOFSL expects 32% upside in stock",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The development comes amid Kotak Mahindra Bank's broader strategy to deploy surplus capital and explore inorganic growth opportunities in India's rapidly evolving financial services sector.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "Earlier in March, Kotak Mahindra Bank Managing Director and CEO Ashok Vaswani told Bloomberg that the lender was actively evaluating acquisition opportunities that aligned with its strategic priorities.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The approval is subject to provisions of the Banking Regulation Act, 1949, the RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act (FEMA), 1999, Securities and Exchange Board of India (SEBI) regulations and other applicable laws.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "Approval was subject to the Banking Regulation Act, RBI directions, foreign-exchange rules and SEBI regulations.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms"
+     }
+    ],
+    "details": [
+     {
+      "text": "IndusInd Bank said the banking regulator communicated its approval through a letter dated December 18, 2026, following an application submitted by Kotak Mahindra Bank.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "RBI has stipulated that Kotak Mahindra Bank must acquire the major shareholding within one year from the date of the approval letter, failing which the regulatory clearance will stand cancelled.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The central bank has stipulated that Kotak Mahindra Bank must acquire the major shareholding within one year from the date of the approval letter, failing which the regulatory clearance will stand cancelled.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "Additionally, Kotak Mahindra Bank's aggregate holding in IndusInd Bank must not exceed 9.99% of the latter's paid-up share capital or voting rights at any point.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The regulatory approval permits the acquisition but does not establish that Kotak Mahindra Bank has already purchased the stake.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "MUST READ: 'Look at $1 in 1964': Uday Kotak on Warren Buffett's Berkshire, power of compounding",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "c0ab7f313900": {
+   "acquirer": {
+    "name": "Metso",
+    "role": "Acquirer / buyer",
+    "description": "Metso Corporation was a Finnish industrial machinery company focusing on providing technology and services for mining, and aggregates industries.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Metso",
+    "country": "Finland",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "TOMRA Mining business",
+    "role": "Target / seller",
+    "description": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Finland"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Metso has agreed to acquire TOMRA Mining business.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, complementing its market-leading offering.",
+    "overview_source": "Australian Mining",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "mid-2027",
+      "quote": "The acquisition is expected to close in mid-2027.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Lazard is the financial adviser and DLA Piper is acting as the legal adviser to TOMRA in relation to the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€30m",
+      "quote": "TOMRA Mining has reported an average annual revenue of about €30m.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "110 employees",
+      "quote": "Approximately 110 employees are anticipated to transfer from TOMRA Mining to Metso upon completion, which is expected in mid-2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Metso has reached an agreement to acquire the mining business of TOMRA, aiming to broaden its minerals processing portfolio with sensor-based ore sorting technology.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, with the industrial company saying the acquisition will complement its market-leading offering for the crushing circuit with sensor-based ore sorting technology.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries, offering solutions that use X-ray transmission, laser, and colour sorting, enhanced with artificial intelligence and deep learning.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "The proposed divestment aligns with TOMRA Recycling's strategy to restore profitability and is expected to strengthen TOMRA's financial position.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "TOMRA Recycling executive vice president Lars Enge said: \"This agreement is about strategic fit and focus.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "TOMRA Mining is a strong business with leading sensor-based sorting technology and a highly skilled team, but it is a relatively small part of TOMRA.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "We look forward to welcoming the TOMRA Mining employees to Metso.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "Metso will also ensure continuity for our employees and customers, while creating opportunities to benefit from its broader capabilities and build on the expertise and relationships established by TOMRA Mining.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "The acquired products and technologies, currently sold under the TOMRA brand, will be integrated into Metso's crushing portfolio and rebranded under the Metso name.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "TOMRA Mining operates across Europe, Australia, Africa, and the Americas, and has test centres in Germany, Australia, and South Africa.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "Approximately 110 employees are expected to join Metso upon completion of the transaction.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "bb4bb4e888eb": {
+   "acquirer": {
+    "name": "Progressive",
+    "role": "Acquirer / buyer",
+    "description": "Progressive is the perfect home for Fetch,\" said Paul Guyardo, CEO of Fetch Pet Insurance.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Fetch Pet Insurance",
+    "role": "Target / seller",
+    "description": "Fetch is a leading tech-enabled pet insurance provider, operating as a managing general agent, dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Progressive has agreed to acquire Fetch Pet Insurance.",
+     "price": "Figures quoted in the sources: $1.2 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Progressive Corp. (PGR), an Ohio-based insurance company, on Friday announced a definitive agreement to acquire Fetch Pet Insurance, from Warburg Pincus LLC, a global private equity firm, for approximately $1.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$1.2 billion",
+      "quote": "MAYFIELD VILLAGE, Ohio, Dec. 18, 2026 (GLOBE NEWSWIRE) -- The Progressive Corporation (NYSE: PGR) today announced that it has entered into a definitive agreement to acquire Fetch Pet Insurance (\"Fetch\"), from Warburg Pincus, for approximately $1.2 billion in cash.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The acquisition is subject to customary closing conditions, including receipt of certain required regulatory approvals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Baker & Hostetler LLP and Stikeman Elliott LLP are serving as legal counsel to Progressive.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Progressive Corp. (PGR), an Ohio-based insurance company, on Friday announced a definitive agreement to acquire Fetch Pet Insurance, from Warburg Pincus LLC, a global private equity firm, for approximately $1.2 billion in cash.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Fetch is a leading tech-enabled pet insurance provider, operating as a managing general agent, dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     },
+     {
+      "text": "With this acquisition, we're furthering our vision of becoming consumers', agents', and business owners' number one destination for insurance and other financial needs,\" said Progressive's Chief Strategy Officer Dan Witalec.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     },
+     {
+      "text": "We see great value in bringing together Fetch's pet insurance expertise with Progressive while creating additional opportunities to serve Progressive's customers across their insurance needs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     },
+     {
+      "text": "We've found that Progressive customers who have multiple products with us tend to stay with us longer, underscoring the value of building broader customer relationships.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The acquisition is subject to customary closing conditions and required regulatory approvals.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
+     }
+    ],
+    "details": [
+     {
+      "text": "In addition, Fetch offers 100% reimbursement on thousands of qualifying medications through Fetch Pet Rx and savings on brands committed to pet well-being through its exclusive Fetch Deals program.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     },
+     {
+      "text": "Founded in 1937, Progressive continues its long history of offering shopping tools and services that save customers time and money, like Name Your Price®, Snapshot®, and HomeQuote Explorer®.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     },
+     {
+      "text": "Additionally, Fetch offers 100% reimbursement on thousands of qualifying medications through Fetch Pet Rx and savings on brands committed to pet well-being through its exclusive Fetch Deals program.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
+     },
+     {
+      "text": "Progressive Reports 38% Decline In November Net Income",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

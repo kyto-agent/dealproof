@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-18T15:45:30Z",
+ "generated_at": "2026-12-18T15:50:29Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 64,
-  "recent_deals": 55,
+  "deals": 71,
+  "recent_deals": 62,
   "archived_deals": 9,
-  "source_links": 154,
-  "outlets": 45,
-  "official_deals": 36,
-  "news_only_deals": 28,
-  "leads_checked": 1034,
-  "relevance_filtered": 220,
-  "queries": 190
+  "source_links": 172,
+  "outlets": 52,
+  "official_deals": 37,
+  "news_only_deals": 34,
+  "leads_checked": 1036,
+  "relevance_filtered": 213,
+  "queries": 182
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 483,
+   "items": 497,
    "detail": "42/42 queries"
   },
   {
@@ -31,26 +31,32 @@
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 576,
+   "items": 484,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 120,
+   "items": 119,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 220,
-   "detail": "1034 leads fetched, 220 M&A-relevant with allowed sources"
+   "items": 213,
+   "detail": "1036 leads fetched, 213 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 125,
-   "detail": "checked 130 single-source leads"
+   "items": 117,
+   "detail": "checked 123 single-source leads"
+  },
+  {
+   "source": "Party completeness",
+   "ok": true,
+   "items": 1,
+   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. Indonesia insurance merger narrows gap with non-life market leader)"
   }
  ],
  "deals": [
@@ -89,7 +95,6 @@
      "published": "2026-12-18T05:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Sterling",
     "role": "Acquirer / buyer",
@@ -227,7 +232,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/sterling-announces-agreement-acquire-birdsong-130000413.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "714957257328",
@@ -264,7 +270,6 @@
      "published": "2026-12-18T05:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Plamondon Hospitality Partners",
     "role": "Acquirer / buyer",
@@ -389,17 +394,632 @@
       "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "a0f31c9b4adb",
+   "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T07:26:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+     "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Bow to acquire remaining 50% stake in Alberta pipeline from PetroChina",
+     "url": "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/",
+     "published": "2026-12-18T07:26:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+     "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html",
+     "published": "2026-12-17T14:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "South Bow",
+    "role": "Acquirer / buyer",
+    "description": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Grand Rapids Pipeline System",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "South Bow has agreed to acquire Grand Rapids Pipeline System.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: Remaining 50% Interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina",
+    "overview_source": "Toronto Star",
+    "stake": "Remaining 50% Interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$640 million",
+      "quote": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept. 30, 2026, through closing of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Remaining 50% Interest",
+      "quote": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina Canada Ltd. (PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The Transaction is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "South Bow expects to fund the Transaction through a combination of cash on hand, proceeds from future commercial paper financings, and, if necessary, other immediately available funds, including available capacity under South Bow's credit facilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "South Bow's board of directors (the Board) has approved the Transaction, which is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Jefferies Securities, Inc. is acting as financial advisor, and Fasken Martineau DuMoulin LLP and Stikeman Elliott LLP are acting as legal advisors to South Bow in respect of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Termination fee",
+      "value": "$35 million",
+      "quote": "South Bow and PetroChina have agreed to a mutual termination fee of approximately $35 million (C$50 million) in certain circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$60 million",
+      "quote": "The acquired 50% interest is expected to contribute approximately $75 million in incremental annualized normalized earnings before interest, income taxes, depreciation, and amortization (normalized EBITDA)1 2, and generate approximately $60 million in incremental annualized distributable cash flow1 3 in the first full year of ownership.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$1.28 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": true,
+      "note": "DealProof calculation: $640 million quoted for a 50% stake, divided by 50% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Upon closing, South Bow will assume 100% ownership of GRP, which is underpinned by long-term contractual commitments extending through 2043.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Full ownership will also provide South Bow with control over potential future development of GRP, including additional lateral connections and expansions to serve future Western Canadian Sedimentary Basin (WCSB) production growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Consolidating ownership of the asset strengthens and extends our contracted cash flow profile, gives us full control over the development of our strategic corridor, and creates additional opportunities to serve our customers as Western Canadian production grows.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Consolidates ownership of a highly contracted oil sands pipeline within South Bow's existing footprint",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In connection with the Transaction, South Bow and PetroChina have entered into commercial arrangements intended to optimize available capacity on GRP, creating opportunities for near-term, capitally efficient growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Strategic rationale of the Transaction",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Strengthens South Bow's contracted cash flow profile and extends long-term cash flow visibility",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "South Bow and PetroChina have also agreed to settle all outstanding disputes, litigation, and pending arbitration between the parties, subject to the closing of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "The internal projections, expectations, or beliefs are based on the 2027 budget and are subject to change in light of ongoing results, prevailing economic conditions, commodity prices, and industry conditions and regulations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "South Bow's future shareholder distributions, including but not limited to the payment of dividends, if any, and the level thereof, are uncertain.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Further, the actual amount, the declaration date, the record date, and the payment date of any dividend are subject to the discretion of the Board.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Since Sept. 30, 2026, PetroChina has received approximately $17 million (C$25 million) in distributions related to its 50% interest in GRP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Placed into service in 2017, GRP comprises a 419-km, 20-inch crude oil pipeline from MacKay, Alta. to Heartland, Alta., and a 42-km, 36-inch crude oil pipeline from Heartland, Alta. to Edmonton, Alta., together with associated pumping and terminalling facilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "South Bow safely operates 4,900 kilometres (3,045 miles) of crude oil pipeline infrastructure, connecting Alberta crude oil supplies to U.S. refining markets in Illinois, Oklahoma, and the U.S. Gulf Coast through our unrivalled market position.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "For such period, normalized EBITDA and income before income taxes were $1,022 million and $497 million, respectively.3 See the 2025 MD&A for historical distributable cash flow and its reconciliation to income before income taxes, the most directly comparable GAAP financial measure.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "For such period, distributable cash flow and income before income taxes were $709 million and $497 million, respectively.4 Non-GAAP ratio that does not have a standardized meaning under GAAP and may not be comparable to similar measures presented by other entities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html"
+     }
+    ]
    }
   },
   {
-   "id": "11b3be65a7b4",
-   "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
-   "primary_url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+   "id": "3348f5fcd694",
+   "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
+   "primary_url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18",
+   "primary_source": "Business Today",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T07:25:00Z",
+   "first_seen": "2026-12-18T07:09:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Today",
+     "domain": "businesstoday.in",
+     "tier": "news",
+     "label": "News",
+     "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
+     "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18",
+     "published": "2026-12-18T07:25:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd Bank",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms",
+     "published": "2026-12-18T07:18:00Z"
+    },
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "RBI allows Kotak Mahindra Bank to buy up to 9.99% stake in IndusInd Bank",
+     "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm",
+     "published": "2026-12-18T07:09:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "RBI clears Kotak Mahindra Bank's proposal",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "up to 9.99% stake in IndusInd Bank",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "RBI clears Kotak Mahindra Bank's proposal has made a takeover offer for up to 9.99% stake in IndusInd Bank. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 9.99% stake.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "IndusInd Bank said the banking regulator communicated its approval through a letter dated December 18, 2026, following an application submitted by Kotak Mahindra Bank.",
+    "overview_source": "Business Today",
+    "stake": "9.99% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "9.99% stake",
+      "quote": "ReutersA man walks past the Kotak Mahindra Bank logo as bank secures RBI approval to acquire up to 9.99% stake in IndusInd Bank",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Reserve Bank of India (RBI) has granted approval to Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% in IndusInd Bank, according to a regulatory filing by the latter on Friday, December 18.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The regulatory clearance allows the Uday Kotak-backed lender to acquire up to 9.99% of IndusInd Bank's paid-up share capital or voting rights, subject to compliance with applicable regulatory requirements.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "RBI sets conditions for stake acquisition",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "If its aggregate holding subsequently falls below 5%, the lender will have to seek fresh approval from the RBI before increasing its stake to 5% or above.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "DO READ: IndusInd Bank: Lender banks on P.A.C.E framework for growth; MOFSL expects 32% upside in stock",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The development comes amid Kotak Mahindra Bank's broader strategy to deploy surplus capital and explore inorganic growth opportunities in India's rapidly evolving financial services sector.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "Earlier in March, Kotak Mahindra Bank Managing Director and CEO Ashok Vaswani told Bloomberg that the lender was actively evaluating acquisition opportunities that aligned with its strategic priorities.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The approval is subject to provisions of the Banking Regulation Act, 1949, the RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act (FEMA), 1999, Securities and Exchange Board of India (SEBI) regulations and other applicable laws.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "Approval was subject to the Banking Regulation Act, RBI directions, foreign-exchange rules and SEBI regulations.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms"
+     }
+    ],
+    "details": [
+     {
+      "text": "IndusInd Bank said the banking regulator communicated its approval through a letter dated December 18, 2026, following an application submitted by Kotak Mahindra Bank.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "RBI has stipulated that Kotak Mahindra Bank must acquire the major shareholding within one year from the date of the approval letter, failing which the regulatory clearance will stand cancelled.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The central bank has stipulated that Kotak Mahindra Bank must acquire the major shareholding within one year from the date of the approval letter, failing which the regulatory clearance will stand cancelled.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "Additionally, Kotak Mahindra Bank's aggregate holding in IndusInd Bank must not exceed 9.99% of the latter's paid-up share capital or voting rights at any point.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "The regulatory approval permits the acquisition but does not establish that Kotak Mahindra Bank has already purchased the stake.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "text": "MUST READ: 'Look at $1 in 1964': Uday Kotak on Warren Buffett's Berkshire, power of compounding",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms"
+     }
+    ]
+   }
+  },
+  {
+   "id": "5f2102e78ad0",
+   "title": "Iberdrola agrees to acquire 403 MW of onshore wind in Greece, raising its capacity in the country to 847 MW.",
+   "primary_url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/",
+   "primary_source": "Milwaukee Journal Sentinel",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T07:18:00Z",
+   "first_seen": "2026-12-18T01:38:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Milwaukee Journal Sentinel",
+     "domain": "jsonline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Iberdrola agrees to acquire 403 MW of onshore wind in Greece, raising its capacity in the country to 847 MW.",
+     "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/",
+     "published": "2026-12-18T07:18:00Z"
+    },
+    {
+     "name": "ESG Today",
+     "domain": "esgtoday.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
+     "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/",
+     "published": "2026-12-18T01:38:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Iberdrola",
+    "role": "Acquirer / buyer",
+    "description": "_Iberdrola, which operates in the US through Avangrid, is to acquire a 403-MW wind portfolio in Greece, raising its capacity there to 847 MW._",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Greece",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "403 MW of onshore wind in Greece",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Greece",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Greece"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Iberdrola has agreed to acquire 403 MW of onshore wind in Greece.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "· 15-year power purchase agreements with a technology company provide visibility into the portfolio's long-term revenues.",
+    "overview_source": "Milwaukee Journal Sentinel",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The acquisition is subject to customary closing conditions.",
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in Greece from European renewable energy development and operating company Aer Soléir.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "If completed, it will reinforce Iberdrola's strategy of investing in renewable assets backed by long-term contracts.",
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/"
+     },
+     {
+      "text": "Encompassing 403 MW of assets, including 360 MW already in operation and 43 MW under construction, the new acquisition will nearly double Iberdrola's capacity in Greece to 847 MW, and position the company as the country's second-largest wind power producer by installed capacity.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Under Iberdrola's Strategic Plan 2025-2028, the company anticipates allocating €21 billion to its renewables business, with a focus on markets with high credit quality.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Iberdrola noted that the portfolio benefits from 15-year power purchase agreements (PPAs) with one of a leading global technology company, providing long-term revenue visibility.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Panachaiko III, the portfolio's fourth wind farm, has a capacity of 43 MW and is under construction.",
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/"
+     },
+     {
+      "text": "By technology, the company anticipates allocating more than 60% of its renewables investments to offshore and onshore wind.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "The assets under the new acquisition agreement include three operational windfarms, Vermio (293 MW), Mesokorfi (36 MW) and Koukouras (31 MW), and a fourth 43 MW windfarm currently under construction, Panachaiko III, expected to enter commercial operation in 2028.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     },
+     {
+      "text": "Eight States Sue Trump Administration Over $1.1 Billion Deal to Scrap NY Offshore Wind Project",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/press-release/story/281475/iberdrola-agrees-to-acquire-403-mw-of-onshore-wind-in-greece-raising-its-capacity-in-the-country-to-847-mw/"
+     },
+     {
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c5087a6e24a5",
+   "title": "Stonepeak and Bernhard Complete Acquisition of Cleco",
+   "primary_url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
    "primary_source": "PR Newswire",
    "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-18T05:00:00Z",
-   "first_seen": "2026-12-18T05:00:00Z",
+   "kind": "Acquisition",
+   "date": "2026-12-18T07:00:00Z",
+   "first_seen": "2026-12-18T07:00:00Z",
    "verification": "Company release + news",
    "official_count": 1,
    "news_count": 1,
@@ -412,166 +1032,983 @@
      "domain": "prnewswire.com",
      "tier": "official",
      "label": "Company release",
-     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
-     "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-     "published": "2026-12-18T05:00:00Z"
+     "title": "Stonepeak and Bernhard Complete Acquisition of Cleco",
+     "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+     "published": "2026-12-18T07:00:00Z"
     },
     {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html",
-     "published": "2026-12-18T05:00:00Z"
+     "title": "Stonepeak and Bernhard Complete Acquisition of Cleco",
+     "url": "https://finance.yahoo.com/energy/articles/stonepeak-bernhard-complete-acquisition-cleco-150000845.html",
+     "published": "2026-12-18T07:00:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Olin",
+    "name": "Stonepeak and Bernhard",
     "role": "Acquirer / buyer",
-    "description": "Olin Corporation is a leading vertically integrated global manufacturer and distributor of chemical products and a leading U.S. manufacturer of ammunition.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "target": {
-    "name": "Huntsman",
-    "role": "Merger partner",
-    "description": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
+    "description": "About StonepeakStonepeak is a leading alternative investment firm specializing in infrastructure with approximately $98 billion of assets under management.",
     "description_source": "Linked sources",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Industrials & Manufacturing"
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cleco",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Stonepeak and Bernhard has completed its acquisition of Cleco.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: majority interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Stonepeak and Bernhard Capital Partners (\"Bernhard\") today announced that they have completed the acquisition of Cleco Group LLC (\"Cleco\" or...",
+    "overview_source": "PR Newswire",
+    "stake": "majority interest",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The closing follows unanimous approval of the acquisition by the Louisiana Public Service Commission on November 18.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Greenhill, a Mizuho affiliate, served as financial advisor to Stonepeak, and Simpson Thacher & Bartlett LLP served as legal counsel to Stonepeak and the buyer consortium.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "1,200 employees",
+      "quote": "Cleco remains headquartered in Pineville, Louisiana, serving nearly 300,000 customers with 1,200 employees across the state.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "300,000 customers",
+      "quote": "Cleco remains headquartered in Pineville, Louisiana, serving nearly 300,000 customers with 1,200 employees across the state.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Over the last decade, Cleco and its ownership have invested in resilience-focused grid modernization projects which support economic development, connect people to jobs and opportunities and help communities deliver critical services.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Our customers count on Cleco every day, and our employees know what it takes to deliver for them,\" said Bill Fontenot, President and Chief Executive Officer of Cleco.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "With the backing of Stonepeak and Bernhard, and the continued dedication of our employees, we are well positioned to build on the progress we have made, strengthen our system, and support the evolving needs of Louisiana communities.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "We are grateful to our employees, customers, regulators, and community partners for their continued support, and we look forward to the path ahead.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "We are excited to collaborate closely with the Bernhard and Cleco teams to support Cleco's role as a provider of critical energy infrastructure and a driver of regional economic growth,\" said Rob Kupchak, Senior Managing Director at Stonepeak.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In addition, if this media release relates to an investment (a) each investor is subject to investment risk including possible delays in repayment and loss of income and principal invested and (b) none of Macquarie Bank or any other Macquarie Group company guarantees any particular rate of return on or the performance of the investment, nor do they guarantee repayment of capital in respect of the investment.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "NEW YORK and BATON ROUGE, La. and PINEVILLE, La. and VICTORIA, BC , Dec. 18, 2026 /PRNewswire/ -- Stonepeak and Bernhard Capital Partners (\"Bernhard\") today announced that they have completed the acquisition of Cleco Group LLC (\"Cleco\" or the \"Company\") from a consortium comprised of Macquarie Asset Management, British Columbia Investment Management Corporation (\"BCI\") and Manulife Investment Management.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "About Cleco Cleco Corporate Holdings LLC is a regional energy holding company that conducts its business operations through Cleco Power LLC, a regulated electric utility company that owns eight generating units with a rated capacity of 2,676 MWs and serves approximately 298,000 customers in Louisiana through its retail business and supplies wholesale power in Louisiana.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "About StonepeakStonepeak is a leading alternative investment firm specializing in infrastructure with approximately $98 billion of assets under management.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "Through its investment in defensive, hard-asset businesses globally, Stonepeak aims to create value for its investors and portfolio companies, with a focus on downside protection and strong risk-adjusted returns.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "Stonepeak is headquartered in New York with offices in Houston, Washington, D.C., London, Hong Kong, Seoul, Singapore, Sydney, Tokyo, Abu Dhabi, and Riyadh.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "text": "About Macquarie Asset Management Macquarie Asset Management (MAM) is a leading global asset manager, trusted by institutions, individuals and communities to responsibly manage $US515.9 billion in assets.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/stonepeak-bernhard-complete-acquisition-cleco-150000845.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bb4bb4e888eb",
+   "title": "Progressive to buy Fetch Pet Insurance for $1.2 billion",
+   "primary_url": "https://www.reuters.com/legal/litigation/progressive-buy-fetch-pet-insurance-12-billion-2026-12-18/",
+   "primary_source": "Reuters",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T07:00:00Z",
+   "first_seen": "2026-12-18T06:06:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$1.2 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Progressive to buy Fetch Pet Insurance for $1.2 billion",
+     "url": "https://www.reuters.com/legal/litigation/progressive-buy-fetch-pet-insurance-12-billion-2026-12-18/",
+     "published": "2026-12-18T06:06:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Progressive Announces Agreement to Acquire Fetch Pet Insurance",
+     "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
+     "published": "2026-12-18T07:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Progressive To Acquire Fetch Pet Insurance From Warburg Pincus For $1.2 Bln In Cash",
+     "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx",
+     "published": "2026-12-18T06:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Progressive",
+    "role": "Acquirer / buyer",
+    "description": "Progressive is the perfect home for Fetch,\" said Paul Guyardo, CEO of Fetch Pet Insurance.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Fetch Pet Insurance",
+    "role": "Target / seller",
+    "description": "Fetch is a leading tech-enabled pet insurance provider, operating as a managing general agent, dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
     ]
    },
    "countries": [
     "United States"
    ],
    "sectors": [
-    "Industrials & Manufacturing"
+    "Financial Services"
    ],
    "brief": {
     "plain": {
-     "what": "Olin has completed its acquisition of Huntsman.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
+     "what": "Progressive has agreed to acquire Fetch Pet Insurance.",
+     "price": "Figures quoted in the sources: $1.2 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "/PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their...",
-    "overview_source": "PR Newswire",
+    "overview": "Progressive Corp. (PGR), an Ohio-based insurance company, on Friday announced a definitive agreement to acquire Fetch Pet Insurance, from Warburg Pincus LLC, a global private equity firm, for approximately $1.",
+    "overview_source": "RTTNews",
     "stake": "",
     "numbers": [
      {
-      "label": "Expected close",
-      "value": "January 4, 2027",
-      "quote": "Merger Expected to Close Monday, January 4, 2027",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "label": "Deal value",
+      "value": "$1.2 billion",
+      "quote": "MAYFIELD VILLAGE, Ohio, Dec. 18, 2026 (GLOBE NEWSWIRE) -- The Progressive Corporation (NYSE: PGR) today announced that it has entered into a definitive agreement to acquire Fetch Pet Insurance (\"Fetch\"), from Warburg Pincus, for approximately $1.2 billion in cash.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
       "computed": false,
       "note": ""
      },
      {
       "label": "Approvals",
-      "value": "Regulatory approval (step cleared)",
-      "quote": "CLAYTON, Mo. and THE WOODLANDS, Texas, Dec. 18, 2026 /PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their merger of equals is expected to close on Monday, January 4, 2027, subject to the satisfaction of customary closing conditions.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "value": "Regulatory approval",
+      "quote": "The acquisition is subject to customary closing conditions, including receipt of certain required regulatory approvals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Revenue mentioned",
-      "value": "$6 billion",
-      "quote": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "6,000 associates",
-      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Footprint mentioned",
-      "value": "25 countries",
-      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Baker & Hostetler LLP and Stikeman Elliott LLP are serving as legal counsel to Progressive.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
       "computed": false,
       "note": ""
      }
     ],
-    "terms": [],
+    "terms": [
+     {
+      "text": "Progressive Corp. (PGR), an Ohio-based insurance company, on Friday announced a definitive agreement to acquire Fetch Pet Insurance, from Warburg Pincus LLC, a global private equity firm, for approximately $1.2 billion in cash.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
+     }
+    ],
     "rationale": [
      {
-      "text": "The companies also announced the expected composition of the OlinHuntsman board of directors, which will guide the combined company from day one.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "Fetch is a leading tech-enabled pet insurance provider, operating as a managing general agent, dedicated to helping pet parents give their dogs and cats longer, healthier lives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
      },
      {
-      "text": "With regulatory approvals in hand and closing expected in early January, we are ready to execute with discipline and deliver the strategic and financial benefits of this combination,\" said Ken Lane, President and Chief Executive Officer of Olin and incoming President and Chief Executive Officer of OlinHuntsman.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "With this acquisition, we're furthering our vision of becoming consumers', agents', and business owners' number one destination for insurance and other financial needs,\" said Progressive's Chief Strategy Officer Dan Witalec.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
      },
      {
-      "text": "OlinHuntsman brings together complementary businesses and capabilities within a larger scale, vertically integrated operating model, becoming a company with greater flexibility to serve customers across attractive market segments, generate stronger cash flow through the cycle, and pursue opportunities that neither business could fully capture on its own,\" Lane continued.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "We see great value in bringing together Fetch's pet insurance expertise with Progressive while creating additional opportunities to serve Progressive's customers across their insurance needs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
      },
      {
-      "text": "Backed by an experienced board, we are very confident about capturing the identified synergies, strengthening our company, and building sustainable long-term value for our shareholders.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "We've found that Progressive customers who have multiple products with us tend to stay with us longer, underscoring the value of building broader customer relationships.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
      }
     ],
     "next_steps": [
      {
-      "text": "Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced that the waiting period under the U.S. Hart-Scott-Rodino Antitrust...",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "The acquisition is subject to customary closing conditions and required regulatory approvals.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
      }
     ],
     "details": [
      {
-      "text": "OlinHuntsman is expected to generate more than $400 million in identified synergies, supported by structural cost reductions, organizational simplification, operating efficiencies, and vertical supply opportunities.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "In addition, Fetch offers 100% reimbursement on thousands of qualifying medications through Fetch Pet Rx and savings on brands committed to pet well-being through its exclusive Fetch Deals program.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
      },
      {
-      "text": "Since 2020, he has delivered over $300 million in annualized savings and completed over $3 billion in portfolio transactions.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "Founded in 1937, Progressive continues its long history of offering shopping tools and services that save customers time and money, like Name Your Price®, Snapshot®, and HomeQuote Explorer®.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
      },
      {
-      "text": "As previously announced, OlinHuntsman will operate through four business segments following closing: Essential Chemicals, Polyurethanes, Advanced Solutions, and Winchester.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "Additionally, Fetch offers 100% reimbursement on thousands of qualifying medications through Fetch Pet Rx and savings on brands committed to pet well-being through its exclusive Fetch Deals program.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
      },
      {
-      "text": "Winchester's principal manufacturing facilities produce and distribute sporting ammunition, law enforcement ammunition, reloading components, small caliber military ammunition and components, industrial cartridges, and clay targets, along with contracted U.S. military project revenue.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "text": "Progressive Reports 38% Decline In November Net Income",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
      }
     ],
     "pages_read": [
      {
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724454/progressive-to-acquire-fetch-pet-insurance-from-warburg-pincus-for-1-2-bln-in-cash.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "0419215bc397",
+   "title": "Tidewater Midstream Closes Acquisition of Tidewater Renewables",
+   "primary_url": "https://www.marketwatch.com/story/tidewater-midstream-closes-acquisition-of-tidewater-renewables-ed92814d",
+   "primary_source": "MarketWatch",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-18T07:00:00Z",
+   "first_seen": "2026-12-18T05:15:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tidewater Midstream Closes Acquisition of Tidewater Renewables",
+     "url": "https://www.marketwatch.com/story/tidewater-midstream-closes-acquisition-of-tidewater-renewables-ed92814d",
+     "published": "2026-12-18T05:15:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tidewater Midstream and Tidewater Renewables Announce Closing of Combination Transaction, Debt Refinancing, Director Appointment and 2027 Guidance",
+     "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+     "published": "2026-12-18T07:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Tidewater Midstream",
+    "role": "Acquirer / buyer",
+    "description": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Tidewater Renewables",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Tidewater Midstream has completed its acquisition of Tidewater Renewables.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "In connection with the Transaction, Midstream has obtained an increase in its senior secured committed credit facilities provided by a syndicate of Canadian financial institutions to an aggregate of $350 million, comprised of $250 million aggregate revolving credit facilities (reducing to $220 million by March 31, 2027) and a $100 million non-revolving, amortizing term credit facility.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$330 million",
+      "quote": "Tidewater is pleased to announce its 2027 financial guidance for the combined company, with adjusted EBITDA expected to range between $330 million and $360 million, supported by continued improvements in operational performance.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Registered Renewables shareholders who have not already done so should submit their certificate(s) or DRS Advice representing their TWR Shares, along with a completed letter of transmittal, to the depositary, TSX Trust Company, in order to receive their Consideration.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "2026 was a transformational year for Tidewater.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's business objective is to build a diversified midstream and infrastructure company across the North American renewable fuels, petroleum refining, gas processing, and natural gas liquids (\"NGL\") markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's strategy is to profitably grow and create shareholder value by acquiring and building high quality, strategically located infrastructure.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "At the closing of the Transaction, Midstream issued an aggregate of 12,852,158 TWM Shares, with existing Midstream shareholders now holding approximately 64% of the outstanding TWM Shares and former Renewables shareholders holding approximately 36% of the outstanding TWM Shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "The credit facilities will be used to refinance amounts under Midstream's pre-existing credit agreement, to repay subsidiary debt, to pay fees and expenses in connection with the Transaction and for general corporate purposes.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's 2027 capital program is expected to range between $35 million and $45 million, including $16 million to $26 million of annual maintenance capital, with the balance directed toward 2028 turnaround preparation, one-time capital projects and minor expansion initiatives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "For 2027, Tidewater expects HDRD utilization to average approximately 107% of nameplate capacity.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's key assets within the Midstream business are the Brazeau River Complex and Fractionation Facility (\"BRC\"), the Ram River Gas Plant (\"Ram River\") and the two ethane extraction facilities (\"EEPs\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "For 2027, Tidewater expects total capital expenditures of $35 million to $45 million, including $16 million to $26 million of annual maintenance capital.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "467a5c600b63",
+   "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
+   "primary_url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T06:28:00Z",
+   "first_seen": "2026-12-17T07:15:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
+     "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html",
+     "published": "2026-12-17T07:15:00Z"
+    },
+    {
+     "name": "Insurance Business",
+     "domain": "insurancebusinessmag.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Inszone enters Minnesota with acquisition of Empire Insurance Group",
+     "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/inszone-enters-minnesota-with-acquisition-of-empire-insurance-group-601641.aspx",
+     "published": "2026-12-18T06:28:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Inszone Insurance Services",
+    "role": "Acquirer / buyer",
+    "description": "Founded in 2002 and headquartered in Sacramento, California, Inszone Insurance Services is a full-service insurance brokerage firm offering a wide range of property and casualty, along with employee benefits solutions.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Empire Insurance Group",
+    "role": "Target / seller",
+    "description": "Today, Empire operates offices in North Branch, Wyoming, and Lindstrom, Minnesota, and has grown every year since its founding.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Inszone Insurance Services has agreed to acquire Empire Insurance Group.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SACRAMENTO, Calif., December 17, 2026--Inszone Insurance Services, a rapidly growing national provider of commercial, personal, and benefits insurance, is pleased to announce the acquisition of Empire Insurance Group, Inc. The acquisition marks Inszone's entry into Minnesota and brings the company a full-service agency with three offices north of the Twin Cities and a team of 22 insurance professionals.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "I never imagined making a move like this so early, but I felt it was right for my clients, my team, and the success of the agency to scale,\" said Christine Larson, founder of Empire Insurance Group, Inc. \"We have never gone backwards.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "text": "Larson will continue with the company as Inszone's Vice President for Minnesota, leading the company's growth across the state.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "text": "Following the acquisition, Empire Insurance Group clients will gain access to the expanded markets, technology, and back-office resources of a national platform, while Larson and her team continue the work of integrating into Inszone's systems and processes.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "text": "Sacramento-based Inszone enters Minnesota market through Empire Insurance Group deal",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Today, Empire operates offices in North Branch, Wyoming, and Lindstrom, Minnesota, and has grown every year since its founding.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "text": "Founded in 2002 and headquartered in Sacramento, California, Inszone Insurance Services is a full-service insurance brokerage firm offering a wide range of property and casualty, along with employee benefits solutions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "text": "Inszone Insurance Services, a Sacramento, California-based national provider of employee benefits along with commercial and personal insurance lines, has acquired Empire Insurance Group, Inc., marking the firm's first foothold in Minnesota.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     },
+     {
+      "text": "Empire operates three offices - in North Branch, Wyoming, and Lindstrom, Minnesota - north of the Twin Cities, and employs a team of 22 insurance professionals.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     },
+     {
+      "text": "The agency, which offers personal lines including auto, home, farm, recreational vehicles, and life insurance, also runs a boutique commercial division serving smaller accounts, alongside bonds, employee benefits, and Medicare coverage, with dedicated specialists for each line.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     },
+     {
+      "text": "Empire was founded in 2009 by Christine Larson alongside her parents.",
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
+     },
+     {
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "0df1a2d1a9cf",
+   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+   "primary_source": "BioSpace",
+   "status": "approved",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T05:30:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
+     "published": "2026-12-14T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
+     "published": "2026-12-18T05:30:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+     "published": "2026-12-17T21:16:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ambros Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Werewolf Therapeutics",
+    "role": "Target / seller",
+    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "December 28, 2026",
+      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     },
+     {
+      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
      },
      {
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c0bc2c6c33a8",
+   "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+   "primary_url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+   "primary_source": "National Herald",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T05:29:00Z",
+   "first_seen": "2026-12-18T02:40:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "National Herald",
+     "domain": "nationalheraldindia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+     "published": "2026-12-18T05:29:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
+     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+     "published": "2026-12-18T02:40:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% stake.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
+    "overview_source": "Moneycontrol",
+    "stake": "49% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "49% stake",
+      "quote": "In 2021, it announced an agreement to acquire a 49% stake in TruJet, although the proposed transaction did not materialise.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The development follows Cow Group's earlier announcement that it intended to formally express interest in acquiring a significant stake in SpiceJet by 18 December.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The announcement follows Palaypu's December 16 statement that Cow Group intended to submit a formal Expression of Interest (EoI) for acquiring a 'significant' stake in the cash-strapped carrier by December 18 in India.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "The proposal also envisages increasing SpiceJet's fleet to approximately 180 aircraft, acquiring a substantial stake, clearing legacy financial debt and participating actively in the airline's management.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited,\" he wrote.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group has indicated that it intends to pursue an ownership position through an open offer.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The proposal includes a €3-billion investment plan for SpiceJet.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group previously outlined its proposed entry into SpiceJet through its 'Vision 180' programme, which envisages a €3 billion investment, equivalent to approximately Rs 30,143 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group, headquartered in Redwood City, California, describes itself as a diversified multi-service holding company.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
      }
     ]
    }
@@ -771,6 +2208,191 @@
    }
   },
   {
+   "id": "11b3be65a7b4",
+   "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+   "primary_url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-18T05:00:00Z",
+   "first_seen": "2026-12-18T05:00:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+     "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+     "published": "2026-12-18T05:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html",
+     "published": "2026-12-18T05:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "Olin",
+    "role": "Acquirer / buyer",
+    "description": "Olin Corporation is a leading vertically integrated global manufacturer and distributor of chemical products and a leading U.S. manufacturer of ammunition.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Huntsman",
+    "role": "Merger partner",
+    "description": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Olin has completed its acquisition of Huntsman.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "/PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "January 4, 2027",
+      "quote": "Merger Expected to Close Monday, January 4, 2027",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "CLAYTON, Mo. and THE WOODLANDS, Texas, Dec. 18, 2026 /PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory approvals and that their merger of equals is expected to close on Monday, January 4, 2027, subject to the satisfaction of customary closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$6 billion",
+      "quote": "Huntsman Corporation is a publicly traded global manufacturer and marketer of diversified chemical products with 2025 revenues of approximately $6 billion from our continuing operations.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "6,000 associates",
+      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "25 countries",
+      "quote": "We operate more than 55 manufacturing, R&D and operations facilities in approximately 25 countries and employ approximately 6,000 associates within our continuing operations.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The companies also announced the expected composition of the OlinHuntsman board of directors, which will guide the combined company from day one.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "With regulatory approvals in hand and closing expected in early January, we are ready to execute with discipline and deliver the strategic and financial benefits of this combination,\" said Ken Lane, President and Chief Executive Officer of Olin and incoming President and Chief Executive Officer of OlinHuntsman.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "OlinHuntsman brings together complementary businesses and capabilities within a larger scale, vertically integrated operating model, becoming a company with greater flexibility to serve customers across attractive market segments, generate stronger cash flow through the cycle, and pursue opportunities that neither business could fully capture on its own,\" Lane continued.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "Backed by an experienced board, we are very confident about capturing the identified synergies, strengthening our company, and building sustainable long-term value for our shareholders.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced that the waiting period under the U.S. Hart-Scott-Rodino Antitrust...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "OlinHuntsman is expected to generate more than $400 million in identified synergies, supported by structural cost reductions, organizational simplification, operating efficiencies, and vertical supply opportunities.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "Since 2020, he has delivered over $300 million in annualized savings and completed over $3 billion in portfolio transactions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "As previously announced, OlinHuntsman will operate through four business segments following closing: Essential Chemicals, Polyurethanes, Advanced Solutions, and Winchester.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "text": "Winchester's principal manufacturing facilities produce and distribute sporting ammunition, law enforcement ammunition, reloading components, small caliber military ammunition and components, industrial cartridges, and clay targets, along with contracted U.S. military project revenue.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
    "id": "361728652369",
    "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
    "primary_url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt",
@@ -807,7 +2429,6 @@
      "published": "2026-12-17T16:59:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Tilray Brands",
     "role": "Acquirer / buyer",
@@ -958,150 +2579,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html"
      }
     ]
-   }
-  },
-  {
-   "id": "467a5c600b63",
-   "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
-   "primary_url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html",
-   "primary_source": "Yahoo Finance",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T03:41:00Z",
-   "first_seen": "2026-12-17T07:15:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
-     "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html",
-     "published": "2026-12-17T07:15:00Z"
-    },
-    {
-     "name": "Insurance Business",
-     "domain": "insurancebusinessmag.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Inszone expands employee benefits reach with Minnesota acquisition",
-     "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx",
-     "published": "2026-12-18T03:41:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Inszone Insurance Services",
-    "role": "Acquirer / buyer",
-    "description": "Founded in 2002 and headquartered in Sacramento, California, Inszone Insurance Services is a full-service insurance brokerage firm offering a wide range of property and casualty, along with employee benefits solutions.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Financial Services"
-    ]
    },
-   "target": {
-    "name": "Empire Insurance Group",
-    "role": "Target / seller",
-    "description": "Today, Empire operates offices in North Branch, Wyoming, and Lindstrom, Minnesota, and has grown every year since its founding.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Inszone Insurance Services has agreed to acquire Empire Insurance Group.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "SACRAMENTO, Calif., December 17, 2026--Inszone Insurance Services, a rapidly growing national provider of commercial, personal, and benefits insurance, is pleased to announce the acquisition of Empire Insurance Group, Inc. The acquisition marks Inszone's entry into Minnesota and brings the company a full-service agency with three offices north of the Twin Cities and a team of 22 insurance professionals.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "I never imagined making a move like this so early, but I felt it was right for my clients, my team, and the success of the agency to scale,\" said Christine Larson, founder of Empire Insurance Group, Inc. \"We have never gone backwards.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
-     },
-     {
-      "text": "Larson will continue with the company as Inszone's Vice President for Minnesota, leading the company's growth across the state.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
-     },
-     {
-      "text": "Following the acquisition, Empire Insurance Group clients will gain access to the expanded markets, technology, and back-office resources of a national platform, while Larson and her team continue the work of integrating into Inszone's systems and processes.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
-     },
-     {
-      "text": "Sacramento-based Inszone enters Minnesota market through Empire Insurance Group deal",
-      "source": "Insurance Business",
-      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Today, Empire operates offices in North Branch, Wyoming, and Lindstrom, Minnesota, and has grown every year since its founding.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
-     },
-     {
-      "text": "Founded in 2002 and headquartered in Sacramento, California, Inszone Insurance Services is a full-service insurance brokerage firm offering a wide range of property and casualty, along with employee benefits solutions.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
-     },
-     {
-      "text": "Inszone Insurance Services, a Sacramento, California-based national provider of employee benefits along with commercial and personal insurance lines, has acquired Empire Insurance Group, Inc., marking the firm's first foothold in Minnesota.",
-      "source": "Insurance Business",
-      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
-     },
-     {
-      "text": "Empire operates three offices - in North Branch, Wyoming, and Lindstrom, Minnesota - north of the Twin Cities, and employs a team of 22 insurance professionals.",
-      "source": "Insurance Business",
-      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
-     },
-     {
-      "text": "The agency, which offers personal lines including auto, home, farm, recreational vehicles, and life insurance, also runs a boutique commercial division serving smaller accounts, alongside bonds, employee benefits, and Medicare coverage, with dedicated specialists for each line.",
-      "source": "Insurance Business",
-      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
-     },
-     {
-      "text": "Empire was founded in 2009 by Christine Larson alongside her parents.",
-      "source": "Insurance Business",
-      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html"
-     },
-     {
-      "source": "Insurance Business",
-      "url": "https://www.insurancebusinessmag.com/us/news/benefits/inszone-expands-employee-benefits-reach-with-minnesota-acquisition-601561.aspx"
-     }
-    ]
-   }
+   "archived": false
   },
   {
    "id": "8f06e8c01ff2",
@@ -1177,7 +2656,6 @@
      "published": "2026-12-17T08:11:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Enlight Renewable Energy",
     "role": "Acquirer / buyer",
@@ -1366,7 +2844,8 @@
       "url": "https://www.rttnews.com/3724031/enlight-renewable-energy-to-buy-90-stake-in-erneuerbare-energien-fabrik.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "f34b6a9b10a7",
@@ -1403,7 +2882,6 @@
      "published": "2026-12-18T03:24:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Madison Air",
     "role": "Acquirer / buyer",
@@ -1516,172 +2994,89 @@
       "url": "https://finance.yahoo.com/technology/articles/madison-air-ebm-papst-begin-112400473.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
-   "id": "c0bc2c6c33a8",
-   "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
-   "primary_url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
-   "primary_source": "National Herald",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T02:40:00Z",
-   "first_seen": "2026-12-17T15:29:00Z",
+   "id": "d8fc296fe3c7",
+   "title": "Belrise Industries arm to acquire Spanish aerospace group for ₹899 crore in all-cash deal",
+   "primary_url": "https://www.cnbctv18.com/market/stocks/belrise-industries-share-price-arm-to-acquire-spanish-aerospace-group-for-rs-899-crore-in-all-cash-deal-20057171.htm",
+   "primary_source": "CNBC-TV18",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T03:05:00Z",
+   "first_seen": "2026-12-17T21:30:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
    "has_sec": false,
-   "figures": [],
+   "figures": [
+    "₹899 crore"
+   ],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "Moneycontrol",
-     "domain": "moneycontrol.com",
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
      "tier": "news",
      "label": "News",
-     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
-     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
-     "published": "2026-12-18T02:40:00Z"
+     "title": "Belrise Industries arm to acquire Spanish aerospace group for ₹899 crore in all-cash deal",
+     "url": "https://www.cnbctv18.com/market/stocks/belrise-industries-share-price-arm-to-acquire-spanish-aerospace-group-for-rs-899-crore-in-all-cash-deal-20057171.htm",
+     "published": "2026-12-18T03:05:00Z"
     },
     {
-     "name": "National Herald",
-     "domain": "nationalheraldindia.com",
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
      "tier": "news",
      "label": "News",
-     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
-     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
-     "published": "2026-12-17T15:29:00Z"
+     "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+     "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
+     "published": "2026-12-17T21:30:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Cow Group",
+    "name": "Belrise Industries arm",
     "role": "Acquirer / buyer",
     "description": "",
     "description_source": "",
     "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Transport & Logistics"
-    ]
+    "country": "",
+    "sectors": []
    },
    "target": {
-    "name": "SpiceJet",
+    "name": "Spanish aerospace group for ₹899 crore in all-cash deal",
     "role": "Target / seller",
-    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
-    "country": "India",
-    "sectors": [
-     "Transport & Logistics"
-    ]
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
    },
    "countries": [
-    "United States",
-    "India"
+    "Spain"
    ],
    "sectors": [
-    "Transport & Logistics"
+    "Aerospace & Defense"
    ],
    "brief": {
     "plain": {
-     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% stake.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
+     "what": "Belrise Industries arm has agreed to acquire Spanish aerospace group for ₹899 crore in all-cash deal.",
+     "price": "Figures quoted in the sources: ₹899 crore.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a acquisition."
     },
-    "overview": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
-    "overview_source": "Moneycontrol",
-    "stake": "49% stake",
-    "numbers": [
-     {
-      "label": "Stake acquired",
-      "value": "49% stake",
-      "quote": "In 2021, it announced an agreement to acquire a 49% stake in TruJet, although the proposed transaction did not materialise.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The development follows Cow Group's earlier announcement that it intended to formally express interest in acquiring a significant stake in SpiceJet by 18 December.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The announcement follows Palaypu's December 16 statement that Cow Group intended to submit a formal Expression of Interest (EoI) for acquiring a 'significant' stake in the cash-strapped carrier by December 18 in India.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "The proposal also envisages increasing SpiceJet's fleet to approximately 180 aircraft, acquiring a substantial stake, clearing legacy financial debt and participating actively in the airline's management.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited,\" he wrote.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group has indicated that it intends to pursue an ownership position through an open offer.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
     "next_steps": [],
-    "details": [
-     {
-      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The proposal includes a €3-billion investment plan for SpiceJet.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group previously outlined its proposed entry into SpiceJet through its 'Vision 180' programme, which envisages a €3 billion investment, equivalent to approximately Rs 30,143 crore.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group, headquartered in Redwood City, California, describes itself as a diversified multi-service holding company.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ]
-   }
+    "details": [],
+    "pages_read": []
+   },
+   "enrich_error": "'NoneType' object has no attribute 'group'"
   },
   {
    "id": "3ccd238040f8",
@@ -2213,164 +3608,6 @@
    }
   },
   {
-   "id": "0df1a2d1a9cf",
-   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-   "primary_url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-   "primary_source": "Yahoo Finance",
-   "status": "approved",
-   "kind": "Takeover bid",
-   "date": "2026-12-17T21:16:00Z",
-   "first_seen": "2026-12-14T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
-     "published": "2026-12-14T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-     "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-     "published": "2026-12-17T13:01:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-     "published": "2026-12-17T21:16:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Ambros Therapeutics",
-    "role": "Acquirer / buyer",
-    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Werewolf Therapeutics",
-    "role": "Target / seller",
-    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "December 28, 2026",
-      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.0001 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     },
-     {
-      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "5d2ae5a1d30d",
    "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
    "primary_url": "https://finance.yahoo.com/healthcare/articles/rosemont-pharmaceuticals-completes-acquisition-aytu-140800484.html",
@@ -2522,6 +3759,192 @@
      {
       "source": "BioSpace",
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c0ab7f313900",
+   "title": "Metso agrees to acquire TOMRA Mining business",
+   "primary_url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-17T05:52:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Metso agrees to acquire TOMRA Mining business",
+     "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+     "published": "2026-12-17T05:52:00Z"
+    },
+    {
+     "name": "Australian Mining",
+     "domain": "australianmining.com.au",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Metso to acquire TOMRA Mining",
+     "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Metso",
+    "role": "Acquirer / buyer",
+    "description": "Metso Corporation was a Finnish industrial machinery company focusing on providing technology and services for mining, and aggregates industries.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Metso",
+    "country": "Finland",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "TOMRA Mining business",
+    "role": "Target / seller",
+    "description": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Finland"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Metso has agreed to acquire TOMRA Mining business.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, complementing its market-leading offering.",
+    "overview_source": "Australian Mining",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "mid-2027",
+      "quote": "The acquisition is expected to close in mid-2027.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Lazard is the financial adviser and DLA Piper is acting as the legal adviser to TOMRA in relation to the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€30m",
+      "quote": "TOMRA Mining has reported an average annual revenue of about €30m.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "110 employees",
+      "quote": "Approximately 110 employees are anticipated to transfer from TOMRA Mining to Metso upon completion, which is expected in mid-2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Metso has reached an agreement to acquire the mining business of TOMRA, aiming to broaden its minerals processing portfolio with sensor-based ore sorting technology.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, with the industrial company saying the acquisition will complement its market-leading offering for the crushing circuit with sensor-based ore sorting technology.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries, offering solutions that use X-ray transmission, laser, and colour sorting, enhanced with artificial intelligence and deep learning.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "The proposed divestment aligns with TOMRA Recycling's strategy to restore profitability and is expected to strengthen TOMRA's financial position.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "TOMRA Recycling executive vice president Lars Enge said: \"This agreement is about strategic fit and focus.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "TOMRA Mining is a strong business with leading sensor-based sorting technology and a highly skilled team, but it is a relatively small part of TOMRA.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "We look forward to welcoming the TOMRA Mining employees to Metso.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "Metso will also ensure continuity for our employees and customers, while creating opportunities to benefit from its broader capabilities and build on the expertise and relationships established by TOMRA Mining.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "The acquired products and technologies, currently sold under the TOMRA brand, will be integrated into Metso's crushing portfolio and rebranded under the Metso name.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "TOMRA Mining operates across Europe, Australia, Africa, and the Americas, and has test centres in Germany, Australia, and South Africa.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "Approximately 110 employees are expected to join Metso upon completion of the transaction.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
      }
     ]
    }
@@ -3026,268 +4449,6 @@
    }
   },
   {
-   "id": "a0f31c9b4adb",
-   "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-17T14:00:00Z",
-   "first_seen": "2026-12-17T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-     "published": "2026-12-17T00:00:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html",
-     "published": "2026-12-17T14:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "South Bow",
-    "role": "Acquirer / buyer",
-    "description": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Canada",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "Grand Rapids Pipeline System",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Canada"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "South Bow has agreed to acquire Grand Rapids Pipeline System.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: Remaining 50% Interest.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina",
-    "overview_source": "Toronto Star",
-    "stake": "Remaining 50% Interest",
-    "numbers": [
-     {
-      "label": "Purchase price",
-      "value": "$640 million",
-      "quote": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept. 30, 2026, through closing of the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Stake acquired",
-      "value": "Remaining 50% Interest",
-      "quote": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina Canada Ltd. (PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The Transaction is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "South Bow expects to fund the Transaction through a combination of cash on hand, proceeds from future commercial paper financings, and, if necessary, other immediately available funds, including available capacity under South Bow's credit facilities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Regulatory approval (step cleared)",
-      "quote": "South Bow's board of directors (the Board) has approved the Transaction, which is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Jefferies Securities, Inc. is acting as financial advisor, and Fasken Martineau DuMoulin LLP and Stikeman Elliott LLP are acting as legal advisors to South Bow in respect of the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Termination fee",
-      "value": "$35 million",
-      "quote": "South Bow and PetroChina have agreed to a mutual termination fee of approximately $35 million (C$50 million) in certain circumstances.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "EBITDA mentioned",
-      "value": "$60 million",
-      "quote": "The acquired 50% interest is expected to contribute approximately $75 million in incremental annualized normalized earnings before interest, income taxes, depreciation, and amortization (normalized EBITDA)1 2, and generate approximately $60 million in incremental annualized distributable cash flow1 3 in the first full year of ownership.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Implied value for 100% (calculated)",
-      "value": "$1.28 billion",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": true,
-      "note": "DealProof calculation: $640 million quoted for a 50% stake, divided by 50% to show 100%."
-     }
-    ],
-    "terms": [
-     {
-      "text": "Upon closing, South Bow will assume 100% ownership of GRP, which is underpinned by long-term contractual commitments extending through 2043.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Full ownership will also provide South Bow with control over potential future development of GRP, including additional lateral connections and expansions to serve future Western Canadian Sedimentary Basin (WCSB) production growth.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Consolidating ownership of the asset strengthens and extends our contracted cash flow profile, gives us full control over the development of our strategic corridor, and creates additional opportunities to serve our customers as Western Canadian production grows.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Consolidates ownership of a highly contracted oil sands pipeline within South Bow's existing footprint",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "In connection with the Transaction, South Bow and PetroChina have entered into commercial arrangements intended to optimize available capacity on GRP, creating opportunities for near-term, capitally efficient growth.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Strategic rationale of the Transaction",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Strengthens South Bow's contracted cash flow profile and extends long-term cash flow visibility",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "South Bow and PetroChina have also agreed to settle all outstanding disputes, litigation, and pending arbitration between the parties, subject to the closing of the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "The internal projections, expectations, or beliefs are based on the 2027 budget and are subject to change in light of ongoing results, prevailing economic conditions, commodity prices, and industry conditions and regulations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "South Bow's future shareholder distributions, including but not limited to the payment of dividends, if any, and the level thereof, are uncertain.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Further, the actual amount, the declaration date, the record date, and the payment date of any dividend are subject to the discretion of the Board.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Since Sept. 30, 2026, PetroChina has received approximately $17 million (C$25 million) in distributions related to its 50% interest in GRP.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Placed into service in 2017, GRP comprises a 419-km, 20-inch crude oil pipeline from MacKay, Alta. to Heartland, Alta., and a 42-km, 36-inch crude oil pipeline from Heartland, Alta. to Edmonton, Alta., together with associated pumping and terminalling facilities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "South Bow safely operates 4,900 kilometres (3,045 miles) of crude oil pipeline infrastructure, connecting Alberta crude oil supplies to U.S. refining markets in Illinois, Oklahoma, and the U.S. Gulf Coast through our unrivalled market position.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "For such period, normalized EBITDA and income before income taxes were $1,022 million and $497 million, respectively.3 See the 2025 MD&A for historical distributable cash flow and its reconciliation to income before income taxes, the most directly comparable GAAP financial measure.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "For such period, distributable cash flow and income before income taxes were $709 million and $497 million, respectively.4 Non-GAAP ratio that does not have a standardized meaning under GAAP and may not be comparable to similar measures presented by other entities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "c021ffda0109",
    "title": "Allient to Acquire Micronix USA, Hire Management Team",
    "primary_url": "https://www.marketwatch.com/story/allient-to-acquire-micronix-usa-hire-management-team-c74934ba",
@@ -3322,6 +4483,7 @@
      "published": "2026-12-17T05:30:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Allient",
     "role": "Acquirer / buyer",
@@ -3449,8 +4611,7 @@
       "url": "https://finance.yahoo.com/technology/articles/allient-acquire-micronix-usa-adding-213500880.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "931cd55cef28",
@@ -4381,7 +5542,6 @@
      "published": "2026-12-17T06:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Pathstone",
     "role": "Acquirer / buyer",
@@ -4533,7 +5693,8 @@
       "url": "https://finance.yahoo.com/small-business/articles/pathstone-expands-texas-presence-acquisition-140000136.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2d517af96a58",
@@ -4570,7 +5731,6 @@
      "published": "2026-12-16T16:17:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Qualcomm",
     "role": "Acquirer / buyer",
@@ -4680,7 +5840,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "92438687a1a5",
@@ -4717,7 +5878,6 @@
      "published": "2026-12-17T09:55:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "ServiceNow Consultancy Naitiv",
     "role": "Acquirer / buyer",
@@ -4829,7 +5989,8 @@
       "url": "https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "bf628a09bc12",
@@ -5030,7 +6191,6 @@
      "published": "2026-12-17T06:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Palo Alto Networks",
     "role": "Acquirer / buyer",
@@ -5162,7 +6322,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/transmit-security-acquires-rainguard-ai-140000828.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "00fd126e6e64",
@@ -5319,10 +6480,10 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-17T08:23:00Z",
-   "first_seen": "2026-12-16T18:59:00Z",
+   "first_seen": "2026-12-15T04:16:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$36.74 billion"
@@ -5337,6 +6498,15 @@
      "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
      "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "name": "The Kansas City Star",
+     "domain": "kansascity.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+     "url": "https://www.kansascity.com/news/business/article318568388.html",
+     "published": "2026-12-15T04:16:00Z"
     },
     {
      "name": "CSP Daily News",
@@ -6464,7 +7634,7 @@
      "tier": "news",
      "label": "News",
      "title": "TG Offtakes Corp. Announces Increased Offer Price in respect of All-Cash Offer to Acquire a Maximum Aggregate of 4,147,754 Common Shares of Dynacor Group Inc.",
-     "url": "https://markets.ft.com/data/announce/full?dockey=600-202612170659CANADANWCANADAPR_C3432-1",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612170659CANADANWCANADAPR_C3432-1",
      "published": "2026-12-17T03:59:00Z"
     },
     {
@@ -7515,7 +8685,6 @@
      "published": "2026-12-17T03:25:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Bass Pro Shops Parent",
     "role": "Acquirer / buyer",
@@ -7713,7 +8882,8 @@
       "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "c1193adc2a74",
@@ -7792,8 +8962,7 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   },
-   "enrich_error": "'NoneType' object has no attribute 'group'"
+   }
   },
   {
    "id": "ef1fd9386ed1",
@@ -7806,7 +8975,7 @@
    "first_seen": "2026-12-16T13:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$1.4 Billion"
@@ -7830,15 +8999,6 @@
      "title": "GSK gains COPD drug in buyout of stealthy startup",
      "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html",
      "published": "2026-12-16T13:00:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "GSK agrees to buy lung disease biotech Clement in $1.4B deal",
-     "url": "https://seekingalpha.com/news/4683619-gsk-agrees-to-buy-lung-disease-biotech-clement-in-14b-deal",
-     "published": "2026-12-16T14:26:00Z"
     }
    ],
    "archived": false,
@@ -8840,12 +10000,13 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
-    "$29.1B"
+    "$29.1B",
+    "$29B"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -8864,6 +10025,15 @@
      "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
      "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
      "published": "2026-12-16T15:03:00Z"
+    },
+    {
+     "name": "Law360",
+     "domain": "law360.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
+     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
+     "published": "2026-12-16T14:39:00Z"
     }
    ],
    "archived": false,
@@ -9065,7 +10235,6 @@
      "published": "2026-12-16T13:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AppLovin",
     "role": "Acquirer / buyer",
@@ -9249,7 +10418,8 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "da6eac2022e6",
@@ -9455,12 +10625,12 @@
      "published": "2026-12-16T00:00:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
      "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez",
+     "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-acquire-neurelis-establishing-120000555.html",
      "published": "2026-12-16T04:00:00Z"
     }
    ],
