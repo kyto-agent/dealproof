@@ -257,3 +257,77 @@ dialog.sheet[open]{display:flex;flex-direction:column}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+
+/* archive + facet filters */
+.facet-filters{display:flex;flex-direction:column;gap:9px;margin-top:2px}
+.facet-field{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--dim)}
+.facet-select{appearance:auto;width:100%;height:40px;border:1px solid var(--line);border-radius:9px;background:#080808;color:var(--ink);padding:0 10px;font-size:13px;line-height:1.2;color-scheme:dark}
+.facet-select:focus-visible{border-color:var(--line-2);outline:2px solid var(--accent);outline-offset:2px}
+.clear-filters{border:0;background:none;padding:0;font-size:12px;color:var(--dim);text-decoration:underline;text-underline-offset:2px;text-align:left}
+.clear-filters:hover{color:var(--ink)}
+.mobile-selects{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.meta-chip.archive-chip{color:var(--amber);border-color:rgba(224,188,126,.3)}
+.meta-chip.geo,.meta-chip.sector{color:var(--muted)}
+
+/* in-card breakdown trigger */
+.deal-title-btn{display:inline;border:0;background:none;padding:0;margin:0;font:inherit;color:var(--ink);text-align:left;font-weight:inherit;line-height:inherit;letter-spacing:inherit;text-wrap:balance;cursor:pointer}
+.deal-title-btn:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:4px}
+.deal-title-btn .arrow{display:inline-block;font-family:var(--sans);font-size:15px;color:var(--dim);transform:translateY(-1px);margin-left:5px;text-decoration:none}
+.card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}
+.deal-open-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);background:transparent;color:var(--ink);border-radius:9px;padding:8px 12px;font-size:13px;font-weight:550;transition:background .16s,border-color .16s}
+.deal-open-btn:hover{background:var(--surface-2);border-color:#4d4942}
+.card-action-note{font-size:12px;color:var(--dim);line-height:1.4}
+
+/* full deal breakdown */
+.deal-sheet{width:min(820px,calc(100vw - 28px));max-height:min(92vh,940px)}
+.deal-sheet-head{padding-bottom:16px}
+.deal-sheet-heading{min-width:0}
+.deal-sheet-kicker{display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:12px;color:var(--dim);margin-bottom:10px}
+.kicker-sep{opacity:.55}
+.deal-sheet-head h2{font-size:26px;line-height:1.18;letter-spacing:-.018em}
+.brief-verdict{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface-2);margin-bottom:22px}
+.brief-line{font-family:var(--serif);font-size:22px;line-height:1.25;letter-spacing:-.015em;color:var(--ink);margin-bottom:8px}
+.brief-price{font-size:13.5px;color:var(--accent);margin-bottom:7px;line-height:1.5}
+.brief-explain{font-size:13.5px;color:var(--muted);line-height:1.62;margin:0}
+.brief-section{margin:0 0 22px;padding-top:16px;border-top:1px solid var(--line)}
+.brief-section h3{font-size:17px;font-weight:600;letter-spacing:-.01em;margin:0 0 6px;color:var(--ink)}
+.brief-section-sub{font-size:13px;color:var(--dim);line-height:1.55;margin:0 0 12px}
+.party-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.party-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#080808}
+.party-role{font-size:12px;color:var(--dim);margin-bottom:5px}
+.party-card h4{margin:0 0 8px;font-size:17px;line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
+.party-desc{font-size:13.5px;line-height:1.6;color:var(--muted);margin:0 0 10px}
+.party-desc-src{font-size:12px;color:var(--dim);line-height:1.45;margin:-6px 0 10px}
+.party-desc-src a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:2px}
+.party-desc-src a:hover{color:#fff}
+.party-tags{display:flex;flex-wrap:wrap;gap:6px}
+.party-missing h4{color:var(--muted);font-style:italic}
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.fact{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:9px}
+.fact-label{font-size:12px;color:var(--dim)}
+.fact-value{font-size:13.5px;color:var(--ink);line-height:1.45;overflow-wrap:anywhere}
+.source-quote{margin:0 0 10px;border-left:1px solid var(--line-2);padding:2px 0 2px 14px}
+.source-quote p{margin:0 0 5px;font-size:14px;line-height:1.62;color:#e2ddd3}
+.source-quote cite{font-style:normal;font-size:12px;color:var(--dim)}
+.source-quote cite a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:2px}
+.brief-empty{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-size:13.5px;color:var(--muted);line-height:1.55}
+.receipt-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.receipt-link{display:flex;flex-direction:column;gap:3px;padding-top:10px;border-top:1px solid var(--line)}
+.receipt-link a{font-size:13.5px;color:#e2ddd3;text-decoration:none;line-height:1.45}
+.receipt-link a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.receipt-link .h-meta{font-size:12px;color:var(--dim)}
+.deal-foot{margin-top:16px}
+
+@media (max-width:960px){
+  .mobile-tools .mobile-selects .facet-select{height:42px;font-size:15px}
+  .deal-sheet{width:calc(100vw - 16px);max-height:94vh;border-radius:16px}
+  .deal-sheet-head{padding:16px 16px 12px}
+  .deal-sheet-head h2{font-size:21px;line-height:1.22}
+  .brief-verdict{padding:15px}
+  .brief-line{font-size:19px}
+  .party-grid,.fact-grid{grid-template-columns:1fr}
+  .source-quote{padding-left:12px}
+  .card-action-note{display:none}
+  .deal-open-btn{width:100%;justify-content:space-between;font-size:13.5px;padding:10px 12px}
+}

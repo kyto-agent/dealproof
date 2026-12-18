@@ -64,10 +64,20 @@
           <button type="button" class="filter-btn" data-filter="approved"><span>Approvals</span><b id="countApproved">0</b></button>
           <button type="button" class="filter-btn" data-filter="bids"><span>Bids &amp; rejections</span><b id="countBids">0</b></button>
           <button type="button" class="filter-btn" data-filter="official"><span>Official-backed only</span><b id="countOfficial">0</b></button>
+          <button type="button" class="filter-btn" data-filter="archive"><span>Previous deals</span><b id="countArchive">0</b></button>
         </div>
+        <div class="facet-filters">
+          <label class="facet-field"><span>Country</span>
+            <select id="countryFilter" class="facet-select" data-facet="country" aria-label="Filter by country"><option value="all">All countries</option></select>
+          </label>
+          <label class="facet-field"><span>Sector</span>
+            <select id="sectorFilter" class="facet-select" data-facet="sector" aria-label="Filter by sector"><option value="all">All sectors</option></select>
+          </label>
+        </div>
+        <button type="button" class="clear-filters" id="clearFilters" hidden>Clear country &amp; sector filters</button>
         <label class="search-box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <input id="searchInput" type="search" placeholder="Search deals or sources…" autocomplete="off" aria-label="Search deals">
+          <input id="searchInput" type="search" placeholder="Search company, country, sector…" autocomplete="off" aria-label="Search deals">
           <button type="button" id="searchClear" class="search-clear" aria-label="Clear search" hidden>×</button>
         </label>
       </section>
@@ -109,6 +119,11 @@
           <button type="button" class="m-chip" data-filter="approved">Approvals</button>
           <button type="button" class="m-chip" data-filter="bids">Bids</button>
           <button type="button" class="m-chip" data-filter="official">Official</button>
+          <button type="button" class="m-chip" data-filter="archive">Previous</button>
+        </div>
+        <div class="mobile-selects">
+          <select id="mobileCountry" class="facet-select" data-facet="country" aria-label="Filter by country"><option value="all">All countries</option></select>
+          <select id="mobileSector" class="facet-select" data-facet="sector" aria-label="Filter by sector"><option value="all">All sectors</option></select>
         </div>
       </div>
 
@@ -147,9 +162,9 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.4c0 4.5 3.1 7.6 7.5 9.6 4.4-2 7.5-5.1 7.5-9.6V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.7 12 2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span>Official</span>
     </button>
-    <button type="button" class="bn-item" data-filter="bids">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17 17 4l3 3L7 20H4v-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m13 8 3 3" stroke="currentColor" stroke-width="1.8"/></svg>
-      <span>Bids</span>
+    <button type="button" class="bn-item" data-filter="archive">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3H4V7Zm1 3v10h14V10M9 14h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span>Archive</span>
     </button>
     <button type="button" class="bn-item" data-open="howDialog">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5m0-8.2v.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -169,7 +184,7 @@
         <div class="rule"><span class="rule-num">01</span><h3>Collect leads, not conclusions</h3><p>Every half hour DealProof sweeps SEC EDGAR full-text search, PR Newswire, global business RSS feeds and targeted news searches. Headlines are collected as-is.</p></div>
         <div class="rule"><span class="rule-num">02</span><h3>Cluster the same transaction</h3><p>Stories are grouped only when they share at least two distinctive company or target terms. One-word overlaps do not count. Unrelated deals are kept apart.</p></div>
         <div class="rule"><span class="rule-num">03</span><h3>Apply the two-source rule</h3><p>A deal is published only with <strong>an official filing or company release plus credible news</strong>, or <strong>two or more credible news outlets</strong>. Single-source leads get one targeted second search; if nothing credible confirms them, they are dropped.</p></div>
-        <div class="rule"><span class="rule-num">04</span><h3>Quote, never invent</h3><p>Headlines, company names and figures are copied verbatim from the sources. DealProof does not write summaries, convert currencies or estimate values. If sources quote different numbers, both are shown with a warning.</p></div>
+        <div class="rule"><span class="rule-num">04</span><h3>Explain it plainly, never invent</h3><p>Headlines, company names, figures and company descriptions are copied from the linked sources. The plain-English deal breakdown is assembled from those verified fields and quoted sentences, not written by a generative model. Currencies are not converted and missing facts are not guessed. If sources disagree on figures, both are shown.</p></div>
       </div>
       <h3 class="sheet-sub">What is deliberately left out</h3>
       <ul class="exclude-list">
@@ -199,19 +214,30 @@
       <button type="button" class="sheet-close" data-close-dialog aria-label="Close">×</button>
     </div>
     <div class="sheet-body">
-      <p class="sheet-copy">DealProof is a progressive web app. Once installed it opens full-screen and keeps the last verified snapshot available offline.</p>
+      <p class="sheet-copy">DealProof is a full mobile app: every deal opens a plain-English breakdown inside the app, and the Android build bundles the app files and latest verified snapshot so it opens offline too.</p>
       <div class="install-steps">
         <div><b>iPhone</b><span>Open in Safari → Share → Add to Home Screen</span></div>
-        <div><b>Android</b><span>Open in Chrome → ⋮ menu → Install app</span></div>
+        <div><b>Android</b><span>Download the APK below, or open in Chrome → ⋮ menu → Install app</span></div>
         <div><b>Desktop</b><span>Click the install icon in the address bar</span></div>
       </div>
       <button type="button" class="chrome-btn wide" id="nativeInstallBtn" hidden>Install now</button>
-      <p class="sheet-note" id="installNote">Some in-app previews block installation. If no prompt appears, open the hosted app directly or use the Android download below.</p>
+      <p class="sheet-note" id="installNote">Some in-app previews block installation. The Android APK below is a self-contained app build, not a browser shortcut.</p>
       <div class="sheet-foot">
-        <a class="ghost-btn" href="android/dealproof.apk" download>Android APK</a>
-        <a class="ghost-btn" href="https://kyto-agent.github.io/dealproof/" target="_blank" rel="noopener noreferrer">Open hosted app</a>
+        <a class="chrome-btn" href="android/dealproof.apk" download>Download Android app</a>
+        <a class="ghost-btn" href="https://kyto-agent.github.io/dealproof/" target="_blank" rel="noopener noreferrer">Open installable web app</a>
       </div>
     </div>
+  </dialog>
+
+  <dialog id="dealDialog" class="sheet deal-sheet">
+    <div class="sheet-head deal-sheet-head">
+      <div class="deal-sheet-heading">
+        <div class="deal-sheet-kicker" id="dealDialogKicker"></div>
+        <h2 id="dealDialogTitle"></h2>
+      </div>
+      <button type="button" class="sheet-close" data-close-dialog aria-label="Close deal breakdown">×</button>
+    </div>
+    <div class="sheet-body" id="dealDialogBody"></div>
   </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>

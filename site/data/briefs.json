@@ -1,0 +1,3722 @@
+{
+ "version": 9,
+ "deals": {
+  "f34b6a9b10a7": {
+   "acquirer": {
+    "name": "Madison Air",
+    "role": "Acquirer / buyer",
+    "description": "Madison Air (NYSE: MAIR) is an air quality solutions provider serving priority commercial and residential markets. Through its portfolio of trusted brands, including Addison, AprilAire, Big Ass Fans, Broan-NuTone, Nortek Air Solutions, Nortek Data Center Cooling and Reznor, the Company helps customers improve performance, protect critical assets and create healthier indoor environments. Madison Air's mission is to make the world safer, healthier and more productive through the power of better air. About ebm-papst",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "ebm-papst",
+    "role": "Target / seller",
+    "description": "The ebm-papst Group is a leading global provider of innovative ventilation solutions for air, refrigeration and climate technology, headquartered in Mulfingen, Germany. The company develops and manufactures innovative components for HVAC and cooling applications, combining advanced fan and blower technology with electronics, controls and software & service. For more than 60 years, ebm-papst has set international standards through innovation in aerodynamics, motor technology, electronics and digitalization.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Germany",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Germany"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Madison Air has agreed to acquire ebm-papst.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Creates a stronger global company with expanded capabilities across airflow and air quality solutions, nearly doubling Madison Air's addressable market while...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/madison-air-and-ebm-papst-begin-new-chapter-following-acquisition-302971684.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/madison-air-ebm-papst-begin-112400473.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "5d2ae5a1d30d": {
+   "acquirer": {
+    "name": "Rosemont Pharmaceuticals",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Aytu BioPharma",
+    "role": "Target / seller",
+    "description": "Aytu is a pharmaceutical company focused on advancing innovative medicines for complex central nervous system diseases to improve the quality of life for patients. The Company's prescription products include EXXUA® (gepirone) extended-release tablets (see Full Prescribing Information, including Boxed WARNING) for the treatment of major depressive disorder (MDD), and treatments for attention-deficit/hyperactivity disorder (ADHD). Aytu is committed to delivering the Company's medications through best-in-class patient access programs that help to enable optimal patient outcomes. For more information, please visit ay…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Rosemont Pharmaceuticals has completed its acquisition of Aytu BioPharma.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Completed acquisition of Aytu BioPharma for all-cash consideration of $2.70 per Aytu share.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Acquisition adds an established ADHD portfolio and an emerging major depressive disorder (MDD) asset alongside a US commercial platform.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "The acquisition represents a significant step in Rosemont's global growth strategy, building on its established US presence and strengthening its position in the specialty pharmaceutical market.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/rosemont-pharmaceuticals-completes-acquisition-aytu-140800484.html"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "8e5ed6d98df0": {
+   "acquirer": {
+    "name": "Beijer Alma",
+    "role": "Acquirer / buyer",
+    "description": "Beijer Alma is an international, acquisition-focused industrial group with some 70 companies. Its business concept focuses on leveraging its decentralized organization to create long-term and capital-efficient earnings growth by owning, acquiring and developing industrial companies with leading positions in growing niches. The operations specialize in industrial components, technical solutions and niche products. The Group consists of Beijer Components, which offers customized industrial components in a global market, and Beijer Tech, which consists of industrial and technology companies in the Nordic market. Bei…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Sweden",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Hindle Gears",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Sweden",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Beijer Alma has agreed to acquire Hindle Gears.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100%.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Swedish industrial group Beijer Alma AB (6O4.F) announced on Friday that it has signed an agreement to acquire 100% of the shares in Hindle Gears Holdings Limited and Techmotion Limited, including their subsidiaries, to expand its Beijer Components business.",
+    "overview_source": "RTTNews",
+    "stake": "100%",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Financial Times",
+      "url": "https://markets.ft.com/data/announce/detail?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724344/beijer-alma-agrees-to-acquire-uk-gear-manufacturer-hindle-gears.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "8f06e8c01ff2": {
+   "acquirer": {
+    "name": "Enlight Renewable Energy",
+    "role": "Acquirer / buyer",
+    "description": "Enlight Renewable Energy is a publicly traded company, headquartered in Israel, that builds and operates solar and wind power facilities. Its shares are traded on the Tel Aviv Stock Exchange and on Nasdaq (ENLT) following the company's United States initial public offering in Feb…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Enlight_Renewable_Energy",
+    "country": "Israel",
+    "sectors": [
+     "Energy & Utilities",
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Erneuerbare Energien Fabrik",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Israel",
+    "Germany"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Enlight Renewable Energy has agreed to acquire Erneuerbare Energien Fabrik.",
+     "price": "Price quoted in the sources: €370 million. Stake covered: 90% Stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Enlight Renewable Energy Limited (ENLT), a renewable energy developer and power producer, said that it has entered into a deal to acquire a 90% stake in Erneuerbare Energien Fabrik GmbH, or EEF, a German renewable energy development platform, through its wholly owned European subsidiary, Enlight.",
+    "overview_source": "RTTNews",
+    "stake": "90% Stake",
+    "terms": [
+     {
+      "text": "ϭ Enlight to acquire EEF Accelerating European Growth | December 2026",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "ϭ Enlight to acquire EEF Accelerating European Growth | December 2026",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724031/enlight-renewable-energy-to-buy-90-stake-in-erneuerbare-energien-fabrik.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "c0bc2c6c33a8": {
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
+    "overview_source": "Moneycontrol",
+    "stake": "",
+    "terms": [
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The proposed acquisition is part of a €3 billion restructuring plan aimed at reviving the cash-strapped airline, expanding its fleet and strengthening its global presence",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "0df1a2d1a9cf": {
+   "acquirer": {
+    "name": "Ambros Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Werewolf Therapeutics",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "217d951f895f": {
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Price quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Central Asia Eurasian leaders sign expanded Trump route deal",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "ba7882e08df3": {
+   "acquirer": {
+    "name": "Kwality Wall's",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Go Zero",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kwality Wall's has agreed to acquire Go Zero.",
+     "price": "Price quoted in the sources: Rs 430 crore. Stake covered: 63.7% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Kwality Wall's to acquire 63.7% of Go Zero, boosting wellness ice cream growth via its vast retail and freezer network.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "63.7% stake",
+    "terms": [
+     {
+      "text": "Kwality Wall's to acquire 63.7% stake in Go Zero wellness ice cream brand - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "5673d1dda461": {
+   "acquirer": {
+    "name": "Positive Zero",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Oman solar plant",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Oman",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Oman"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Positive Zero has agreed to acquire Oman solar plant.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: majority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Positive Zero has acquired a majority stake in Amin Renewable Energy Company SAOC (\"AREC\"), owner of an operational 125 MWp solar plant supplying rene...",
+    "overview_source": "Zawya",
+    "stake": "majority stake",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "source": "MEED",
+      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "a0f31c9b4adb": {
+   "acquirer": {
+    "name": "South Bow",
+    "role": "Acquirer / buyer",
+    "description": "South Bow safely operates 4,900 kilometres (3,045 miles) of crude oil pipeline infrastructure, connecting Alberta crude oil supplies to U.S. refining markets in Illinois, Oklahoma, and the U.S. Gulf Coast through our unrivalled market position. We take pride in what we do - providing safe and reliable transportation of crude oil to North America's highest demand markets. As an investment-grade entity based in Calgary, Alberta, South Bow's common shares trade on the Toronto Stock Exchange and the New York Stock Exchange under the symbol SOBO. To learn more, visit www.southbow.com. Contact information",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities",
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Grand Rapids Pipeline System",
+    "role": "Target / seller",
+    "description": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "South Bow has agreed to acquire Grand Rapids Pipeline System.",
+     "price": "Price quoted in the sources: $920 million. Stake covered: Remaining 50% Interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CALGARY - South Bow Corp. has reached a deal to buy out its partner PetroChina's 50 per cent stake in the Grand Rapids Pipeline System for $920 million.",
+    "overview_source": "Toronto Star",
+    "stake": "Remaining 50% Interest",
+    "terms": [
+     {
+      "text": "(PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In connection with the Transaction, South Bow and PetroChina have entered into commercial arrangements intended to optimize available capacity on GRP, creating opportunities for near-term, capitally efficient growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Full ownership will also provide South Bow with control over potential future development of GRP, including additional lateral connections and expansions to serve future Western Canadian Sedimentary Basin (WCSB) production growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "The Transaction is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/article_d25e3fd5-02af-5159-a574-8c42227009b2.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "edf85dd1e4c1": {
+   "acquirer": {
+    "name": "CohnReznick",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Professional Services"
+    ]
+   },
+   "target": {
+    "name": "Aldrich Group of Companies",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Professional Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CohnReznick has completed its acquisition of Aldrich Group of Companies.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "NEW YORK, December 17, 2026--CohnReznick, a leading professional services firm, today announced the successful completion of its acquisition of the Aldrich group of companies, including Aldrich CPAs + Advisors and Aldrich Wealth.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/cohnreznick-completes-acquisition-aldrich-group-173300611.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "ab950ab04857": {
+   "acquirer": {
+    "name": "Chorus Aviation",
+    "role": "Acquirer / buyer",
+    "description": "Chorus Aviation is a Canadian holding company which owns regional airlines Jazz Aviation LP and Voyageur Airways as well as lessor Chorus Aviation Capital.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Chorus_Aviation",
+    "country": "Canada",
+    "sectors": [
+     "Transport & Logistics",
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Air Tindi and Discovery Mining Services",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics",
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Transport & Logistics",
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Chorus Aviation has agreed to acquire Air Tindi and Discovery Mining Services.",
+     "price": "Price quoted in the sources: $149 million · $103.2M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Chorus Aviation Inc. (CHR.TO) announced an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife, NT, from Clairvest Group Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "a442ebb91ff5": {
+   "acquirer": {
+    "name": "First Majestic",
+    "role": "Acquirer / buyer",
+    "description": "First Majestic Silver Corp. is a Canadian silver-mining company that operates in Mexico and the United States.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/First_Majestic_Silver",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Endeavour Silver",
+    "role": "Target / seller",
+    "description": "Endeavour is a mid-tier silver producer with three operating mines in Mexico and Peru and a robust pipeline of exploration projects across Mexico, Chile, and the United States. With a proven track record of discovery, development, and responsible mining, Endeavour is driving organic growth and creating lasting value on its path to becoming a leading senior silver producer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Mexico",
+    "sectors": [
+     "Materials & Mining",
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "Mexico"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "First Majestic has agreed to acquire Endeavour Silver.",
+     "price": "Price quoted in the sources: US$2.6 Billion. Stake covered: 100% interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "100% interest",
+    "terms": [
+     {
+      "text": "(\"Endeavour\") (NYSE:EXK) (TSX:EDR) (FSE:EJD) are pleased to announce that they have entered into a definitive agreement (the \"Arrangement Agreement\") pursuant to which First Majestic will acquire all of the issued and outstanding common shares of Endeavour pursuant to a court-approved plan of arrangement (the \"Transaction\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm"
+     },
+     {
+      "text": "The consideration implies a total offer value of US$8.85 per common share of Endeavour based on the closing price of First Majestic's common shares on the New York Stock Exchange (the \"NYSE\") on December 15, 2026, representing a 32% premium based on each company's closing prices and a 39% premium based on each company's 20-day volume weighted average prices (\"VWAP\") on the NYSE ending December 15, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Creates the leading primary silver producer with six producing silver mines in Mexico and one producing silver mine in Peru: Combined forecast annual production of approximately 37 million ounces of silver-equivalent (\"AgEq\")1, including more than 20 million ounces of silver and approximately 175,000 ounces of gold.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm"
+     },
+     {
+      "text": "Results in a larger company with a robust balance sheet, leading trading liquidity and improved capital markets profile: The combined company will have a market capitalization of US$8.5 billion (based on current share prices), approximately US$455 million3 of average daily trading liquidity, and a strong balance sheet with more than US$1.5 billion in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Following completion of the Transaction, existing Endeavour shareholders are expected to own approximately 31% of First Majestic's shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm"
+     },
+     {
+      "text": "The combined company's enhanced financial strength, operating scale and capital markets presence provide greater flexibility to advance our growth projects, invest in exploration and deliver long-term shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/EXK-N/pressreleases/9337241/first-majestic-agrees-to-acquire-endeavour-silver-for-approximately-us2-6-billion/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "92438687a1a5": {
+   "acquirer": {
+    "name": "ServiceNow Consultancy Naitiv",
+    "role": "Acquirer / buyer",
+    "description": "Naitiv is the first AI-native, industry-intelligent ServiceNow consultancy built for insurance, banking, and financial services. Naitiv designs, implements, and operates intelligent platforms by embedding AI into architecture, data, and workflows so transformation is scalable, controlled, and repeatable. Naitiv's practice areas include Insurance Vertical Leadership, AI Platform Architecture and Governance, ITx (ITSM, ITOM, ITAM, SPM, S2P, EA), and Customer Workflows. Learn more at naitiv.com. Contact:Kevin WolfTGPRkevin@tgprllc.com",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services",
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "MavenNext",
+    "role": "Target / seller",
+    "description": "MavenNext is a long-standing ServiceNow partner about eight years in the making.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Professional Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "ServiceNow Consultancy Naitiv has agreed to acquire MavenNext.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Naitiv CEO Jon Reynolds explained to CRN why the ServiceNow consulting firm acquired MavenNext, and shared Naitiv's 2027 priorities.",
+    "overview_source": "CRN",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Was MavenNext actually looking for somebody to acquire it, or were the discussions around specifically tying up with Naitiv?",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Naitiv CEO Jon Reynolds tells CRN why the ServiceNow consulting firm acquired MavenNext, adding delivery scale, nearshore capacity and ITX expertise.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo"
+     },
+     {
+      "text": "Reynolds (pictured) described MavenNext as a ServiceNow partner roughly eight years in the making, bringing scale, delivery expertise, certifications and a strong client portfolio.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-consultancy-naitiv-acquires-mavennext-130000031.html"
+     },
+     {
+      "source": "CRN",
+      "url": "https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "bf628a09bc12": {
+   "acquirer": {
+    "name": "Newmark",
+    "role": "Acquirer / buyer",
+    "description": "Newmark Group Inc. is a global commercial real estate advisory and services firm headquartered in New York City.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Newmark_Group",
+    "country": "United States",
+    "sectors": [
+     "Real Estate & Construction",
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "ENCOR Advisors",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Newmark has agreed to acquire ENCOR Advisors.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/newmark-acquires-canadian-advisory-firm-173555422.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "3cb1b6386107": {
+   "acquirer": {
+    "name": "Bullish",
+    "role": "Acquirer / buyer",
+    "description": "Bullish (NYSE: BLSH) is an institutionally focused global digital asset platform that provides regulated market infrastructure and information services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Equiniti",
+    "role": "Target / seller",
+    "description": "Equiniti Group Limited provides stock transfer agent and pension administration services. The company's primary office is in West Sussex, United Kingdom.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Equiniti",
+    "country": "United Kingdom",
+    "sectors": []
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Bullish's proposed deal with Equiniti has cleared an approval step, but has not closed in these sources.",
+     "price": "Price quoted in the sources: $4.2 Billion.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Cryptocurrency exchange Bullish (NYSE: $BLSH) has received all the regulatory approvals needed to complete its $4.2...",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [
+     {
+      "text": "In May 2026, Bullish agreed to acquire Equiniti in a $4.2 billion transaction to create the world's leading transfer agent for digital shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "17, 2026 - Bullish (NYSE: BLSH), an institutionally focused global digital asset platform providing market infrastructure and information services, today provided an update on its previously announced acquisition of Equiniti, a leading global transfer agent and provider of mission-critical shareholder services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+     },
+     {
+      "text": "The proposed transaction, valued at $4.2 billion, aims to create the global transfer agent for digital shares and position Bullish to lead the shift toward blockchain-native capital markets infrastructure.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "17, 2026 - Bullish (NYSE: BLSH), an institutionally focused global digital asset platform providing market infrastructure and information services, today provided an update on its previously announced acquisition of Equiniti, a leading global transfer agent and provider of mission-critical shareholder services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+     },
+     {
+      "text": "Each step toward combining Bullish and Equiniti brings us closer to a market where public companies can capture the benefits of digital shares and onchain markets while keeping control of their shareholder relationships,\" said Tom Farley, CEO of Bullish.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bullish-approved-4-2-billion-154100066.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "a6b5807dd8f7": {
+   "acquirer": {
+    "name": "Transmit Security",
+    "role": "Acquirer / buyer",
+    "description": "Transmit Security is a private cybersecurity and identity and access management company based in Tel Aviv, Israel and Boston, Massachusetts. Founded by Mickey Boodaei and Rakesh Loonkar in 2014, Transmit Security provides companies with customer authentication, identity orchestra…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Transmit_Security",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "RainGuard",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Transmit Security has agreed to acquire RainGuard.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition brings RainGuard's technology for identifying AI agents through live web traffic into Transmit's security platform. The companies are also establishing a research lab to investigate offensive agentic frameworks, deepfakes and threats unfolding during live sessions.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Unit 8200 is not a positioning strategy",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/1hystrdb2"
+     },
+     {
+      "text": "The acquisition brings RainGuard's technology for identifying AI agents through live web traffic into Transmit's security platform.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/1hystrdb2"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/1hystrdb2"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/transmit-security-acquires-rainguard-ai-140000828.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "5f9217d051cf": {
+   "acquirer": {
+    "name": "Umios",
+    "role": "Acquirer / buyer",
+    "description": "Umios Corporation is a Japanese seafood company, beginning its operation in 1880, when its founder, Ikujiro Nakabe, began a fish sale business in Osaka. The company is the largest of its kind in Japan, with Nippon Suisan Kaisha and Kyokuyo Co., Ltd.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Umios",
+    "country": "Japan",
+    "sectors": [
+     "Food & Agriculture",
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "High Liner Foods",
+    "role": "Target / seller",
+    "description": "High Liner Foods Inc. is a Canadian processor and marketer of frozen seafood.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/High_Liner_Foods",
+    "country": "Canada",
+    "sectors": [
+     "Food & Agriculture",
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "Canada"
+   ],
+   "sectors": [
+    "Consumer & Retail",
+    "Food & Agriculture"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Umios has completed its acquisition of High Liner Foods.",
+     "price": "Price quoted in the sources: C$27.00. Stake covered: 45 percent stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Japan-based seafood conglomerate Umios has acquired a 45 percent stake in Canada-based microalgae grower Mara Renewables.",
+    "overview_source": "SeafoodSource",
+    "stake": "45 percent stake",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Plant-based seafood startup Oshi expands to Brazil, opens new production facility",
+      "source": "SeafoodSource",
+      "url": "https://www.seafoodsource.com/news/umios-buys-algae-producer-mara-renwables-high-liner-finalizes-its-acquisition"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "SeafoodSource",
+      "url": "https://www.seafoodsource.com/news/umios-buys-algae-producer-mara-renwables-high-liner-finalizes-its-acquisition"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/high-liner-foods-receives-final-151300160.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "25d642ca8c71": {
+   "acquirer": {
+    "name": "AstraZeneca",
+    "role": "Acquirer / buyer",
+    "description": "AstraZeneca plc (AZ) is a Swedish - British multinational pharmaceutical and biotechnology company with its headquarters at the Cambridge Biomedical Campus in Cambridge, England. It has a portfolio of products for major diseases in areas including oncology, cardiovascular, gastro…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/AstraZeneca",
+    "country": "Sweden",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Rhythm Pharmaceuticals",
+    "role": "Target / seller",
+    "description": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Sweden"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals.",
+     "price": "Price quoted in the sources: $11.2 Billion · $10.1 B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Rhythm's $11.2 billion AstraZeneca deal caps upside, while IMCIVREE sales rose 29% sequentially and early Prader-Willi data suggest expansion potential.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "terms": [
+     {
+      "text": "AstraZeneca and Rhythm Pharmaceuticals, Inc. have entered into a definitive agreement for AstraZeneca to acquire Rhythm.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm has established a global leadership position in rare MC4R pathway diseases, with proven commercial capabilities and deep scientific and clinical development expertise.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including Rhythm shareholder approval and receipt of regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Promptly after filing the definitive Proxy Statement with the SEC, Rhythm will mail the definitive Proxy Statement and a proxy card to each stockholder entitled to vote at the special meeting to consider the proposed transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "ed10a2582211": {
+   "acquirer": {
+    "name": "Guidewire",
+    "role": "Acquirer / buyer",
+    "description": "Guidewire is the platform P&C insurers trust to engage, innovate, and grow efficiently.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "hyperexponential",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Guidewire has completed its acquisition of hyperexponential.",
+     "price": "Price quoted in the sources: $1.7bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "hyperexponential develops AI-powered underwriting and pricing software for commercial and specialty P&C insurers.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Guidewire completed the acquisition of hyperexponential for a base purchase price of $1.7 billion in cash, subject to adjustments, and up to an additional $400 million in contingent consideration based on the achievement of specified recurring revenue targets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm"
+     },
+     {
+      "text": "Guidewire funded the base purchase price",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "With hyperexponential from Guidewire, AI agents work alongside underwriters and actuaries to assess individual and accumulated risk, price it, and make better decisions at greater scale and speed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm"
+     },
+     {
+      "text": "Now, with Guidewire, that work connects to the core systems where policies are issued, billed, and serviced, helping insurers write more of the business they want, with greater confidence in how it's priced, using the teams and the platform they already rely on.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Guidewire completed the acquisition of hyperexponential for a base purchase price of $1.7 billion in cash, subject to adjustments, and up to an additional $400 million in contingent consideration based on the achievement of specified recurring revenue targets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm"
+     },
+     {
+      "text": "GAAP and remains subject to change as Guidewire completes that conversion, conforms hyperexponential's accounting policies, including revenue recognition, and ARR methodology to its own, and completes its accounting for the acquisition, including the allocation of the purchase price.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "1c2338aa894e": {
+   "acquirer": {
+    "name": "Rocket Lab",
+    "role": "Acquirer / buyer",
+    "description": "Rocket Lab Corporation is a publicly traded aerospace manufacturer and launch service provider. Its Electron orbital rocket launches small satellites, and has successfully completed over 100 missions as of November 2026, making it the fastest commercially developed rocket to reac…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Iridium",
+    "role": "Target / seller",
+    "description": "Iridium Communications Inc. was a publicly traded American satellite communications company from 2009 - 2026, headquartered in McLean, Virginia.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Iridium_Communications",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Rocket Lab has completed its acquisition of Iridium.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Transformative acquisition pairs Rocket Lab's satellite manufacturing and launch capabilities with Iridium's proven, cash-generating satellite constellation, globally coordinated L-band spectrum rights, and millions of subscribers - creating a space powerhouse poised to deliver next-generation space capabilities across commercial, civil, and defense markets worldwide",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "(formerly, Nasdaq: IRDM) (\"Iridium\"), a leading provider of global voice, data, aircraft surveillance, and positioning, navigation, and timing (PNT) satellite services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In addition, as previously disclosed, $1.775 billion of term loans under Iridium's existing credit agreement, as amended, will remain outstanding following the completion of the transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "These forward-looking statements are based on Rocket Lab's current expectations, estimates and projections regarding its acquisition of Iridium and the potential benefits thereof, Rocket Lab's and Iridium's businesses and industries, management's beliefs and certain assumptions made by Rocket Lab, all of which are subject to change.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "4e2d9d6ed9f6": {
+   "acquirer": {
+    "name": "Wesbild and Richmond Hill",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Reservoir Media",
+    "role": "Target / seller",
+    "description": "Reservoir is an independent music company based in New York City and with offices in Los Angeles, Nashville, Toronto, London, Abu Dhabi, Mumbai, and Cairo.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Wesbild and Richmond Hill has agreed to acquire Reservoir Media.",
+     "price": "Price quoted in the sources: $1.2bn.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Reservoir Stockholders to Receive $11.75 per Share in Cash",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_ex99-1.htm"
+     },
+     {
+      "text": "The price represents a premium of approximately 55% to Reservoir's closing share price on February 25, 2026, the last trading day before press speculation regarding a potential transaction, and a premium of approximately 12% to the $10.50 per share initial bid proposal provided by Wesbild and Richmond Hill on March 3, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [
+     {
+      "text": "The transaction is currently expected to close in the first half of 2027, subject to the satisfaction of customary conditions, including the expiration or termination of the applicable waiting period under the Hart-Scott-Rodino Act and approval by Reservoir's stockholders (including a majority of votes cast by disinterested stockholders).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_ex99-1.htm"
+     },
+     {
+      "text": "Upon completion of the transaction, Reservoir's common stock will cease trading on the Nasdaq Global Market and Reservoir will become a privately held company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_ex99-1.htm"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "06accafee10a": {
+   "acquirer": {
+    "name": "TG Offtakes",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Dynacor",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "TG Offtakes has made a takeover offer for Dynacor. It is a bid, not a finished deal.",
+     "price": "Price quoted in the sources: $6.10 · $5.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Thursday, TG Offtakes Corp. announced a revised all-cash offer to acquire upto approximately 4.15 million common shares of Dynacor Group Inc. (DNG.TO) at $6.10 per share, up from its previously announced offer price of $5.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724102/dynacor-receives-increased-takeover-bid-from-tg-offtakes.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tg-offtakes-corp-announces-increased-115900040.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "7007818e8b50": {
+   "acquirer": {
+    "name": "Motherson",
+    "role": "Acquirer / buyer",
+    "description": "Samvardhana Motherson International Ltd is an Indian multinational manufacturer of automotive components, based in Noida, Uttar Pradesh. It makes wiring harnesses, plastic components and rearview mirrors for passenger cars.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Samvardhana_Motherson",
+    "country": "India",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "IMI and Akebono Brake",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "countries": [
+    "India",
+    "Philippines"
+   ],
+   "sectors": [
+    "Automotive"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Motherson has agreed to acquire IMI and Akebono Brake.",
+     "price": "Price quoted in the sources: $533 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transactions, carried out through Motherson Global Investments, give IMI an equity valuation of between $269m and $291m, while valuing Akebono at approximately Y38.6bn, or $242m.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Samvardhana Motherson to acquire IMI and Akebono in deals worth up to $533 million - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/motherson-to-acquire-imi-and-akebono-in-deals-valued-at-up-to-533-million/article71821632.ece"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/motherson-agrees-acquire-philippines-imi-125426859.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/motherson-to-acquire-imi-and-akebono-in-deals-valued-at-up-to-533-million/article71821632.ece"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "aeaf479f1ce7": {
+   "acquirer": {
+    "name": "Great American Outdoors Group",
+    "role": "Acquirer / buyer",
+    "description": "Great American Outdoors Group, the parent company of Bass Pro Shops and Cabela's, has agreed to acquire Sportsman's Warehouse Holdings Inc.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Sportsman's Warehouse",
+    "role": "Target / seller",
+    "description": "Sportsman's Warehouse is an American outdoor sporting goods retailer which operates in 29 states across the United States. Sportsman's Warehouse sells apparel, footwear, and gear which caters to sportsmen and sportswomen with interests in hunting, shooting, reloading, camping, fi…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Sportsman's_Warehouse",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Great American Outdoors Group has agreed to acquire Sportsman's Warehouse.",
+     "price": "Price quoted in the sources: $119M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Great American Outdoors Group, the parent company of Bass Pro Shops and Cabela's, has agreed to acquire Sportsman's Warehouse Holdings Inc. for",
+    "overview_source": "PYMNTS",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "(the \"Company\") entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with Great Outdoors Group, LLC, a Delaware limited liability company (\"Parent\"), and Summit Purchaser Sub, Inc., a Delaware corporation and an indirect wholly owned subsidiary of Parent (\"Purchaser\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Offer will initially be scheduled to remain open through the tenth business day following commencement, subject to extension under certain circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "text": "Parent's and Purchaser's obligations to consummate the Offer are not subject to a condition that any financing be received by Parent or Purchaser for the consummation of the transactions contemplated by the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+     },
+     {
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "08dcacbbbc2c": {
+   "acquirer": {
+    "name": "DoorDash",
+    "role": "Acquirer / buyer",
+    "description": "DoorDash, Inc. is an American company operating online food ordering and food delivery.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/DoorDash",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail",
+     "Food & Agriculture"
+    ]
+   },
+   "target": {
+    "name": "Instacart",
+    "role": "Target / seller",
+    "description": "Maplebear Inc., doing business as Instacart, is an American retail media and delivery company based in San Francisco that operates a grocery delivery and pick-up service in the United States and Canada accessible via a website and mobile app. It allows customers to order grocerie…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Instacart",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "DoorDash has agreed to acquire Instacart.",
+     "price": "Price quoted in the sources: $17 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sen. Elizabeth Warren leads a trio of lawmakers calling on DoorDash to turn over more information on its proposed $17 billion Instacart acquisition.",
+    "overview_source": "WWD",
+    "stake": "",
+    "terms": [
+     {
+      "text": "In October, we announced that DoorDash has agreed to acquire Instacart in a deal that will help local businesses compete, offer customers more choice and savings, and create more opportunities for shoppers and Dashers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/d500061d425.htm"
+     },
+     {
+      "text": "No offer of securities, including the shares of DoorDash common stock to be issued as part of the merger consideration in the Proposed Transaction, shall be made except by means of a prospectus meeting the requirements of Section 10 of the Securities Act of 1933, as amended, and otherwise in accordance with applicable law.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/d500061d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Am I going to get kicked off both platforms?",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/d500061d425.htm"
+     },
+     {
+      "text": "Customers will have more options and more savings, leading to more orders, and ultimately more earning opportunities for Dashers and shoppers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/d500061d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "While the deal isn't expected to close until late 2027 or the first half of 2028, we know you may have questions about what this will mean for you.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/d500061d425.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/d500061d425.htm"
+     },
+     {
+      "source": "WWD",
+      "url": "https://wwd.com/sourcing-journal/logistics/doordash-instacart-deal-elizabeth-warren-delievery-acquisition-inquiry-1239503073/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "c1193adc2a74": {
+   "acquirer": {
+    "name": "Korean Air",
+    "role": "Acquirer / buyer",
+    "description": "Korean Air is the flag carrier of South Korea and its largest airline based on fleet size, international destinations, and international flights. It is owned by the Hanjin Group.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Korean_Air",
+    "country": "South Korea",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "Asiana Airlines",
+    "role": "Merger partner",
+    "description": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
+    "country": "South Korea",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "South Korea"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Korean Air has completed its acquisition of Asiana Airlines.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "A Korean Air aircraft waits on the domestic terminal apron at Seoul's Gimpo International Airport on Dec. 15. Yonhap News Agency Synergies of Merged Korean Air [Financial News] As Korean Air and Asiana Airlines merge, flights from Incheon to New Y",
+    "overview_source": "The Financial News",
+    "stake": "",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Central Asia Eurasian leaders sign expanded Trump route deal",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612161516291835"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "ef1fd9386ed1": {
+   "acquirer": {
+    "name": "GSK",
+    "role": "Acquirer / buyer",
+    "description": "GSK plc is a British multinational pharmaceutical and biotechnology company. It was established in 2000 by a merger of Glaxo Wellcome and SmithKline Beecham, which was itself a merger of a number of pharmaceutical companies around the Smith, Kline & French firm.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/GSK_plc",
+    "country": "United Kingdom",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Clement Therapeutics",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "GSK has agreed to acquire Clement Therapeutics.",
+     "price": "Price quoted in the sources: $1.4 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "GSK (GSK) has entered into a definitive agreement to acquire Clement Therapeutics, a portfolio company of TCG Labs Soleil, in a transaction valued at up to approximately $1.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723959/gsk-to-acquire-clement-therapeutics-in-1-4-billion-deal-for-experimental-respiratory-drug.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "ab341a8b9619": {
+   "acquirer": {
+    "name": "Barclays",
+    "role": "Acquirer / buyer",
+    "description": "Barclays PLC is a British multinational universal bank, headquartered in London, England. Barclays operates as five divisions: the UK Consumer Bank, UK Corporate Bank, Private Bank and Wealth Management (PBWM), Investment Bank, and the US Consumer Bank.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Barclays",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services",
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Investec's UK Corporate Broking And Equities Business",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United Kingdom",
+    "South Africa"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Barclays has agreed to acquire Investec's UK Corporate Broking And Equities Business.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "British financial services company Barclays announced on Thursday that it plans to buy the UK broking and equities unit of Investec Bank. Barclays said that it has entered into an agreement to acquire the UK Corporate Broking and Equities franchise of Investec Bank, part of the London and Johannesburg-based specialist bank Investec.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-buys-investecs-uk-broking-083324938.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "d7338cf1001a": {
+   "acquirer": {
+    "name": "Energy Services of America",
+    "role": "Acquirer / buyer",
+    "description": "Energy Services of America Corporation (NASDAQ: ESOA), headquartered in Huntington, WV, is a contractor and service company that operates primarily in the mid-Atlantic and Central regions of the United States and provides services to customers in the natural gas, petroleum, water distribution, automotive, chemical, and power industries. Energy Services employs 1,000+ employees on a regular basis. The Company's core values are safety, quality, and production. Contact",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities",
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "Pritchard Electric",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Energy Services of America has agreed to acquire Pritchard Electric.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Energy Services of America Corp. (ESOA), a contractor and service company, on Wednesday announced that it has entered into a definitive agreement to acquire Pritchard Electric Company, Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "terms": [
+     {
+      "text": "HUNTINGTON, W.Va., December 16, 2026 /PRNewswire/ -- Energy Services of America Corporation (the \"Company\" or \"Energy Services\") (Nasdaq: ESOA), today announced it has entered into a definitive Stock Purchase Agreement to acquire all outstanding shares of Pritchard Electric Company, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm"
+     },
+     {
+      "text": "The sellers bear the economic effect of a common-stock price below $8.00 per share, and the Company, at the direction of its independent committee, may terminate the agreement if the price falls below that floor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Expands Industrial Electrical Capabilities and Strengthens Regional Presence",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm"
+     },
+     {
+      "text": "The proposed acquisition would expand Energy Services' industrial electrical contracting capabilities and complement the industrial construction operations of its wholly owned subsidiary, Nitro Construction Services, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "At closing, Energy Services will issue common stock with an indicated value of $7,500,000, calculated using the Nasdaq closing price on the trading day before closing, subject to a maximum of 937,500 shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm"
+     },
+     {
+      "text": "Ankura Capital Advisors, LLC delivered an opinion to the independent committee regarding the fairness, from a financial point of view, to the Company and its stockholders unaffiliated with the sellers of the consideration to be paid, subject to the assumptions, limitations and qualifications contained in that opinion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723878/energy-services-of-america-to-buy-pritchard-electric.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "99b1ed1b677d": {
+   "acquirer": {
+    "name": "SRX Global and CER 1236 LLC",
+    "role": "Acquirer / buyer",
+    "description": "SRX Global is an AI-driven platform focused on generating long-term shareholder value through investments in high-conviction operating companies, strategic assets, and technology-enabled opportunities. The Company leverages proprietary technology, data analytics, and disciplined capital allocation to identify and manage investments across multiple sectors. About CERo Therapeutics, Inc.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "CERo Therapeutics",
+    "role": "Target / seller",
+    "description": "CERo Therapeutics, Inc., a subsidiary of SRX Global Inc., is an innovative immunotherapy company advancing the development of engineered T cell therapeutics for the treatment of cancer. CERo's proprietary approach to T cell engineering is designed to integrate characteristics of innate and adaptive immunity into a single therapeutic construct intended to engage multiple immune mechanisms against cancer. CERo refers to these engineered cells as Chimeric Engulfment Receptor T cells (\"CER-T\"). CERo's lead investigational product candidate, CER-1236, is being evaluated in hematologic malignancies.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "SRX Global and CER 1236 LLC has completed its acquisition of CERo Therapeutics.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [
+     {
+      "text": "(NYSE American: SRXH) (the \"Company\" or \"SRX\"), an AI-enabled platform dedicated to generating long-term shareholder value through investments in high-conviction operating companies and strategic assets, today announced that it has completed its acquisition of CERo Therapeutics, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/ex99-1.htm"
+     },
+     {
+      "text": "CERo's approach to engineered T cell therapeutics and the clinical progress the team has made with CER-1236 make it a compelling addition to our platform.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "(NYSE American: SRXH) (the \"Company\" or \"SRX\"), an AI-enabled platform dedicated to generating long-term shareholder value through investments in high-conviction operating companies and strategic assets, today announced that it has completed its acquisition of CERo Therapeutics, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/ex99-1.htm"
+     },
+     {
+      "text": "SRX Global is an AI-driven platform focused on generating long-term shareholder value through investments in high-conviction operating companies, strategic assets, and technology-enabled opportunities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/ex99-1.htm"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420696/0/en/srx-global-and-cer-1236-llc-complete-acquisition-of-cero-therapeutics-vzbq6m"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "bebca00387d4": {
+   "acquirer": {
+    "name": "AppLovin",
+    "role": "Acquirer / buyer",
+    "description": "AppLovin Corporation is an American mobile technology advertising company headquartered in Palo Alto, California. Founded in 2012, the company provides end to end advertising solutions for businesses to reach, monetize and grow their audiences.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/AppLovin",
+    "country": "United States",
+    "sectors": [
+     "Technology",
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Criteo",
+    "role": "Target / seller",
+    "description": "Criteo S.A. is an advertising technology company.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Criteo",
+    "country": "France",
+    "sectors": [
+     "Technology",
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "United States",
+    "France"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AppLovin has made a takeover offer for Criteo. It is a bid, not a finished deal.",
+     "price": "Price quoted in the sources: $1.5 billion.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "AppLovin is flexing its muscles as publicly traded adtech companies struggle to impress Wall Street.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bringing Criteo's commerce intelligence platform together with AppLovin's AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "As we move through this process, we remain focused on serving our clients and executing our strategy.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Our expectations and beliefs regarding these matters may not materialize, and actual results in future periods are subject to risks and uncertainties, including changes in our plans or assumptions, which could cause actual results to differ materially from those projected.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "These forward-looking statements are subject to risks, uncertainties and other factors, including, among others: Criteo's failure to obtain the required stockholder vote to adopt the proposals needed to complete the Transaction or the U.S.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "3586d4541470": {
+   "acquirer": {
+    "name": "Sysco",
+    "role": "Acquirer / buyer",
+    "description": "Sysco is an American multinational corporation that sells, markets, and distributes food products to restaurants, healthcare and educational facilities, sports stadiums, and other venues that serve food. It also sells foodservice supplies and equipment.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Sysco",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Jetro Restaurant Depot",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sysco has completed its acquisition of Jetro Restaurant Depot.",
+     "price": "Price quoted in the sources: $29.1B · $29B.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Another split vote forced the two-member Federal Trade Commission to close its investigation Wednesday into Sysco Corp.'s plans to buy restaurant food distributor rival Jetro Restaurant Depot, the same day Sysco announced they had completed the deal with a $29.1 billion enterprise value.",
+    "overview_source": "Law360",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Under the terms of the merger agreement, holders of Sysco Corporation common stock received one share of Sysco common stock in exchange for each share of Sysco Corporation common stock, and equity holders of Jetro Restaurant Depot received, in the aggregate, $21.6 billion in cash, subject to customary adjustments, and 91.5 million shares of Sysco Holdings common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "These statements include, among other things, statements about our future financial performance and results, business strategy, plans, goals and objectives, and other statements that are not historical facts, including expectations regarding our future growth, including accretion, potential synergies, earnings per share, and the other anticipated benefits of the acquisition of Jetro Restaurant Depot.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Transaction Combines Two Complementary Food-Away-From-Home Industry Leaders to Create Preeminent U.S.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "Multi-Channel Foodservice Distribution Platform",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Under the terms of the merger agreement, holders of Sysco Corporation common stock received one share of Sysco common stock in exchange for each share of Sysco Corporation common stock, and equity holders of Jetro Restaurant Depot received, in the aggregate, $21.6 billion in cash, subject to customary adjustments, and 91.5 million shares of Sysco Holdings common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "Such forward-looking statements reflect the views of management at the time such statements are made and are subject to a number of risks, uncertainties, estimates, and assumptions, including those outside of Sysco's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "source": "Law360",
+      "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "da6eac2022e6": {
+   "acquirer": {
+    "name": "Glow Holdings",
+    "role": "Acquirer / buyer",
+    "description": "Glow Holdings, Inc. (OTCID: GLOH) is a Nevada-incorporated technology holding company focused on the acquisition, modernization, development and commercialization of software technologies and intellectual property. Through its Acquire, Modernize and Scale strategy, the Company seeks to expand its capabilities across artificial intelligence, intelligent automation, enterprise software, operational analytics and systems integration. Glow's growth strategy combines technology development, strategic acquisitions and international market expansion, with a geographic focus on the United States and Latin America.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Quantum Stratos Mining Software and Intellectual Property Assets",
+    "role": "Target / seller",
+    "description": "(OTCID: GLOH) is a Nevada-incorporated technology holding company focused on the acquisition, modernization, development and commercialization of software technologies and intellectual property.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology",
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Technology",
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Glow Holdings has completed its acquisition of Quantum Stratos Mining Software and Intellectual Property Assets.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "LAS VEGAS, NV - December 16, 2026 (NEWMEDIAWIRE) - Glow Holdings, Inc. (OTCID: GLOH) (\"Glow\" or the \"Company\"), a technology holding company focused on the acquisition, modernization, development and commercialization of software technologies and int...",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Under the definitive Intellectual Property Purchase Agreement, the purchase consideration consists of US$100,000 in cash and 10,000,000 restricted shares of Glow's common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm"
+     },
+     {
+      "text": "The agreement provides for payment of the cash consideration and issuance of the restricted shares within ten calendar days following closing, subject to applicable legal and regulatory requirements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Scale. strategy, expanding the Company's technology portfolio beyond enterprise software into specialized applications for the mining and natural-resource industries.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm"
+     },
+     {
+      "text": "Expands Glow's portfolio into mining technology, alongside its Wabiam assets",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The agreement provides for payment of the cash consideration and issuance of the restricted shares within ten calendar days following closing, subject to applicable legal and regulatory requirements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm"
+     },
+     {
+      "text": "Execution of the Company's development and commercialization strategy remains subject to technical evaluation, available capital, applicable regulatory requirements and prevailing market conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/glow-holdings-completes-acquisition-quantum-125333276.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "896b8e695a6b": {
+   "acquirer": {
+    "name": "Harmony Biosciences",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Neurelis",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Harmony Biosciences has agreed to acquire Neurelis.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Harmony to Acquire Neurelis for $585 Million in Cash from its Balance Sheet, Plus Future Milestones; Immediately Accretive to EPS, Enabling Additional Strategic Transactions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "(Nasdaq: HRMY) and Neurelis, Inc. today announced a definitive agreement under which Harmony will acquire Neurelis, solidifying epilepsy as an additional strategic CNS franchise and adding a second commercial product.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "VALTOCO® (diazepam nasal spray) is the Market-Leading Immediate Use Seizure Medication with Net Sales of $311 Million in 2025 and $272 Million through Q3 2026",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "Together with WAKIX®, Transforms Harmony into a Multi-Product, Multi-Franchise CNS Leader with Diversified and Growing Revenues to Self-Fund its Pipeline and Drive Long-Term Value Creation",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Under the terms of the agreement, Harmony will acquire all of the outstanding capital stock of Neurelis for $585 million in cash (subject to customary adjustments), payable at closing, plus additional contingent payments payable upon achievement of certain net sales and commercial milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "The transaction, which has been approved by the boards of directors of both companies, is expected to close in the first quarter of 2027, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-acquire-neurelis-establishing-120000555.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "2e1f0a2eee56": {
+   "acquirer": {
+    "name": "Hausch & Company",
+    "role": "Acquirer / buyer",
+    "description": "Headquartered in Elgin, IL, Hausch & Co. (\"Hausch\") is a provider of outsourced insurance services, including third-party administration (\"TPA\") and claims adjusting. Hausch is focused on serving property & casualty (\"P&C\") insurance carriers and syndicates, including a strong presence with Lloyd's of London syndicates doing business in the United States. For more information, please visit: www.hauschco.com. View source version on businesswire.com: https://www.businesswire.com/news/home/20261215113130/en/",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services",
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "Capstone ISG Inc",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Hausch & Company has agreed to acquire Capstone ISG Inc.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal is VSS Capital Partners' first add-on acquisition since backing Hausch, the Illinois-based TPA, less than 12 months ago",
+    "overview_source": "Insurance Business",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/hausch-company-acquires-capstone-isg-140000703.html"
+     },
+     {
+      "source": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/hausch-and-company-acquires-capstone-isg-in-lloyds-claims-push-601299.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "92b160236d9c": {
+   "acquirer": {
+    "name": "WeBuy",
+    "role": "Acquirer / buyer",
+    "description": "WEBUY GLOBAL LTD. (Nasdaq: WBUY) is a technology-enabled travel services company operating across Southeast Asia. The Company provides curated leisure travel experiences, cross-border tour services, premium travel offerings, customized travel solutions, and region-wide travel-related services for customers in Indonesia, Singapore, and international markets. Webuy is focused on developing an integrated travel platform incorporating AI, service excellence, and strong regional supplier relationships and operating capabilities. For more information, visit www.webuy.global.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Hongly Group",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Malaysia",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "Malaysia"
+   ],
+   "sectors": [
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "WeBuy has agreed to acquire Hongly Group.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% STAKE.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "49% STAKE",
+    "terms": [
+     {
+      "text": "(Nasdaq: WBUY) today announced that it has signed a definitive agreement to acquire approximately 49% of Hongly Group Sdn.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "Bhd., a Kuala Lumpur-based company, for total consideration of US$1.786 million, payable mainly in Webuy's Class A ordinary shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "We believe Webuy's AI Agents would match customers reached through Hongly's network with trips from its worldwide travel portfolio, help them book and support them before, during and after travel.Webuy intends to use its strategic equity partnership with Hongly as a model for expanding into other Southeast Asian markets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "We see Malaysia as a possible model for expanding in Southeast Asia.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Webuy shares issued as consideration will be subject to a six-month contractual lock-up beginning on the date of issuance.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "Closing is subject to the conditions set out in the definitive agreement, including execution of a shareholders' agreement and receipt of required approvals, and there can be no assurance that the transaction will be completed.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "09c82ec72ffd": {
+   "acquirer": {
+    "name": "Nocopi Technologies",
+    "role": "Acquirer / buyer",
+    "description": "nocopi.com) Nocopi Technologies, headquartered in King of Prussia, PA, is a specialty materials and chemicals company that develops, manufactures and licenses proprietary inks, coatings and chemical formulations. Through its operations in Pennsylvania, Missouri and Indiana, the Company serves customers across a broad range of industrial, commercial and environmental end markets.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Chemicals"
+    ]
+   },
+   "target": {
+    "name": "InTerraChem",
+    "role": "Target / seller",
+    "description": "InTerraChem develops and manufactures proprietary specialty chemicals for commercial customers in energy production, used oil recycling and wastewater treatment, with more than 90% of its revenue derived from proprietary or trade-secret formulations.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Chemicals",
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Chemicals",
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Nocopi Technologies has completed its acquisition of InTerraChem.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "By Brian Lantier, CFA OTCQB: NNUP READ THE FULL NNUP RESEARCH REPORT Nocopi Announces Second Acquisition of 2026 In early December, Nocopi Technologies (OTCQB: NNUP) announced its second acquisition of 2026, which reinforces our belief that the company has identified a repeatable formula for acquiring unique specialty materials and chemicals companies. Nocopi is exiting 2026 as a materially",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Winger, Nocopi Technologies' Chairman and Chief Executive Officer, commented, \"We are pleased to acquire InTerraChem and further expand our specialty formulation operations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001586/ex99x1.htm"
+     },
+     {
+      "text": "The aggregate purchase price for the transaction was $3.7 million, consisting of $2.0 million for the business and $1.7 million for the real estate.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001586/ex99x1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Acquisition expands Nocopi Technologies into proprietary, repeat-purchase specialty chemicals serving energy production and processing, used oil recycling, and wastewater treatment markets",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001586/ex99x1.htm"
+     },
+     {
+      "text": "InTerraChem gains Nocopi Technologies' R&D and formulation expertise, administrative support, and capital to accelerate growth",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001586/ex99x1.htm"
+     }
+    ],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001586/ex99x1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nnup-sticking-formula-nocopi-completes-140200795.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "c73e5e4991d2": {
+   "acquirer": {
+    "name": "Affle",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Perion",
+    "role": "Merger partner",
+    "description": "Perion is an advanced technology leader redefining advertising through AI-native infrastructure, delivering real-time media execution across CTV, digital out-of-home, commerce and retail media, social and digital environments. Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale. For more information, visit www.perion.com",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Media & Telecom",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Israel"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Affle and Perion have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "(\"Perion\" or the \"Company\") (Nasdaq & TASE: PERI), an advanced technology leader solving for the complexities of digital advertising through AI-native execution infrastructure, today announced the expiration of the \"go-shop\" period under the previously announced Agreement and Plan of Merger, dated November 1, 2026 (the \"Merger Agreement\"), by and among Perion, Affle 3IL Ltd.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "(\"Parent\") and Affle 3IL Investco Ltd., a wholly owned subsidiary of Parent, pursuant to which Parent will acquire Perion for $11.70 per share in cash (the \"Merger\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "As a result of this determination, Perion is permitted, subject to compliance with the provisions of the Merger Agreement, to continue to furnish information to, and engage in further discussions and negotiations with, the Excluded Party.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "The Competing Proposal is non-binding and is subject to several conditions, including completion of confirmatory due diligence, delivery of executed equity and debt financing commitments, the negotiation and execution of a mutually acceptable definitive merger agreement and the receipt of required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "9b947d906e19": {
+   "acquirer": {
+    "name": "Core & Main",
+    "role": "Acquirer / buyer",
+    "description": "Core & Main, headquartered in St. Louis, Missouri, distributes products used for water, wastewater, storm drainage, and fire protection in the United States.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Core_%26_Main",
+    "country": "United States",
+    "sectors": []
+   },
+   "target": {
+    "name": "Gajeske",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Core & Main has agreed to acquire Gajeske.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/15/3422123/0/en/gulfstar-group-announces-the-acquisition-of-gajeske-by-core-main-zppfrw"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gulfstar-group-announces-acquisition-gajeske-203200894.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "b1e60b9b88e7": {
+   "acquirer": {
+    "name": "Santacruz Silver",
+    "role": "Acquirer / buyer",
+    "description": "Santacruz Silver Mining Ltd. is engaged in the operation, acquisition, exploration, and development of mineral properties across Latin America. In Bolivia, Santacruz operates the Bolivar, Porco, and Caballo Blanco mining complexes, with Caballo Blanco comprising the Tres Amigos and Colquechaquita mines. The Reserva mine, whose production is provided to the San Lucas ore sourcing and trading business, is also located in Bolivia. Additionally, Santacruz oversees the Soracaya exploration project. In Mexico, Santacruz operates the Zimapan mine. About Southern Silver Exploration Corp.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Southern Silver",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Santacruz Silver has agreed to acquire Southern Silver.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Under the terms of the Arrangement Agreement, each Southern Silver Share will be exchanged for 0.0342 of a common share (each, a \"Santacruz Share\") of Santacruz (the \"Exchange Ratio\") at the effective time of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/ex99-1.htm"
+     },
+     {
+      "text": "The Exchange Ratio implies consideration of C$0.41 per Southern Silver Share based on the closing price of Santacruz Shares on the Toronto Stock Exchange (the \"TSX\") as at December 2, 2026, the last trading day before announcement of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Creation of a Leading, Growth-Oriented and Diversified Silver Producer in Latin America",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/ex99-1.htm"
+     },
+     {
+      "text": "Establishes a larger-scale silver producer with four operating mines across Mexico and Bolivia, delivering approximately 14.4 million AgEq1 ounces in 2025, complemented by two high-quality growth assets: Cerro Las Minitas and Soracaya.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Enhanced Scale, Growth Profile and Shareholder Value Creation",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/ex99-1.htm"
+     },
+     {
+      "text": "Phased Development Strategy with Lower Capex: Following completion of the Transaction, Santacruz intends to revise the development approach for Cerro Las Minitas with significantly lower upfront Capex.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/ex99-1.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9265663/santacruz-silver-announces-agreement-to-acquire-southern-silver/"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "c06ac86fca30": {
+   "acquirer": {
+    "name": "American Fusion Inc",
+    "role": "Acquirer / buyer",
+    "description": "American Fusion Inc. (OTCQB: AMFN) is an advanced energy technology company focused on the development and commercialization of next-generation compact fusion energy systems. The Company is advancing its proprietary Texatron™ Fusion Engine™, an innovative fusion energy platform designed to investigate advanced fuel cycles, compact plasma confinement and direct electrical energy conversion.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "North Texas Ranch Facility",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "American Fusion Inc has completed its acquisition of North Texas Ranch Facility.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "The remaining balance of the purchase price was financed through a loan.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/ex99x1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Strategic Acquisition Ushers in a New Era of Testing Independence, Accelerated Technology Development and Corporate Growth",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/ex99x1.htm"
+     },
+     {
+      "text": "Company Research and Testing Facility Removes Major Infrastructure Hurdle and Positions American Fusion™ for Its Next Phase of Development",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/ex99x1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The SPV and the Company intend to enter into definitive agreements, subject to approval by the Company's independent directors, under which the Company would lease the North Texas Ranch Facility or acquire it from the SPV at the SPV's cost.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/ex99x1.htm"
+     },
+     {
+      "text": "Continuing commercial discussions with prospective customers, including major data center opportunities, subject to technology validation and definitive commercial agreements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/ex99x1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/ex99x1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/american-fusion-inc-otcqb-amfn-234100160.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "8453a0a539c2": {
+   "acquirer": {
+    "name": "Affiliates of LKCM Headwater Investments",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Distribution Solutions Group",
+    "role": "Merger partner",
+    "description": "DSG is a premier multi-platform specialty distribution company providing high touch, value-added distribution solutions to the maintenance, repair & operations (MRO), the original equipment manufacturer (OEM) and the industrial technologies markets. DSG was formed through the strategic combination of Lawson Products, a leader in MRO distribution of C-parts, Gexpro Services, a leading global supply chain services provider to manufacturing customers, and TestEquity, a leader in electronic test & measurement and supply solutions. Story Continues",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Affiliates of LKCM Headwater Investments has completed its acquisition of Distribution Solutions Group.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Pursuant to the transaction, LKCM Headwater and its affiliates acquired all outstanding shares of DSG common stock not already owned by them for $35.00 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/d121289dex991.htm"
+     },
+     {
+      "text": "Holders of certificated shares and non-DTC book-entry shares will receive a letter of transmittal and instructions from the paying agent regarding receipt of the merger consideration.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/d121289dex991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "DSG is a premier multi-platform specialty distribution company providing high touch, value-added distribution solutions to the maintenance, repair & operations (MRO), the original equipment manufacturer (OEM) and the industrial technologies markets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/d121289dex991.htm"
+     },
+     {
+      "text": "DSG was formed through the strategic combination of Lawson Products, a leader in MRO distribution of C-parts, Gexpro Services, a leading global supply chain services provider to manufacturing customers, and TestEquity, a leader in electronic test & measurement and supply solutions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/d121289dex991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "At the effective time of the merger, each outstanding share of DSG common stock, other than certain excluded shares and shares as to which appraisal rights under Section 262 of the Delaware General Corporation Law have been properly demanded and not withdrawn or lost, was converted into the right to receive $35.00 in cash, without interest and subject to any required tax withholding.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/d121289dex991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/d121289dex991.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/distribution-solutions-group-completes-going-141500190.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "88951bb34660": {
+   "acquirer": {
+    "name": "Chemomab Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "Chemomab is a clinical stage biotechnology company developing innovative therapeutics for immune-fibrotic diseases with high unmet need.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Scipher Medicine",
+    "role": "Merger partner",
+    "description": "Scipher Medicine drives the probability of success at each stage of drug development, from discovery to commercialization, by leveraging AI, network biology and proprietary data through its SPECTRA™ platform. Scipher has one of the industry's largest non-oncology clinico-transcriptomic data assets and biobank. Scipher's precision medicine capabilities span therapeutic target and indication prioritization, biomarker and companion diagnostic development, and commercial precision diagnostics. These include PrismRA® and PrismTCell™. For more information, please visit www.sciphermedicine.com. Cautionary Statement Rega…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Chemomab Therapeutics's proposed deal with Scipher Medicine has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Chemomab Therapeutics Ltd. (CMMB), a clinical-stage biotechnology company developing treatments for immune-fibrotic diseases, announced on Friday that its shareholders had approved all proposals required to proceed with its merger with Scipher Medicine Corporation.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "terms": [
+     {
+      "text": "Approval and adoption of the Merger Agreement between Chemomab and Scipher, including the Merger and other transactions contemplated thereby",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm"
+     },
+     {
+      "text": "Approval of the domestication merger, including the Domestication Merger Agreement and the Amended and Restated Certificate of Incorporation, pursuant to which Chemomab will relocate its domicile from Israel to Delaware",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "After closing, the shares of the combined company's common stock are expected to commence trading on the Nasdaq Capital Market under the name Scipher Medicine Corporation and the ticker symbol \"SCIP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm"
+     },
+     {
+      "text": "After the closing, I look forward to working with my fellow combined company board members to advance our programs designed to bring the potential benefits of precision medicine to the millions of patients with immunology-related diseases.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The merger is expected to close in the first quarter of 2027, subject to customary closing conditions, including the expiration of the waiting period required by Israeli law in connection with the domestication merger (at least 30 days following shareholder approval).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm"
+     },
+     {
+      "text": "With our SPECTRA™ platform, our growing portfolio of RA treatment response tests and a nebokitug precision medicine Phase 2 trial in RA patients planned to begin in the first half of 2027, subject to closing and FDA clearance of an IND, we believe we are well-positioned for potential leadership in this promising new field with potential clinical and commercial opportunities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3720655/chemomab-therapeutics-cmmb-secures-shareholder-approval-for-merger-with-scipher-medicine.aspx"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "e73124954f01": {
+   "acquirer": {
+    "name": "USFM",
+    "role": "Acquirer / buyer",
+    "description": "S.-based mineral exploration company focused on advancing critical mineral opportunities in stable jurisdictions. On July 12, 2026, USFM entered into a merger agreement with Twin Vee PowerCats Co. (Nasdaq: VEEE). The combined company is expected to be listed on NYSE American or another national securities exchange.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Hook Lake",
+    "role": "Target / seller",
+    "description": "Hook Lake is a fully permitted, 665 square kilometre (km²) exploration-stage gold and critical metals district in the underexplored Rankin-Ennadai greenstone belt of Nunavut's Kivalliq region.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "USFM has agreed to acquire Hook Lake.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 85% interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "First drilling at Hook Lake since 1988 returned 41.15 metres of 4.66 grams per tonne (g/t) gold, plus high-grade copper, silver and zinc near surface. USFM...",
+    "overview_source": "PR Newswire",
+    "stake": "85% interest",
+    "terms": [
+     {
+      "text": "(Nasdaq: VEEE), today announced that it has signed a non-binding term sheet with Manhattan Gold Corporation Limited (ASX: MHC) (\"MHC\") to acquire up to an 85% interest in the Hook Lake Project (\"Hook Lake\" or the \"Project\") in Nunavut, Canada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000110465926131104/tm2630493d1_425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction would establish USFM in Canada with a first-mover position in the Kivalliq.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000110465926131104/tm2630493d1_425.htm"
+     },
+     {
+      "text": "An exploration camp, including tent platforms and fuel, is already on site, allowing an early start to the 2027 season.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000110465926131104/tm2630493d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The term sheet is non-binding and subject to a definitive earn-in and joint venture agreement and required approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000110465926131104/tm2630493d1_425.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000110465926131104/tm2630493d1_425.htm"
+     },
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/usfm-signs-term-sheet-to-acquire-up-to-85-of-hook-lake-a-fully-permitted-gold-and-copper-project-in-nunavut-canada-302947895.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "d1c0ff4e15b0": {
+   "acquirer": {
+    "name": "Pathstone",
+    "role": "Acquirer / buyer",
+    "description": "Pathstone, a privately owned multigenerational wealth management and family office firm serving ultra-high-net-worth families, single-family offices, and institutions across the United States, today announced its acquisition of Meridian Wealth Advisors, LLC.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Texas Investment Advisor Firm",
+    "role": "Target / seller",
+    "description": "Meridian Wealth Advisors, LLC is an Austin-based wealth and investment advisory firm founded in 2016 to provide personalized wealth management and investment advice to wealthy individuals, families and select institutions. With approximately $2 billion in assets under management across approximately 250 client relationships, Meridian provides highly personalized advice delivered through an experienced and talented team of professionals. The firm's holistic and collaborative advisory approach is rooted in the key values of integrity, humility, transparency, individuality and expertise - all of which has resonated…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Pathstone has agreed to acquire Texas Investment Advisor Firm.",
+     "price": "Price quoted in the sources: $2 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Pathstone, a privately owned multigenerational wealth management and family office firm serving ultra-high-net-worth families, single-family offices, and institutions across the United States, today announced its acquisition of Meridian Wealth Advisors, LLC.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/pathstone-expands-texas-presence-acquisition-140000136.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "931cd55cef28": {
+   "acquirer": {
+    "name": "Perficient",
+    "role": "Acquirer / buyer",
+    "description": "Perficient is the global AI and technology consulting firm disrupting the traditional consulting model. Powered by our 7,000+ advisors, engineers, and designers, Perficient implements AI-first solutions that break conventions and deliver outcomes that matter. Proudly serving clients that represent the world's most innovative brands, and in collaboration with our powerful technology partner ecosystem, we bring deep industry expertise and data-driven design to redefine how businesses run and succeed. Perficient is different. For real. Learn more at perficient.com. About Full Spectrum",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Full Spectrum Software",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Perficient has agreed to acquire Full Spectrum Software.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "ST. LOUIS & BOSTON, December 17, 2026--Perficient announced it has acquired Full Spectrum Software, LLC, a medical technology systems engineering and product development firm.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261217316564/en/Perficient-Acquires-Full-Spectrum-Software-Deepening-Healthcare-and-Medical-Device-Expertise"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/perficient-acquires-full-spectrum-software-214500533.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "dfd1b8800b21": {
+   "acquirer": {
+    "name": "Targa",
+    "role": "Acquirer / buyer",
+    "description": "Targa Resources Corp. is a leading provider of midstream services and is one of the largest independent infrastructure companies in North America. The Company owns, operates, acquires and develops a diversified portfolio of complementary domestic infrastructure assets and its operations are critical to the efficient, safe and reliable delivery of energy across the United States and increasingly to the world. The Company's assets connect natural gas and NGLs to domestic and international markets with growing demand for cleaner fuels and feedstocks. Targa is a FORTUNE 500 company and is included in the S&P 500.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Kinetik Holdings Inc",
+    "role": "Target / seller",
+    "description": "Kinetik is a fully integrated, pure-play, Permian-to-Gulf Coast midstream C-corporation operating in the Delaware Basin. Kinetik is headquartered in Houston and Midland, Texas. Kinetik provides comprehensive gathering, transportation, compression, processing and treating services for companies that produce natural gas, natural gas liquids, crude oil and water. Kinetik posts announcements, operational updates, investor information and press releases on its website, www.kinetik.com. Non-GAAP Financial Measures",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities",
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Targa has agreed to acquire Kinetik Holdings Inc.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [
+     {
+      "text": "This morning, we announced an agreement to acquire Kinetik Holdings Inc. in a cash-and-stock transaction valued at approximately $13.3 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm"
+     },
+     {
+      "text": "6 (1) Based on cash consideration and TRGP price on November 25, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Kinetik's gathering and processing assets complement our Permian Delaware system and are a natural fit for Targa.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm"
+     },
+     {
+      "text": "The Company owns, operates, acquires and develops a diversified portfolio of complementary domestic infrastructure assets and its operations are critical to the efficient, safe and reliable delivery of energy across the United States and increasingly to the world.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "We expect the transaction to close in the first quarter of 2027, subject to Kinetik shareholder approval, regulatory clearance and other customary conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm"
+     },
+     {
+      "text": "This communication includes certain \"forward-looking statements\" within the meaning of, and subject to the safe harbor created by, the U.S.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news/stocks/targa-resources-corp-to-acquire-kinetik-holdings-inc-in-an-immediately-accretive-transaction-1036808334"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "c021ffda0109": {
+   "acquirer": {
+    "name": "Allient",
+    "role": "Acquirer / buyer",
+    "description": "Allient Inc., formerly Allied Motion Technologies is an American public corporation headquartered in New York, United States that produces precision and specialty motion control components and systems for commercial, industrial, medical, vehicle, aerospace and defense markets.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Allient",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Micronix USA",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Allient has agreed to acquire Micronix USA.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/allient-acquire-micronix-usa-adding-213500880.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "04368e69410e": {
+   "acquirer": {
+    "name": "CGI",
+    "role": "Acquirer / buyer",
+    "description": "CGI is a multinational information technology consulting and software development company headquartered in Montreal, Quebec, Canada. CGI went public in 1986 with a primary listing on the Toronto Stock Exchange.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/CGI_Inc.",
+    "country": "Canada",
+    "sectors": [
+     "Technology",
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Aubay",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "France"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CGI has agreed to acquire Aubay.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "MONTREAL - CGI Inc. has signed a deal to acquire European digital services company Aubay valued at about one billion euros.",
+    "overview_source": "Toronto Star",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "c5fb4331bb35": {
+   "acquirer": {
+    "name": "Trump Media",
+    "role": "Acquirer / buyer",
+    "description": "Trump Media & Technology Group Corp. (TMTG) is an American media and technology company headquartered in Sarasota, Florida.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trump_Media_%26_Technology_Group",
+    "country": "United States",
+    "sectors": [
+     "Media & Telecom",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "TAE Technologies",
+    "role": "Merger partner",
+    "description": "TAE Technologies, Inc., formerly Tri Alpha Energy, is an American company based in Foothill Ranch, California developing aneutronic fusion power reactors. The company's designs are all based on field-reversed configurations (FRCs) for plasma confinement and are optimized to react…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/TAE_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Media & Telecom",
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trump Media has completed its acquisition of TAE Technologies.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+     }
+    ]
+   },
+   "_v": 9
+  },
+  "00fd126e6e64": {
+   "acquirer": {
+    "name": "Altria Consortium",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United Kingdom",
+    "Japan"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria Consortium.",
+     "price": "Price quoted in the sources: $36 Billion · $37 billion · $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "pages_read": [
+     {
+      "source": "The Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/business/article318599418.html"
+     }
+    ]
+   },
+   "_v": 9
+  }
+ }
+}

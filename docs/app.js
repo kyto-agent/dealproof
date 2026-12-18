@@ -13,8 +13,12 @@
   const FILTER_TITLES = {
     all: "Latest verified deals", announced: "Announced deals", completed: "Completed deals",
     approved: "Approvals & clearances", bids: "Bids & rejections", official: "Official-backed deals",
+    archive: "Previous verified deals",
   };
-  const state = { data: null, filter: "all", query: "", source: "", deferredPrompt: null, refreshing: false };
+  const state = {
+    data: null, filter: "all", query: "", country: "all", sector: "all",
+    source: "", deferredPrompt: null, facetKey: "",
+  };
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
@@ -54,23 +58,87 @@
     }
     return out + esc(src.slice(last));
   }
-  function matchesQuery(deal, q) {
-    if (!q) return true;
-    const hay = [deal.title, deal.verification, deal.kind, deal.status, deal.primary_source,
-      ...(deal.figures || []), ...(deal.sources || []).flatMap((s) => [s.name, s.domain, s.title, s.label])]
-      .join(" ").toLowerCase();
-    return q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => hay.includes(w));
+
+  function isArchived(deal) {
+    if (typeof deal.archived === "boolean") return deal.archived;
+    const gen = Date.parse(state.data && state.data.generated_at);
+    const t = Date.parse(deal.first_seen || deal.date || "");
+    return Number.isFinite(gen) && Number.isFinite(t) && gen - t > 8 * 86400000;
   }
-  function matchesFilter(deal, f) {
+  function matchesStatus(deal, f) {
     if (f === "all") return true;
+    if (f === "archive") return isArchived(deal);
     if (f === "bids") return deal.status === "bid" || deal.status === "rejected";
     if (f === "official") return Number(deal.official_count || 0) > 0;
     return deal.status === f;
   }
+  function matchesFacets(deal) {
+    if (state.country !== "all") {
+      const cs = Array.isArray(deal.countries) ? deal.countries : [];
+      if (!cs.includes(state.country)) return false;
+    }
+    if (state.sector !== "all") {
+      const ss = Array.isArray(deal.sectors) ? deal.sectors : [];
+      if (!ss.includes(state.sector)) return false;
+    }
+    return true;
+  }
+  function matchesQuery(deal, q) {
+    if (!q) return true;
+    const a = deal.acquirer || {}, t = deal.target || {}, b = deal.brief || {};
+    const hay = [
+      deal.title, deal.verification, deal.kind, deal.status, deal.primary_source,
+      ...(deal.figures || []), ...(deal.countries || []), ...(deal.sectors || []),
+      a.name, a.description, a.country, t.name, t.description, t.country,
+      b.overview, b.plain && b.plain.what, b.plain && b.plain.price,
+      ...(deal.sources || []).flatMap((s) => [s.name, s.domain, s.title, s.label]),
+    ].filter(Boolean).join(" ").toLowerCase();
+    return q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => hay.includes(w));
+  }
   function visibleDeals() {
     const deals = (state.data && Array.isArray(state.data.deals)) ? state.data.deals : [];
-    return deals.filter((d) => matchesFilter(d, state.filter) && matchesQuery(d, state.query))
+    return deals.filter((d) => matchesStatus(d, state.filter) && matchesFacets(d) && matchesQuery(d, state.query))
       .sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+  }
+
+  function populateFacets() {
+    const data = state.data;
+    if (!data) return;
+    const key = `${data.generated_at || ""}|${(data.deals || []).length}`;
+    if (state.facetKey === key) return;
+    const all = Array.isArray(data.deals) ? data.deals : [];
+    const countries = Array.from(new Set(all.flatMap((d) => d.countries || []).filter(Boolean)));
+    const sectors = Array.from(new Set(all.flatMap((d) => d.sectors || []).filter(Boolean)));
+    const order = (x) => (x.startsWith("Global") || x.startsWith("Other")) ? 1 : 0;
+    countries.sort((a, b) => order(a) - order(b) || a.localeCompare(b));
+    sectors.sort((a, b) => order(a) - order(b) || a.localeCompare(b));
+    $$(".facet-select[data-facet='country']").forEach((sel) => {
+      sel.innerHTML = `<option value="all">All countries</option>` + countries.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+      sel.value = countries.includes(state.country) ? state.country : "all";
+    });
+    $$(".facet-select[data-facet='sector']").forEach((sel) => {
+      sel.innerHTML = `<option value="all">All sectors</option>` + sectors.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+      sel.value = sectors.includes(state.sector) ? state.sector : "all";
+    });
+    state.facetKey = key;
+  }
+  function syncFacets() {
+    $$(".facet-select").forEach((sel) => { sel.value = state[sel.dataset.facet] || "all"; });
+    const cf = $("#clearFilters");
+    if (cf) cf.hidden = !(state.country !== "all" || state.sector !== "all");
+  }
+  function setFacet(kind, val) {
+    state[kind] = val || "all";
+    syncFacets();
+    render();
+  }
+  function resetFilters() {
+    state.filter = "all";
+    state.query = "";
+    state.country = "all";
+    state.sector = "all";
+    syncFacets();
+    render();
   }
 
   function renderCard(deal, i) {
@@ -95,20 +163,31 @@
       ? `<div class="conflict-note"><span aria-hidden="true">▲</span><div><b>Sources cite different figures</b>${esc(figs.join(" · ") || "Check each source")}. Nothing is averaged, converted or guessed here. Open the sources for exact terms.</div></div>`
       : "";
     const verifyIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 4.6 5.7v5.1c0 4.4 3 7.5 7.4 9.5 4.4-2 7.4-5.1 7.4-9.5V5.7L12 2.8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.6 11.8 2.2 2.2 4.5-4.7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const geo = (deal.countries || []).filter((c) => c && !c.startsWith("Global")).slice(0, 2);
+    const secs = (deal.sectors || []).filter((s) => s && !s.startsWith("Other")).slice(0, 2);
+    const geoChips = geo.map((c) => `<span class="meta-chip geo">${esc(c)}</span>`).join("") + secs.map((s) => `<span class="meta-chip sector">${esc(s)}</span>`).join("");
+    const archivedChip = isArchived(deal) ? `<span class="meta-chip archive-chip">Previous</span>` : "";
+    const hasBrief = Boolean(deal.brief && deal.brief.plain && deal.brief.plain.what);
     return `<article class="deal-card" style="--i:${Math.min(i, 8)}" data-id="${esc(deal.id)}">
       <div class="card-top">
         <span class="status-chip status-${esc(st.cls)}"><i></i>${esc(st.label)}</span>
+        ${archivedChip}
         <span class="verify-stamp" title="Verification: ${esc(deal.verification || "")}">${verifyIcon}${esc(deal.verification || "Verified")}</span>
         <time class="deal-date" datetime="${esc(deal.date || "")}" title="${esc(fmtDate(deal.date, true))}">${esc(relTime(deal.date))} · ${esc(fmtDate(deal.date))}</time>
       </div>
-      <h2 class="deal-title"><a href="${esc(safeUrl(deal.primary_url))}" target="_blank" rel="noopener noreferrer">${highlightMoney(deal.title)}<span class="arrow" aria-hidden="true">↗</span></a></h2>
+      <h2 class="deal-title"><button type="button" class="deal-title-btn" data-open-deal="${esc(deal.id)}" aria-label="Open full breakdown: ${esc(deal.title)}">${highlightMoney(deal.title)}<span class="arrow" aria-hidden="true">→</span></button></h2>
       <div class="deal-meta">
         ${figChips}
         ${deal.has_sec ? `<span class="meta-chip sec">SEC filing</span>` : ""}
         <span class="meta-chip kind">${esc(deal.kind || "Deal")}</span>
+        ${geoChips}
         ${Number(deal.official_count || 0) > 0 && Number(deal.news_count || 0) > 0 ? `<span class="meta-chip">${esc(deal.official_count)} official · ${esc(deal.news_count)} news</span>` : `<span class="meta-chip">${esc(deal.news_count || sources.length)} credible outlets</span>`}
       </div>
       ${conflictBox}
+      <div class="card-actions">
+        <button type="button" class="deal-open-btn" data-open-deal="${esc(deal.id)}">${hasBrief ? "Read full breakdown" : "Open deal"} <span aria-hidden="true">→</span></button>
+        <span class="card-action-note">Both sides, price, status and next steps in plain English</span>
+      </div>
       <div class="receipts">
         <div class="receipts-head"><span>Receipts</span><span class="receipt-count">${sources.length} source${sources.length === 1 ? "" : "s"}</span></div>
         <div class="source-row">${pills}</div>
@@ -123,36 +202,43 @@
   function render() {
     const data = state.data;
     if (!data) return;
+    populateFacets();
     const all = Array.isArray(data.deals) ? data.deals : [];
-    const qFiltered = all.filter((d) => matchesQuery(d, state.query));
-    const count = (f) => qFiltered.filter((d) => matchesFilter(d, f)).length;
-    const counts = { all: qFiltered.length, announced: count("announced"), completed: count("completed"), approved: count("approved"), bids: count("bids"), official: count("official") };
-    const ids = { all: ["countAll", "mCountAll"], announced: ["countAnnounced"], completed: ["countCompleted"], approved: ["countApproved"], bids: ["countBids"], official: ["countOfficial"] };
+    const base = all.filter((d) => matchesQuery(d, state.query) && matchesFacets(d));
+    const count = (f) => base.filter((d) => matchesStatus(d, f)).length;
+    const counts = {
+      all: base.length, announced: count("announced"), completed: count("completed"),
+      approved: count("approved"), bids: count("bids"), official: count("official"), archive: count("archive"),
+    };
+    const ids = { all: ["countAll", "mCountAll"], announced: ["countAnnounced"], completed: ["countCompleted"], approved: ["countApproved"], bids: ["countBids"], official: ["countOfficial"], archive: ["countArchive"] };
     Object.entries(ids).forEach(([k, arr]) => arr.forEach((id) => { const el = document.getElementById(id); if (el) el.textContent = counts[k]; }));
     const shown = visibleDeals();
-    $("#feedTitle").textContent = FILTER_TITLES[state.filter] || "Latest verified deals";
+    const titleParts = [];
+    titleParts.push(FILTER_TITLES[state.filter] || "Latest verified deals");
+    if (state.country !== "all") titleParts.push(state.country);
+    if (state.sector !== "all") titleParts.push(state.sector);
+    $("#feedTitle").textContent = titleParts.join(" · ");
     $("#resultCount").textContent = `${shown.length} deal${shown.length === 1 ? "" : "s"}`;
     const list = $("#dealsList");
     if (shown.length) {
       list.innerHTML = shown.map(renderCard).join("");
     } else {
       list.innerHTML = `<div class="feed-empty"><h3>${all.length ? "No matching deals" : "No verified deals yet"}</h3>
-        <p>${all.length ? "Try a different company name or clear the active filter. Only deals passing the two-source rule are listed." : "The collector refreshes every 30 minutes. No deal is shown until multiple credible sources agree or an official filing is matched with news."}</p>
-        ${all.length ? `<button type="button" class="chrome-btn" id="emptyClear">Clear filters</button>` : ""}</div>`;
-      const ec = $("#emptyClear");
-      if (ec) ec.addEventListener("click", () => { setFilter("all"); setQuery(""); });
+        <p>${all.length ? "Try a different company name or clear the active filters. Only deals passing the two-source rule are listed." : "The collector refreshes every 30 minutes. No deal is shown until multiple credible sources agree or an official filing is matched with news."}</p>
+        ${all.length ? `<button type="button" class="chrome-btn" id="emptyClear">Clear all filters</button>` : ""}</div>`;
     }
-    // stats
     const s = data.stats || {};
     const dealsCount = s.deals != null ? s.deals : all.length;
     const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
     set("statDeals", fmtNum(dealsCount)); set("mStatDeals", fmtNum(dealsCount));
-    set("statSources", fmtNum(s.source_links != null ? s.source_links : all.reduce((n, d) => n + (d.sources || []).length, 0)));
-    set("mStatSources", fmtNum(s.source_links != null ? s.source_links : all.reduce((n, d) => n + (d.sources || []).length, 0)));
-    set("statOutlets", fmtNum(s.outlets != null ? s.outlets : new Set(all.flatMap((d) => (d.sources || []).map((x) => x.domain))).size));
-    set("mStatOutlets", fmtNum(s.outlets != null ? s.outlets : new Set(all.flatMap((d) => (d.sources || []).map((x) => x.domain))).size));
+    const srcLinks = s.source_links != null ? s.source_links : all.reduce((n, d) => n + (d.sources || []).length, 0);
+    const outletCount = s.outlets != null ? s.outlets : new Set(all.flatMap((d) => (d.sources || []).map((x) => x.domain))).size;
+    set("statSources", fmtNum(srcLinks)); set("mStatSources", fmtNum(srcLinks));
+    set("statOutlets", fmtNum(outletCount)); set("mStatOutlets", fmtNum(outletCount));
     set("statOfficial", fmtNum(s.official_deals != null ? s.official_deals : all.filter((d) => d.official_count > 0).length));
-    set("statsWindow", `Last ${data.window_days || 7} days`);
+    const arc = s.archived_deals != null ? s.archived_deals : all.filter(isArchived).length;
+    const rec = s.recent_deals != null ? s.recent_deals : (all.length - arc);
+    set("statsWindow", arc ? `${rec} recent · ${arc} previous` : `Last ${data.window_days || 7} days`);
     set("statsChecked", `${fmtNum(s.leads_checked || 0)} leads checked`);
     const updated = data.generated_at || "";
     const ageMin = (Date.now() - Date.parse(updated)) / 60000;
@@ -174,38 +260,146 @@
     const ms = $("#methodStats");
     if (ms) {
       ms.innerHTML = [
-        `Last sweep: ${fmtDate(updated, true)}`, `Window: last ${data.window_days || 7} days`,
-        `${fmtNum(dealsCount)} verified deals`, `${fmtNum(s.source_links || 0)} source links`,
-        `${fmtNum(s.outlets || 0)} outlets`, `${fmtNum(s.leads_checked || 0)} leads checked`,
-        `${fmtNum(s.relevance_filtered || 0)} M&A leads filtered`, "Refresh: every 30 min via GitHub Actions",
-        "No generative model in the collector"
+        `Last sweep: ${fmtDate(updated, true)}`, `Live window: last ${data.window_days || 7} days`,
+        `${fmtNum(dealsCount)} verified deals (${fmtNum(rec)} recent, ${fmtNum(arc)} previous)`,
+        `${fmtNum(srcLinks)} source links`, `${fmtNum(outletCount)} outlets`,
+        `${fmtNum(s.leads_checked || 0)} leads checked`, `${fmtNum(s.relevance_filtered || 0)} M&A leads filtered`,
+        "Refresh: every 30 min via GitHub Actions",
+        "Deal briefings are assembled from source facts, not written by an AI model",
       ].map((x) => `<span>${esc(x)}</span>`).join("");
     }
-    // filter active states
     $$("#filterList .filter-btn").forEach((b) => b.classList.toggle("active", b.dataset.filter === state.filter));
     $$("#mobileChips .m-chip").forEach((b) => b.classList.toggle("active", b.dataset.filter === state.filter));
     $$(".bottom-nav .bn-item").forEach((b) => b.classList.toggle("active", b.dataset.filter && b.dataset.filter === state.filter));
-    syncSearchInputs();
+    $$(".search-box input").forEach((inp) => { if (inp.value.trim() !== state.query) inp.value = state.query; });
+    $$(".search-clear").forEach((b) => { b.hidden = !state.query; });
+    syncFacets();
   }
 
-  function setFilter(f) {
-    state.filter = f;
-    render();
-    if (window.innerWidth <= 960) {
-      const feed = $(".feed-head");
-      if (feed) { const y = feed.getBoundingClientRect().top + window.scrollY - 125; if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" }); }
-    }
+  function partyCard(p, fallbackRole) {
+    const hasName = Boolean(p && p.name);
+    const name = hasName ? esc(p.name) : "Not named in the verified headlines";
+    const role = esc((p && p.role) || fallbackRole);
+    const desc = p && p.description
+      ? esc(p.description)
+      : "The verified sources don't describe this company yet. Open the filing or article links below for background.";
+    const tags = [];
+    if (p && p.country) tags.push(p.country);
+    (p && Array.isArray(p.sectors) ? p.sectors : []).forEach((s) => { if (s && !tags.includes(s)) tags.push(s); });
+    const descSrc = p && p.description ? (
+      p.description_source === "Wikipedia" && p.description_url
+        ? `<p class="party-desc-src">Background from <a href="${esc(safeUrl(p.description_url))}" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a></p>`
+        : p.description_source === "Linked sources"
+          ? `<p class="party-desc-src">Taken from the linked sources below.</p>`
+          : ""
+    ) : "";
+    return `<div class="party-card ${hasName ? "" : "party-missing"}">
+      <div class="party-role">${role}</div>
+      <h4>${name}</h4>
+      <p class="party-desc">${desc}</p>
+      ${descSrc}
+      ${tags.length ? `<div class="party-tags">${tags.map((t) => `<span class="meta-chip">${esc(t)}</span>`).join("")}</div>` : ""}
+    </div>`;
   }
-  function setQuery(q) {
-    state.query = q.trim();
-    render();
+
+  function quoteSection(title, subtitle, quotes, emptyText) {
+    const rows = (quotes || []).map((q) => `<blockquote class="source-quote">
+      <p>“${esc(q.text)}”</p>
+      <cite>${q.url ? `<a href="${esc(safeUrl(q.url))}" target="_blank" rel="noopener noreferrer">${esc(q.source || "Source")} ↗</a>` : esc(q.source || "Source")}</cite>
+    </blockquote>`).join("");
+    return `<section class="brief-section">
+      <h3>${esc(title)}</h3>
+      ${subtitle ? `<p class="brief-section-sub">${esc(subtitle)}</p>` : ""}
+      ${rows || `<div class="brief-empty">${esc(emptyText || "The linked sources do not add more detail here yet.")}</div>`}
+    </section>`;
   }
-  function syncSearchInputs() {
-    [["searchInput", "searchClear"], ["mobileSearchInput", "mobileSearchClear"]].forEach(([inpId, clrId]) => {
-      const inp = document.getElementById(inpId), clr = document.getElementById(clrId);
-      if (inp && inp.value !== state.query) inp.value = state.query;
-      if (clr) clr.hidden = !state.query;
-    });
+
+  function renderDealDialog(deal) {
+    const st = STATUS[deal.status] || { label: deal.status || "Update", cls: "announced" };
+    const brief = deal.brief || {};
+    const plain = brief.plain || {};
+    const a = deal.acquirer || {};
+    const t = deal.target || {};
+    const sources = Array.isArray(deal.sources) ? deal.sources : [];
+    const figures = Array.isArray(deal.figures) ? deal.figures : [];
+    const countries = (deal.countries || []).filter(Boolean);
+    const sectors = (deal.sectors || []).filter(Boolean);
+    $("#dealDialogKicker").innerHTML = `<span class="status-chip status-${esc(st.cls)}"><i></i>${esc(st.label)}</span><span class="kicker-sep">·</span>${esc(deal.verification || "Verified")}<span class="kicker-sep">·</span>${esc(fmtDate(deal.date))}`;
+    $("#dealDialogTitle").innerHTML = highlightMoney(deal.title);
+
+    const fact = (label, value) => value ? `<div class="fact"><span class="fact-label">${esc(label)}</span><span class="fact-value">${esc(value)}</span></div>` : "";
+    const facts = [
+      fact("Status", st.label),
+      fact("Deal type", deal.kind || "Deal"),
+      fact("Price quoted", figures.length ? figures.slice(0, 4).join(" · ") : "Not quoted in the verified sources"),
+      fact("Stake covered", brief.stake || ""),
+      fact("Country / region mentioned", countries.length ? countries.join(", ") : ""),
+      fact("Sector", sectors.length ? sectors.join(", ") : ""),
+      fact("Latest update", fmtDate(deal.date, true)),
+      fact("First reported", fmtDate(deal.first_seen || deal.date, true)),
+      fact("Verification", deal.verification || ""),
+    ].filter(Boolean).join("");
+
+    const sourceLinks = sources.map((s) => `<li class="receipt-link"><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title || s.name)} ↗</a><span class="h-meta">${esc(s.name)} · ${esc(s.label || s.tier || "Source")} · ${esc(fmtDate(s.published, true))}</span></li>`).join("");
+    const overviewHtml = brief.overview ? `<section class="brief-section">
+      <h3>What the sources say</h3>
+      <blockquote class="source-quote"><p>“${esc(brief.overview)}”</p><cite>${esc(brief.overview_source || "Linked source")}</cite></blockquote>
+    </section>` : "";
+    const termsHtml = (brief.terms && brief.terms.length) ? quoteSection("Deal terms mentioned in the filing or release", "Quoted directly from the source. Figures are not converted or estimated.", brief.terms) : "";
+    const nextQuotes = brief.next_steps || [];
+    const nextHtml = nextQuotes.length
+      ? quoteSection("What happens next", "Timing, approvals and closing conditions mentioned in the sources.", nextQuotes)
+      : `<section class="brief-section"><h3>What happens next</h3><div class="brief-empty">${esc(plain.status_plain || "The sources do not list a closing date or next step yet.")}</div></section>`;
+    const rationaleHtml = quoteSection("Why they say they're doing it", "Quoted from the companies or the reporting. No motive is invented.", brief.rationale, "The linked sources reviewed do not state a strategic rationale yet. The facts above are what they do say.");
+
+    $("#dealDialogBody").innerHTML = `
+      <section class="brief-verdict">
+        <div class="brief-line">${esc(plain.what || deal.title)}</div>
+        <div class="brief-price">${esc(plain.price || "")}</div>
+        <p class="brief-explain">${esc(plain.status_plain || "")} ${esc(plain.kind_plain || "")}</p>
+      </section>
+
+      <section class="brief-section">
+        <h3>Both sides of the deal</h3>
+        <p class="brief-section-sub">The buyer (acquirer) is paying for the deal. The target is the company, stake or asset being bought. Roles are inferred from the verified headlines.</p>
+        <div class="party-grid">
+          ${partyCard(a, "Acquirer / buyer")}
+          ${partyCard(t, "Target / seller")}
+        </div>
+      </section>
+
+      <section class="brief-section">
+        <h3>Deal snapshot</h3>
+        <div class="fact-grid">${facts}</div>
+      </section>
+
+      ${overviewHtml}
+      ${termsHtml}
+      ${rationaleHtml}
+      ${nextHtml}
+
+      <section class="brief-section">
+        <h3>Receipts</h3>
+        <p class="brief-section-sub">Every claim above comes from these links. Open them to read the original filing, release or article.</p>
+        <ul class="receipt-links">${sourceLinks}</ul>
+        <div class="sheet-foot deal-foot">
+          <a class="chrome-btn" href="${esc(safeUrl(deal.primary_url))}" target="_blank" rel="noopener noreferrer">Open original source ↗</a>
+          <button type="button" class="ghost-btn" data-close-dialog>Back to deals</button>
+        </div>
+      </section>
+
+      <p class="sheet-note">Plain-English summary assembled from the verified fields above. Company descriptions and quotes are copied from linked sources. This is headline-level verification, not investment or legal advice.</p>
+    `;
+  }
+
+  function openDeal(id) {
+    const deals = (state.data && state.data.deals) || [];
+    const deal = deals.find((d) => d.id === id);
+    if (!deal) return;
+    renderDealDialog(deal);
+    openDialog("dealDialog");
+    const dlg = $("#dealDialog");
+    if (dlg) dlg.scrollTop = 0;
   }
 
   async function fetchJSON(url, ms = 10000) {
@@ -222,6 +416,7 @@
 
   function warn(text) {
     const el = $("#dataWarning");
+    if (!el) return;
     if (!text) { el.hidden = true; el.textContent = ""; return; }
     el.hidden = false; el.textContent = text;
   }
@@ -229,7 +424,7 @@
   async function loadData(manual = false) {
     const btn = $("#refreshBtn");
     if (manual) {
-      btn.classList.add("spinning");
+      if (btn) btn.classList.add("spinning");
       try {
         const live = await fetchJSON(LIVE_DATA + "?t=" + Date.now(), 12000);
         state.data = live; state.source = "live";
@@ -237,9 +432,9 @@
         render();
         toast("Feed refreshed from live source");
       } catch (e) {
-        if (state.data) { toast("Live refresh failed. Showing the saved snapshot."); warn("Live feed unreachable right now. Showing the last saved snapshot from this device."); }
+        if (state.data) { toast("Live refresh failed. Showing the saved snapshot."); warn("Live feed unreachable right now. Showing the last saved snapshot."); }
         else { await loadInitial(); }
-      } finally { btn.classList.remove("spinning"); }
+      } finally { if (btn) btn.classList.remove("spinning"); }
       return;
     }
     await loadInitial();
@@ -248,15 +443,19 @@
   async function loadInitial() {
     const fresh = (u) => u + "?t=" + Date.now();
     const [localRes, liveRes] = await Promise.allSettled([fetchJSON(fresh(LOCAL_DATA), 8000), fetchJSON(fresh(LIVE_DATA), 9000)]);
-    if (liveRes.status === "fulfilled") {
-      state.data = liveRes.value; state.source = "live"; warn("");
-    } else if (localRes.status === "fulfilled") {
-      state.data = localRes.value; state.source = "local";
-      warn(navigator.onLine ? "Live data source is unreachable right now. Showing the bundled snapshot." : "You are offline. Showing the saved snapshot.");
+    if (liveRes.status === "fulfilled" || localRes.status === "fulfilled") {
+      const candidates = [];
+      if (liveRes.status === "fulfilled") candidates.push({ d: liveRes.value, src: "live" });
+      if (localRes.status === "fulfilled") candidates.push({ d: localRes.value, src: "local" });
+      candidates.sort((a, b) => (Date.parse(b.d.generated_at) || 0) - (Date.parse(a.d.generated_at) || 0));
+      const pick = candidates[0];
+      state.data = pick.d;
+      state.source = pick.src === "live" ? "live" : "local";
+      warn(pick.src === "live" ? "" : (navigator.onLine ? "Live data source is unreachable right now. Showing the bundled snapshot." : "You are offline. Showing the saved snapshot."));
     } else if (!state.data) {
       state.source = "offline";
       $("#dealsList").innerHTML = `<div class="feed-empty"><h3>Couldn’t load the feed</h3><p>Check your connection, then tap refresh. The last verified snapshot is still available if this app has been opened before.</p></div>`;
-      set("liveText", "Offline · no snapshot");
+      const lt = $("#liveText"); if (lt) lt.textContent = "Offline · no snapshot";
       warn("Could not load the deal feed. Check your connection and tap refresh.");
       return;
     }
@@ -266,6 +465,7 @@
   let toastTimer = null;
   function toast(msg) {
     const el = $("#toast");
+    if (!el) return;
     el.textContent = msg; el.hidden = false;
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => { el.hidden = true; }, 2800);
@@ -284,16 +484,20 @@
     $$("dialog[open]").forEach((d) => { if (typeof d.close === "function") d.close(); else d.removeAttribute("open"); });
   }
 
+  function setFilter(f) {
+    state.filter = f;
+    render();
+    if (window.innerWidth <= 960) {
+      const feed = $(".feed-head");
+      if (feed) { const y = feed.getBoundingClientRect().top + window.scrollY - 125; if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" }); }
+    }
+  }
+
   function wire() {
-    // search
-    [["searchInput", "searchClear"], ["mobileSearchInput", "mobileSearchClear"]].forEach(([inpId, clrId]) => {
-      const inp = document.getElementById(inpId), clr = document.getElementById(clrId);
-      if (!inp) return;
-      inp.addEventListener("input", () => { state.query = inp.value.trim(); render(); });
-      if (clr) clr.addEventListener("click", () => { state.query = ""; render(); inp.focus(); });
-    });
-    // filters (sidebar + mobile chips + bottom nav)
     document.addEventListener("click", (e) => {
+      if (e.target.closest("#emptyClear")) { resetFilters(); return; }
+      const dealBtn = e.target.closest("[data-open-deal]");
+      if (dealBtn) { openDeal(dealBtn.dataset.openDeal); return; }
       const fbtn = e.target.closest("[data-filter]");
       if (fbtn) { setFilter(fbtn.dataset.filter); return; }
       const opener = e.target.closest("[data-open]");
@@ -301,14 +505,24 @@
       const closer = e.target.closest("[data-close-dialog]");
       if (closer) { closeDialogs(); return; }
     });
+    document.addEventListener("change", (e) => {
+      const sel = e.target.closest(".facet-select");
+      if (sel) setFacet(sel.dataset.facet, sel.value);
+    });
+    const cf = $("#clearFilters");
+    if (cf) cf.addEventListener("click", () => { state.country = "all"; state.sector = "all"; syncFacets(); render(); });
+    $$(".search-box input").forEach((inp) => {
+      inp.addEventListener("input", () => { state.query = inp.value.trim(); render(); });
+    });
+    $$(".search-clear").forEach((btn) => {
+      btn.addEventListener("click", () => { state.query = ""; const first = $(".search-box input"); if (first) first.focus(); render(); });
+    });
     $$("dialog").forEach((d) => {
       d.addEventListener("click", (e) => { if (e.target === d) closeDialogs(); });
     });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDialogs(); });
-    // refresh
     const rb = $("#refreshBtn");
     if (rb) rb.addEventListener("click", () => loadData(true));
-    // install
     window.addEventListener("beforeinstallprompt", (e) => {
       e.preventDefault(); state.deferredPrompt = e;
       const b = $("#nativeInstallBtn"); if (b) b.hidden = false;
@@ -324,16 +538,13 @@
       try { await state.deferredPrompt.userChoice; } catch {}
       state.deferredPrompt = null; closeDialogs();
     });
-    // connectivity
     window.addEventListener("online", () => { loadData(true); });
     window.addEventListener("offline", () => { if (state.data) { state.source = "offline"; render(); } });
-    // service worker (ignore on sandboxed hosts where registration is blocked)
     if ("serviceWorker" in navigator && location.protocol === "https:") {
       window.addEventListener("load", () => {
         navigator.serviceWorker.register("sw.js").catch(() => {});
       });
     }
-    // subtle periodic relative-time refresh
     setInterval(() => { if (state.data) render(); }, 60000);
   }
 

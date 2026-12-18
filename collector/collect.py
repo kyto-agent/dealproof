@@ -294,6 +294,17 @@ def clean_title(s: str) -> str:
     s = s.replace("\u201c", '"').replace("\u201d", '"')
     s = s.replace("\u2014", " - ").replace("\u2013", " - ")
     s = re.sub(r"\s+", " ", s).strip(" \t|-")
+    for _ in range(3):
+        before = s
+        s = re.sub(r"(?i)^(?:\+?\d[\d\s().-]{6,}\s+\S+@\S+\s+|\S+@\S+\s+)", "", s)
+        s = re.sub(r"(?i)^Date:\s*[A-Z][a-z]+\s+\d{1,2},\s+\d{4}\s+(?:[A-Z][A-Z &'-]{3,}\s+UPDATES\s+)?", "", s)
+        s = re.sub(r"^\d{1,3}\.\d{1,2}\s+(?=[A-Z])", "", s)
+        s = re.sub(r"^\d{1,2},\s+20\d\d\s+", "", s)
+        s = re.sub(r"(?i)^NNUP:\s*Sticking to the Formula\.\s*", "", s)
+        s = re.sub(r"(?i)^SHOPPER HELP CENTER UPDATES\s+", "", s)
+        s = s.strip(" \t|-")
+        if s == before:
+            break
     return s[:240].strip()
 
 
@@ -384,6 +395,8 @@ MA_RE = re.compile(
 EXCLUDE_RE = re.compile(
     r"(?i)(?:"
     r"customer acquisition|data acquisition|talent acquisition|land acquisition|"
+    r"in talks to buy .{0,60}\b(?:chips?|gpus?|graphics processing|electricity|power)\b|"
+    r"to buy \$?[\d.,]+ (?:billion|million)? ?in [^.]{0,40}\b(?:chips?|gpus?|graphics processing)\b|"
     r"user acquisition|subscriber acquisition|skill acquisition|language acquisition|"
     r"knowledge acquisition|acquisition cost|card acquisition|"
     r"stocks? to buy|shares? to buy|things to buy|to buy (?:the )?dip|"
@@ -439,7 +452,8 @@ DEAD_RE = re.compile(
     r"no deal reached|aren't merging|not merging|calls off|terminates (?:the )?merger|"
     r"abandon(?:s|ed)? (?:the )?(?:deal|bid|merger|acquisition)|"
     r"withdraws? (?:its )?(?:bid|offer|proposal)|walks away|scraps (?:deal|bid|merger)|"
-    r"drops (?:takeover )?bid)"
+    r"drops (?:takeover )?bid|termination of (?:the )?(?:proposed )?(?:acquisition|merger|deal)|"
+    r"merger termination|\bterminates?\b|\bcancels? (?:acquisition|merger|deal|plant)\b)"
 )
 
 COMPLETED_RE = re.compile(
@@ -492,6 +506,8 @@ def is_ma_title(title: str) -> bool:
     if len(t) < 15:
         return False
     if t.endswith("?"):
+        return False
+    if re.search(r"(?i)\b(?:new buy|buy stock|stocks? to buy|gets? a buy|zacks rank|price target|stock rating|upgraded to|downgraded to|sticking to the formula|shopper help center)\b", t):
         return False
     if not MA_RE.search(t):
         return False
@@ -838,59 +854,72 @@ DOC_MA_RE = re.compile(
 )
 
 
-def fetch_sec_leads(now: datetime, health: list, news_tokens=None):
-    start = (now - timedelta(days=7)).strftime("%Y-%m-%d")
+def fetch_sec_leads(now: datetime, health: list, news_tokens=None, lookback_days: int = 7):
+    overall_start = (now - timedelta(days=lookback_days)).strftime("%Y-%m-%d")
     end = now.strftime("%Y-%m-%d")
     leads = []
     seen_adsh = set()
     meta_by_adsh = {}
     total_hits = 0
     ok_queries = 0
-    for q in SEC_QUERIES:
-        params = {
-            "q": q, "forms": "8-K,6-K,425", "dateRange": "custom",
-            "startdt": start, "enddt": end,
-        }
-        url = "https://efts.sec.gov/LATEST/search-index?" + urllib.parse.urlencode(params)
-        try:
-            raw = fetch(url, ua=UA_SEC, timeout=25)
-            data = json.loads(raw)
-            hits = data.get("hits", {}).get("hits", [])
-            total_hits += len(hits)
-            ok_queries += 1
-            for h in hits:
-                src = h.get("_source", {})
-                adsh = src.get("adsh") or ""
-                if not adsh:
-                    continue
-                form = (src.get("form") or "").upper()
-                items = src.get("items") or []
-                if form.startswith("8-K") and not ({"1.01", "2.01"} & set(items)):
-                    continue
-                if form not in ("8-K", "8-K/A", "6-K", "425") and not form.startswith("6-K"):
-                    continue
-                if adsh not in meta_by_adsh:
-                    meta_by_adsh[adsh] = {
-                        "adsh": adsh,
-                        "ciks": src.get("ciks") or [],
-                        "form": form,
-                        "items": items,
-                        "file_date": src.get("file_date") or "",
-                        "display_names": src.get("display_names") or [],
-                        "_id": h.get("_id") or "",
-                        "queries": [q],
-                    }
-                else:
-                    meta_by_adsh[adsh]["queries"].append(q)
-                    if h.get("_id") and not meta_by_adsh[adsh].get("_id"):
-                        meta_by_adsh[adsh]["_id"] = h.get("_id")
-                    if items and not meta_by_adsh[adsh]["items"]:
-                        meta_by_adsh[adsh]["items"] = items
-        except Exception as e:
-            health.append({"source": f"SEC EDGAR query: {q}", "ok": False, "error": str(e)[:160]})
-        time.sleep(0.3)
+    total_queries = 0
+    windows = []
+    offset = 0
+    while offset < max(1, lookback_days):
+        c_end = now - timedelta(days=offset)
+        c_start = now - timedelta(days=min(lookback_days, offset + 7))
+        windows.append((c_start.strftime("%Y-%m-%d"), c_end.strftime("%Y-%m-%d")))
+        offset += 7
+    for w_start, w_end in windows:
+        for q in SEC_QUERIES:
+            total_queries += 1
+            params = {
+                "q": q, "forms": "8-K,6-K,425", "dateRange": "custom",
+                "startdt": w_start, "enddt": w_end,
+            }
+            url = "https://efts.sec.gov/LATEST/search-index?" + urllib.parse.urlencode(params)
+            try:
+                raw = fetch(url, ua=UA_SEC, timeout=25)
+                data = json.loads(raw)
+                hits = data.get("hits", {}).get("hits", [])
+                total_hits += len(hits)
+                ok_queries += 1
+                for h in hits:
+                    src = h.get("_source", {})
+                    adsh = src.get("adsh") or ""
+                    if not adsh:
+                        continue
+                    form = (src.get("form") or "").upper()
+                    items = src.get("items") or []
+                    if form.startswith("8-K") and not ({"1.01", "2.01"} & set(items)):
+                        continue
+                    if form not in ("8-K", "8-K/A", "6-K", "425") and not form.startswith("6-K"):
+                        continue
+                    if adsh not in meta_by_adsh:
+                        meta_by_adsh[adsh] = {
+                            "adsh": adsh,
+                            "ciks": src.get("ciks") or [],
+                            "form": form,
+                            "items": items,
+                            "file_date": src.get("file_date") or "",
+                            "display_names": src.get("display_names") or [],
+                            "_id": h.get("_id") or "",
+                            "queries": [q],
+                        }
+                    else:
+                        meta_by_adsh[adsh]["queries"].append(q)
+                        if h.get("_id") and not meta_by_adsh[adsh].get("_id"):
+                            meta_by_adsh[adsh]["_id"] = h.get("_id")
+                        if items and not meta_by_adsh[adsh]["items"]:
+                            meta_by_adsh[adsh]["items"] = items
+            except Exception as e:
+                if len(health) < 40:
+                    health.append({"source": f"SEC EDGAR query: {q}", "ok": False, "error": str(e)[:160]})
+            time.sleep(0.3)
     health.append({"source": "SEC EDGAR search", "ok": ok_queries > 0, "items": total_hits,
-                   "detail": f"{ok_queries}/{len(SEC_QUERIES)} queries"})
+                   "detail": f"{ok_queries}/{total_queries} queries over {lookback_days}d"})
+    start = overall_start
+    max_leads = 130 if lookback_days <= 8 else 300
 
     metas = sorted(meta_by_adsh.values(), key=lambda m: (m.get("file_date") or ""), reverse=True)
     news_tokens = news_tokens or set()
@@ -909,7 +938,7 @@ def fetch_sec_leads(now: datetime, health: list, news_tokens=None):
     metas.sort(key=sec_priority)
 
     for m in metas:
-        if len(leads) >= 130:
+        if len(leads) >= max_leads:
             break
         if not m["ciks"] or not m["file_date"]:
             continue
@@ -993,8 +1022,109 @@ def fetch_sec_leads(now: datetime, health: list, news_tokens=None):
     return leads
 
 
-def fetch_all_leads(now: datetime, health: list):
-    cutoff = now - timedelta(days=7, hours=6)
+def _decode_google_link(link: str) -> str:
+    """Resolve a news.google.com/rss/articles/... link to the publisher URL."""
+    if "/articles/" not in link:
+        return link
+    aid = link.split("/articles/", 1)[1].split("?", 1)[0]
+    req = urllib.request.Request(
+        "https://news.google.com/articles/" + aid,
+        headers={"User-Agent": UA_BROWSER, "Accept": "text/html,*/*"},
+    )
+    with urllib.request.urlopen(req, timeout=15) as r:
+        html_txt = r.read(1_200_000).decode("utf-8", "ignore")
+    sg = re.search(r'data-n-a-sg="([^"]+)"', html_txt)
+    ts = re.search(r'data-n-a-ts="([^"]+)"', html_txt)
+    if not sg or not ts:
+        return ""
+    payload = ["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+                              "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], aid, ts.group(1), sg.group(1)]
+    f_req = json.dumps([[["Fbv4je", json.dumps(payload), None, "generic"]]])
+    body = urllib.parse.urlencode({"f.req": f_req}).encode()
+    req2 = urllib.request.Request(
+        "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+        data=body,
+        headers={
+            "User-Agent": UA_BROWSER,
+            "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+        },
+    )
+    with urllib.request.urlopen(req2, timeout=15) as r:
+        resp = r.read().decode("utf-8", "ignore")
+    m = re.search(r'https?://[^"\\]+', resp)
+    return m.group(0) if m else ""
+
+
+def fetch_google_history(now: datetime, lookback_days: int, health: list):
+    """One-off historical news sweep used to seed the archive (not run hourly)."""
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    outlet_names = {v[0].lower() for v in SOURCE_MAP.values()}
+    outlet_names |= {"wsj", "the wall street journal", "ap", "ap news", "associated press", "yahoo finance", "marketwatch", "barron's", "nikkei asia", "economic times", "the economic times", "australian financial review", "afr", "the globe and mail", "business insider", "seeking alpha", "pymnts", "law360", "the new york times", "financial times", "reuters", "bloomberg", "cnbc", "crain's new york business"}
+    queries = [
+        "agrees to acquire", "completes acquisition", "merger agreement", "takeover bid",
+        "buys stake", "acquisition deal", "acquires company", "energy acquisition",
+        "pharma acquisition", "tech acquisition", "India acquisition", "Europe acquisition",
+        "bank acquisition", "mining acquisition",
+    ]
+    when = f" when:{max(8, lookback_days)}d"
+    cand = {}
+    for q in queries:
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": q + when, "hl": "en-US", "gl": "US", "ceid": "US:en"}
+        )
+        try:
+            raw = fetch(url, timeout=20)
+            root = ET.fromstring(raw)
+        except Exception as e:
+            health.append({"source": f"Google News history: {q}", "ok": False, "error": str(e)[:120]})
+            continue
+        for it in root.findall(".//item"):
+            full_title = clean_title(it.findtext("title") or "")
+            link = it.findtext("link") or ""
+            if not full_title or not link:
+                continue
+            if " - " not in full_title:
+                continue
+            title, outlet = full_title.rsplit(" - ", 1)
+            outlet_l = clean_title(outlet).lower()
+            if outlet_l not in outlet_names:
+                continue
+            if not is_ma_title(title):
+                continue
+            pub = parse_datetime(it.findtext("pubDate") or "")
+            if not pub or pub < now - timedelta(days=lookback_days + 2):
+                continue
+            key = clean_title(title).lower()
+            if key not in cand:
+                cand[key] = {"title": clean_title(title), "gurl": link, "published": pub, "outlet": outlet}
+        time.sleep(0.2)
+    keys = list(cand)[:110]
+    out = []
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futs = {pool.submit(_decode_google_link, cand[k]["gurl"]): k for k in keys}
+        for fut in as_completed(futs):
+            k = futs[fut]
+            try:
+                real = fut.result()
+            except Exception:
+                continue
+            if not real:
+                continue
+            m = source_meta(real)
+            if not m:
+                continue
+            c = cand[k]
+            out.append({"title": c["title"], "url": real, "published": c["published"],
+                        "origin": f"gnews:{c['outlet']}"})
+            if len(out) >= 90:
+                break
+    health.append({"source": "Google News history", "ok": len(out) > 0, "items": len(out),
+                   "detail": f"{len(cand)} M&A leads, {len(out)} resolved to credible domains"})
+    return out
+
+
+def fetch_all_leads(now: datetime, health: list, lookback_days: int = 7, google_history: bool = False):
+    cutoff = now - timedelta(days=lookback_days, hours=6)
     articles = []
     seen = set()
 
@@ -1061,7 +1191,7 @@ def fetch_all_leads(now: datetime, health: list):
     for a in articles:
         if a.get("meta") and a["meta"]["kind"] == "news" and is_ma_title(a["title"]):
             news_tokens.update(t for t in sig_tokens(a["title"]) if len(t) >= 3)
-    sec_leads = fetch_sec_leads(now, health, news_tokens=news_tokens)
+    sec_leads = fetch_sec_leads(now, health, news_tokens=news_tokens, lookback_days=lookback_days)
     sec_added = 0
     for a in sec_leads:
         if add(a, meta=a.get("meta"), origin="sec", official=True,
@@ -1069,6 +1199,14 @@ def fetch_all_leads(now: datetime, health: list):
             sec_added += 1
     health.append({"source": "SEC EDGAR filings", "ok": True, "items": sec_added,
                    "detail": "primary documents parsed"})
+
+    if google_history and lookback_days >= 8:
+        try:
+            gh = fetch_google_history(now, lookback_days, health)
+            for a in gh:
+                add(a, origin=a.get("origin", "gnews"))
+        except Exception as e:
+            health.append({"source": "Google News history", "ok": False, "error": str(e)[:140]})
     return articles
 
 # ---------------------------------------------------------------------------
@@ -1076,7 +1214,7 @@ def fetch_all_leads(now: datetime, health: list):
 # ---------------------------------------------------------------------------
 MONEY_RE = re.compile(
     r"(?i)(?:(?:US|U|C|A|S|HK|NZ)\$|[$€£₹¥]|Rs\.?)\s?\d[\d,.]*"
-    r"(?:\s?[- ]?\s?(?:billion|bn|million|mn|trillion|b|crore|cr|lakh))?"
+    r"(?:\s?[- ]?\s?(?:billion|bn|million|mn|trillion|b|crore|cr|lakh|m))?"
 )
 
 
@@ -1351,6 +1489,8 @@ def build_deal(arts, idf, df, now):
     status = max(statuses, key=lambda s: STATUS_ORDER.get(s, 0))
     if status == "reported" and not official:
         return None
+    if status == "reported" and official:
+        status = "announced"
 
     def title_rank(a):
         bad = 1 if a["title"].rstrip().endswith("?") else 0
@@ -1454,10 +1594,13 @@ def build_deal(arts, idf, df, now):
 
 
 def collect(now: datetime, max_enrich: int = 200, force: bool = False,
-            min_deals: int = 5, out: Path = None, debug_out: Path = None):
+            min_deals: int = 5, out: Path = None, debug_out: Path = None,
+            lookback_days: int = 7, archive_days: int = 400,
+            briefs_path: Path = None, google_history: bool = False,
+            skip_enrich: bool = False):
     health = []
-    raw = fetch_all_leads(now, health)
-    cutoff = now - timedelta(days=7, hours=6)
+    raw = fetch_all_leads(now, health, lookback_days=lookback_days, google_history=google_history)
+    cutoff = now - timedelta(days=lookback_days, hours=6)
     seen_urls = set()
     cand = []
     for a in raw:
@@ -1550,14 +1693,52 @@ def collect(now: datetime, max_enrich: int = 200, force: bool = False,
         deals.append(d)
     deals.sort(key=lambda d: (d["date"], d["official_count"], len(d["sources"])), reverse=True)
 
+    # Keep older verified deals in an archive (merged from the previous snapshot).
+    recent_cutoff = now - timedelta(days=7, hours=6)
+    archive_cutoff = now - timedelta(days=archive_days)
+    merged = {d["id"]: d for d in deals}
+    if out is not None and out.exists():
+        try:
+            old = json.loads(out.read_text(encoding="utf-8"))
+        except Exception:
+            old = {}
+        for od in old.get("deals") or []:
+            if not isinstance(od, dict) or not od.get("id") or od["id"] in merged:
+                continue
+            if od.get("status") == "reported" or not is_ma_title(od.get("title") or ""):
+                continue
+            ref = parse_datetime(od.get("first_seen") or od.get("date") or "")
+            if ref and ref < archive_cutoff:
+                continue
+            od.pop("archived", None)
+            merged[od["id"]] = od
+    deals = list(merged.values())
+    for d in deals:
+        ref = parse_datetime(d.get("first_seen") or d.get("date") or "")
+        d["archived"] = bool(ref and ref < recent_cutoff)
+    deals.sort(key=lambda d: (d.get("date") or "", d.get("official_count") or 0, len(d.get("sources") or [])), reverse=True)
+    deals = deals[:600]
+
+    if not skip_enrich:
+        try:
+            import enrich as enrich_mod
+            if briefs_path is None and out is not None:
+                briefs_path = out.parent / "briefs.json"
+            enrich_mod.enrich_payload({"deals": deals}, cache_path=briefs_path)
+        except Exception as e:
+            health.append({"source": "Enrichment", "ok": False, "error": str(e)[:140]})
+
+    archived_count = sum(1 for d in deals if d.get("archived"))
     outlets = set()
     source_links = 0
     for d in deals:
-        for s in d["sources"]:
+        for s in d.get("sources") or []:
             outlets.add(s["domain"])
             source_links += 1
     stats = {
         "deals": len(deals),
+        "recent_deals": len(deals) - archived_count,
+        "archived_deals": archived_count,
         "source_links": source_links,
         "outlets": len(outlets),
         "official_deals": sum(1 for d in deals if d["official_count"] > 0),
@@ -1569,8 +1750,10 @@ def collect(now: datetime, max_enrich: int = 200, force: bool = False,
     payload = {
         "generated_at": iso(now),
         "window_days": 7,
+        "recent_window_days": 7,
+        "archive_days": archive_days,
         "stats": stats,
-        "health": health[:60],
+        "health": health[:80],
         "deals": deals,
     }
     if debug_out is not None:
@@ -1598,14 +1781,23 @@ def main(argv=None):
     ap.add_argument("--max-enrich", type=int, default=200)
     ap.add_argument("--summary", action="store_true")
     ap.add_argument("--debug-out", default="")
+    ap.add_argument("--lookback-days", type=int, default=7)
+    ap.add_argument("--archive-days", type=int, default=400)
+    ap.add_argument("--briefs", default="")
+    ap.add_argument("--google-history", action="store_true")
+    ap.add_argument("--skip-enrich", action="store_true")
     args = ap.parse_args(argv)
     now = parse_datetime(args.now) if args.now else datetime.now(timezone.utc)
     if now is None:
         now = datetime.now(timezone.utc)
     out = Path(args.out)
+    briefs = Path(args.briefs) if args.briefs else (out.parent / "briefs.json")
     payload, wrote = collect(now, max_enrich=args.max_enrich, force=args.force,
                              min_deals=args.min_deals, out=out,
-                             debug_out=Path(args.debug_out) if args.debug_out else None)
+                             debug_out=Path(args.debug_out) if args.debug_out else None,
+                             lookback_days=args.lookback_days, archive_days=args.archive_days,
+                             briefs_path=briefs, google_history=args.google_history,
+                             skip_enrich=args.skip_enrich)
     s = payload["stats"]
     print(f"deals={s['deals']} official={s['official_deals']} news_only={s['news_only_deals']} "
           f"sources={s['source_links']} outlets={s['outlets']} leads={s['leads_checked']} "

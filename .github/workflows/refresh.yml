@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Sweep sources and verify deals
-        run: python3 collector/collect.py --out site/data/deals.json
+        run: python3 collector/collect.py --out site/data/deals.json --briefs site/data/briefs.json
       - name: Mirror snapshot to Pages
         run: cp site/data/deals.json docs/data/deals.json
       - name: Run data checks
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "dealproof-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/deals.json docs/data/deals.json
+          git add site/data/deals.json docs/data/deals.json site/data/briefs.json
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh verified deals"
             git push
