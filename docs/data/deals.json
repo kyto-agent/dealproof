@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-19T16:38:11Z",
+ "generated_at": "2026-12-19T20:03:13Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 92,
-  "recent_deals": 83,
+  "deals": 93,
+  "recent_deals": 84,
   "archived_deals": 9,
-  "source_links": 229,
-  "outlets": 58,
+  "source_links": 232,
+  "outlets": 59,
   "official_deals": 42,
-  "news_only_deals": 50,
-  "leads_checked": 1049,
-  "relevance_filtered": 217,
-  "queries": 175
+  "news_only_deals": 51,
+  "leads_checked": 1051,
+  "relevance_filtered": 215,
+  "queries": 176
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 494,
+   "items": 495,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 554,
+   "items": 553,
    "detail": "16/16 feeds"
   },
   {
@@ -43,20 +43,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 217,
-   "detail": "1049 leads fetched, 217 M&A-relevant with allowed sources"
+   "items": 215,
+   "detail": "1051 leads fetched, 215 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 110,
-   "detail": "checked 116 single-source leads"
+   "items": 111,
+   "detail": "checked 117 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 2,
-   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Criteo (CRTO) Faces A Binding All Cash Takeover Offer That Could Reset)"
+   "items": 1,
+   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. Takeover target Imperial should seek £52 a share or walk away, investo)"
   }
  ],
  "deals": [
@@ -68,10 +68,10 @@
    "status": "announced",
    "kind": "Stake purchase",
    "date": "2026-12-19T12:34:12Z",
-   "first_seen": "2026-12-19T01:37:00Z",
+   "first_seen": "2026-12-19T06:13:30Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$115.5 million"
@@ -104,15 +104,6 @@
      "title": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
      "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html",
      "published": "2026-12-19T06:13:30Z"
-    },
-    {
-     "name": "The Hindu",
-     "domain": "thehindu.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Aurobindo Pharma acquires 70% in U.S. supplements firm Lightning Intermediate for $115.5 million",
-     "url": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece",
-     "published": "2026-12-19T01:37:00Z"
     }
    ],
    "archived": false,
@@ -1235,6 +1226,196 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
+   }
+  },
+  {
+   "id": "ba938d6e89e1",
+   "title": "Rosemont Pharmaceuticals Completes Acquisition of Aytu BioPharma",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+   "primary_source": "The Globe and Mail",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-18T18:27:00Z",
+   "first_seen": "2026-12-17T18:40:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Rosemont Pharmaceuticals Completes Acquisition of Aytu BioPharma",
+     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+     "published": "2026-12-18T18:27:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+     "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+     "published": "2026-12-17T18:40:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Rosemont Pharmaceuticals",
+    "role": "Acquirer / buyer",
+    "description": "Rosemont Pharmaceuticals is a global pharmaceutical company specializing in the development, manufacture and supply of oral liquid medicines.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Aytu BioPharma",
+    "role": "Target / seller",
+    "description": "The most recent analyst rating on (AYTU) stock is a Hold with a $7.00 price target.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Rosemont Pharmaceuticals has completed its acquisition of Aytu BioPharma.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$58.0 million",
+      "quote": "Aytu became a wholly owned Rosemont subsidiary, with aggregate consideration of approximately $58.0 million, excluding transaction fees and expenses.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$2.70",
+      "quote": "Completed acquisition of Aytu BioPharma for all-cash consideration of $2.70 per Aytu share.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Completed acquisition of Aytu BioPharma for all-cash consideration of $2.70 per Aytu share.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "294 shares",
+      "quote": "The offer provided $2.70 in cash per Aytu share; 8,958,294 shares, representing approximately 76.3% of outstanding shares, were validly tendered, satisfying the minimum tender condition and allowing the merger to proceed.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Bourne Partners acted as financial adviser to Rosemont, and Ropes & Gray LLP served as Rosemont's legal counsel.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Rosemont Pharmaceuticals completed its acquisition of Aytu BioPharma on December 17, 2026, after its tender offer expired on December 16, 2026.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Aytu BioPharma is a specialty pharmaceutical company focused on advancing innovative medicines for complex central nervous system (CNS) diseases.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "text": "The acquisition represents a significant step in Rosemont's global growth strategy, building on its established US presence and strengthening its position in the specialty pharmaceutical market.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "By bringing together complementary portfolios, expertise and commercial capabilities including omnichannel and digital marketing expertise, Rosemont aims to accelerate growth, expand its reach and create new opportunities across international markets.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "Rosemont Pharmaceuticals is backed by Inflexion, a leading European-headquartered mid-market private equity firm with investing offices in London, New York, Amsterdam, Frankfurt and Stockholm.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "In connection with the transaction's completion on December 17, 2026, Aytu satisfied and terminated a credit agreement after paying approximately $10.6 million, and all related liens and security interests were released.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "text": "The most recent analyst rating on (AYTU) stock is a Hold with a $7.00 price target.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "text": "Aytu has built an established CNS adult and paediatric-focused specialty pharmaceutical business with talented people, a differentiated portfolio and proven commercial capabilities.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "Through its broad portfolio across multiple therapeutic areas, Rosemont works to support patients, caregivers and healthcare professionals by improving access to medicines in formulations designed to meet diverse patient needs.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "Rosemont Pharmaceuticals is headquartered in Leeds in the United Kingdom and serves patients across international markets through a growing portfolio of licensed medicines.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ]
    }
   },
   {
@@ -3114,6 +3295,190 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1c2338aa894e",
+   "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-18T12:12:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$8 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+     "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "SatNews",
+     "domain": "satnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
+     "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
+     "published": "2026-12-18T12:12:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Rocket Lab",
+    "role": "Acquirer / buyer",
+    "description": "Rocket Lab Corporation is a publicly traded aerospace manufacturer and launch service provider. Its Electron orbital rocket launches small satellites, and has successfully completed over 100 missions as of November 2026, making it the fastest commercially developed rocket to reac…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Iridium",
+    "role": "Target / seller",
+    "description": "Iridium Communications Inc. was a publicly traded American satellite communications company from 2009 - 2026, headquartered in McLean, Virginia.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Iridium_Communications",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Rocket Lab has completed its acquisition of Iridium.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Rocket Lab has completed its acquisition of Iridium. The transformative deal pairs Rocket Lab's satellite manufacturing and launch capabilities with Iridium's proven, cash-generating satellite constellation, globally coordinated L-band spectrum rights, and millions of subscribers - creating a space powerhouse poised to deliver next-generation space capabilities across commercial, civil, and defense markets worldwide",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Exchange ratio",
+      "value": "0.4000 shares",
+      "quote": "Under the terms of the transaction, each share of Iridium common stock outstanding immediately prior to the closing was converted into the right to receive $27.00 in cash and 0.4000 shares of Rocket Lab common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "As previously disclosed, Rocket Lab is financing the cash portion of the transaction from cash on hand, which includes the net proceeds from sales of Rocket Lab's common stock under its \"at the market\" program, which was completed in September 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$495M",
+      "quote": "Diversifies financial profile with recurring cash flow to fund growth: In 2025, Iridium delivered $871.7M revenue, $495M OEBITDA1 or 57% OEBITDA1 margin, providing substantial recurring cash flow to fund growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Transformative acquisition pairs Rocket Lab's satellite manufacturing and launch capabilities with Iridium's proven, cash-generating satellite constellation, globally coordinated L-band spectrum rights, and millions of subscribers - creating a space powerhouse poised to deliver next-generation space capabilities across commercial, civil, and defense markets worldwide",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "December 17, 2026 - Rocket Lab Corporation (Nasdaq: RKLB) (\"Rocket Lab\"), a global leader in launch and space systems, today announced it has completed the acquisition of Iridium Communications Inc. (formerly, Nasdaq: IRDM) (\"Iridium\"), a leading provider of global voice, data, aircraft surveillance, and positioning, navigation, and timing (PNT) satellite services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "The acquisition is a defining milestone for Rocket Lab, creating one of the world's few fully integrated space companies with the ability to design, build, launch, own, and operate satellite constellations, delivering critical space services directly to customers worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "Supported by globally coordinated L-band spectrum rights, the Iridium network delivers global voice, data, Direct-to-Device (D2D), Internet-of-Things (IoT), Position, Navigation and Timing (PNT), tracking, and other essential services to more than 2.62 million active subscribers across government, defense, aviation, maritime, enterprise, and consumer markets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on Rocket Lab's current expectations, estimates and projections regarding its acquisition of Iridium and the potential benefits thereof, Rocket Lab's and Iridium's businesses and industries, management's beliefs and certain assumptions made by Rocket Lab, all of which are subject to change.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed or implied in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Iridium will operate as Iridium, a Rocket Lab Company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "We now design, build, launch, own, and operate constellations end to end.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "Iridium was a radical idea forty years ago, we proved LEO was an ideal place to operate a network and, in the process, became a standard this industry has measured itself against,\" said Iridium CEO Matt Desch.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "In addition, as previously disclosed, $1.775 billion of term loans under Iridium's existing credit agreement, as amended, will remain outstanding following the completion of the transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "The company also operates the world's only truly global mobile satellite network, delivering voice, data, messaging, position, navigation and timing (PNT), satellite Internet of Things (IoT), direct-to-device (D2D) connectivity, and space-based air traffic surveillance to millions of customers and over 500 partners worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "text": "Rocket Lab has completed its acquisition of Iridium",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html"
      }
     ]
    }
@@ -7000,7 +7365,6 @@
      "published": "2026-12-17T18:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Rosemont Pharmaceuticals",
     "role": "Acquirer / buyer",
@@ -7117,6 +7481,163 @@
      {
       "source": "BioSpace",
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "217d951f895f",
+   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T02:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$4.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+     "published": "2026-12-16T02:12:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
+     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$4.2bn",
+      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
      }
     ]
    }
@@ -7482,162 +8003,6 @@
    }
   },
   {
-   "id": "217d951f895f",
-   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T02:12:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$4.2bn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-     "published": "2026-12-16T02:12:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
-     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "CVR Energy",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "two Marathon refineries",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
-     "price": "Figures quoted in the sources: $4.2bn.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$4.2bn",
-      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "46c4a4205030",
    "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
    "primary_url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
@@ -7956,12 +8321,12 @@
      "published": "2026-12-17T00:00:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
      "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://finance.yahoo.com/energy/articles/south-bow-acquire-remaining-50-220000074.html",
+     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/37107857/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/",
      "published": "2026-12-17T14:00:00Z"
     }
    ],
@@ -10009,10 +10374,10 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-17T08:23:00Z",
-   "first_seen": "2026-12-16T18:59:00Z",
+   "first_seen": "2026-12-15T04:16:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$36.74 billion"
@@ -10027,6 +10392,15 @@
      "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
      "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "name": "The Kansas City Star",
+     "domain": "kansascity.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+     "url": "https://www.kansascity.com/news/business/article318568388.html",
+     "published": "2026-12-15T04:16:00Z"
     },
     {
      "name": "CSP Daily News",
@@ -10473,7 +10847,6 @@
      "published": "2026-12-17T06:41:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Guidewire",
     "role": "Acquirer / buyer",
@@ -10652,7 +11025,8 @@
       "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "25d642ca8c71",
@@ -10940,188 +11314,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "1c2338aa894e",
-   "title": "Rocket Lab Completes Iridium Acquisition",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T06:00:00Z",
-   "first_seen": "2026-12-17T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
-     "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
-     "published": "2026-12-17T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
-     "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html",
-     "published": "2026-12-17T06:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Rocket Lab",
-    "role": "Acquirer / buyer",
-    "description": "Rocket Lab Corporation is a publicly traded aerospace manufacturer and launch service provider. Its Electron orbital rocket launches small satellites, and has successfully completed over 100 missions as of November 2026, making it the fastest commercially developed rocket to reac…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
-    "country": "United States",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Iridium",
-    "role": "Target / seller",
-    "description": "Iridium Communications Inc. was a publicly traded American satellite communications company from 2009 - 2026, headquartered in McLean, Virginia.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Iridium_Communications",
-    "country": "United States",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Rocket Lab has completed its acquisition of Iridium.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Rocket Lab has completed its acquisition of Iridium. The transformative deal pairs Rocket Lab's satellite manufacturing and launch capabilities with Iridium's proven, cash-generating satellite constellation, globally coordinated L-band spectrum rights, and millions of subscribers - creating a space powerhouse poised to deliver next-generation space capabilities across commercial, civil, and defense markets worldwide",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Exchange ratio",
-      "value": "0.4000 shares",
-      "quote": "Under the terms of the transaction, each share of Iridium common stock outstanding immediately prior to the closing was converted into the right to receive $27.00 in cash and 0.4000 shares of Rocket Lab common stock.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "As previously disclosed, Rocket Lab is financing the cash portion of the transaction from cash on hand, which includes the net proceeds from sales of Rocket Lab's common stock under its \"at the market\" program, which was completed in September 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "$495M",
-      "quote": "Diversifies financial profile with recurring cash flow to fund growth: In 2025, Iridium delivered $871.7M revenue, $495M OEBITDA1 or 57% OEBITDA1 margin, providing substantial recurring cash flow to fund growth.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "Transformative acquisition pairs Rocket Lab's satellite manufacturing and launch capabilities with Iridium's proven, cash-generating satellite constellation, globally coordinated L-band spectrum rights, and millions of subscribers - creating a space powerhouse poised to deliver next-generation space capabilities across commercial, civil, and defense markets worldwide",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "December 17, 2026 - Rocket Lab Corporation (Nasdaq: RKLB) (\"Rocket Lab\"), a global leader in launch and space systems, today announced it has completed the acquisition of Iridium Communications Inc. (formerly, Nasdaq: IRDM) (\"Iridium\"), a leading provider of global voice, data, aircraft surveillance, and positioning, navigation, and timing (PNT) satellite services.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "The acquisition is a defining milestone for Rocket Lab, creating one of the world's few fully integrated space companies with the ability to design, build, launch, own, and operate satellite constellations, delivering critical space services directly to customers worldwide.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "Supported by globally coordinated L-band spectrum rights, the Iridium network delivers global voice, data, Direct-to-Device (D2D), Internet-of-Things (IoT), Position, Navigation and Timing (PNT), tracking, and other essential services to more than 2.62 million active subscribers across government, defense, aviation, maritime, enterprise, and consumer markets.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "These forward-looking statements are based on Rocket Lab's current expectations, estimates and projections regarding its acquisition of Iridium and the potential benefits thereof, Rocket Lab's and Iridium's businesses and industries, management's beliefs and certain assumptions made by Rocket Lab, all of which are subject to change.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed or implied in any forward-looking statements.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Iridium will operate as Iridium, a Rocket Lab Company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "We now design, build, launch, own, and operate constellations end to end.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "Iridium was a radical idea forty years ago, we proved LEO was an ideal place to operate a network and, in the process, became a standard this industry has measured itself against,\" said Iridium CEO Matt Desch.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "In addition, as previously disclosed, $1.775 billion of term loans under Iridium's existing credit agreement, as amended, will remain outstanding following the completion of the transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "The company also operates the world's only truly global mobile satellite network, delivering voice, data, messaging, position, navigation and timing (PNT), satellite Internet of Things (IoT), direct-to-device (D2D) connectivity, and space-based air traffic surveillance to millions of customers and over 500 partners worldwide.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "text": "Rocket Lab has completed its acquisition of Iridium",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "06accafee10a",
@@ -12407,7 +12599,7 @@
    "first_seen": "2026-12-16T13:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$1.4 Billion"
@@ -12431,6 +12623,15 @@
      "title": "GSK gains COPD drug in buyout of stealthy startup",
      "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html",
      "published": "2026-12-16T13:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "GSK agrees to buy lung disease biotech Clement in $1.4B deal",
+     "url": "https://seekingalpha.com/news/4683619-gsk-agrees-to-buy-lung-disease-biotech-clement-in-14b-deal",
+     "published": "2026-12-16T14:26:00Z"
     }
    ],
    "archived": false,

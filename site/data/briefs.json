@@ -13386,6 +13386,162 @@
     ]
    },
    "_v": 13
+  },
+  "ba938d6e89e1": {
+   "acquirer": {
+    "name": "Rosemont Pharmaceuticals",
+    "role": "Acquirer / buyer",
+    "description": "Rosemont Pharmaceuticals is a global pharmaceutical company specializing in the development, manufacture and supply of oral liquid medicines.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Aytu BioPharma",
+    "role": "Target / seller",
+    "description": "The most recent analyst rating on (AYTU) stock is a Hold with a $7.00 price target.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Rosemont Pharmaceuticals has completed its acquisition of Aytu BioPharma.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$58.0 million",
+      "quote": "Aytu became a wholly owned Rosemont subsidiary, with aggregate consideration of approximately $58.0 million, excluding transaction fees and expenses.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$2.70",
+      "quote": "Completed acquisition of Aytu BioPharma for all-cash consideration of $2.70 per Aytu share.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Completed acquisition of Aytu BioPharma for all-cash consideration of $2.70 per Aytu share.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "294 shares",
+      "quote": "The offer provided $2.70 in cash per Aytu share; 8,958,294 shares, representing approximately 76.3% of outstanding shares, were validly tendered, satisfying the minimum tender condition and allowing the merger to proceed.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Bourne Partners acted as financial adviser to Rosemont, and Ropes & Gray LLP served as Rosemont's legal counsel.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Rosemont Pharmaceuticals completed its acquisition of Aytu BioPharma on December 17, 2026, after its tender offer expired on December 16, 2026.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Aytu BioPharma is a specialty pharmaceutical company focused on advancing innovative medicines for complex central nervous system (CNS) diseases.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "text": "The acquisition represents a significant step in Rosemont's global growth strategy, building on its established US presence and strengthening its position in the specialty pharmaceutical market.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "By bringing together complementary portfolios, expertise and commercial capabilities including omnichannel and digital marketing expertise, Rosemont aims to accelerate growth, expand its reach and create new opportunities across international markets.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "Rosemont Pharmaceuticals is backed by Inflexion, a leading European-headquartered mid-market private equity firm with investing offices in London, New York, Amsterdam, Frankfurt and Stockholm.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "In connection with the transaction's completion on December 17, 2026, Aytu satisfied and terminated a credit agreement after paying approximately $10.6 million, and all related liens and security interests were released.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "text": "The most recent analyst rating on (AYTU) stock is a Hold with a $7.00 price target.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "text": "Aytu has built an established CNS adult and paediatric-focused specialty pharmaceutical business with talented people, a differentiated portfolio and proven commercial capabilities.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "Through its broad portfolio across multiple therapeutic areas, Rosemont works to support patients, caregivers and healthcare professionals by improving access to medicines in formulations designed to meet diverse patient needs.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     },
+     {
+      "text": "Rosemont Pharmaceuticals is headquartered in Leeds in the United Kingdom and serves patients across international markets through a growing portfolio of licensed medicines.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
