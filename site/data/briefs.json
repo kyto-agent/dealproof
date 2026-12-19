@@ -12216,6 +12216,238 @@
     ]
    },
    "_v": 13
+  },
+  "c9f3b4191d44": {
+   "acquirer": {
+    "name": "Kotak Mahindra Bank gets RBI nod",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "IndusInd Bank",
+    "role": "Target / seller",
+    "description": "IndusInd Bank Limited is an Indian banking and financial services company based in Mumbai. It was established in April 1994 and promoted by the Hinduja Group.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/IndusInd_Bank",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kotak Mahindra Bank gets RBI nod has agreed to acquire IndusInd Bank.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+    "overview_source": "Business Standard",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "IndusInd Bank on Friday said that the Reserve Bank of India (RBI) has approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in the lender.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The Reserve Bank of India (\"RBI\") vide its letter dated December 18, 2026, has accorded its approval to Kotak Mahindra Bank Limited to acquire 'aggregate holding' of up to 9.99 per cent of the paid-up share capital or voting rights in IndusInd Bank Limited,\" IndusInd Bank said.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Further, if its holding falls below 5 per cent, Kotak will need fresh RBI approval to increase its stake to 5 per cent or more.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The Reserve Bank of India (RBI) on Friday approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in IndusInd Bank.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The approval is subject to compliance with applicable banking, foreign exchange and securities market regulations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Tech Mahindra overtakes Wipro in market capitalisation at ₹1.88 trillion",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Stock Market LIVEStocks to WatchDelhi AQIDeep Dive December 2026 Bank HolidaysTop Losers TodayTop Gainers TodayFD RatesAnjali Labtech IPOBreakout StocksBigg Boss 20 FinaleFixed Deposit Rates HikeAvengers: Doomsday box office Day 2Who is Rakesh Gangwal?Accenture Q1 ResultsWhatsApp Begins SIM BindingSun Pharma Market CapUnimech Aerospace Share PriceOTT Release this Week",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "News Money & Banking BL Explainer Info-tech BL On Campus Data Stories Marketing Video Podcast Package Books Latest News Cartoons Resources Contacts Webinar ePaper Brandhub Live News",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The approval is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Sebi regulations and other applicable laws and guidelines.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "In an exchange filing, IndusInd Bank said the RBI communicated its approval through a letter dated December 18, 2026.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The approval is valid for one year and will stand cancelled if Kotak Mahindra Bank does not acquire a major shareholding within the stipulated period.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The approval limits Kotak's aggregate holding in IndusInd Bank to 9.99 per cent of its paid-up share capital or voting rights at all times.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "RBI to conduct ₹1 trillion 28-day VRR auction on Monday amid liquidity gap",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "India's forex reserves rise $3.45 billion to $702.04 billion: RBI data",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "c1eef4fbd216": {
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "Cow Group is a US-based financial services holding company led by Palaypu.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "US-based Cow Group has submitted a proposal to acquire SpiceJet, chairman Laxmi Prasad Palaypu said, with the December 17 offer sent to the Civil Aviation Ministry and DGCA by official email.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "New Delhi, US-based Cow Group Inc. has formally submitted an offer to acquire cash-strapped SpiceJet, founder and chairman Laxmi Prasad Palaypu has said.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited to the Ministry of Civil Aviation (MoCA) and the Directorate General of Civil Aviation (DGCA), Government of India, via their respective official email channels,\" he wrote.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

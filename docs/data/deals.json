@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-19T00:13:23Z",
+ "generated_at": "2026-12-19T05:37:09Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 85,
-  "recent_deals": 76,
+  "deals": 87,
+  "recent_deals": 78,
   "archived_deals": 9,
-  "source_links": 205,
+  "source_links": 215,
   "outlets": 58,
   "official_deals": 41,
-  "news_only_deals": 44,
-  "leads_checked": 1056,
-  "relevance_filtered": 222,
-  "queries": 181
+  "news_only_deals": 46,
+  "leads_checked": 1041,
+  "relevance_filtered": 218,
+  "queries": 180
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 486,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 567,
+   "items": 559,
    "detail": "16/16 feeds"
   },
   {
@@ -43,14 +43,14 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 222,
-   "detail": "1056 leads fetched, 222 M&A-relevant with allowed sources"
+   "items": 218,
+   "detail": "1041 leads fetched, 218 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 116,
-   "detail": "checked 122 single-source leads"
+   "items": 115,
+   "detail": "checked 121 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -113,7 +113,6 @@
      "published": "2026-12-18T07:41:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "RBI clears Kotak Mahindra Bank's proposal",
     "role": "Acquirer / buyer",
@@ -254,6 +253,434 @@
      {
       "source": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "c9f3b4191d44",
+   "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+   "primary_url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+   "primary_source": "Business Standard",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T16:27:29Z",
+   "first_seen": "2026-12-18T09:46:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+     "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+     "published": "2026-12-18T16:27:29Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd Bank stake acquisition",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece",
+     "published": "2026-12-18T11:53:00Z"
+    },
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+     "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+     "published": "2026-12-18T09:46:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Kotak Mahindra Bank gets RBI nod",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "IndusInd Bank",
+    "role": "Target / seller",
+    "description": "IndusInd Bank Limited is an Indian banking and financial services company based in Mumbai. It was established in April 1994 and promoted by the Hinduja Group.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/IndusInd_Bank",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kotak Mahindra Bank gets RBI nod has agreed to acquire IndusInd Bank.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+    "overview_source": "Business Standard",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "IndusInd Bank on Friday said that the Reserve Bank of India (RBI) has approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in the lender.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The Reserve Bank of India (\"RBI\") vide its letter dated December 18, 2026, has accorded its approval to Kotak Mahindra Bank Limited to acquire 'aggregate holding' of up to 9.99 per cent of the paid-up share capital or voting rights in IndusInd Bank Limited,\" IndusInd Bank said.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Further, if its holding falls below 5 per cent, Kotak will need fresh RBI approval to increase its stake to 5 per cent or more.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The Reserve Bank of India (RBI) on Friday approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in IndusInd Bank.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The approval is subject to compliance with applicable banking, foreign exchange and securities market regulations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Tech Mahindra overtakes Wipro in market capitalisation at ₹1.88 trillion",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Stock Market LIVEStocks to WatchDelhi AQIDeep Dive December 2026 Bank HolidaysTop Losers TodayTop Gainers TodayFD RatesAnjali Labtech IPOBreakout StocksBigg Boss 20 FinaleFixed Deposit Rates HikeAvengers: Doomsday box office Day 2Who is Rakesh Gangwal?Accenture Q1 ResultsWhatsApp Begins SIM BindingSun Pharma Market CapUnimech Aerospace Share PriceOTT Release this Week",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "News Money & Banking BL Explainer Info-tech BL On Campus Data Stories Marketing Video Podcast Package Books Latest News Cartoons Resources Contacts Webinar ePaper Brandhub Live News",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The approval is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Sebi regulations and other applicable laws and guidelines.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "In an exchange filing, IndusInd Bank said the RBI communicated its approval through a letter dated December 18, 2026.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The approval is valid for one year and will stand cancelled if Kotak Mahindra Bank does not acquire a major shareholding within the stipulated period.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "The approval limits Kotak's aggregate holding in IndusInd Bank to 9.99 per cent of its paid-up share capital or voting rights at all times.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "RBI to conduct ₹1 trillion 28-day VRR auction on Monday amid liquidity gap",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "India's forex reserves rise $3.45 billion to $702.04 billion: RBI data",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ]
+   }
+  },
+  {
+   "id": "896b8e695a6b",
+   "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T16:00:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$1.135 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Harmony Biosciences to Buy Neurelis, Adding Seizure Drug VALTOCO to Its Portfolio",
+     "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-buy-neurelis-adding-011211418.html",
+     "published": "2026-12-18T16:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Harmony Biosciences to Acquire Neurelis in $1.135 Billion Deal",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/HRMY/pressreleases/9337878/harmony-biosciences-to-acquire-neurelis-in-1135-billion-deal/",
+     "published": "2026-12-17T12:55:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Harmony Biosciences",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Neurelis",
+    "role": "Target / seller",
+    "description": "Neurelis, Inc., is a neuroscience company focused on the development and commercialization of therapeutics for the treatment of epilepsy and neurologic disorders characterized by high unmet medical need.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Harmony Biosciences has agreed to acquire Neurelis.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$585 million",
+      "quote": "Under the terms of the definitive merger agreement, Harmony will acquire Neurelis for upfront consideration of $585 million in cash, payable at closing, subject to customary adjustments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "The transaction is structured as an all-cash acquisition with no financing contingency.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction, which has been approved by the boards of directors of both companies, is expected to close in the first quarter of 2027, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction diversifies Harmony's revenue beyond WAKIX, and Harmony will fund the acquisition with existing cash on hand.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "Timing to CloseThe transaction, which has been approved by the boards of directors of both companies, is expected to close in the first quarter of 2027, subject to customary closing conditions, including the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "RBC Capital Markets is acting as exclusive financial advisor to Harmony, and Thompson Hine LLP is serving as M&A legal counsel to Harmony.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$311 Million",
+      "quote": "VALTOCO® (diazepam nasal spray) is the Market-Leading Immediate Use Seizure Medication with Net Sales of $311 Million in 2025 and $272 Million through Q3 2026",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "5 people",
+      "quote": "An estimated 3.4 million people in the U.S. live with epilepsy, including approximately 400,000 children, and as many as 2 in 5 people with epilepsy continue to experience seizures despite daily medication.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Harmony to Acquire Neurelis for $585 Million in Cash from its Balance Sheet, Plus Future Milestones; Immediately Accretive to EPS, Enabling Additional Strategic Transactions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "PLYMOUTH MEETING, Pa. - (GLOBE NEWSWIRE) - Dec. 16, 2026 - Harmony Biosciences Holdings, Inc. (Nasdaq: HRMY) and Neurelis, Inc. today announced a definitive agreement under which Harmony will acquire Neurelis, solidifying epilepsy as an additional strategic CNS franchise and adding a second commercial product.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "Under the terms of the agreement, Harmony will acquire all of the outstanding capital stock of Neurelis for $585 million in cash (subject to customary adjustments), payable at closing, plus additional contingent payments payable upon achievement of certain net sales and commercial milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "Neurelis shareholders will also be eligible to receive up to $550 million in additional contingent payments, payable upon achievement of specified net sales and commercial milestones, for total consideration of up to $1,135 million (plus certain potential additional royalty-like payments).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Establishes Commercial Epilepsy Franchise Ahead of Potential EPX-100 Launch for Lennox-Gastaut and Dravet Syndromes and Possible Future Business Development Opportunities",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "Together with WAKIX®, Transforms Harmony into a Multi-Product, Multi-Franchise CNS Leader with Diversified and Growing Revenues to Self-Fund its Pipeline and Drive Long-Term Value Creation",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "The acquisition brings together VALTOCO® (diazepam nasal spray), the market-leading immediate use seizure medication, with Harmony's leading narcolepsy treatment WAKIX®, advancing Harmony's ambition to become an enduring leading CNS company with multiple products across multiple franchises.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "Bringing VALTOCO together with EPX-100, along with our research collaboration with CiRC Biosciences and their cell replacement therapy program for refractory epilepsy, positions Harmony to become a leader in the treatment of seizure disorders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Up to 40% of patients experience breakthrough seizures despite stable anti-seizure therapy, and only 15% of acute seizure episodes are treated with currently available medications.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "Over 50% of patients with developmental and epileptic encephalopathies (DEEs) experience refractory seizures.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "The category leader in the large immediate use seizure medication market with 2025 net revenue of $311 million and unaudited net revenue of $272 million through Q3 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "As part of the transaction, Harmony will also acquire Neurelis' two pipeline assets: NRL-1004, an investigational intranasal formulation of olanzapine, Phase 1 completed, for treatment of acute agitation episodes associated with schizophrenia and bipolar disorder; NRL-1049, an investigational, Phase 1 new chemical entity Rho kinase (ROCK) inhibitor, for the treatment of cerebral cavernous malformations (CCMs).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "Up to 170,000 people in the U.S. are at risk of seizure clusters, and patients and caregivers need fast, reliable and easy-to-use options when they occur, yet only about 15% of acute seizure episodes are treated with currently available medications.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "text": "PLYMOUTH MEETING, Pa., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Harmony Biosciences Holdings, Inc. (Nasdaq: HRMY) and Neurelis, Inc. today announced a definitive agreement under which Harmony will acquire Neurelis, solidifying epilepsy as an additional strategic CNS franchise and adding a second commercial product.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez"
      }
     ]
    }
@@ -552,6 +979,164 @@
    }
   },
   {
+   "id": "fb7124f435cd",
+   "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
+   "primary_url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
+   "primary_source": "Seeking Alpha",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T13:01:00Z",
+   "first_seen": "2026-12-18T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 4,
+   "has_sec": true,
+   "figures": [
+    "$100-million",
+    "US$500 Million"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Tilray Brands, Inc. (TLRY) - Form 8-K filing (Item 1.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1731348/000114036126048855/ef20088144_8k.htm",
+     "published": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
+     "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+     "published": "2026-12-18T13:01:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray buying Carlsberg's Canadian business for $100 million",
+     "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html",
+     "published": "2026-12-18T08:26:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
+     "published": "2026-12-18T05:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
+     "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
+     "published": "2026-12-18T11:05:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Tilray Brands declines 3% as it",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Carlsberg's Canadian business",
+    "role": "Target / seller",
+    "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Carlsberg's Canadian business has rejected a takeover approach from Tilray Brands declines 3% as it.",
+     "price": "Figures quoted in the sources: $100-million.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Tilray Brands shares fall 7% as it agrees to acquire Carlsberg's Canadian business for C$100 million and a 20-year Carlsberg and Tuborg license.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$100-million",
+      "quote": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027 but is subject to conditions and regulatory approvals.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cannabis and beverage company Tilray Brands (TLRY) shed 3% on Friday after it announced an agreement to acquire Carlsberg Group's Canadian business.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Tilray agreed to pay C$100 million for the business, according to",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     },
+     {
+      "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     }
+    ]
+   }
+  },
+  {
    "id": "bebe26d70b23",
    "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
    "primary_url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
@@ -727,168 +1312,6 @@
    "archived": false
   },
   {
-   "id": "714957257328",
-   "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
-   "primary_url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
-   "primary_source": "PR Newswire",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T13:00:00Z",
-   "first_seen": "2026-12-18T05:00:00Z",
-   "verification": "Company release + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
-     "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
-     "published": "2026-12-18T13:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
-     "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html",
-     "published": "2026-12-18T05:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Plamondon Hospitality Partners",
-    "role": "Acquirer / buyer",
-    "description": "Plamondon Hospitality Partners is a third-generation, family-owned hotel management, development, and ownership company headquartered in Frederick, Maryland.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Hospitality & Leisure",
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Hampton Inn Easton",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Hospitality & Leisure",
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Hospitality & Leisure",
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Plamondon Hospitality Partners has agreed to acquire Hampton Inn Easton.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "/PRNewswire/ -- Plamondon Hospitality Partners, headquartered in Frederick, Maryland, announces the acquisition of the Hampton Inn Easton, a Hilton property...",
-    "overview_source": "PR Newswire",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Completion",
-      "value": "December 8, 2026",
-      "quote": "Completed on December 8, 2026, the transaction marks Plamondon's first property on Maryland's Eastern Shore and expands the company's portfolio to 17 select-service hotels across Maryland, Pennsylvania, and Georgia.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Plamondon Hospitality Partners is a third-generation, family-owned hotel management, development, and ownership company headquartered in Frederick, Maryland.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Peter Plamondon Jr., Co-President of Plamondon Hospitality Partners, stated, \"Our growth has always been about more than adding hotels to our portfolio.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "It is about identifying the right opportunities, investing in our people and properties, and building lasting relationships within the communities we serve.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "The addition of the Hampton Inn Easton represents an exciting milestone for Plamondon Hospitality Partners as we continue to grow within our home state of Maryland.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "The project will also introduce a new grab-and-go market and a larger fitness center, while the hotel remains open throughout.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Frederick-Based Hotel Operator Adds the 74-Room Hampton Inn Easton to Its Growing Mid-Atlantic Portfolio",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "FREDERICK, Md., Dec. 18, 2026 /PRNewswire/ -- Plamondon Hospitality Partners, headquartered in Frederick, Maryland, announces the acquisition of the Hampton Inn Easton, a Hilton property located at 8058 Ocean Gateway in Easton, Maryland.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "Easton's steady, year-round demand made the Mid-Shore commercial center a natural fit for Plamondon's select-service portfolio.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "Across its portfolio of Marriott, Hilton, and IHG properties, Plamondon's mission emphasizes family, safety, community, education, and guest experience.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "Through competitive benefits and tuition reimbursement for continuing education, 68% of Plamondon's management team has been promoted internally from hourly associate positions.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "text": "With a growing portfolio that includes 17 Marriott, Hilton, and InterContinental Hotels Group (IHG) properties in Maryland, Pennsylvania, and Georgia, the company is recognized for its commitment to community, employee development, and high-quality guest experiences.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "865237d54e1b",
    "title": "Minnesota credit union agrees to buy Brookfield bank in all-cash deal",
    "primary_url": "https://www.bizjournals.com/milwaukee/news/2026/12/18/trustone-financial-first-federal-bank-acquisition.html",
@@ -1049,6 +1472,145 @@
      {
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c1eef4fbd216",
+   "title": "SpiceJet crisis: Cow Group submits formal acquisition proposal to govt",
+   "primary_url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083",
+   "primary_source": "The Economic Times",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T12:47:00Z",
+   "first_seen": "2026-12-18T02:40:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: Cow Group submits formal acquisition proposal to govt",
+     "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083",
+     "published": "2026-12-18T12:47:00Z"
+    },
+    {
+     "name": "National Herald",
+     "domain": "nationalheraldindia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+     "published": "2026-12-18T05:29:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
+     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+     "published": "2026-12-18T02:40:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "Cow Group is a US-based financial services holding company led by Palaypu.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "US-based Cow Group has submitted a proposal to acquire SpiceJet, chairman Laxmi Prasad Palaypu said, with the December 17 offer sent to the Civil Aviation Ministry and DGCA by official email.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "New Delhi, US-based Cow Group Inc. has formally submitted an offer to acquire cash-strapped SpiceJet, founder and chairman Laxmi Prasad Palaypu has said.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited to the Ministry of Civil Aviation (MoCA) and the Directorate General of Civil Aviation (DGCA), Government of India, via their respective official email channels,\" he wrote.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
      }
     ]
    }
@@ -1275,7 +1837,6 @@
      "published": "2026-12-18T03:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Belrise Industries",
     "role": "Acquirer / buyer",
@@ -1316,165 +1877,8 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   }
-  },
-  {
-   "id": "fb7124f435cd",
-   "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
-   "primary_url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
-   "primary_source": "Seeking Alpha",
-   "status": "rejected",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T11:05:00Z",
-   "first_seen": "2026-12-18T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 4,
-   "has_sec": true,
-   "figures": [
-    "$100-million",
-    "US$500 Million"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Tilray Brands, Inc. (TLRY) - Form 8-K filing (Item 1.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1731348/000114036126048855/ef20088144_8k.htm",
-     "published": "2026-12-18T00:00:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
-     "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-     "published": "2026-12-18T09:03:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tilray buying Carlsberg's Canadian business for $100 million",
-     "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html",
-     "published": "2026-12-18T08:26:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
-     "published": "2026-12-18T05:00:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
-     "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
-     "published": "2026-12-18T11:05:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Tilray Brands declines 3% as it",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": []
    },
-   "target": {
-    "name": "Carlsberg's Canadian business",
-    "role": "Target / seller",
-    "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Canada",
-    "sectors": []
-   },
-   "countries": [
-    "Canada"
-   ],
-   "sectors": [
-    "Other / not stated"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Carlsberg's Canadian business has rejected a takeover approach from Tilray Brands declines 3% as it.",
-     "price": "Figures quoted in the sources: $100-million.",
-     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "Tilray Brands shares fall 7% as it agrees to acquire Carlsberg's Canadian business for C$100 million and a 20-year Carlsberg and Tuborg license.",
-    "overview_source": "Seeking Alpha",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$100-million",
-      "quote": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The transaction is expected to close in the first quarter of 2027 but is subject to conditions and regulatory approvals.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Cannabis and beverage company Tilray Brands (TLRY) shed 3% on Friday after it announced an agreement to acquire Carlsberg Group's Canadian business.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
-     }
-    ],
-    "rationale": [],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Tilray agreed to pay C$100 million for the business, according to",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
-     },
-     {
-      "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
-     },
-     {
-      "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
-     },
-     {
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
-     }
-    ]
-   }
+   "archived": false
   },
   {
    "id": "97ff40a3014c",
@@ -1680,7 +2084,6 @@
      "published": "2026-12-18T02:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cow Group",
     "role": "Acquirer / buyer",
@@ -1808,7 +2211,8 @@
       "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b5d38121e86c",
@@ -2290,6 +2694,168 @@
      {
       "source": "ESG Today",
       "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "714957257328",
+   "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+   "primary_url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T07:00:00Z",
+   "first_seen": "2026-12-18T05:00:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+     "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
+     "published": "2026-12-18T05:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Maryland hospitality company acquires first property on Eastern Shore",
+     "url": "https://finance.yahoo.com/real-estate/articles/maryland-hospitality-company-acquires-first-133700279.html",
+     "published": "2026-12-18T07:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Plamondon Hospitality Partners",
+    "role": "Acquirer / buyer",
+    "description": "Plamondon Hospitality Partners is a third-generation, family-owned hotel management, development, and ownership company headquartered in Frederick, Maryland.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Hospitality & Leisure",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Hampton Inn Easton",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Hospitality & Leisure",
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Hospitality & Leisure",
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Plamondon Hospitality Partners has agreed to acquire Hampton Inn Easton.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Plamondon Hospitality Partners, headquartered in Frederick, Maryland, announces the acquisition of the Hampton Inn Easton, a Hilton property...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Completion",
+      "value": "December 8, 2026",
+      "quote": "Completed on December 8, 2026, the transaction marks Plamondon's first property on Maryland's Eastern Shore and expands the company's portfolio to 17 select-service hotels across Maryland, Pennsylvania, and Georgia.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Plamondon Hospitality Partners is a third-generation, family-owned hotel management, development, and ownership company headquartered in Frederick, Maryland.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Peter Plamondon Jr., Co-President of Plamondon Hospitality Partners, stated, \"Our growth has always been about more than adding hotels to our portfolio.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "It is about identifying the right opportunities, investing in our people and properties, and building lasting relationships within the communities we serve.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "The addition of the Hampton Inn Easton represents an exciting milestone for Plamondon Hospitality Partners as we continue to grow within our home state of Maryland.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "The project will also introduce a new grab-and-go market and a larger fitness center, while the hotel remains open throughout.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Frederick-Based Hotel Operator Adds the 74-Room Hampton Inn Easton to Its Growing Mid-Atlantic Portfolio",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "FREDERICK, Md., Dec. 18, 2026 /PRNewswire/ -- Plamondon Hospitality Partners, headquartered in Frederick, Maryland, announces the acquisition of the Hampton Inn Easton, a Hilton property located at 8058 Ocean Gateway in Easton, Maryland.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "Easton's steady, year-round demand made the Mid-Shore commercial center a natural fit for Plamondon's select-service portfolio.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "Across its portfolio of Marriott, Hilton, and IHG properties, Plamondon's mission emphasizes family, safety, community, education, and guest experience.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "Through competitive benefits and tuition reimbursement for continuing education, 68% of Plamondon's management team has been promoted internally from hourly associate positions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "text": "With a growing portfolio that includes 17 Marriott, Hilton, and InterContinental Hotels Group (IHG) properties in Maryland, Pennsylvania, and Georgia, the company is recognized for its commitment to community, employee development, and high-quality guest experiences.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html"
      }
     ]
    }
@@ -2865,7 +3431,6 @@
      "published": "2026-12-18T05:45:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Data Storage Corp",
     "role": "Acquirer / buyer",
@@ -2997,7 +3562,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "467a5c600b63",
@@ -3290,6 +3856,164 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "0df1a2d1a9cf",
+   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+   "primary_source": "BioSpace",
+   "status": "approved",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T05:30:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
+     "published": "2026-12-14T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
+     "published": "2026-12-18T05:30:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+     "published": "2026-12-18T04:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ambros Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Werewolf Therapeutics",
+    "role": "Target / seller",
+    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "December 28, 2026",
+      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     },
+     {
+      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ]
+   }
   },
   {
    "id": "f40e7bdbccc0",
@@ -4014,7 +4738,6 @@
      "published": "2026-12-17T03:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CGI bids",
     "role": "Acquirer / buyer",
@@ -4180,156 +4903,8 @@
       "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
      }
     ]
-   }
-  },
-  {
-   "id": "0df1a2d1a9cf",
-   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-   "primary_source": "BioSpace",
-   "status": "approved",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T04:07:00Z",
-   "first_seen": "2026-12-14T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
-     "published": "2026-12-14T00:00:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-     "published": "2026-12-18T04:07:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Ambros Therapeutics",
-    "role": "Acquirer / buyer",
-    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
    },
-   "target": {
-    "name": "Werewolf Therapeutics",
-    "role": "Target / seller",
-    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "December 28, 2026",
-      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.0001 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     },
-     {
-      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ]
-   }
+   "archived": false
   },
   {
    "id": "8f06e8c01ff2",
@@ -4992,12 +5567,13 @@
    "first_seen": "2026-12-17T14:10:00Z",
    "verification": "Company release + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 4,
    "has_sec": false,
    "figures": [
-    "$149 million"
+    "$149 million",
+    "$103.2M"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
     {
      "name": "Newswire Canada",
@@ -5007,6 +5583,15 @@
      "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
      "url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
      "published": "2026-12-17T14:10:00Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Agrees to Buy Air Tindi, Discovery Mining Services for About $103.2M",
+     "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
+     "published": "2026-12-17T14:48:00Z"
     },
     {
      "name": "RTTNews",
@@ -5025,6 +5610,15 @@
      "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html",
      "published": "2026-12-17T15:55:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
+     "url": "https://finance.yahoo.com/news/chorus-aviation-announces-agreement-acquire-221000319.html",
+     "published": "2026-12-17T14:10:00Z"
     }
    ],
    "archived": false,
@@ -5191,7 +5785,6 @@
      "published": "2026-12-18T01:06:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Beijer Alma",
     "role": "Acquirer / buyer",
@@ -5334,7 +5927,8 @@
       "url": "https://www.rttnews.com/3724344/beijer-alma-agrees-to-acquire-uk-gear-manufacturer-hindle-gears.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "5d2ae5a1d30d",
@@ -5488,162 +6082,6 @@
      {
       "source": "BioSpace",
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
-     }
-    ]
-   }
-  },
-  {
-   "id": "217d951f895f",
-   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T02:12:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$4.2bn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-     "published": "2026-12-16T02:12:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
-     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "CVR Energy",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "two Marathon refineries",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
-     "price": "Figures quoted in the sources: $4.2bn.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$4.2bn",
-      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
      }
     ]
    }
@@ -6007,6 +6445,162 @@
      }
     ]
    }
+  },
+  {
+   "id": "217d951f895f",
+   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T02:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$4.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+     "published": "2026-12-16T02:12:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
+     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$4.2bn",
+      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ]
+   },
+   "archived": false
   },
   {
    "id": "46c4a4205030",
@@ -9045,7 +9639,7 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 5,
+   "news_count": 4,
    "has_sec": true,
    "figures": [
     "$11.2 Billion",
@@ -9097,15 +9691,6 @@
      "title": "AstraZeneca confirms $10.1bn Rhythm buy",
      "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
      "published": "2026-12-16T02:27:00Z"
-    },
-    {
-     "name": "Genetic Engineering & Biotechnology News",
-     "domain": "genengnews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-     "published": "2026-12-15T16:00:00Z"
     }
    ],
    "archived": false,
@@ -10786,85 +11371,6 @@
    "archived": false
   },
   {
-   "id": "c1193adc2a74",
-   "title": "Korean Air completes merger with Asiana Airlines",
-   "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
-   "primary_source": "UPI",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-17T01:59:00Z",
-   "first_seen": "2026-12-16T19:43:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "UPI",
-     "domain": "upi.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Korean Air completes merger with Asiana Airlines",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
-     "published": "2026-12-17T01:59:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Korean Air completes Asiana merger in South Korea",
-     "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/",
-     "published": "2026-12-16T19:43:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Korean Air",
-    "role": "Acquirer / buyer",
-    "description": "Korean Air Lines Co., Ltd. is the flag carrier of South Korea and its largest airline based on fleet size, international destinations, and international flights.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Korean_Air",
-    "country": "South Korea",
-    "sectors": []
-   },
-   "target": {
-    "name": "Asiana Airlines",
-    "role": "Merger partner",
-    "description": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
-    "country": "South Korea",
-    "sectors": []
-   },
-   "countries": [
-    "South Korea",
-    "South Korea"
-   ],
-   "sectors": [
-    "Transport & Logistics"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Korean Air has completed its acquisition of Asiana Airlines.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [],
-    "pages_read": []
-   }
-  },
-  {
    "id": "ef1fd9386ed1",
    "title": "GSK To Acquire Clement Therapeutics In $1.4 Billion Deal For Experimental Respiratory Drug",
    "primary_url": "https://www.rttnews.com/3723959/gsk-to-acquire-clement-therapeutics-in-1-4-billion-deal-for-experimental-respiratory-drug.aspx",
@@ -11598,12 +12104,12 @@
      "published": "2026-12-17T00:00:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
      "title": "SRX Global and CER 1236 LLC Complete Acquisition of CERo Therapeutics",
-     "url": "https://finance.yahoo.com/healthcare/articles/srx-global-cer-1236-llc-133000305.html",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420696/0/en/srx-global-and-cer-1236-llc-complete-acquisition-of-cero-therapeutics-vzbq6m",
      "published": "2026-12-14T05:30:00Z"
     }
    ],
@@ -11724,10 +12230,10 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-16T23:30:06Z",
-   "first_seen": "2026-12-14T15:06:00Z",
+   "first_seen": "2026-12-16T13:28:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -11749,15 +12255,6 @@
      "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
      "url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
      "published": "2026-12-16T13:28:00Z"
-    },
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-     "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-     "published": "2026-12-14T15:06:00Z"
     }
    ],
    "archived": false,
@@ -11890,6 +12387,94 @@
    }
   },
   {
+   "id": "c1193adc2a74",
+   "title": "Korean Air completes merger with Asiana Airlines",
+   "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+   "primary_source": "UPI",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-16T22:00:00Z",
+   "first_seen": "2026-12-16T16:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Financial News",
+     "domain": "en.fnnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Korean Air's Merger Strength Is Its Network, Not Fleet Size",
+     "url": "https://en.fnnews.com/news/202612161516291835",
+     "published": "2026-12-16T22:00:00Z"
+    },
+    {
+     "name": "UPI",
+     "domain": "upi.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Korean Air completes merger with Asiana Airlines",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+     "published": "2026-12-16T16:00:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Korean Air completes Asiana merger in South Korea",
+     "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/",
+     "published": "2026-12-16T19:43:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Korean Air",
+    "role": "Acquirer / buyer",
+    "description": "Korean Air Lines Co., Ltd. is the flag carrier of South Korea and its largest airline based on fleet size, international destinations, and international flights.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Korean_Air",
+    "country": "South Korea",
+    "sectors": []
+   },
+   "target": {
+    "name": "Asiana Airlines",
+    "role": "Merger partner",
+    "description": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
+    "country": "South Korea",
+    "sectors": []
+   },
+   "countries": [
+    "South Korea",
+    "South Korea"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Korean Air has completed its acquisition of Asiana Airlines.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   }
+  },
+  {
    "id": "3586d4541470",
    "title": "Sysco Completes Acquisition of Jetro Restaurant",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
@@ -11900,12 +12485,13 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
-    "$29.1B"
+    "$29.1B",
+    "$29B"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -11924,6 +12510,15 @@
      "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
      "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
      "published": "2026-12-16T15:03:00Z"
+    },
+    {
+     "name": "Law360",
+     "domain": "law360.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
+     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
+     "published": "2026-12-16T14:39:00Z"
     }
    ],
    "archived": false,
@@ -12125,7 +12720,6 @@
      "published": "2026-12-16T13:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AppLovin",
     "role": "Acquirer / buyer",
@@ -12309,7 +12903,8 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "da6eac2022e6",
@@ -12490,243 +13085,6 @@
    }
   },
   {
-   "id": "896b8e695a6b",
-   "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-16T04:00:00Z",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
-     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-     "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
-     "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-acquire-neurelis-establishing-120000555.html",
-     "published": "2026-12-16T04:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Harmony Biosciences",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Neurelis",
-    "role": "Target / seller",
-    "description": "Neurelis, Inc., is a neuroscience company focused on the development and commercialization of therapeutics for the treatment of epilepsy and neurologic disorders characterized by high unmet medical need.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Harmony Biosciences has agreed to acquire Neurelis.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Deal value",
-      "value": "$585 million",
-      "quote": "Under the terms of the definitive merger agreement, Harmony will acquire Neurelis for upfront consideration of $585 million in cash, payable at closing, subject to customary adjustments.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "The transaction is structured as an all-cash acquisition with no financing contingency.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The transaction, which has been approved by the boards of directors of both companies, is expected to close in the first quarter of 2027, subject to customary closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The transaction diversifies Harmony's revenue beyond WAKIX, and Harmony will fund the acquisition with existing cash on hand.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Regulatory approval (step cleared)",
-      "quote": "Timing to CloseThe transaction, which has been approved by the boards of directors of both companies, is expected to close in the first quarter of 2027, subject to customary closing conditions, including the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "RBC Capital Markets is acting as exclusive financial advisor to Harmony, and Thompson Hine LLP is serving as M&A legal counsel to Harmony.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "$311 Million",
-      "quote": "VALTOCO® (diazepam nasal spray) is the Market-Leading Immediate Use Seizure Medication with Net Sales of $311 Million in 2025 and $272 Million through Q3 2026",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "5 people",
-      "quote": "An estimated 3.4 million people in the U.S. live with epilepsy, including approximately 400,000 children, and as many as 2 in 5 people with epilepsy continue to experience seizures despite daily medication.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Harmony to Acquire Neurelis for $585 Million in Cash from its Balance Sheet, Plus Future Milestones; Immediately Accretive to EPS, Enabling Additional Strategic Transactions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "PLYMOUTH MEETING, Pa. - (GLOBE NEWSWIRE) - Dec. 16, 2026 - Harmony Biosciences Holdings, Inc. (Nasdaq: HRMY) and Neurelis, Inc. today announced a definitive agreement under which Harmony will acquire Neurelis, solidifying epilepsy as an additional strategic CNS franchise and adding a second commercial product.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "Under the terms of the agreement, Harmony will acquire all of the outstanding capital stock of Neurelis for $585 million in cash (subject to customary adjustments), payable at closing, plus additional contingent payments payable upon achievement of certain net sales and commercial milestones.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "Neurelis shareholders will also be eligible to receive up to $550 million in additional contingent payments, payable upon achievement of specified net sales and commercial milestones, for total consideration of up to $1,135 million (plus certain potential additional royalty-like payments).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Establishes Commercial Epilepsy Franchise Ahead of Potential EPX-100 Launch for Lennox-Gastaut and Dravet Syndromes and Possible Future Business Development Opportunities",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "Together with WAKIX®, Transforms Harmony into a Multi-Product, Multi-Franchise CNS Leader with Diversified and Growing Revenues to Self-Fund its Pipeline and Drive Long-Term Value Creation",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "The acquisition brings together VALTOCO® (diazepam nasal spray), the market-leading immediate use seizure medication, with Harmony's leading narcolepsy treatment WAKIX®, advancing Harmony's ambition to become an enduring leading CNS company with multiple products across multiple franchises.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "Bringing VALTOCO together with EPX-100, along with our research collaboration with CiRC Biosciences and their cell replacement therapy program for refractory epilepsy, positions Harmony to become a leader in the treatment of seizure disorders.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Up to 40% of patients experience breakthrough seizures despite stable anti-seizure therapy, and only 15% of acute seizure episodes are treated with currently available medications.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "Over 50% of patients with developmental and epileptic encephalopathies (DEEs) experience refractory seizures.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "The category leader in the large immediate use seizure medication market with 2025 net revenue of $311 million and unaudited net revenue of $272 million through Q3 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "As part of the transaction, Harmony will also acquire Neurelis' two pipeline assets: NRL-1004, an investigational intranasal formulation of olanzapine, Phase 1 completed, for treatment of acute agitation episodes associated with schizophrenia and bipolar disorder; NRL-1049, an investigational, Phase 1 new chemical entity Rho kinase (ROCK) inhibitor, for the treatment of cerebral cavernous malformations (CCMs).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "Up to 170,000 people in the U.S. are at risk of seizure clusters, and patients and caregivers need fast, reliable and easy-to-use options when they occur, yet only about 15% of acute seizure episodes are treated with currently available medications.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "text": "PLYMOUTH MEETING, Pa., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Harmony Biosciences Holdings, Inc. (Nasdaq: HRMY) and Neurelis, Inc. today announced a definitive agreement under which Harmony will acquire Neurelis, solidifying epilepsy as an additional strategic CNS franchise and adding a second commercial product.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm"
-     },
-     {
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez"
-     }
-    ]
-   }
-  },
-  {
    "id": "2e1f0a2eee56",
    "title": "Hausch & Company Acquires Capstone ISG Inc.",
    "primary_url": "https://finance.yahoo.com/small-business/articles/hausch-company-acquires-capstone-isg-140000703.html",
@@ -12899,7 +13257,6 @@
      "published": "2026-12-15T01:53:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "WeBuy",
     "role": "Acquirer / buyer",
@@ -13048,7 +13405,8 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "ed9b7d2057c0",
@@ -13315,6 +13673,7 @@
      "published": "2026-12-15T12:32:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Core & Main",
     "role": "Acquirer / buyer",
@@ -13423,8 +13782,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/gulfstar-group-announces-acquisition-gajeske-203200894.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "09c82ec72ffd",
