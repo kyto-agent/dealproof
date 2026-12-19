@@ -11825,6 +11825,397 @@
     ]
    },
    "_v": 13
+  },
+  "865237d54e1b": {
+   "acquirer": {
+    "name": "Minnesota credit union",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Brookfield bank in all-cash",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Minnesota credit union has agreed to acquire Brookfield bank in all-cash.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The following explanatory notes present Colonial's statements of operating results for the six months ended June 30, 2025 as adjusted to give effect to the acquisition as if it had occurred on January 1, 2025. Please refer to Note 7 of the partnership's consolidated financial statements as of and for the year ended December 31, 2025 for the purchase price allocation of the Colonial acquisition.",
+    "overview_source": "SEC EDGAR",
+    "stake": "controlling interest",
+    "numbers": [
+     {
+      "label": "Revenue mentioned",
+      "value": "$177 million",
+      "quote": "Transaction accounting adjustments include the following historical operating results of Colonial for July 2025: revenue of $177 million, direct operating costs of $88 million, interest expense of $11 million, share of earnings from investments in associates and joint ventures of $2 million, and current and deferred income tax expenses of $11 million and $2 million, respectively.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Corporation calculates basic income (loss) per share by dividing net income (loss) attributable to shareholders by the weighted average number of Corporation Class A Shares and Corporation Class B Shares outstanding during the period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "Please refer to Note 7 of the partnership's consolidated financial statements as of and for the year ended December 31, 2025 for the purchase price allocation of the Colonial acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "Colonial's historical consolidated net income and the net effect of transaction accounting adjustments have been attributed to the partnership's equity holders based on their proportionate ownership interest in Colonial.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The information in the Unaudited Pro Forma Statement of Financial Position as of September 30, 2026 gives effect to the Arrangement as if the Arrangement had been consummated on September 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The Unaudited Pro Forma Financial Statements have been prepared for illustrative purposes only and are not necessarily indicative of the financial position or operating results of the Corporation had the Arrangement occurred on the date indicated, nor is such pro forma financial information necessarily indicative of the results to be expected for any future period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The actual financial position and operating results may differ significantly from the pro forma amounts reflected herein due to a variety of factors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "UNAUDITED CONDENSED COMBINED CONSOLIDATED PRO FORMA STATEMENT OF FINANCIAL POSITION",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The issuance of class B multiple voting shares of the Corporation (\"Corporation Class B Shares\") to a subsidiary of BN in exchange for the transfer of 100% of the common shares in Brookfield Infrastructure Partners Limited (\"BIP General Partner Shares\"), the general partner of BIP, to the Corporation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The issuance of class I non-voting incentive shares of the Corporation (\"Corporation Class I Shares\") to a subsidiary of Brookfield in exchange for the indirect transfer of 100% of the special general partner units (\"Special GP Units\") of Holding LP held by a subsidiary of Brookfield Asset Management Ltd. (\"BAM\"), currently presented as General Partners' equity, to the Corporation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "US$ MILLIONS (except as noted) For the nine-month period ended September 30, 2026",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "US$ MILLIONS (except as noted) For the year ended December 31, 2025",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The Corporation was formed on June 19, 2026 by a subsidiary of Brookfield, which contributed $1,000 on formation in exchange for 20 common shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The transaction accounting adjustments include provisions for $7 million of estimated transaction fees associated with the Arrangement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "56797446f2de": {
+   "acquirer": {
+    "name": "Data Storage Corp",
+    "role": "Acquirer / buyer",
+    "description": "Today, the Company is developing its AI Continuity Control Platform, intended to support recovery, resiliency and compliance for sovereign AI and AI Factory environments in regulated industries, and, through its subsidiary Nexxis Inc., provides VoIP, internet access, SD-WAN and data transport services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Cybersecurity Platform Nodeware",
+    "role": "Target / seller",
+    "description": "Nodeware provides software that continuously identifies, monitors and assesses vulnerabilities across customers' IT environments.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Data Storage Corp has agreed to acquire Cybersecurity Platform Nodeware.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Data Storage Corp. (DTST), a business compliance solutions provider, on Friday announced that it has entered into a definitive agreement to acquire all assets of Nodeware, an AI-driven cybersecurity platform and consulting business, from Infinite Group, Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The acquisition is expected to close in the first quarter of 2027, subject to customary closing conditions, including delivery of audited financial statements and approval by Infinite Group stockholders.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "The acquisition is expected to close during the first quarter of 2027, subject to customary closing conditions, including delivery of audited financial statements, approval by Infinite Group's stockholders and any necessary lien releases.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Data Storage Corp. (DTST), a business compliance solutions provider, on Friday announced that it has entered into a definitive agreement to acquire all assets of Nodeware, an AI-driven cybersecurity platform and consulting business, from Infinite Group, Inc. (IMCI).",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Most of the purchase price will be tied to Nodeware achieving booked sales and net income targets during the 12 months following the closing.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Nodeware expected to extend DTST's continuity and compliance heritage into cybersecurity; purchase consideration is primarily tied to post-closing performance",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "NEW YORK, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Data Storage Corporation (Nasdaq: DTST) (\"DTST\" or the \"Company\") today announced that it has entered into a definitive agreement to acquire all of the assets of Nodeware®, an AI-driven continuous vulnerability and threat exposure management platform and a cybersecurity consulting practice, from Infinite Group, Inc. (OTC: IMCI).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition is expected to expand Data Storage's operations into cybersecurity and marks the first major step in its strategy following the sale of its CloudFirst business.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Nodeware provides software that continuously identifies, monitors and assesses vulnerabilities across customers' IT environments.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Data storage said it plans to invest in Nodeware's sales team, marketing and product development, while expanding its MSP network and direct sales to mid-sized companies.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "The Nodeware acquisition is expected to extend that heritage into cybersecurity and is the first major step in the strategy the Company set out after the sale of CloudFirst.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "We structured the purchase price so that most of it is paid only if Nodeware performs, which aligns the transaction with shareholder interests.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Services attached: a portfolio of cybersecurity services, including penetration testing, compliance readiness, AI security guidance, and virtual Chief Information Security Officer (vCISO) advisory and fractional leadership, that help clients proactively identify security weaknesses, strengthen their security posture, navigate compliance requirements, and manage cyber risk",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "Founded in 2001, Data Storage Corporation (Nasdaq: DTST) built its business on business continuity and compliance solutions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "fa0869284363": {
+   "acquirer": {
+    "name": "Oatey",
+    "role": "Acquirer / buyer",
+    "description": "Joining Oatey is a great next chapter for BrassCraft and a testament to the talent and dedication of our team,\" said Sarah Brown.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "BrassCraft Manufacturing From Masco",
+    "role": "Target / seller",
+    "description": "BrassCraft is a well-recognized and trusted brand whose products are sold to plumbing professionals and do-it-yourself consumers through wholesale and retail channels.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Oatey has agreed to acquire BrassCraft Manufacturing From Masco.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "KeyBanc Capital Markets served as exclusive financial advisor to Oatey.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "1,600 associates",
+      "quote": "Oatey has facilities in the United States, Canada, Mexico, Europe and China and more than 1,600 associates worldwide.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Oatey has also agreed to acquire Taiwan-based Tempered Products Inc. (TPI), an entity that conducts sourcing activities for BrassCraft.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Oatey, a leading global manufacturer and distributor of rough plumbing and waterworks products, today announced that it has acquired BrassCraft Manufacturing Company (BrassCraft) from Masco Corporation (NYSE: MAS), along with certain assets of the BrassCraft business in Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "CLEVELAND, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Oatey, a leading global manufacturer and distributor of rough plumbing and waterworks products, today announced that it has acquired BrassCraft Manufacturing Company (BrassCraft) from Masco Corporation (NYSE: MAS), along with certain assets of the BrassCraft business in Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "The combination of Oatey and BrassCraft creates an even stronger organization with an expanded product portfolio, significantly enhanced domestic manufacturing capabilities and a highly skilled and experienced workforce.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "The acquisition also adds the trusted BrassCraft and PlumbShop brands to Oatey's portfolio of market-leading brands.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "BrassCraft will continue to operate as a stand-alone business consistent with past practices.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "Founded in 1916 and headquartered in Cleveland, Ohio, Oatey is a fourth-generation, family-owned business and a leading global manufacturer and distributor of rough plumbing and waterworks products.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "Founded by Robert Zell in 1946, the company is headquartered in Novi, Michigan, with manufacturing facilities in Lancaster, Texas, and Thomasville, North Carolina, and an office in Taiwan.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "With nearly 18,000 employees, Masco delivers better living possibilities, helping people reimagine their homes through plumbing, paint and wellness products.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "Masco's portfolio of industry-leading brands includes Delta® and hansgrohe® faucets, bath and shower fixtures; Behr® paint; HotSpring® and Caldera® spas and Tylo® and Helo® saunas, and more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

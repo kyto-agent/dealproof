@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-18T20:56:57Z",
+ "generated_at": "2026-12-19T00:13:23Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 82,
-  "recent_deals": 73,
+  "deals": 85,
+  "recent_deals": 76,
   "archived_deals": 9,
-  "source_links": 198,
-  "outlets": 57,
-  "official_deals": 39,
-  "news_only_deals": 43,
-  "leads_checked": 1047,
-  "relevance_filtered": 216,
-  "queries": 182
+  "source_links": 205,
+  "outlets": 58,
+  "official_deals": 41,
+  "news_only_deals": 44,
+  "leads_checked": 1056,
+  "relevance_filtered": 222,
+  "queries": 181
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 498,
+   "items": 497,
    "detail": "42/42 queries"
   },
   {
@@ -31,32 +31,32 @@
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 576,
+   "items": 572,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 120,
+   "items": 130,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 216,
-   "detail": "1047 leads fetched, 216 M&A-relevant with allowed sources"
+   "items": 222,
+   "detail": "1056 leads fetched, 222 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 117,
+   "items": 116,
    "detail": "checked 122 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 2,
-   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Takeover target Imperial should seek £52 a share or walk away, investo)"
+   "items": 1,
+   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. Takeover target Imperial should seek £52 a share or walk away, investo)"
   }
  ],
  "deals": [
@@ -68,10 +68,10 @@
    "status": "bid",
    "kind": "Takeover bid",
    "date": "2026-12-18T16:27:29Z",
-   "first_seen": "2026-12-18T07:18:00Z",
+   "first_seen": "2026-12-18T07:41:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 5,
+   "news_count": 4,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -111,15 +111,6 @@
      "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18",
      "published": "2026-12-18T07:41:00Z"
-    },
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd Bank",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms",
-     "published": "2026-12-18T07:18:00Z"
     }
    ],
    "archived": false,
@@ -400,6 +391,165 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "fa0869284363",
+   "title": "Oatey Acquires BrassCraft Manufacturing From Masco",
+   "primary_url": "https://www.marketwatch.com/story/oatey-acquires-brasscraft-manufacturing-from-masco-5187ca47",
+   "primary_source": "MarketWatch",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T14:06:00Z",
+   "first_seen": "2026-12-18T13:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oatey Acquires BrassCraft Manufacturing From Masco",
+     "url": "https://www.marketwatch.com/story/oatey-acquires-brasscraft-manufacturing-from-masco-5187ca47",
+     "published": "2026-12-18T14:06:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oatey Acquires BrassCraft Manufacturing Company, Expanding Its Product Portfolio and Manufacturing Capabilities",
+     "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html",
+     "published": "2026-12-18T13:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Oatey",
+    "role": "Acquirer / buyer",
+    "description": "Joining Oatey is a great next chapter for BrassCraft and a testament to the talent and dedication of our team,\" said Sarah Brown.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "BrassCraft Manufacturing From Masco",
+    "role": "Target / seller",
+    "description": "BrassCraft is a well-recognized and trusted brand whose products are sold to plumbing professionals and do-it-yourself consumers through wholesale and retail channels.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Oatey has agreed to acquire BrassCraft Manufacturing From Masco.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "KeyBanc Capital Markets served as exclusive financial advisor to Oatey.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "1,600 associates",
+      "quote": "Oatey has facilities in the United States, Canada, Mexico, Europe and China and more than 1,600 associates worldwide.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Oatey has also agreed to acquire Taiwan-based Tempered Products Inc. (TPI), an entity that conducts sourcing activities for BrassCraft.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Oatey, a leading global manufacturer and distributor of rough plumbing and waterworks products, today announced that it has acquired BrassCraft Manufacturing Company (BrassCraft) from Masco Corporation (NYSE: MAS), along with certain assets of the BrassCraft business in Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "CLEVELAND, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Oatey, a leading global manufacturer and distributor of rough plumbing and waterworks products, today announced that it has acquired BrassCraft Manufacturing Company (BrassCraft) from Masco Corporation (NYSE: MAS), along with certain assets of the BrassCraft business in Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "The combination of Oatey and BrassCraft creates an even stronger organization with an expanded product portfolio, significantly enhanced domestic manufacturing capabilities and a highly skilled and experienced workforce.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "The acquisition also adds the trusted BrassCraft and PlumbShop brands to Oatey's portfolio of market-leading brands.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "BrassCraft will continue to operate as a stand-alone business consistent with past practices.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "Founded in 1916 and headquartered in Cleveland, Ohio, Oatey is a fourth-generation, family-owned business and a leading global manufacturer and distributor of rough plumbing and waterworks products.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "Founded by Robert Zell in 1946, the company is headquartered in Novi, Michigan, with manufacturing facilities in Lancaster, Texas, and Thomasville, North Carolina, and an office in Taiwan.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "With nearly 18,000 employees, Masco delivers better living possibilities, helping people reimagine their homes through plumbing, paint and wellness products.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     },
+     {
+      "text": "Masco's portfolio of industry-leading brands includes Delta® and hansgrohe® faucets, bath and shower fixtures; Behr® paint; HotSpring® and Caldera® spas and Tylo® and Helo® saunas, and more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
+     }
+    ]
+   }
   },
   {
    "id": "bebe26d70b23",
@@ -739,6 +889,171 @@
    "archived": false
   },
   {
+   "id": "865237d54e1b",
+   "title": "Minnesota credit union agrees to buy Brookfield bank in all-cash deal",
+   "primary_url": "https://www.bizjournals.com/milwaukee/news/2026/12/18/trustone-financial-first-federal-bank-acquisition.html",
+   "primary_source": "American City Business Journals",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T12:50:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Brookfield Infrastructure Partners Inc. (BIP) - Form 6-K/A filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Minnesota credit union agrees to buy Brookfield bank in all-cash deal",
+     "url": "https://www.bizjournals.com/milwaukee/news/2026/12/18/trustone-financial-first-federal-bank-acquisition.html",
+     "published": "2026-12-18T12:50:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Minnesota credit union",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Brookfield bank in all-cash",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Minnesota credit union has agreed to acquire Brookfield bank in all-cash.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The following explanatory notes present Colonial's statements of operating results for the six months ended June 30, 2025 as adjusted to give effect to the acquisition as if it had occurred on January 1, 2025. Please refer to Note 7 of the partnership's consolidated financial statements as of and for the year ended December 31, 2025 for the purchase price allocation of the Colonial acquisition.",
+    "overview_source": "SEC EDGAR",
+    "stake": "controlling interest",
+    "numbers": [
+     {
+      "label": "Revenue mentioned",
+      "value": "$177 million",
+      "quote": "Transaction accounting adjustments include the following historical operating results of Colonial for July 2025: revenue of $177 million, direct operating costs of $88 million, interest expense of $11 million, share of earnings from investments in associates and joint ventures of $2 million, and current and deferred income tax expenses of $11 million and $2 million, respectively.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Corporation calculates basic income (loss) per share by dividing net income (loss) attributable to shareholders by the weighted average number of Corporation Class A Shares and Corporation Class B Shares outstanding during the period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "Please refer to Note 7 of the partnership's consolidated financial statements as of and for the year ended December 31, 2025 for the purchase price allocation of the Colonial acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "Colonial's historical consolidated net income and the net effect of transaction accounting adjustments have been attributed to the partnership's equity holders based on their proportionate ownership interest in Colonial.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The information in the Unaudited Pro Forma Statement of Financial Position as of September 30, 2026 gives effect to the Arrangement as if the Arrangement had been consummated on September 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The Unaudited Pro Forma Financial Statements have been prepared for illustrative purposes only and are not necessarily indicative of the financial position or operating results of the Corporation had the Arrangement occurred on the date indicated, nor is such pro forma financial information necessarily indicative of the results to be expected for any future period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The actual financial position and operating results may differ significantly from the pro forma amounts reflected herein due to a variety of factors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "UNAUDITED CONDENSED COMBINED CONSOLIDATED PRO FORMA STATEMENT OF FINANCIAL POSITION",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The issuance of class B multiple voting shares of the Corporation (\"Corporation Class B Shares\") to a subsidiary of BN in exchange for the transfer of 100% of the common shares in Brookfield Infrastructure Partners Limited (\"BIP General Partner Shares\"), the general partner of BIP, to the Corporation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The issuance of class I non-voting incentive shares of the Corporation (\"Corporation Class I Shares\") to a subsidiary of Brookfield in exchange for the indirect transfer of 100% of the special general partner units (\"Special GP Units\") of Holding LP held by a subsidiary of Brookfield Asset Management Ltd. (\"BAM\"), currently presented as General Partners' equity, to the Corporation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "US$ MILLIONS (except as noted) For the nine-month period ended September 30, 2026",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "US$ MILLIONS (except as noted) For the year ended December 31, 2025",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The Corporation was formed on June 19, 2026 by a subsidiary of Brookfield, which contributed $1,000 on formation in exchange for 20 common shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "The transaction accounting adjustments include provisions for $7 million of estimated transaction fees associated with the Arrangement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ]
+   }
+  },
+  {
    "id": "11b3be65a7b4",
    "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
    "primary_url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
@@ -924,23 +1239,113 @@
    }
   },
   {
+   "id": "4097787b6daa",
+   "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T11:30:00Z",
+   "first_seen": "2026-12-18T03:05:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "₹899 crore"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+     "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
+     "published": "2026-12-18T11:30:00Z"
+    },
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Belrise Industries arm to acquire Spanish aerospace group for ₹899 crore in all-cash deal",
+     "url": "https://www.cnbctv18.com/market/stocks/belrise-industries-share-price-arm-to-acquire-spanish-aerospace-group-for-rs-899-crore-in-all-cash-deal-20057171.htm",
+     "published": "2026-12-18T03:05:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Belrise Industries",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Spain's AE Group",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Spain"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Belrise Industries has agreed to acquire Spain's AE Group.",
+     "price": "Figures quoted in the sources: ₹899 crore.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   }
+  },
+  {
    "id": "fb7124f435cd",
    "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
    "primary_url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
    "primary_source": "Seeking Alpha",
    "status": "rejected",
    "kind": "Takeover bid",
-   "date": "2026-12-18T12:02:00Z",
-   "first_seen": "2026-12-18T05:37:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
+   "date": "2026-12-18T11:05:00Z",
+   "first_seen": "2026-12-18T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
    "news_count": 4,
-   "has_sec": false,
+   "has_sec": true,
    "figures": [
-    "$100-million"
+    "$100-million",
+    "US$500 Million"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Tilray Brands, Inc. (TLRY) - Form 8-K filing (Item 1.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1731348/000114036126048855/ef20088144_8k.htm",
+     "published": "2026-12-18T00:00:00Z"
+    },
     {
      "name": "The Globe and Mail",
      "domain": "theglobeandmail.com",
@@ -948,7 +1353,7 @@
      "label": "News",
      "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-     "published": "2026-12-18T12:02:00Z"
+     "published": "2026-12-18T09:03:00Z"
     },
     {
      "name": "Toronto Star",
@@ -964,9 +1369,9 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Tilray to buy Carlsberg's business in Canada",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-buy-carlsberg-business-canada-133757761.html",
-     "published": "2026-12-18T05:37:00Z"
+     "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
+     "published": "2026-12-18T05:00:00Z"
     },
     {
      "name": "Seeking Alpha",
@@ -1067,358 +1472,6 @@
      {
       "source": "The Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
-     }
-    ]
-   }
-  },
-  {
-   "id": "4097787b6daa",
-   "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
-   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
-   "primary_source": "The Economic Times",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T11:30:00Z",
-   "first_seen": "2026-12-18T03:05:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "₹899 crore"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
-     "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
-     "published": "2026-12-18T11:30:00Z"
-    },
-    {
-     "name": "CNBC-TV18",
-     "domain": "cnbctv18.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Belrise Industries arm to acquire Spanish aerospace group for ₹899 crore in all-cash deal",
-     "url": "https://www.cnbctv18.com/market/stocks/belrise-industries-share-price-arm-to-acquire-spanish-aerospace-group-for-rs-899-crore-in-all-cash-deal-20057171.htm",
-     "published": "2026-12-18T03:05:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Belrise Industries",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": []
-   },
-   "target": {
-    "name": "Spain's AE Group",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": []
-   },
-   "countries": [
-    "Spain"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Belrise Industries has agreed to acquire Spain's AE Group.",
-     "price": "Figures quoted in the sources: ₹899 crore.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a acquisition."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [],
-    "pages_read": []
-   },
-   "enrich_error": "'NoneType' object has no attribute 'group'"
-  },
-  {
-   "id": "a0f31c9b4adb",
-   "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T10:08:00Z",
-   "first_seen": "2026-12-17T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-     "published": "2026-12-17T00:00:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html",
-     "published": "2026-12-17T14:00:00Z"
-    },
-    {
-     "name": "American City Business Journals",
-     "domain": "bizjournals.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "South Florida bank plans first acquisition in 26-year history, with job cuts expected",
-     "url": "https://www.bizjournals.com/southflorida/news/2026/12/18/optimumbank-first-merger-23-billion-total-assets.html",
-     "published": "2026-12-18T10:08:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "South Bow",
-    "role": "Acquirer / buyer",
-    "description": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Canada",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "Grand Rapids Pipeline System",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Canada"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "South Bow has agreed to acquire Grand Rapids Pipeline System.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: Remaining 50% Interest.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina",
-    "overview_source": "Toronto Star",
-    "stake": "Remaining 50% Interest",
-    "numbers": [
-     {
-      "label": "Purchase price",
-      "value": "$640 million",
-      "quote": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept. 30, 2026, through closing of the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Stake acquired",
-      "value": "Remaining 50% Interest",
-      "quote": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina Canada Ltd. (PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The Transaction is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "South Bow expects to fund the Transaction through a combination of cash on hand, proceeds from future commercial paper financings, and, if necessary, other immediately available funds, including available capacity under South Bow's credit facilities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Regulatory approval (step cleared)",
-      "quote": "South Bow's board of directors (the Board) has approved the Transaction, which is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Jefferies Securities, Inc. is acting as financial advisor, and Fasken Martineau DuMoulin LLP and Stikeman Elliott LLP are acting as legal advisors to South Bow in respect of the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Termination fee",
-      "value": "$35 million",
-      "quote": "South Bow and PetroChina have agreed to a mutual termination fee of approximately $35 million (C$50 million) in certain circumstances.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "EBITDA mentioned",
-      "value": "$60 million",
-      "quote": "The acquired 50% interest is expected to contribute approximately $75 million in incremental annualized normalized earnings before interest, income taxes, depreciation, and amortization (normalized EBITDA)1 2, and generate approximately $60 million in incremental annualized distributable cash flow1 3 in the first full year of ownership.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Implied value for 100% (calculated)",
-      "value": "$1.28 billion",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
-      "computed": true,
-      "note": "DealProof calculation: $640 million quoted for a 50% stake, divided by 50% to show 100%."
-     }
-    ],
-    "terms": [
-     {
-      "text": "Upon closing, South Bow will assume 100% ownership of GRP, which is underpinned by long-term contractual commitments extending through 2043.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Full ownership will also provide South Bow with control over potential future development of GRP, including additional lateral connections and expansions to serve future Western Canadian Sedimentary Basin (WCSB) production growth.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Consolidating ownership of the asset strengthens and extends our contracted cash flow profile, gives us full control over the development of our strategic corridor, and creates additional opportunities to serve our customers as Western Canadian production grows.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Consolidates ownership of a highly contracted oil sands pipeline within South Bow's existing footprint",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "In connection with the Transaction, South Bow and PetroChina have entered into commercial arrangements intended to optimize available capacity on GRP, creating opportunities for near-term, capitally efficient growth.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Strategic rationale of the Transaction",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Strengthens South Bow's contracted cash flow profile and extends long-term cash flow visibility",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "South Bow and PetroChina have also agreed to settle all outstanding disputes, litigation, and pending arbitration between the parties, subject to the closing of the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "The internal projections, expectations, or beliefs are based on the 2027 budget and are subject to change in light of ongoing results, prevailing economic conditions, commodity prices, and industry conditions and regulations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "South Bow's future shareholder distributions, including but not limited to the payment of dividends, if any, and the level thereof, are uncertain.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Further, the actual amount, the declaration date, the record date, and the payment date of any dividend are subject to the discretion of the Board.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Since Sept. 30, 2026, PetroChina has received approximately $17 million (C$25 million) in distributions related to its 50% interest in GRP.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "Placed into service in 2017, GRP comprises a 419-km, 20-inch crude oil pipeline from MacKay, Alta. to Heartland, Alta., and a 42-km, 36-inch crude oil pipeline from Heartland, Alta. to Edmonton, Alta., together with associated pumping and terminalling facilities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "South Bow safely operates 4,900 kilometres (3,045 miles) of crude oil pipeline infrastructure, connecting Alberta crude oil supplies to U.S. refining markets in Illinois, Oklahoma, and the U.S. Gulf Coast through our unrivalled market position.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "For such period, normalized EBITDA and income before income taxes were $1,022 million and $497 million, respectively.3 See the 2025 MD&A for historical distributable cash flow and its reconciliation to income before income taxes, the most directly comparable GAAP financial measure.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "text": "For such period, distributable cash flow and income before income taxes were $709 million and $497 million, respectively.4 Non-GAAP ratio that does not have a standardized meaning under GAAP and may not be comparable to similar measures presented by other entities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
-     },
-     {
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html"
      }
     ]
    }
@@ -1579,6 +1632,180 @@
      {
       "source": "Insurance Business",
       "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c0bc2c6c33a8",
+   "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+   "primary_url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+   "primary_source": "National Herald",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T08:41:00Z",
+   "first_seen": "2026-12-18T02:40:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Laxmi Prasad Palaypu-led Cow Group submits acquisition offer for SpiceJet to govt, DGCA",
+     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/laxmi-prasad-palaypu-led-cow-group-submits-acquisition-offer-for-spicejet/articleshow/136858153.cms",
+     "published": "2026-12-18T08:41:00Z"
+    },
+    {
+     "name": "National Herald",
+     "domain": "nationalheraldindia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+     "published": "2026-12-18T05:29:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
+     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+     "published": "2026-12-18T02:40:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% stake.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
+    "overview_source": "Moneycontrol",
+    "stake": "49% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "49% stake",
+      "quote": "In 2021, it announced an agreement to acquire a 49% stake in TruJet, although the proposed transaction did not materialise.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The development follows Cow Group's earlier announcement that it intended to formally express interest in acquiring a significant stake in SpiceJet by 18 December.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The announcement follows Palaypu's December 16 statement that Cow Group intended to submit a formal Expression of Interest (EoI) for acquiring a 'significant' stake in the cash-strapped carrier by December 18 in India.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "The proposal also envisages increasing SpiceJet's fleet to approximately 180 aircraft, acquiring a substantial stake, clearing legacy financial debt and participating actively in the airline's management.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited,\" he wrote.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group has indicated that it intends to pursue an ownership position through an open offer.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The proposal includes a €3-billion investment plan for SpiceJet.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group previously outlined its proposed entry into SpiceJet through its 'Vision 180' programme, which envisages a €3 billion investment, equivalent to approximately Rs 30,143 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group, headquartered in Redwood City, California, describes itself as a diversified multi-service holding company.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
      }
     ]
    }
@@ -2604,6 +2831,175 @@
    "archived": false
   },
   {
+   "id": "56797446f2de",
+   "title": "Data Storage Corp. To Acquire Cybersecurity Platform Nodeware",
+   "primary_url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx",
+   "primary_source": "RTTNews",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T06:41:00Z",
+   "first_seen": "2026-12-18T05:45:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Data Storage Corp. To Acquire Cybersecurity Platform Nodeware",
+     "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx",
+     "published": "2026-12-18T06:41:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Data Storage Corporation Signs Definitive Agreement to Acquire Nodeware®, An AI-Driven Cybersecurity Company",
+     "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html",
+     "published": "2026-12-18T05:45:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Data Storage Corp",
+    "role": "Acquirer / buyer",
+    "description": "Today, the Company is developing its AI Continuity Control Platform, intended to support recovery, resiliency and compliance for sovereign AI and AI Factory environments in regulated industries, and, through its subsidiary Nexxis Inc., provides VoIP, internet access, SD-WAN and data transport services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Cybersecurity Platform Nodeware",
+    "role": "Target / seller",
+    "description": "Nodeware provides software that continuously identifies, monitors and assesses vulnerabilities across customers' IT environments.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Data Storage Corp has agreed to acquire Cybersecurity Platform Nodeware.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Data Storage Corp. (DTST), a business compliance solutions provider, on Friday announced that it has entered into a definitive agreement to acquire all assets of Nodeware, an AI-driven cybersecurity platform and consulting business, from Infinite Group, Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The acquisition is expected to close in the first quarter of 2027, subject to customary closing conditions, including delivery of audited financial statements and approval by Infinite Group stockholders.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "The acquisition is expected to close during the first quarter of 2027, subject to customary closing conditions, including delivery of audited financial statements, approval by Infinite Group's stockholders and any necessary lien releases.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Data Storage Corp. (DTST), a business compliance solutions provider, on Friday announced that it has entered into a definitive agreement to acquire all assets of Nodeware, an AI-driven cybersecurity platform and consulting business, from Infinite Group, Inc. (IMCI).",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Most of the purchase price will be tied to Nodeware achieving booked sales and net income targets during the 12 months following the closing.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Nodeware expected to extend DTST's continuity and compliance heritage into cybersecurity; purchase consideration is primarily tied to post-closing performance",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "NEW YORK, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Data Storage Corporation (Nasdaq: DTST) (\"DTST\" or the \"Company\") today announced that it has entered into a definitive agreement to acquire all of the assets of Nodeware®, an AI-driven continuous vulnerability and threat exposure management platform and a cybersecurity consulting practice, from Infinite Group, Inc. (OTC: IMCI).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition is expected to expand Data Storage's operations into cybersecurity and marks the first major step in its strategy following the sale of its CloudFirst business.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Nodeware provides software that continuously identifies, monitors and assesses vulnerabilities across customers' IT environments.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "Data storage said it plans to invest in Nodeware's sales team, marketing and product development, while expanding its MSP network and direct sales to mid-sized companies.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "text": "The Nodeware acquisition is expected to extend that heritage into cybersecurity and is the first major step in the strategy the Company set out after the sale of CloudFirst.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "We structured the purchase price so that most of it is paid only if Nodeware performs, which aligns the transaction with shareholder interests.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Services attached: a portfolio of cybersecurity services, including penetration testing, compliance readiness, AI security guidance, and virtual Chief Information Security Officer (vCISO) advisory and fractional leadership, that help clients proactively identify security weaknesses, strengthen their security posture, navigate compliance requirements, and manage cyber risk",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     },
+     {
+      "text": "Founded in 2001, Data Storage Corporation (Nasdaq: DTST) built its business on business continuity and compliance solutions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724450/data-storage-corp-to-acquire-cybersecurity-platform-nodeware.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "467a5c600b63",
    "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
    "primary_url": "https://finance.yahoo.com/small-business/articles/inszone-insurance-services-enters-minnesota-151500661.html",
@@ -2894,329 +3290,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "0df1a2d1a9cf",
-   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-   "primary_source": "BioSpace",
-   "status": "approved",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T05:30:00Z",
-   "first_seen": "2026-12-14T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
-     "published": "2026-12-14T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
-     "published": "2026-12-18T05:30:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-     "published": "2026-12-18T04:07:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Ambros Therapeutics",
-    "role": "Acquirer / buyer",
-    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Werewolf Therapeutics",
-    "role": "Target / seller",
-    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "December 28, 2026",
-      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.0001 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     },
-     {
-      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ]
-   }
-  },
-  {
-   "id": "c0bc2c6c33a8",
-   "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
-   "primary_url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
-   "primary_source": "National Herald",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T05:29:00Z",
-   "first_seen": "2026-12-18T02:40:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "National Herald",
-     "domain": "nationalheraldindia.com",
-     "tier": "news",
-     "label": "News",
-     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
-     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
-     "published": "2026-12-18T05:29:00Z"
-    },
-    {
-     "name": "Moneycontrol",
-     "domain": "moneycontrol.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
-     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
-     "published": "2026-12-18T02:40:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Cow Group",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Transport & Logistics"
-    ]
-   },
-   "target": {
-    "name": "SpiceJet",
-    "role": "Target / seller",
-    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
-    "country": "India",
-    "sectors": [
-     "Transport & Logistics"
-    ]
-   },
-   "countries": [
-    "United States",
-    "India"
-   ],
-   "sectors": [
-    "Transport & Logistics"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% stake.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
-    "overview_source": "Moneycontrol",
-    "stake": "49% stake",
-    "numbers": [
-     {
-      "label": "Stake acquired",
-      "value": "49% stake",
-      "quote": "In 2021, it announced an agreement to acquire a 49% stake in TruJet, although the proposed transaction did not materialise.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The development follows Cow Group's earlier announcement that it intended to formally express interest in acquiring a significant stake in SpiceJet by 18 December.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The announcement follows Palaypu's December 16 statement that Cow Group intended to submit a formal Expression of Interest (EoI) for acquiring a 'significant' stake in the cash-strapped carrier by December 18 in India.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "The proposal also envisages increasing SpiceJet's fleet to approximately 180 aircraft, acquiring a substantial stake, clearing legacy financial debt and participating actively in the airline's management.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited,\" he wrote.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group has indicated that it intends to pursue an ownership position through an open offer.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The proposal includes a €3-billion investment plan for SpiceJet.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group previously outlined its proposed entry into SpiceJet through its 'Vision 180' programme, which envisages a €3 billion investment, equivalent to approximately Rs 30,143 crore.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group, headquartered in Redwood City, California, describes itself as a diversified multi-service holding company.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ]
-   }
   },
   {
    "id": "f40e7bdbccc0",
@@ -3875,6 +3948,388 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "53f63b94c64e",
+   "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
+   "primary_url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+   "primary_source": "The Logic",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T04:34:00Z",
+   "first_seen": "2026-12-17T03:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 5,
+   "has_sec": false,
+   "figures": [
+    "$1.5-billion",
+    "$1.55B"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Financial Post",
+     "domain": "financialpost.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Canada's CGI to buy France's Aubay in $1.5-billion all-cash deal",
+     "url": "https://financialpost.com/technology/canadas-cgi-to-buy-frances-aubay-in-1-5-billion-all-cash-deal/",
+     "published": "2026-12-18T04:34:00Z"
+    },
+    {
+     "name": "The Logic",
+     "domain": "thelogic.co",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
+     "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+     "published": "2026-12-17T12:11:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI proposes about $1.5-billion takeover of French rival Aubay",
+     "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
+     "published": "2026-12-17T05:32:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CGI signs deal to acquire European firm Aubay valued at about one billion euros",
+     "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html",
+     "published": "2026-12-17T04:59:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/aubay-cgi-announce-proposal-combine-113000878.html",
+     "published": "2026-12-17T03:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "CGI bids",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology",
+     "Professional Services"
+    ]
+   },
+   "target": {
+    "name": "IT consulting competitor Aubay",
+    "role": "Target / seller",
+    "description": "Aubay executives and investors holding 44.3 per cent of the company are backing the deal, increasing the odds that an agreement makes it past the finish line.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Technology",
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "France"
+   ],
+   "sectors": [
+    "Technology",
+    "Professional Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CGI bids has made a takeover offer for IT consulting competitor Aubay. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $1.5-billion · $1.55B.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg. The deal will be submitted to France's Autorité des marchés financiers in the first quarter of next year for approval. _(The Logic)_",
+    "overview_source": "The Logic",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.5-billion",
+      "quote": "Based on the number of shares outstanding, the deal values Aubay equity at just over €1-billion (about $1.5-billion at current exchange rates).",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.55B",
+      "quote": "",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "€80 per share, in cash",
+      "quote": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "80 shares",
+      "quote": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€602-million",
+      "quote": "Aubay has about 9,500 employees in seven countries, including France, Belgium and Spain, and generated revenue of about €602-million ($931-million) last year.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "9,500 employees",
+      "quote": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "CGI is offering €80 per share in cash for Aubay, a digital services company serving clients in banking, manufacturing, energy and other industries.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Canadian IT and management consulting company CGI Inc. GIB-A-T is pitching a takeover of French rival Aubay, its biggest deal in 14 years, as the Montreal-based multinational tries to broaden its reach across Europe amid booming demand for sovereign technology.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     },
+     {
+      "text": "We believe the combined business will be well positioned as a catalyst for future profitable organic growth,\" CGI chief executive Tim Hurlebaus said.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     },
+     {
+      "text": "He has expressed optimism about the company's mergers and acquisitions opportunities on recent earnings calls, saying the consultancy has added technical capability through smaller takeovers, but also has larger targets in its sights.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     },
+     {
+      "text": "The last time CGI announced a takeover proposal of this scale or greater was in 2012, when it struck a deal to buy British IT services firm Logica for $2.7-billion plus debt, according to the company.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The deal will be submitted to France's Autorité des marchés financiers in the first quarter of next year for approval. _(The Logic)_",
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "text": "Based on the number of shares outstanding, the deal values Aubay equity at just over €1-billion (about $1.5-billion at current exchange rates).",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     },
+     {
+      "text": "Aubay executives and investors holding 44.3 per cent of the company are backing the deal, increasing the odds that an agreement makes it past the finish line.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     },
+     {
+      "text": "Mr. Hurlebaus has explicitly identified commitments by governments and other clients to secure data sovereignty as a major tailwind for CGI on the continent, where it currently employs some 42,000 people.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     },
+     {
+      "text": "CGI proposes US$1.1-billion takeover of French peer Aubay",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Logic",
+      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "0df1a2d1a9cf",
+   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+   "primary_source": "BioSpace",
+   "status": "approved",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T04:07:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
+     "published": "2026-12-14T00:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+     "published": "2026-12-18T04:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ambros Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Werewolf Therapeutics",
+    "role": "Target / seller",
+    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "December 28, 2026",
+      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     },
+     {
+      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ]
+   }
   },
   {
    "id": "8f06e8c01ff2",
@@ -4537,13 +4992,12 @@
    "first_seen": "2026-12-17T14:10:00Z",
    "verification": "Company release + news",
    "official_count": 1,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
-    "$149 million",
-    "$103.2M"
+    "$149 million"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "Newswire Canada",
@@ -4553,15 +5007,6 @@
      "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
      "url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
      "published": "2026-12-17T14:10:00Z"
-    },
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Chorus Agrees to Buy Air Tindi, Discovery Mining Services for About $103.2M",
-     "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
-     "published": "2026-12-17T14:48:00Z"
     },
     {
      "name": "RTTNews",
@@ -5048,6 +5493,162 @@
    }
   },
   {
+   "id": "217d951f895f",
+   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T02:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$4.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+     "published": "2026-12-16T02:12:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
+     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$4.2bn",
+      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ]
+   }
+  },
+  {
    "id": "c0ab7f313900",
    "title": "Metso agrees to acquire TOMRA Mining business",
    "primary_url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
@@ -5408,162 +6009,6 @@
    }
   },
   {
-   "id": "217d951f895f",
-   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T02:12:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$4.2bn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-     "published": "2026-12-16T02:12:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
-     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "CVR Energy",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "two Marathon refineries",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
-     "price": "Figures quoted in the sources: $4.2bn.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$4.2bn",
-      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "46c4a4205030",
    "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
    "primary_url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
@@ -5857,6 +6302,268 @@
    }
   },
   {
+   "id": "a0f31c9b4adb",
+   "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T14:00:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+     "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SOBO-T/pressreleases/37107857/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/",
+     "published": "2026-12-17T14:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "South Bow",
+    "role": "Acquirer / buyer",
+    "description": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Grand Rapids Pipeline System",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "South Bow has agreed to acquire Grand Rapids Pipeline System.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: Remaining 50% Interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina",
+    "overview_source": "Toronto Star",
+    "stake": "Remaining 50% Interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$640 million",
+      "quote": "The purchase price for PetroChina's 50% interest in GRP is approximately $640 million (C$920 million), subject to certain closing adjustments, including those related to distributions paid to PetroChina from Sept. 30, 2026, through closing of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Remaining 50% Interest",
+      "quote": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina Canada Ltd. (PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The Transaction is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "South Bow expects to fund the Transaction through a combination of cash on hand, proceeds from future commercial paper financings, and, if necessary, other immediately available funds, including available capacity under South Bow's credit facilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "South Bow's board of directors (the Board) has approved the Transaction, which is expected to close in the first quarter of 2027, subject to the satisfaction or waiver of customary closing conditions and required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Jefferies Securities, Inc. is acting as financial advisor, and Fasken Martineau DuMoulin LLP and Stikeman Elliott LLP are acting as legal advisors to South Bow in respect of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Termination fee",
+      "value": "$35 million",
+      "quote": "South Bow and PetroChina have agreed to a mutual termination fee of approximately $35 million (C$50 million) in certain circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$60 million",
+      "quote": "The acquired 50% interest is expected to contribute approximately $75 million in incremental annualized normalized earnings before interest, income taxes, depreciation, and amortization (normalized EBITDA)1 2, and generate approximately $60 million in incremental annualized distributable cash flow1 3 in the first full year of ownership.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$1.28 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm",
+      "computed": true,
+      "note": "DealProof calculation: $640 million quoted for a 50% stake, divided by 50% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Upon closing, South Bow will assume 100% ownership of GRP, which is underpinned by long-term contractual commitments extending through 2043.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Full ownership will also provide South Bow with control over potential future development of GRP, including additional lateral connections and expansions to serve future Western Canadian Sedimentary Basin (WCSB) production growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Consolidating ownership of the asset strengthens and extends our contracted cash flow profile, gives us full control over the development of our strategic corridor, and creates additional opportunities to serve our customers as Western Canadian production grows.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Consolidates ownership of a highly contracted oil sands pipeline within South Bow's existing footprint",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In connection with the Transaction, South Bow and PetroChina have entered into commercial arrangements intended to optimize available capacity on GRP, creating opportunities for near-term, capitally efficient growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Our Grand Rapids Pipeline System is a high-quality, highly contracted asset that plays an important role in connecting Western Canadian production to key markets,\" said Bevin Wirzba, South Bow's Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Strategic rationale of the Transaction",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Strengthens South Bow's contracted cash flow profile and extends long-term cash flow visibility",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "South Bow and PetroChina have also agreed to settle all outstanding disputes, litigation, and pending arbitration between the parties, subject to the closing of the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "The internal projections, expectations, or beliefs are based on the 2027 budget and are subject to change in light of ongoing results, prevailing economic conditions, commodity prices, and industry conditions and regulations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "South Bow's future shareholder distributions, including but not limited to the payment of dividends, if any, and the level thereof, are uncertain.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Further, the actual amount, the declaration date, the record date, and the payment date of any dividend are subject to the discretion of the Board.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Since Sept. 30, 2026, PetroChina has received approximately $17 million (C$25 million) in distributions related to its 50% interest in GRP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "Placed into service in 2017, GRP comprises a 419-km, 20-inch crude oil pipeline from MacKay, Alta. to Heartland, Alta., and a 42-km, 36-inch crude oil pipeline from Heartland, Alta. to Edmonton, Alta., together with associated pumping and terminalling facilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "South Bow safely operates 4,900 kilometres (3,045 miles) of crude oil pipeline infrastructure, connecting Alberta crude oil supplies to U.S. refining markets in Illinois, Oklahoma, and the U.S. Gulf Coast through our unrivalled market position.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "For such period, normalized EBITDA and income before income taxes were $1,022 million and $497 million, respectively.3 See the 2025 MD&A for historical distributable cash flow and its reconciliation to income before income taxes, the most directly comparable GAAP financial measure.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "text": "For such period, distributable cash flow and income before income taxes were $709 million and $497 million, respectively.4 Non-GAAP ratio that does not have a standardized meaning under GAAP and may not be comparable to similar measures presented by other entities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/exh_991.htm"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "c021ffda0109",
    "title": "Allient to Acquire Micronix USA, Hire Management Team",
    "primary_url": "https://www.marketwatch.com/story/allient-to-acquire-micronix-usa-hire-management-team-c74934ba",
@@ -5891,7 +6598,6 @@
      "published": "2026-12-17T05:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Allient",
     "role": "Acquirer / buyer",
@@ -6019,7 +6725,8 @@
       "url": "https://finance.yahoo.com/technology/articles/allient-acquire-micronix-usa-adding-213500880.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "931cd55cef28",
@@ -6250,221 +6957,6 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/small-business/articles/cohnreznick-completes-acquisition-aldrich-group-173300611.html"
-     }
-    ]
-   }
-  },
-  {
-   "id": "53f63b94c64e",
-   "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
-   "primary_url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
-   "primary_source": "The Logic",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-17T12:11:00Z",
-   "first_seen": "2026-12-17T04:59:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 3,
-   "has_sec": false,
-   "figures": [
-    "$1.55B",
-    "$1.5-billion"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "The Logic",
-     "domain": "thelogic.co",
-     "tier": "news",
-     "label": "News",
-     "title": "CGI bids to buy IT consulting competitor Aubay for $1.55B in cybersecurity, AI play",
-     "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
-     "published": "2026-12-17T12:11:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CGI proposes about $1.5-billion takeover of French rival Aubay",
-     "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
-     "published": "2026-12-17T05:32:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CGI signs deal to acquire European firm Aubay valued at about one billion euros",
-     "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html",
-     "published": "2026-12-17T04:59:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "CGI bids",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Technology",
-     "Professional Services"
-    ]
-   },
-   "target": {
-    "name": "IT consulting competitor Aubay",
-    "role": "Target / seller",
-    "description": "Aubay executives and investors holding 44.3 per cent of the company are backing the deal, increasing the odds that an agreement makes it past the finish line.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Canada",
-    "sectors": [
-     "Technology",
-     "Professional Services"
-    ]
-   },
-   "countries": [
-    "Canada",
-    "France"
-   ],
-   "sectors": [
-    "Technology",
-    "Professional Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CGI bids has made a takeover offer for IT consulting competitor Aubay. It is a bid, not a finished deal.",
-     "price": "Figures quoted in the sources: $1.5-billion · $1.55B.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg. The deal will be submitted to France's Autorité des marchés financiers in the first quarter of next year for approval. _(The Logic)_",
-    "overview_source": "The Logic",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1.5-billion",
-      "quote": "Based on the number of shares outstanding, the deal values Aubay equity at just over €1-billion (about $1.5-billion at current exchange rates).",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1.55B",
-      "quote": "",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "€80 per share, in cash",
-      "quote": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
-      "source": "The Logic",
-      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "80 shares",
-      "quote": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
-      "source": "The Logic",
-      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "€602-million",
-      "quote": "Aubay has about 9,500 employees in seven countries, including France, Belgium and Spain, and generated revenue of about €602-million ($931-million) last year.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "9,500 employees",
-      "quote": "The Montreal consulting firm is offering €80 per share in cash for the Paris-based company, which has over 9,500 employees and would double CGI's presence in Spain and Portugal, and grow its footprint in France, Italy, Belgium and Luxembourg.",
-      "source": "The Logic",
-      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "CGI is offering €80 per share in cash for Aubay, a digital services company serving clients in banking, manufacturing, energy and other industries.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Canadian IT and management consulting company CGI Inc. GIB-A-T is pitching a takeover of French rival Aubay, its biggest deal in 14 years, as the Montreal-based multinational tries to broaden its reach across Europe amid booming demand for sovereign technology.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     },
-     {
-      "text": "We believe the combined business will be well positioned as a catalyst for future profitable organic growth,\" CGI chief executive Tim Hurlebaus said.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     },
-     {
-      "text": "He has expressed optimism about the company's mergers and acquisitions opportunities on recent earnings calls, saying the consultancy has added technical capability through smaller takeovers, but also has larger targets in its sights.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     },
-     {
-      "text": "The last time CGI announced a takeover proposal of this scale or greater was in 2012, when it struck a deal to buy British IT services firm Logica for $2.7-billion plus debt, according to the company.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "The deal will be submitted to France's Autorité des marchés financiers in the first quarter of next year for approval. _(The Logic)_",
-      "source": "The Logic",
-      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
-     },
-     {
-      "text": "Based on the number of shares outstanding, the deal values Aubay equity at just over €1-billion (about $1.5-billion at current exchange rates).",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     },
-     {
-      "text": "Aubay executives and investors holding 44.3 per cent of the company are backing the deal, increasing the odds that an agreement makes it past the finish line.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     },
-     {
-      "text": "Mr. Hurlebaus has explicitly identified commitments by governments and other clients to secure data sovereignty as a major tailwind for CGI on the continent, where it currently employs some 42,000 people.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     },
-     {
-      "text": "CGI proposes US$1.1-billion takeover of French peer Aubay",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "The Logic",
-      "url": "https://thelogic.co/briefing/cgi-bids-to-buy-it-consulting-competitor-aubay-for-1-55b-in-cybersecurity-ai-play/"
-     },
-     {
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
      }
     ]
    }
@@ -7444,7 +7936,6 @@
      "published": "2026-12-17T09:35:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Newmark",
     "role": "Acquirer / buyer",
@@ -7560,7 +8051,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/newmark-acquires-canadian-advisory-firm-173555422.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "96d29b158306",
@@ -7888,10 +8380,10 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-17T08:23:00Z",
-   "first_seen": "2026-12-16T18:59:00Z",
+   "first_seen": "2026-12-15T04:16:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$36.74 billion"
@@ -7906,6 +8398,15 @@
      "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
      "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "name": "The Kansas City Star",
+     "domain": "kansascity.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+     "url": "https://www.kansascity.com/news/business/article318568388.html",
+     "published": "2026-12-15T04:16:00Z"
     },
     {
      "name": "CSP Daily News",
@@ -8352,7 +8853,6 @@
      "published": "2026-12-17T06:41:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Guidewire",
     "role": "Acquirer / buyer",
@@ -8531,7 +9031,8 @@
       "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "25d642ca8c71",
@@ -11624,6 +12125,7 @@
      "published": "2026-12-16T13:03:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "AppLovin",
     "role": "Acquirer / buyer",
@@ -11807,8 +12309,7 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "da6eac2022e6",
@@ -12364,6 +12865,192 @@
    "archived": false
   },
   {
+   "id": "92b160236d9c",
+   "title": "WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-15T01:53:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
+     "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Detroit Free Press",
+     "domain": "freep.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Webuy Signs Agreement to Acquire 49% Stake in Malaysia's Hongly Group",
+     "url": "https://www.freep.com/press-release/story/283039/webuy-signs-agreement-to-acquire-49-stake-in-malaysias-hongly-group/",
+     "published": "2026-12-15T01:53:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "WeBuy",
+    "role": "Acquirer / buyer",
+    "description": "WEBUY GLOBAL LTD. (Nasdaq: WBUY) is a technology-enabled travel services company operating across Southeast Asia. The Company provides curated leisure travel experiences, cross-border tour services, premium travel offerings, customized travel solutions, and region-wide travel-related services for customers in Indonesia, Singapore, and international markets. Webuy is focused on developing an integrated travel platform incorporating AI, service excellence, and strong regional supplier relationships and operating capabilities. For more information, visit www.webuy.global.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Indonesia",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "Hongly Group",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Malaysia",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "sectors": [
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "WeBuy has agreed to acquire Hongly Group.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% STAKE.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "EX-99.1 4 ea031476801ex99-1.htm PRESS RELEASE - WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
+    "overview_source": "SEC EDGAR",
+    "stake": "49% STAKE",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "US$1.786 million",
+      "quote": "Bhd., a Kuala Lumpur-based company, for total consideration of US$1.786 million, payable mainly in Webuy's Class A ordinary shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "US$42,000",
+      "quote": "The US$1,786,000 consideration comprises US$42,000 in cash and 1.6 million newly issued Webuy Class A ordinary shares at an agreed issue price of US$1.09 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "US$1.09 per share",
+      "quote": "The US$1,786,000 consideration comprises US$42,000 in cash and 1.6 million newly issued Webuy Class A ordinary shares at an agreed issue price of US$1.09 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "1.09 shares",
+      "quote": "The US$1,786,000 consideration comprises US$42,000 in cash and 1.6 million newly issued Webuy Class A ordinary shares at an agreed issue price of US$1.09 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Closing is subject to the conditions set out in the definitive agreement, including execution of a shareholders' agreement and receipt of required approvals, and there can be no assurance that the transaction will be completed.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "US$3.64 million",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
+      "computed": true,
+      "note": "DealProof calculation: US$1.786 million quoted for a 49% stake, divided by 49% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "SINGAPORE, December 15, 2026 - WEBUY GLOBAL LTD. (Nasdaq: WBUY) today announced that it has signed a definitive agreement to acquire approximately 49% of Hongly Group Sdn.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "The Webuy shares issued as consideration will be subject to a six-month contractual lock-up beginning on the date of issuance.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The proposed investment would bring Webuy's AI Agents, worldwide travel portfolio and supplier network to Malaysian households through Hongly's established customer relationships.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "Following closing of this acquisition transaction , Webuy plans to offer AI-assisted travel booking through Hongly's existing customer relationships and local events.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "Webuy aims to replicate its Malaysia approach across Southeast Asia, pairing local customer networks with its AI Agents and travel operations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "Hongly has built a paying customer base in Malaysia through its design, advisory and trading businesses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "We believe Webuy's AI Agents would match customers reached through Hongly's network with trips from its worldwide travel portfolio, help them book and support them before, during and after travel.Webuy intends to use its strategic equity partnership with Hongly as a model for expanding into other Southeast Asian markets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     },
+     {
+      "text": "Hongly's existing shareholders will retain approximately 51%, and its current management will continue to operate the business.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
+     }
+    ]
+   }
+  },
+  {
    "id": "ed9b7d2057c0",
    "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
    "primary_url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html",
@@ -12398,7 +13085,6 @@
      "published": "2026-12-15T13:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "HomeTrust Bancshares, Inc",
     "role": "Acquirer / buyer",
@@ -12591,193 +13277,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/hometrust-bancshares-inc-blue-ridge-213000586.html"
      }
     ]
-   }
-  },
-  {
-   "id": "92b160236d9c",
-   "title": "WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-16T00:00:00Z",
-   "first_seen": "2026-12-15T01:53:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
-     "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-     "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "name": "Detroit Free Press",
-     "domain": "freep.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Webuy Signs Agreement to Acquire 49% Stake in Malaysia's Hongly Group",
-     "url": "https://www.freep.com/press-release/story/283039/webuy-signs-agreement-to-acquire-49-stake-in-malaysias-hongly-group/",
-     "published": "2026-12-15T01:53:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "WeBuy",
-    "role": "Acquirer / buyer",
-    "description": "WEBUY GLOBAL LTD. (Nasdaq: WBUY) is a technology-enabled travel services company operating across Southeast Asia. The Company provides curated leisure travel experiences, cross-border tour services, premium travel offerings, customized travel solutions, and region-wide travel-related services for customers in Indonesia, Singapore, and international markets. Webuy is focused on developing an integrated travel platform incorporating AI, service excellence, and strong regional supplier relationships and operating capabilities. For more information, visit www.webuy.global.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Indonesia",
-    "sectors": [
-     "Hospitality & Leisure"
-    ]
    },
-   "target": {
-    "name": "Hongly Group",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Malaysia",
-    "sectors": [
-     "Hospitality & Leisure"
-    ]
-   },
-   "countries": [
-    "Indonesia",
-    "Malaysia"
-   ],
-   "sectors": [
-    "Hospitality & Leisure"
-   ],
-   "brief": {
-    "plain": {
-     "what": "WeBuy has agreed to acquire Hongly Group.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% STAKE.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "EX-99.1 4 ea031476801ex99-1.htm PRESS RELEASE - WEBUY SIGNS AGREEMENT TO ACQUIRE 49% STAKE IN MALAYSIA'S HONGLY GROUP",
-    "overview_source": "SEC EDGAR",
-    "stake": "49% STAKE",
-    "numbers": [
-     {
-      "label": "Deal value",
-      "value": "US$1.786 million",
-      "quote": "Bhd., a Kuala Lumpur-based company, for total consideration of US$1.786 million, payable mainly in Webuy's Class A ordinary shares.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Cash portion",
-      "value": "US$42,000",
-      "quote": "The US$1,786,000 consideration comprises US$42,000 in cash and 1.6 million newly issued Webuy Class A ordinary shares at an agreed issue price of US$1.09 per share.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "US$1.09 per share",
-      "quote": "The US$1,786,000 consideration comprises US$42,000 in cash and 1.6 million newly issued Webuy Class A ordinary shares at an agreed issue price of US$1.09 per share.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "1.09 shares",
-      "quote": "The US$1,786,000 consideration comprises US$42,000 in cash and 1.6 million newly issued Webuy Class A ordinary shares at an agreed issue price of US$1.09 per share.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Closing is subject to the conditions set out in the definitive agreement, including execution of a shareholders' agreement and receipt of required approvals, and there can be no assurance that the transaction will be completed.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Implied value for 100% (calculated)",
-      "value": "US$3.64 million",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm",
-      "computed": true,
-      "note": "DealProof calculation: US$1.786 million quoted for a 49% stake, divided by 49% to show 100%."
-     }
-    ],
-    "terms": [
-     {
-      "text": "SINGAPORE, December 15, 2026 - WEBUY GLOBAL LTD. (Nasdaq: WBUY) today announced that it has signed a definitive agreement to acquire approximately 49% of Hongly Group Sdn.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     },
-     {
-      "text": "The Webuy shares issued as consideration will be subject to a six-month contractual lock-up beginning on the date of issuance.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The proposed investment would bring Webuy's AI Agents, worldwide travel portfolio and supplier network to Malaysian households through Hongly's established customer relationships.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     },
-     {
-      "text": "Following closing of this acquisition transaction , Webuy plans to offer AI-assisted travel booking through Hongly's existing customer relationships and local events.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     },
-     {
-      "text": "Webuy aims to replicate its Malaysia approach across Southeast Asia, pairing local customer networks with its AI Agents and travel operations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     },
-     {
-      "text": "Hongly has built a paying customer base in Malaysia through its design, advisory and trading businesses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "We believe Webuy's AI Agents would match customers reached through Hongly's network with trips from its worldwide travel portfolio, help them book and support them before, during and after travel.Webuy intends to use its strategic equity partnership with Hongly as a model for expanding into other Southeast Asian markets.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     },
-     {
-      "text": "Hongly's existing shareholders will retain approximately 51%, and its current management will continue to operate the business.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026129803/ea031476801ex99-1.htm"
-     }
-    ]
-   }
+   "archived": false
   },
   {
    "id": "9b947d906e19",
