@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-19T11:36:45Z",
+ "generated_at": "2026-12-19T16:38:11Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 90,
-  "recent_deals": 81,
+  "deals": 92,
+  "recent_deals": 83,
   "archived_deals": 9,
-  "source_links": 225,
-  "outlets": 59,
-  "official_deals": 41,
-  "news_only_deals": 49,
-  "leads_checked": 1052,
-  "relevance_filtered": 216,
-  "queries": 176
+  "source_links": 229,
+  "outlets": 58,
+  "official_deals": 42,
+  "news_only_deals": 50,
+  "leads_checked": 1049,
+  "relevance_filtered": 217,
+  "queries": 175
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 496,
+   "items": 494,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 558,
+   "items": 554,
    "detail": "16/16 feeds"
   },
   {
@@ -43,23 +43,285 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 216,
-   "detail": "1052 leads fetched, 216 M&A-relevant with allowed sources"
+   "items": 217,
+   "detail": "1049 leads fetched, 217 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 111,
-   "detail": "checked 117 single-source leads"
+   "items": 110,
+   "detail": "checked 116 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 1,
-   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. Takeover target Imperial should seek £52 a share or walk away, investo)"
+   "items": 2,
+   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Criteo (CRTO) Faces A Binding All Cash Takeover Offer That Could Reset)"
   }
  ],
  "deals": [
+  {
+   "id": "3bfc33d8982b",
+   "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
+   "primary_url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+   "primary_source": "The Hindu BusinessLine",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-19T12:34:12Z",
+   "first_seen": "2026-12-19T01:37:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "$115.5 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
+     "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+     "published": "2026-12-19T12:34:12Z"
+    },
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million - All we know",
+     "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+     "published": "2026-12-19T09:23:37Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
+     "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html",
+     "published": "2026-12-19T06:13:30Z"
+    },
+    {
+     "name": "The Hindu",
+     "domain": "thehindu.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma acquires 70% in U.S. supplements firm Lightning Intermediate for $115.5 million",
+     "url": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece",
+     "published": "2026-12-19T01:37:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Aurobindo Pharma",
+    "role": "Acquirer / buyer",
+    "description": "Aurobindo Pharma Limited is an Indian multinational pharmaceutical manufacturing company based in HITEC City, Hyderabad, with U.S. headquarters in East Windsor, Mercer County, New Jersey.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Aurobindo_Pharma",
+    "country": "India",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "supplements firm",
+    "role": "Target / seller",
+    "description": "Headquartered in Florida, Lightning Intermediate I operates in the global direct-to-consumer (DTC) VMS industry, creating clean supplements focused on mental health, immunity, and mobility.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "India",
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aurobindo Pharma has agreed to acquire supplements firm.",
+     "price": "Figures quoted in the sources: $115.5 million. Stake covered: 70% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Aurobindo Pharma buys 70% of US VMS firm Lightning Intermediate for $115.5M to boost consumer health, e-commerce, and international expansion.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "70% stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$115.5 million",
+      "quote": "Aurobindo Pharma in a filing with the exchanges said that the 70% stake in the Florida-based Lightning Intermediate, which operates in the vitamins, minerals and supplements (VMS) industry, has been signed for cash consideration of $115.5 million.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹2.8 per share",
+      "quote": "A business with EBITDA margins more than 32%, with expected EPS accretion of approximately ₹2.8 per share from Year 1, subject to the underlying transaction assumptions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "The all-cash transaction, which includes an additional USD 7 million milestone payment and pegs the enterprise value at USD 165 million, was executed through Vespyr Brands, LLC, a wholly owned subsidiary of Aurobindo Pharma USA Inc., the company said in a regulatory filing.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "2.8 shares",
+      "quote": "The company stated that the transaction creates a platform with combined revenues expected to exceed USD 120 million, EBITDA margins of more than 32 per cent, and an expected EPS accretion of approximately Rs 2.8 per share from the first year.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "70% stake",
+      "quote": "Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of 70% of membership interest in Lightning Intermediate I, LLC on 18 December.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through internal accruals, as per the company.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$120 million",
+      "quote": "The acquisition strengthens the Company's position in the global VMS segment and creates a platform with combined revenues expected to exceed $120 million,\" it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "Rs 2.8",
+      "quote": "The company stated that the transaction creates a platform with combined revenues expected to exceed USD 120 million, EBITDA margins of more than 32 per cent, and an expected EPS accretion of approximately Rs 2.8 per share from the first year.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$165 million",
+      "quote": "",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+      "computed": true,
+      "note": "DealProof calculation: $115.5 million quoted for a 70% stake, divided by 70% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate for $115.5 million - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "FILE PHOTO: Aurobindo Pharma has acquired a 70 per cent stake in US-based Lightning Intermediate I, LLC for $115.5 million.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "Aurobindo Pharma on Saturday said it has acquired a 70 per cent stake in US-based vitamins, minerals and supplements (VMS) firm Lightning Intermediate I, LLC for USD 115.5 million.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "Aurobindo Pharma has acquired 70% stake in US-based supplements firm Lightning Intermediate I, LLC for $115.5 million.(Pexels)",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction will strengthen the Hyderabad-based drugmaker's consumer health portfolio, expand its e-commerce capabilities and support entry into international markets",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "The acquisition aligns with Aurobindo's strategic objective of accelerating the growth of its consumer health business, providing it with established DTC and e-commerce capabilities and a platform for expansion across Canada, the UK, Europe, Australia, New Zealand, China, and India.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "The existing owner, Gauge Capital, a leading US focused mid-market private equity and will roll over the remaining 30% equity with Gauge Capital having the put option on Aurobindo at fixed IRR of 6%, it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "The acquisition is aligned with the company's strategic objective of accelerating the growth of its consumer health business through the addition of an established, premium VMS platform,\" the filing stated.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Headquartered in Florida, Lightning Intermediate I operates in the global direct-to-consumer (DTC) VMS industry, creating clean supplements focused on mental health, immunity, and mobility.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "Vespyr Brands, LLC, a wholly owned subsidiary of Aurobindo Pharma USA Inc. a 100% subsidiary of Aurobindo Pharma has entered into a definitive agreement on 18 December for acquisition of 70% of membership interest in Lightning Intermediate I, LLC, along with its subsidiaries from members Gauge Capital et al.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Aurobindo Pharma acquires 70% stake in US VMS firm for $115.5 million - Details",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "No approval from the US Federal Trade Commission is required, as the transaction is below the FTC threshold, as per the statement.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Also Read | Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ]
+   }
+  },
   {
    "id": "fca5709d73fa",
    "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million - All we know",
@@ -116,7 +378,6 @@
      "published": "2026-12-19T01:37:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Aurobindo Pharma's US arm",
     "role": "Acquirer / buyer",
@@ -300,7 +561,8 @@
       "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "cdc1a55cf4a5",
@@ -482,6 +744,212 @@
      {
       "source": "The Hindu BusinessLine",
       "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b7e331a6b2cc",
+   "title": "Intercontinental Exchange (ICE) Completes $5.9 Billion Acquisition",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-19T03:10:00Z",
+   "first_seen": "2026-12-18T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$5.9 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Intercontinental Exchange, Inc. (ICE) - Form 8-K filing (Item 2.01, 7.01, 8.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm",
+     "published": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Intercontinental Exchange (ICE) Completes $5.9 Billion Acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html",
+     "published": "2026-12-19T03:10:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Intercontinental Exchange",
+    "role": "Acquirer / buyer",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": []
+   },
+   "target": {
+    "name": "Billion",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Intercontinental Exchange has completed its acquisition of Billion.",
+     "price": "Figures quoted in the sources: $5.9 Billion.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "What Intercontinental Exchange's MarketAxess deal clarifies about the bull and bear cases",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$5.9 Billion",
+      "quote": "The aggregate cash consideration payable to the former holders of MarketAxess Common Stock pursuant to the Merger was approximately $5.9 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Transaction value",
+      "value": "US$5.9b",
+      "quote": "Intercontinental Exchange (NYSE: ICE) has completed its acquisition of MarketAxess in a transaction valued at about US$5.9b.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "The aggregate cash consideration payable to the former holders of MarketAxess Common Stock pursuant to the Merger was approximately $5.9 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "On December 18, 2026, pursuant to the Merger Agreement, Merger Sub merged with and into MarketAxess (the \"Merger\"), with MarketAxess continuing as the surviving corporation and as a wholly owned subsidiary of ICE.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "Except as otherwise provided in the Merger Agreement, each ICE Option and ICE RSU remains subject to the same terms and conditions applicable immediately prior to the Effective Time, and any accumulated but unpaid dividend equivalent rights with respect to each MarketAxess RSU became accumulated but unpaid dividend equivalent rights with respect to the corresponding ICE RSU.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "Following the Effective Time, no such Director RSU that was outstanding immediately prior to the Effective Time remains outstanding and each former holder of any such Director RSU has ceased to have any rights with respect thereto, except the right to receive the consideration in accordance with the terms and conditions set forth in the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "In connection with the completion of the Merger, all outstanding obligations under the Amended and Restated Credit Agreement, dated as of February 4, 2026, among MarketAxess Holdings Inc., the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent, were repaid in full, the commitments thereunder were terminated and all guarantees thereunder were released.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "At the Effective Time, each outstanding performance-based restricted stock unit in respect of MarketAxess Common Stock (a \"MarketAxess PSU\") was converted into an ICE RSU.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "At or prior to the Effective Time, ICE reserved for future issuance a number of shares of ICE Common Stock at least equal to the number of shares of ICE Common Stock subject to ICE Options and ICE RSUs as a result of the actions contemplated by the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "ICE intends to file with the SEC a registration statement on Form S-8 with respect to the shares of ICE Common Stock subject to such ICE Options and ICE RSUs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "These forward-looking statements are subject to risks and uncertainties that may cause actual results to differ materially from those projected.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The foregoing description of the Merger Agreement and the Merger does not purport to be complete and is qualified in its entirety by reference to the Merger Agreement, which was filed as Exhibit 2.1 to ICE's Current Report on Form 8-K filed with the SEC on July 30, 2026, and is incorporated herein by reference.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "Agreement and Plan of Merger, dated as of July 29, 2026, among MarketAxess Holdings Inc., Intercontinental Exchange, Inc. and Igloo Merger Sub II, Inc. (incorporated by reference to Exhibit 2.1 to ICE's Current Report on Form 8-K filed with the SEC on July 30, 2026).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "The closing of ICE's US$5.9b MarketAxess acquisition is only one part of the story for this exchange operator.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
+     },
+     {
+      "text": "Intercontinental Exchange, a US$97.2b capital markets group, supplies trading technology and market data across major financial hubs, so folding MarketAxess' bond trading platform into its fixed income tools plugs directly into its role as a core infrastructure provider for institutional investors and public sector clients.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
+     },
+     {
+      "text": "See how these catalysts shape Intercontinental Exchange's path to a $199 fair value.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
+     },
+     {
+      "text": "From here, a practical checkpoint is whether management moves toward the targeted US$100m in annual run rate expense synergies within three years of closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
      }
     ]
    }
@@ -822,7 +1290,6 @@
      "published": "2026-12-18T02:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cow Group",
     "role": "Acquirer / buyer",
@@ -919,7 +1386,8 @@
       "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3348f5fcd694",
@@ -1309,11 +1777,9 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
-   "figures": [
-    "$1.135 Billion"
-   ],
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
@@ -1333,15 +1799,6 @@
      "title": "Harmony Biosciences to Buy Neurelis, Adding Seizure Drug VALTOCO to Its Portfolio",
      "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-buy-neurelis-adding-011211418.html",
      "published": "2026-12-18T16:00:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Harmony Biosciences to Acquire Neurelis in $1.135 Billion Deal",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/HRMY/pressreleases/9337878/harmony-biosciences-to-acquire-neurelis-in-1135-billion-deal/",
-     "published": "2026-12-17T12:55:00Z"
     }
    ],
    "archived": false,
@@ -4212,7 +4669,6 @@
      "published": "2026-12-18T05:45:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Data Storage Corp",
     "role": "Acquirer / buyer",
@@ -4344,7 +4800,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "467a5c600b63",
@@ -6208,7 +6665,6 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -6326,7 +6782,8 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8e5ed6d98df0",
@@ -7499,12 +7956,12 @@
      "published": "2026-12-17T00:00:00Z"
     },
     {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
      "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SOBO-T/pressreleases/37107857/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/",
+     "url": "https://finance.yahoo.com/energy/articles/south-bow-acquire-remaining-50-220000074.html",
      "published": "2026-12-17T14:00:00Z"
     }
    ],
@@ -10016,6 +10473,7 @@
      "published": "2026-12-17T06:41:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Guidewire",
     "role": "Acquirer / buyer",
@@ -10194,8 +10652,7 @@
       "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "25d642ca8c71",
@@ -10208,7 +10665,7 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 5,
+   "news_count": 4,
    "has_sec": true,
    "figures": [
     "$11.2 Billion",
@@ -10260,15 +10717,6 @@
      "title": "AstraZeneca confirms $10.1bn Rhythm buy",
      "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
      "published": "2026-12-16T02:27:00Z"
-    },
-    {
-     "name": "Genetic Engineering & Biotechnology News",
-     "domain": "genengnews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-     "published": "2026-12-15T16:00:00Z"
     }
    ],
    "archived": false,
@@ -13688,7 +14136,6 @@
      "published": "2026-12-16T02:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Hausch & Company",
     "role": "Acquirer / buyer",
@@ -13789,7 +14236,8 @@
       "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/hausch-and-company-acquires-capstone-isg-in-lloyds-claims-push-601299.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "92b160236d9c",
