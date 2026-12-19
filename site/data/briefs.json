@@ -12448,6 +12448,434 @@
     ]
    },
    "_v": 13
+  },
+  "fca5709d73fa": {
+   "acquirer": {
+    "name": "Aurobindo Pharma's US arm",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "supplements firm Lightning Intermediate",
+    "role": "Target / seller",
+    "description": "Lightning Intermediate I, LLC is a US-based Global direct-to-consumer VMS company headquartered in Florida, USA.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aurobindo Pharma's US arm has agreed to acquire supplements firm Lightning Intermediate.",
+     "price": "Figures quoted in the sources: $115.5 million · $115 mn. Stake covered: 70% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of 70% of membership interest in Lightning Intermediate I, LLC on 18 December.",
+    "overview_source": "Mint",
+    "stake": "70% stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$115.5 million",
+      "quote": "Aurobindo Pharma in a filing with the exchanges said that the 70% stake in the Florida-based Lightning Intermediate, which operates in the vitamins, minerals and supplements (VMS) industry, has been signed for cash consideration of $115.5 million.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹2.8 per share",
+      "quote": "A business with EBITDA margins more than 32%, with expected EPS accretion of approximately ₹2.8 per share from Year 1, subject to the underlying transaction assumptions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Aurobindo Pharma in a filing with the exchanges said that the 70% stake in the Florida-based Lightning Intermediate, which operates in the vitamins, minerals and supplements (VMS) industry, has been signed for cash consideration of $115.5 million.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "2.8 shares",
+      "quote": "A business with EBITDA margins more than 32%, with expected EPS accretion of approximately ₹2.8 per share from Year 1, subject to the underlying transaction assumptions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "70% stake",
+      "quote": "Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of 70% of membership interest in Lightning Intermediate I, LLC on 18 December.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through internal accruals, as per the company.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$120 million",
+      "quote": "The acquisition strengthens the Company's position in the global VMS segment and creates a platform with combined revenues expected to exceed $120 million,\" it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "₹2.8",
+      "quote": "A business with EBITDA margins more than 32%, with expected EPS accretion of approximately ₹2.8 per share from Year 1, subject to the underlying transaction assumptions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$165 million",
+      "quote": "",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": true,
+      "note": "DealProof calculation: $115.5 million quoted for a 70% stake, divided by 70% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Aurobindo Pharma has acquired 70% stake in US-based supplements firm Lightning Intermediate I, LLC for $115.5 million.(Pexels)",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Vespyr Brands, LLC, a wholly owned subsidiary of Aurobindo Pharma USA Inc. a 100% subsidiary of Aurobindo Pharma has entered into a definitive agreement on 18 December for acquisition of 70% of membership interest in Lightning Intermediate I, LLC, along with its subsidiaries from members Gauge Capital et al.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Aurobindo Pharma acquires 70% stake in US VMS firm for $115.5 million - Details",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Also Read | Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The existing owner, Gauge Capital, a leading US focused mid-market private equity and will roll over the remaining 30% equity with Gauge Capital having the put option on Aurobindo at fixed IRR of 6%, it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "The acquisition is aligned with the company's strategic objective of accelerating the growth of its consumer health business through the addition of an established, premium VMS platform,\" the filing stated.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Stock Market LIVEStocks to WatchDelhi AQIDeep Dive December 2026 Bank HolidaysTop Losers TodayTop Gainers TodayFD RatesAnjali Labtech IPOBreakout StocksBigg Boss 20 FinaleFixed Deposit Rates HikeAvengers: Doomsday box office Day 2Who is Rakesh Gangwal?Accenture Q1 ResultsWhatsApp Begins SIM BindingSun Pharma Market CapUnimech Aerospace Share PriceOTT Release this Week",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "No approval from the US Federal Trade Commission is required, as the transaction is below the FTC threshold, as per the statement.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Lightning Intermediate I, LLC is a US-based Global direct-to-consumer VMS company headquartered in Florida, USA.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "cdc1a55cf4a5": {
+   "acquirer": {
+    "name": "RBI approves Kotak Mahindra Bank's proposal",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "up to 9.99% stake in IndusInd Bank - All about the",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "RBI approves Kotak Mahindra Bank's proposal has made a takeover offer for up to 9.99% stake in IndusInd Bank - All about the. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 9.99% stake.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The Reserve Bank of India (RBI) has today approved Kotak Mahindra Bank's proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank, according to regulatory filings.",
+    "overview_source": "Mint",
+    "stake": "9.99% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "9.99% stake",
+      "quote": "The central bank approved the deal for Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% stake, which gives the lender voting rights in IndusInd Bank, it added, citing a regulatory filing letter on Friday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Reserve Bank of India (RBI) has today approved Kotak Mahindra Bank's proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank, according to regulatory filings.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "RBI has approved Kotak Mahindra Bank's proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "Acquisition deal: The Reserve Bank of India (RBI) today, on 18 December, has approved private sector lender Kotak Mahindra Bank's proposal to acquire up to 9.99% paid-up share capital in fellow private lender IndusInd Bank, according to a PTI report.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "We would like to inform you that the Reserve Bank of India, vide its letter dated December 18, 2026, has accorded its approval to Kotak Mahindra Bank to acquire an 'aggregate holding' of up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "News Money & Banking BL Explainer Info-tech BL On Campus Data Stories Marketing Video Podcast Package Books Latest News Cartoons Resources Contacts Webinar ePaper Brandhub Live News",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "Live News Stock Market Live Updates Budget 2026 Highlights Gold Price Today Petrol Price Today Diesel Price Today RBI MPC June 2026 Highlights Silver Rate Today Find Voter ID Number Online Stock Recommendation Today",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "As per the report, approval for the acquisition deal is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Securities and Exchange Board (SEBI) regulations and other applicable laws and guidelines.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "The approval is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Sebi regulations and other applicable laws and guidelines.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "The aforesaid RBI approval has been granted with reference to the application made by the applicant to the RBI,\" IndusInd Bank stated.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "Kotak Mahindra Bank to acquire up to 9.99% stake in IndusInd Bank: All we know",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "The RBI has stipulated that Kotak Mahindra Bank must acquire a major shareholding within one year from the date of its approval, failing which the permission will stand cancelled, IndusInd Bank's filing said.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "Further, Kotak Mahindra Bank will have to ensure that its aggregate holding in IndusInd Bank does not exceed 9.99% of the bank's paid-up share capital or voting rights at any point in time, it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "RBI has also clarified that if Kotak Mahindra Bank's aggregate holding falls below 5%, it will need prior approval from the central bank to again raise its stake to 5% or above.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "The approval follows an application made by Kotak Mahindra Bank to the RBI, it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "220af83ca352": {
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "Cow Group is a US-based financial services holding company led by Palaypu.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "US-based Cow Group has submitted a proposal to acquire SpiceJet, chairman Laxmi Prasad Palaypu said, with the December 17 offer sent to the Civil Aviation Ministry and DGCA by official email.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "New Delhi, US-based Cow Group Inc. has formally submitted an offer to acquire cash-strapped SpiceJet, founder and chairman Laxmi Prasad Palaypu has said.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited to the Ministry of Civil Aviation (MoCA) and the Directorate General of Civil Aviation (DGCA), Government of India, via their respective official email channels,\" he wrote.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/airlines-aviation/cow-group-submits-takeover-bid-for-spicejet/4414595/"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-19T05:37:09Z",
+ "generated_at": "2026-12-19T11:36:45Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 87,
-  "recent_deals": 78,
+  "deals": 90,
+  "recent_deals": 81,
   "archived_deals": 9,
-  "source_links": 215,
-  "outlets": 58,
+  "source_links": 225,
+  "outlets": 59,
   "official_deals": 41,
-  "news_only_deals": 46,
-  "leads_checked": 1041,
-  "relevance_filtered": 218,
-  "queries": 180
+  "news_only_deals": 49,
+  "leads_checked": 1052,
+  "relevance_filtered": 216,
+  "queries": 176
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 486,
+   "items": 496,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 559,
+   "items": 558,
    "detail": "16/16 feeds"
   },
   {
@@ -43,14 +43,14 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 218,
-   "detail": "1041 leads fetched, 218 M&A-relevant with allowed sources"
+   "items": 216,
+   "detail": "1052 leads fetched, 216 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 115,
-   "detail": "checked 121 single-source leads"
+   "items": 111,
+   "detail": "checked 117 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -60,6 +60,867 @@
   }
  ],
  "deals": [
+  {
+   "id": "fca5709d73fa",
+   "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million - All we know",
+   "primary_url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+   "primary_source": "Mint",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-19T09:23:37Z",
+   "first_seen": "2026-12-19T01:37:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "$115.5 million",
+    "$115 mn"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million - All we know",
+     "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+     "published": "2026-12-19T09:23:37Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
+     "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html",
+     "published": "2026-12-19T06:13:22Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma buys 70% stake in US-based Lightning Intermediate for $115 mn",
+     "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-buys-70-stake-in-us-based-lightning-intermediate-for-115-mn/article71834124.ece",
+     "published": "2026-12-19T05:18:25Z"
+    },
+    {
+     "name": "The Hindu",
+     "domain": "thehindu.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aurobindo Pharma acquires 70% in U.S. supplements firm Lightning Intermediate for $115.5 million",
+     "url": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece",
+     "published": "2026-12-19T01:37:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Aurobindo Pharma's US arm",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "supplements firm Lightning Intermediate",
+    "role": "Target / seller",
+    "description": "Lightning Intermediate I, LLC is a US-based Global direct-to-consumer VMS company headquartered in Florida, USA.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aurobindo Pharma's US arm has agreed to acquire supplements firm Lightning Intermediate.",
+     "price": "Figures quoted in the sources: $115.5 million · $115 mn. Stake covered: 70% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of 70% of membership interest in Lightning Intermediate I, LLC on 18 December.",
+    "overview_source": "Mint",
+    "stake": "70% stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$115.5 million",
+      "quote": "Aurobindo Pharma in a filing with the exchanges said that the 70% stake in the Florida-based Lightning Intermediate, which operates in the vitamins, minerals and supplements (VMS) industry, has been signed for cash consideration of $115.5 million.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹2.8 per share",
+      "quote": "A business with EBITDA margins more than 32%, with expected EPS accretion of approximately ₹2.8 per share from Year 1, subject to the underlying transaction assumptions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Aurobindo Pharma in a filing with the exchanges said that the 70% stake in the Florida-based Lightning Intermediate, which operates in the vitamins, minerals and supplements (VMS) industry, has been signed for cash consideration of $115.5 million.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "2.8 shares",
+      "quote": "A business with EBITDA margins more than 32%, with expected EPS accretion of approximately ₹2.8 per share from Year 1, subject to the underlying transaction assumptions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "70% stake",
+      "quote": "Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of 70% of membership interest in Lightning Intermediate I, LLC on 18 December.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through internal accruals, as per the company.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$120 million",
+      "quote": "The acquisition strengthens the Company's position in the global VMS segment and creates a platform with combined revenues expected to exceed $120 million,\" it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "₹2.8",
+      "quote": "A business with EBITDA margins more than 32%, with expected EPS accretion of approximately ₹2.8 per share from Year 1, subject to the underlying transaction assumptions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$165 million",
+      "quote": "",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+      "computed": true,
+      "note": "DealProof calculation: $115.5 million quoted for a 70% stake, divided by 70% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Aurobindo Pharma has acquired 70% stake in US-based supplements firm Lightning Intermediate I, LLC for $115.5 million.(Pexels)",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Vespyr Brands, LLC, a wholly owned subsidiary of Aurobindo Pharma USA Inc. a 100% subsidiary of Aurobindo Pharma has entered into a definitive agreement on 18 December for acquisition of 70% of membership interest in Lightning Intermediate I, LLC, along with its subsidiaries from members Gauge Capital et al.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Aurobindo Pharma acquires 70% stake in US VMS firm for $115.5 million - Details",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Also Read | Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The existing owner, Gauge Capital, a leading US focused mid-market private equity and will roll over the remaining 30% equity with Gauge Capital having the put option on Aurobindo at fixed IRR of 6%, it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "The acquisition is aligned with the company's strategic objective of accelerating the growth of its consumer health business through the addition of an established, premium VMS platform,\" the filing stated.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Stock Market LIVEStocks to WatchDelhi AQIDeep Dive December 2026 Bank HolidaysTop Losers TodayTop Gainers TodayFD RatesAnjali Labtech IPOBreakout StocksBigg Boss 20 FinaleFixed Deposit Rates HikeAvengers: Doomsday box office Day 2Who is Rakesh Gangwal?Accenture Q1 ResultsWhatsApp Begins SIM BindingSun Pharma Market CapUnimech Aerospace Share PriceOTT Release this Week",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "No approval from the US Federal Trade Commission is required, as the transaction is below the FTC threshold, as per the statement.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "text": "Lightning Intermediate I, LLC is a US-based Global direct-to-consumer VMS company headquartered in Florida, USA.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cdc1a55cf4a5",
+   "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank - All about the deal",
+   "primary_url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+   "primary_source": "Mint",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-19T06:42:16Z",
+   "first_seen": "2026-12-18T16:27:29Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank - All about the deal",
+     "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+     "published": "2026-12-19T06:42:16Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd Bank stake acquisition",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece",
+     "published": "2026-12-19T01:53:00Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+     "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+     "published": "2026-12-18T16:27:29Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "RBI approves Kotak Mahindra Bank's proposal",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "up to 9.99% stake in IndusInd Bank - All about the",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "RBI approves Kotak Mahindra Bank's proposal has made a takeover offer for up to 9.99% stake in IndusInd Bank - All about the. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 9.99% stake.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The Reserve Bank of India (RBI) has today approved Kotak Mahindra Bank's proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank, according to regulatory filings.",
+    "overview_source": "Mint",
+    "stake": "9.99% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "9.99% stake",
+      "quote": "The central bank approved the deal for Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% stake, which gives the lender voting rights in IndusInd Bank, it added, citing a regulatory filing letter on Friday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Reserve Bank of India (RBI) has today approved Kotak Mahindra Bank's proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank, according to regulatory filings.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "RBI has approved Kotak Mahindra Bank's proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "Acquisition deal: The Reserve Bank of India (RBI) today, on 18 December, has approved private sector lender Kotak Mahindra Bank's proposal to acquire up to 9.99% paid-up share capital in fellow private lender IndusInd Bank, according to a PTI report.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "We would like to inform you that the Reserve Bank of India, vide its letter dated December 18, 2026, has accorded its approval to Kotak Mahindra Bank to acquire an 'aggregate holding' of up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "News Money & Banking BL Explainer Info-tech BL On Campus Data Stories Marketing Video Podcast Package Books Latest News Cartoons Resources Contacts Webinar ePaper Brandhub Live News",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "Live News Stock Market Live Updates Budget 2026 Highlights Gold Price Today Petrol Price Today Diesel Price Today RBI MPC June 2026 Highlights Silver Rate Today Find Voter ID Number Online Stock Recommendation Today",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "As per the report, approval for the acquisition deal is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Securities and Exchange Board (SEBI) regulations and other applicable laws and guidelines.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "The approval is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Sebi regulations and other applicable laws and guidelines.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "The aforesaid RBI approval has been granted with reference to the application made by the applicant to the RBI,\" IndusInd Bank stated.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "Kotak Mahindra Bank to acquire up to 9.99% stake in IndusInd Bank: All we know",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "The RBI has stipulated that Kotak Mahindra Bank must acquire a major shareholding within one year from the date of its approval, failing which the permission will stand cancelled, IndusInd Bank's filing said.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "Further, Kotak Mahindra Bank will have to ensure that its aggregate holding in IndusInd Bank does not exceed 9.99% of the bank's paid-up share capital or voting rights at any point in time, it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "RBI has also clarified that if Kotak Mahindra Bank's aggregate holding falls below 5%, it will need prior approval from the central bank to again raise its stake to 5% or above.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "text": "The approval follows an application made by Kotak Mahindra Bank to the RBI, it added.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ab950ab04857",
+   "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
+   "primary_url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
+   "primary_source": "Newswire Canada",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-19T00:12:00Z",
+   "first_seen": "2026-12-17T14:10:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 5,
+   "has_sec": false,
+   "figures": [
+    "$149 million",
+    "$103.2M"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Newswire Canada",
+     "domain": "newswire.ca",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
+     "url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
+     "published": "2026-12-17T14:10:00Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Agrees to Buy Air Tindi, Discovery Mining Services for About $103.2M",
+     "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
+     "published": "2026-12-17T14:48:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation Agrees to Acquire Air Tindi and Discovery Mining Services for Approximately $149 Million",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/",
+     "published": "2026-12-19T00:12:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation To Expand North With $149 Mln Acquisition Deal",
+     "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx",
+     "published": "2026-12-18T01:41:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
+     "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html",
+     "published": "2026-12-17T15:55:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
+     "url": "https://finance.yahoo.com/news/chorus-aviation-announces-agreement-acquire-221000319.html",
+     "published": "2026-12-17T14:10:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Chorus Aviation",
+    "role": "Acquirer / buyer",
+    "description": "Chorus Aviation is a Canadian holding company which owns regional airlines Jazz Aviation LP and Voyageur Airways as well as lessor Chorus Aviation Capital.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Chorus_Aviation",
+    "country": "Canada",
+    "sectors": [
+     "Transport & Logistics",
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Air Tindi and Discovery Mining Services",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics",
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Transport & Logistics",
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Chorus Aviation has agreed to acquire Air Tindi and Discovery Mining Services.",
+     "price": "Figures quoted in the sources: $149 million · $103.2M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Chorus Aviation Inc. (CHR.TO) announced an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife, NT, from Clairvest Group Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$103.2M",
+      "quote": "",
+      "source": "Newswire Canada",
+      "url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Purchase price",
+      "value": "$149 million",
+      "quote": "Chorus Aviation Inc. (CHR.TO) announced an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife, NT, from Clairvest Group Inc., together with Clairvest Equity Partners IV, for a purchase price of approximately $149 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027 and is subject to certain closing conditions and regulatory approvals.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The deal will be funded with cash on hand, including the net proceeds of Chorus' recently completed senior unsecured notes offering and drawings under its operating credit facility.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The consideration will be payable at closing of the deal, which is expected in the first quarter of 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx"
+     },
+     {
+      "text": "Chorus Aviation Inc. says it has entered into an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife from private equity firm Clairvest Group Inc.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition is expected to strengthen the company's specialty aviation platform with essential passenger, cargo, medical evacuation and remote logistics services into Canada's North.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx"
+     },
+     {
+      "text": "Colin Copp, the Chorus CEO, says the businesses bring essential services and proven operating experience in the north, as well as deep customer and Indigenous relationships.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
+     },
+     {
+      "text": "He says the acquisition will expand Chorus's presence in Northern Canada and diversify its aviation, aerospace and defence segments.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Under the terms of the deal, Chorus will purchase Air Tindi and Discovery Mining Services for about $132 million, and the real estate portfolio for about $17 million, bringing the total value to about $149 million.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx"
+     },
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "4097787b6daa",
+   "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T19:30:00Z",
+   "first_seen": "2026-12-18T03:05:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "₹899 crore"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+     "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
+     "published": "2026-12-18T19:30:00Z"
+    },
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Belrise Industries arm to acquire Spanish aerospace group for ₹899 crore in all-cash deal",
+     "url": "https://www.cnbctv18.com/market/stocks/belrise-industries-share-price-arm-to-acquire-spanish-aerospace-group-for-rs-899-crore-in-all-cash-deal-20057171.htm",
+     "published": "2026-12-18T03:05:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Belrise Industries",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Spain's AE Group",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Spain"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Belrise Industries has agreed to acquire Spain's AE Group.",
+     "price": "Figures quoted in the sources: ₹899 crore.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   }
+  },
+  {
+   "id": "220af83ca352",
+   "title": "Cow Group submits takeover bid for SpiceJet",
+   "primary_url": "https://www.financialexpress.com/business/airlines-aviation/cow-group-submits-takeover-bid-for-spicejet/4414595/",
+   "primary_source": "Financial Express",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-18T17:10:00Z",
+   "first_seen": "2026-12-18T02:40:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cow Group submits takeover bid for SpiceJet",
+     "url": "https://www.financialexpress.com/business/airlines-aviation/cow-group-submits-takeover-bid-for-spicejet/4414595/",
+     "published": "2026-12-18T17:10:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: Cow Group submits formal acquisition proposal to govt",
+     "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083",
+     "published": "2026-12-18T12:47:00Z"
+    },
+    {
+     "name": "National Herald",
+     "domain": "nationalheraldindia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+     "published": "2026-12-18T05:29:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
+     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+     "published": "2026-12-18T02:40:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "Cow Group is a US-based financial services holding company led by Palaypu.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "US-based Cow Group has submitted a proposal to acquire SpiceJet, chairman Laxmi Prasad Palaypu said, with the December 17 offer sent to the Civil Aviation Ministry and DGCA by official email.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "New Delhi, US-based Cow Group Inc. has formally submitted an offer to acquire cash-strapped SpiceJet, founder and chairman Laxmi Prasad Palaypu has said.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "The submission follows Cow Group's earlier announcement that it would formally express interest in acquiring a significant stake in SpiceJet by December 18.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited to the Ministry of Civil Aviation (MoCA) and the Directorate General of Civil Aviation (DGCA), Government of India, via their respective official email channels,\" he wrote.",
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/airlines-aviation/cow-group-submits-takeover-bid-for-spicejet/4414595/"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/spicejet-crisis-cow-group-submits-formal-acquisition-proposal-to-govt/136843083"
+     },
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     }
+    ]
+   }
+  },
   {
    "id": "3348f5fcd694",
    "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
@@ -302,7 +1163,6 @@
      "published": "2026-12-18T09:46:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Kotak Mahindra Bank gets RBI nod",
     "role": "Acquirer / buyer",
@@ -435,7 +1295,8 @@
       "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "896b8e695a6b",
@@ -1520,7 +2381,6 @@
      "published": "2026-12-18T02:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cow Group",
     "role": "Acquirer / buyer",
@@ -1613,7 +2473,8 @@
       "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "11b3be65a7b4",
@@ -1799,86 +2660,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "4097787b6daa",
-   "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
-   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
-   "primary_source": "The Economic Times",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T11:30:00Z",
-   "first_seen": "2026-12-18T03:05:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "₹899 crore"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
-     "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/belrise-industries-to-acquire-spains-ae-group-to-expand-footprint-in-european-aerospace-market/136853676",
-     "published": "2026-12-18T11:30:00Z"
-    },
-    {
-     "name": "CNBC-TV18",
-     "domain": "cnbctv18.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Belrise Industries arm to acquire Spanish aerospace group for ₹899 crore in all-cash deal",
-     "url": "https://www.cnbctv18.com/market/stocks/belrise-industries-share-price-arm-to-acquire-spanish-aerospace-group-for-rs-899-crore-in-all-cash-deal-20057171.htm",
-     "published": "2026-12-18T03:05:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Belrise Industries",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": []
-   },
-   "target": {
-    "name": "Spain's AE Group",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": []
-   },
-   "countries": [
-    "Spain"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Belrise Industries has agreed to acquire Spain's AE Group.",
-     "price": "Figures quoted in the sources: ₹899 crore.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a acquisition."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [],
-    "pages_read": []
-   },
-   "archived": false
   },
   {
    "id": "97ff40a3014c",
@@ -2733,7 +3514,6 @@
      "published": "2026-12-18T07:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Plamondon Hospitality Partners",
     "role": "Acquirer / buyer",
@@ -2858,7 +3638,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "c5087a6e24a5",
@@ -3431,6 +4212,7 @@
      "published": "2026-12-18T05:45:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Data Storage Corp",
     "role": "Acquirer / buyer",
@@ -3562,8 +4344,7 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "467a5c600b63",
@@ -4681,10 +5462,10 @@
    "status": "bid",
    "kind": "Takeover bid",
    "date": "2026-12-18T04:34:00Z",
-   "first_seen": "2026-12-17T03:30:00Z",
+   "first_seen": "2026-12-17T04:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 5,
+   "news_count": 4,
    "has_sec": false,
    "figures": [
     "$1.5-billion",
@@ -4727,17 +5508,9 @@
      "title": "CGI signs deal to acquire European firm Aubay valued at about one billion euros",
      "url": "https://www.thestar.com/business/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/article_68f5b552-c5b3-599c-a1a1-f2636fe8a0e6.html",
      "published": "2026-12-17T04:59:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/aubay-cgi-announce-proposal-combine-113000878.html",
-     "published": "2026-12-17T03:30:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "CGI bids",
     "role": "Acquirer / buyer",
@@ -4903,8 +5676,7 @@
       "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "8f06e8c01ff2",
@@ -5557,200 +6329,6 @@
    }
   },
   {
-   "id": "ab950ab04857",
-   "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
-   "primary_url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
-   "primary_source": "Newswire Canada",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-18T01:41:00Z",
-   "first_seen": "2026-12-17T14:10:00Z",
-   "verification": "Company release + news",
-   "official_count": 1,
-   "news_count": 4,
-   "has_sec": false,
-   "figures": [
-    "$149 million",
-    "$103.2M"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "Newswire Canada",
-     "domain": "newswire.ca",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
-     "url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
-     "published": "2026-12-17T14:10:00Z"
-    },
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Chorus Agrees to Buy Air Tindi, Discovery Mining Services for About $103.2M",
-     "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
-     "published": "2026-12-17T14:48:00Z"
-    },
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Chorus Aviation To Expand North With $149 Mln Acquisition Deal",
-     "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx",
-     "published": "2026-12-18T01:41:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
-     "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html",
-     "published": "2026-12-17T15:55:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million",
-     "url": "https://finance.yahoo.com/news/chorus-aviation-announces-agreement-acquire-221000319.html",
-     "published": "2026-12-17T14:10:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Chorus Aviation",
-    "role": "Acquirer / buyer",
-    "description": "Chorus Aviation is a Canadian holding company which owns regional airlines Jazz Aviation LP and Voyageur Airways as well as lessor Chorus Aviation Capital.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Chorus_Aviation",
-    "country": "Canada",
-    "sectors": [
-     "Transport & Logistics",
-     "Materials & Mining"
-    ]
-   },
-   "target": {
-    "name": "Air Tindi and Discovery Mining Services",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Transport & Logistics",
-     "Materials & Mining"
-    ]
-   },
-   "countries": [
-    "Canada"
-   ],
-   "sectors": [
-    "Transport & Logistics",
-    "Materials & Mining"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Chorus Aviation has agreed to acquire Air Tindi and Discovery Mining Services.",
-     "price": "Figures quoted in the sources: $149 million · $103.2M.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Chorus Aviation Inc. (CHR.TO) announced an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife, NT, from Clairvest Group Inc.",
-    "overview_source": "RTTNews",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$103.2M",
-      "quote": "",
-      "source": "Newswire Canada",
-      "url": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Purchase price",
-      "value": "$149 million",
-      "quote": "Chorus Aviation Inc. (CHR.TO) announced an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife, NT, from Clairvest Group Inc., together with Clairvest Equity Partners IV, for a purchase price of approximately $149 million.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The deal is expected to close in the first quarter of 2027 and is subject to certain closing conditions and regulatory approvals.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The deal will be funded with cash on hand, including the net proceeds of Chorus' recently completed senior unsecured notes offering and drawings under its operating credit facility.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The consideration will be payable at closing of the deal, which is expected in the first quarter of 2027.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx"
-     },
-     {
-      "text": "Chorus Aviation Inc. says it has entered into an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife from private equity firm Clairvest Group Inc.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The acquisition is expected to strengthen the company's specialty aviation platform with essential passenger, cargo, medical evacuation and remote logistics services into Canada's North.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx"
-     },
-     {
-      "text": "Colin Copp, the Chorus CEO, says the businesses bring essential services and proven operating experience in the north, as well as deep customer and Indigenous relationships.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
-     },
-     {
-      "text": "He says the acquisition will expand Chorus's presence in Northern Canada and diversify its aviation, aerospace and defence segments.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Under the terms of the deal, Chorus will purchase Air Tindi and Discovery Mining Services for about $132 million, and the real estate portfolio for about $17 million, bringing the total value to about $149 million.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724356/chorus-aviation-to-expand-north-with-149-mln-acquisition-deal.aspx"
-     },
-     {
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/article_cebbe846-7dff-527a-a2d8-a59228ba21c9.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "8e5ed6d98df0",
    "title": "Beijer Alma acquires Hindle Gears",
    "primary_url": "https://markets.ft.com/data/announce/detail?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA",
@@ -5785,6 +6363,7 @@
      "published": "2026-12-18T01:06:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Beijer Alma",
     "role": "Acquirer / buyer",
@@ -5927,8 +6506,7 @@
       "url": "https://www.rttnews.com/3724344/beijer-alma-agrees-to-acquire-uk-gear-manufacturer-hindle-gears.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "5d2ae5a1d30d",
@@ -8974,10 +9552,10 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-17T08:23:00Z",
-   "first_seen": "2026-12-15T04:16:00Z",
+   "first_seen": "2026-12-16T18:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$36.74 billion"
@@ -8992,15 +9570,6 @@
      "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
      "published": "2026-12-16T18:59:00Z"
-    },
-    {
-     "name": "The Kansas City Star",
-     "domain": "kansascity.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-     "url": "https://www.kansascity.com/news/business/article318568388.html",
-     "published": "2026-12-15T04:16:00Z"
     },
     {
      "name": "CSP Daily News",
@@ -9639,7 +10208,7 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 4,
+   "news_count": 5,
    "has_sec": true,
    "figures": [
     "$11.2 Billion",
@@ -9691,6 +10260,15 @@
      "title": "AstraZeneca confirms $10.1bn Rhythm buy",
      "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
      "published": "2026-12-16T02:27:00Z"
+    },
+    {
+     "name": "Genetic Engineering & Biotechnology News",
+     "domain": "genengnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
+     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
+     "published": "2026-12-15T16:00:00Z"
     }
    ],
    "archived": false,
@@ -12393,24 +12971,15 @@
    "primary_source": "UPI",
    "status": "completed",
    "kind": "Merger",
-   "date": "2026-12-16T22:00:00Z",
+   "date": "2026-12-16T19:43:00Z",
    "first_seen": "2026-12-16T16:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
    "sources": [
-    {
-     "name": "The Financial News",
-     "domain": "en.fnnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Korean Air's Merger Strength Is Its Network, Not Fleet Size",
-     "url": "https://en.fnnews.com/news/202612161516291835",
-     "published": "2026-12-16T22:00:00Z"
-    },
     {
      "name": "UPI",
      "domain": "upi.com",
@@ -13119,6 +13688,7 @@
      "published": "2026-12-16T02:01:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Hausch & Company",
     "role": "Acquirer / buyer",
@@ -13219,8 +13789,7 @@
       "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/hausch-and-company-acquires-capstone-isg-in-lloyds-claims-push-601299.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "92b160236d9c",
@@ -13673,7 +14242,6 @@
      "published": "2026-12-15T12:32:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Core & Main",
     "role": "Acquirer / buyer",
@@ -13782,7 +14350,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/gulfstar-group-announces-acquisition-gajeske-203200894.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "09c82ec72ffd",
