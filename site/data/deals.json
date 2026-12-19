@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-19T20:03:13Z",
+ "generated_at": "2026-12-19T23:17:47Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 93,
-  "recent_deals": 84,
+  "deals": 94,
+  "recent_deals": 85,
   "archived_deals": 9,
-  "source_links": 232,
-  "outlets": 59,
+  "source_links": 236,
+  "outlets": 62,
   "official_deals": 42,
-  "news_only_deals": 51,
-  "leads_checked": 1051,
-  "relevance_filtered": 215,
-  "queries": 176
+  "news_only_deals": 52,
+  "leads_checked": 1055,
+  "relevance_filtered": 221,
+  "queries": 180
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 495,
+   "items": 497,
    "detail": "42/42 queries"
   },
   {
@@ -43,14 +43,14 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 215,
-   "detail": "1051 leads fetched, 215 M&A-relevant with allowed sources"
+   "items": 221,
+   "detail": "1055 leads fetched, 221 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 111,
-   "detail": "checked 117 single-source leads"
+   "items": 115,
+   "detail": "checked 121 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -1263,7 +1263,6 @@
      "published": "2026-12-17T18:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Rosemont Pharmaceuticals",
     "role": "Acquirer / buyer",
@@ -1416,7 +1415,8 @@
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "220af83ca352",
@@ -4336,6 +4336,7 @@
      "published": "2026-12-18T07:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Plamondon Hospitality Partners",
     "role": "Acquirer / buyer",
@@ -4460,8 +4461,7 @@
       "url": "https://finance.yahoo.com/real-estate/articles/plamondon-hospitality-partners-expands-statewide-130000047.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "c5087a6e24a5",
@@ -7030,6 +7030,7 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -7147,8 +7148,7 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "8e5ed6d98df0",
@@ -7365,6 +7365,7 @@
      "published": "2026-12-17T18:40:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Rosemont Pharmaceuticals",
     "role": "Acquirer / buyer",
@@ -7483,8 +7484,7 @@
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "217d951f895f",
@@ -10049,6 +10049,125 @@
    "archived": false
   },
   {
+   "id": "b235f75aa13d",
+   "title": "LeMaitre Vascular Acquires Wexler Surgical For $31.75 Mln",
+   "primary_url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+   "primary_source": "RTTNews",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T08:58:00Z",
+   "first_seen": "2026-12-17T07:48:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$31.75 M"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "LeMaitre Vascular Acquires Wexler Surgical For $31.75 Mln",
+     "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+     "published": "2026-12-17T07:48:00Z"
+    },
+    {
+     "name": "Cardiovascular Business",
+     "domain": "cardiovascularbusiness.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "LeMaitre Vascular acquires surgical device company for $31.75M",
+     "url": "https://cardiovascularbusiness.com/topics/clinical/vascular-endovascular/lemaitre-vascular-acquires-surgical-company-3175m",
+     "published": "2026-12-17T08:58:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "LeMaitre Vascular",
+    "role": "Acquirer / buyer",
+    "description": "Houston-based Wexler develops and supplies specialty surgical instruments for cardiothoracic, vascular, and other surgical procedures.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": []
+   },
+   "target": {
+    "name": "Wexler Surgical",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "LeMaitre Vascular has agreed to acquire Wexler Surgical.",
+     "price": "Figures quoted in the sources: $31.75 M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "LeMaitre Vascular, Inc. (LMAT), a provider of vascular devices, implants, and services, on Thursday announced that it has acquired the business and assets of Wexler Surgical for $31.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$31.75 M",
+      "quote": "LeMaitre Vascular, Inc. (LMAT), a provider of vascular devices, implants, and services, on Thursday announced that it has acquired the business and assets of Wexler Surgical for $31.75 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Earn-out",
+      "value": "Earn-out terms included",
+      "quote": "While the acquisition is subject to a customary holdback and an earnout, it expands LeMaitres vascular and cardiac surgery offerings.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$13.0 million",
+      "quote": "LeMaitre preliminarily expects 2027 Wexler revenue of about $13.0 million and for the acquisition to be neutral to profits in 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "LeMaitre Vascular, Inc. (LMAT), a provider of vascular devices, implants, and services, on Thursday announced that it has acquired the business and assets of Wexler Surgical for $31.75 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
+     }
+    ]
+   }
+  },
+  {
    "id": "96d29b158306",
    "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
    "primary_url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
@@ -10847,6 +10966,7 @@
      "published": "2026-12-17T06:41:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Guidewire",
     "role": "Acquirer / buyer",
@@ -11025,8 +11145,7 @@
       "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "25d642ca8c71",
@@ -11039,7 +11158,7 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 4,
+   "news_count": 5,
    "has_sec": true,
    "figures": [
     "$11.2 Billion",
@@ -11091,6 +11210,15 @@
      "title": "AstraZeneca confirms $10.1bn Rhythm buy",
      "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
      "published": "2026-12-16T02:27:00Z"
+    },
+    {
+     "name": "Genetic Engineering & Biotechnology News",
+     "domain": "genengnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
+     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
+     "published": "2026-12-15T16:00:00Z"
     }
    ],
    "archived": false,
@@ -13457,10 +13585,10 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-16T23:30:06Z",
-   "first_seen": "2026-12-16T13:28:00Z",
+   "first_seen": "2026-12-14T15:06:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -13482,6 +13610,15 @@
      "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
      "url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
      "published": "2026-12-16T13:28:00Z"
+    },
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+     "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+     "published": "2026-12-14T15:06:00Z"
     }
    ],
    "archived": false,

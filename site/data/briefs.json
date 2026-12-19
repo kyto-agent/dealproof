@@ -13542,6 +13542,89 @@
     ]
    },
    "_v": 13
+  },
+  "b235f75aa13d": {
+   "acquirer": {
+    "name": "LeMaitre Vascular",
+    "role": "Acquirer / buyer",
+    "description": "Houston-based Wexler develops and supplies specialty surgical instruments for cardiothoracic, vascular, and other surgical procedures.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": []
+   },
+   "target": {
+    "name": "Wexler Surgical",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "LeMaitre Vascular has agreed to acquire Wexler Surgical.",
+     "price": "Figures quoted in the sources: $31.75 M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "LeMaitre Vascular, Inc. (LMAT), a provider of vascular devices, implants, and services, on Thursday announced that it has acquired the business and assets of Wexler Surgical for $31.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$31.75 M",
+      "quote": "LeMaitre Vascular, Inc. (LMAT), a provider of vascular devices, implants, and services, on Thursday announced that it has acquired the business and assets of Wexler Surgical for $31.75 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Earn-out",
+      "value": "Earn-out terms included",
+      "quote": "While the acquisition is subject to a customary holdback and an earnout, it expands LeMaitres vascular and cardiac surgery offerings.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$13.0 million",
+      "quote": "LeMaitre preliminarily expects 2027 Wexler revenue of about $13.0 million and for the acquisition to be neutral to profits in 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "LeMaitre Vascular, Inc. (LMAT), a provider of vascular devices, implants, and services, on Thursday announced that it has acquired the business and assets of Wexler Surgical for $31.75 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
