@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:28:42Z",
+ "generated_at": "2026-12-20T22:43:11Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
@@ -7,25 +7,25 @@
   "deals": 98,
   "recent_deals": 90,
   "archived_deals": 8,
-  "source_links": 243,
-  "outlets": 61,
-  "official_deals": 42,
-  "news_only_deals": 56,
-  "leads_checked": 1028,
-  "relevance_filtered": 217,
-  "queries": 179
+  "source_links": 238,
+  "outlets": 58,
+  "official_deals": 41,
+  "news_only_deals": 57,
+  "leads_checked": 1023,
+  "relevance_filtered": 214,
+  "queries": 176
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 493,
+   "items": 494,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 528,
+   "items": 529,
    "detail": "16/16 feeds"
   },
   {
@@ -43,20 +43,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 217,
-   "detail": "1028 leads fetched, 217 M&A-relevant with allowed sources"
+   "items": 214,
+   "detail": "1023 leads fetched, 214 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 114,
-   "detail": "checked 120 single-source leads"
+   "items": 111,
+   "detail": "checked 117 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 1,
-   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. TAT Technologies Acquisition of TurbineAero)"
+   "items": 2,
+   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. TAT Technologies Acquisition of TurbineAero)"
   }
  ],
  "deals": [
@@ -462,7 +462,7 @@
      "tier": "news",
      "label": "News",
      "title": "Tilray Announces Agreement to Acquire Carlsberg's Canadian Business",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TLRY-Q/pressreleases/9369505/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TLRY/pressreleases/9369505/tilray-announces-agreement-to-acquire-carlsbergs-canadian-business/",
      "published": "2026-12-19T23:19:00Z"
     },
     {
@@ -475,12 +475,12 @@
      "published": "2026-12-18T08:26:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
      "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
      "published": "2026-12-18T05:00:00Z"
     },
     {
@@ -1881,7 +1881,6 @@
      "published": "2026-12-18T03:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Belrise Industries",
     "role": "Acquirer / buyer",
@@ -1922,7 +1921,8 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   }
+   },
+   "archived": false
   },
   {
    "id": "ba938d6e89e1",
@@ -4367,7 +4367,6 @@
      "published": "2026-12-15T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Japan's Renesas",
     "role": "Acquirer / buyer",
@@ -4500,7 +4499,8 @@
       "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "5f2102e78ad0",
@@ -6696,7 +6696,6 @@
      "published": "2026-12-17T04:59:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CGI bids",
     "role": "Acquirer / buyer",
@@ -6862,7 +6861,8 @@
       "url": "https://www.theglobeandmail.com/business/article-cgi-proposes-about-15-billion-takeover-aubay/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8f06e8c01ff2",
@@ -7647,7 +7647,6 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -7765,7 +7764,8 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8e5ed6d98df0",
@@ -8099,162 +8099,6 @@
      {
       "source": "BioSpace",
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
-     }
-    ]
-   }
-  },
-  {
-   "id": "217d951f895f",
-   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T02:12:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$4.2bn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-     "published": "2026-12-16T02:12:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
-     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "CVR Energy",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "two Marathon refineries",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
-     "price": "Figures quoted in the sources: $4.2bn.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$4.2bn",
-      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
      }
     ]
    }
@@ -8618,6 +8462,162 @@
      }
     ]
    }
+  },
+  {
+   "id": "217d951f895f",
+   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T02:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$4.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+     "published": "2026-12-16T02:12:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
+     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$4.2bn",
+      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ]
+   },
+   "archived": false
   },
   {
    "id": "46c4a4205030",
@@ -10053,42 +10053,22 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-17T11:37:00Z",
-   "first_seen": "2026-12-16T14:47:00Z",
-   "verification": "Company release + news",
-   "official_count": 1,
-   "news_count": 3,
+   "first_seen": "2026-12-17T02:06:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
    "has_sec": false,
-   "figures": [
-    "C$27.00"
-   ],
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "Newswire Canada",
-     "domain": "newswire.ca",
-     "tier": "official",
-     "label": "Company release",
-     "title": "HIGH LINER FOODS RECEIVES FINAL COURT APPROVAL FOR ACQUISITION BY UMIOS",
-     "url": "https://www.newswire.ca/news-releases/high-liner-foods-receives-final-court-approval-for-acquisition-by-umios-832742779.html",
-     "published": "2026-12-17T07:13:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "RTTNews",
+     "domain": "rttnews.com",
      "tier": "news",
      "label": "News",
-     "title": "HIGH LINER FOODS RECEIVES FINAL COURT APPROVAL FOR ACQUISITION BY UMIOS",
-     "url": "https://finance.yahoo.com/news/high-liner-foods-receives-final-151300160.html",
-     "published": "2026-12-17T07:13:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "High Liner Foods Shareholders Approve C$27.00-Per-Share Acquisition by Umios",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/HLNFF/pressreleases/9319453/high-liner-foods-shareholders-approve-c2700-per-share-acquisition-by-umios/",
-     "published": "2026-12-16T14:47:00Z"
+     "title": "Umios Acquires 45% Stake In Mara Renewables",
+     "url": "https://www.rttnews.com/3723969/umios-acquires-45-stake-in-mara-renewables.aspx",
+     "published": "2026-12-17T02:06:00Z"
     },
     {
      "name": "SeafoodSource",
@@ -10100,6 +10080,7 @@
      "published": "2026-12-17T11:37:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Umios",
     "role": "Acquirer / buyer",
@@ -10232,8 +10213,7 @@
       "url": "https://finance.yahoo.com/news/high-liner-foods-receives-final-151300160.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "d1c0ff4e15b0",
@@ -10921,7 +10901,6 @@
      "published": "2026-12-17T08:58:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "LeMaitre Vascular",
     "role": "Acquirer / buyer",
@@ -11001,7 +10980,8 @@
       "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "96d29b158306",
@@ -11973,293 +11953,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "25d642ca8c71",
-   "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-17T06:37:00Z",
-   "first_seen": "2026-12-15T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 4,
-   "has_sec": true,
-   "figures": [
-    "$11.2 Billion",
-    "$10.1 B"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
-     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-     "published": "2026-12-15T00:00:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Rhythm: Downgrading To 'Hold' - AstraZeneca Acquisition For $11.2 Billion Sets Floor",
-     "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor",
-     "published": "2026-12-17T06:37:00Z"
-    },
-    {
-     "name": "BioSpectrum Asia",
-     "domain": "biospectrumasia.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca acquires Rhythm Pharmaceuticals for $10.1 B expanding rare disease platform",
-     "url": "https://www.biospectrumasia.com/news/25/28816/astrazeneca-acquires-rhythm-pharmaceuticals-for-10-1-b-expanding-rare-disease-platform.html",
-     "published": "2026-12-16T16:00:00Z"
-    },
-    {
-     "name": "Contract Pharma",
-     "domain": "contractpharma.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca to Acquire Rhythm Pharmaceuticals for $10.1 Billion",
-     "url": "https://www.contractpharma.com/breaking-news/astrazeneca-to-acquire-rhythm-pharmaceuticals-for-10-1-billion/",
-     "published": "2026-12-16T11:18:00Z"
-    },
-    {
-     "name": "Genetic Engineering & Biotechnology News",
-     "domain": "genengnews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-     "published": "2026-12-15T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "AstraZeneca",
-    "role": "Acquirer / buyer",
-    "description": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Rhythm Pharmaceuticals",
-    "role": "Target / seller",
-    "description": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals.",
-     "price": "Figures quoted in the sources: $11.2 Billion · $10.1 B.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Rhythm's $11.2 billion AstraZeneca deal caps upside, while IMCIVREE sales rose 29% sequentially and early Prader-Willi data suggest expansion potential.",
-    "overview_source": "Seeking Alpha",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$11.2 Billion",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Equity value",
-      "value": "$10.1 billion",
-      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$128 per share",
-      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "48%",
-      "quote": "The upfront cash purchase price of the consideration represents a 48% premium to Rhythm's closing market price of $86.44 on 3 November 2026, the last full day of trading prior to the first media report of a potential acquisition, and a 41% premium to the 30-day volume-weighted average price (VWAP) of $90.56 prior to that unaffected date.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "128 shares",
-      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first half of 2027",
-      "quote": "The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including Rhythm shareholder approval and receipt of regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "BofA Securities, Inc., Goldman Sachs Bank USA and JPMorgan Chase Bank, N.A., London Branch are acting as lead debt financing underwriters.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Morgan Securities plc. are acting as financial advisors to AstraZeneca, with Freshfields LLP serving as legal advisor.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Footprint mentioned",
-      "value": "125 countries",
-      "quote": "Based in Cambridge, UK, AstraZeneca's innovative medicines are sold in more than 125 countries and used by millions of patients worldwide.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "AstraZeneca and Rhythm Pharmaceuticals, Inc. have entered into a definitive agreement for AstraZeneca to acquire Rhythm.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm shareholders will also receive one non-tradeable contingent value right (CVR) per share entitling holders to a potential additional payment of $14 per share in cash, totaling approximately $1.1 billion, upon achievement of the first of certain regulatory milestones.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Information about the directors and executive officers of Rhythm and their ownership of Rhythm shares is set forth in the definitive proxy statement for Rhythm's 2026 annual meeting of stockholders, as filed with the SEC on 29 April, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "RYTM shareholders would receive $128 per share in cash and a non-tradeable CVR worth $14 if regulatory milestones are met.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Acquisition adds sustainable, multi-billion dollar revenue opportunity, powered by Alexion, AstraZeneca Rare Disease's global reach",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm has established a global leadership position in rare MC4R pathway diseases, with proven commercial capabilities and deep scientific and clinical development expertise.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "The proposed acquisition would complement AstraZeneca's product portfolio and pipeline, adding a new rare obesity franchise to the Alexion, AstraZeneca Rare Disease platform.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Promptly after filing the definitive Proxy Statement with the SEC, Rhythm will mail the definitive Proxy Statement and a proxy card to each stockholder entitled to vote at the special meeting to consider the proposed transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "These statements are based upon the current beliefs and expectations of AstraZeneca's and Rhythm's management and are subject to significant risks and uncertainties.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "The deal requires regulatory and shareholder approval, with closing expected in the first half of 2027; RM-718 and bivamelagon offer additional pipeline opportunities.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
-     }
-    ],
-    "details": [
-     {
-      "text": "AstraZeneca will pay approximately $10.1 billion in cash upfront and a contingent value right (CVR) entitling holders to a potential payment of approximately $1.1 billion",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Combined, the upfront and maximum potential contingent value payments represent a 64% premium to Rhythm's closing market price on 3 November 2026, and a 57% premium to the unaffected 30-day VWAP.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "This communication does not constitute an offer to buy or sell or the solicitation of an offer to buy or sell any securities or a solicitation of any vote or approval.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm, its directors, and certain of its executive officers and employees may be deemed participants in the solicitation of proxies from Rhythm stockholders in connection with the proposed transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
-     }
-    ]
-   }
   },
   {
    "id": "06accafee10a",
@@ -14128,7 +13821,6 @@
      "published": "2026-12-17T00:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ixigo",
     "role": "Acquirer / buyer",
@@ -14250,7 +13942,8 @@
       "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d7338cf1001a",
@@ -14647,13 +14340,12 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
-    "$29.1B",
-    "$29B"
+    "$29.1B"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -14672,15 +14364,6 @@
      "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
      "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
      "published": "2026-12-16T15:03:00Z"
-    },
-    {
-     "name": "Law360",
-     "domain": "law360.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
-     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
-     "published": "2026-12-16T14:39:00Z"
     }
    ],
    "archived": false,
@@ -15046,7 +14729,6 @@
      "published": "2026-12-16T13:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AppLovin",
     "role": "Acquirer / buyer",
@@ -15230,7 +14912,8 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "da6eac2022e6",
@@ -15963,6 +15646,275 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "25d642ca8c71",
+   "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-15T16:00:00Z",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$10.1 Billion",
+    "$11.2B"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+     "published": "2026-12-15T00:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AstraZeneca To Acquire Rhythm Pharmaceuticals In $10.1 Billion Rare Disease Deal",
+     "url": "https://www.rttnews.com/3723318/astrazeneca-to-acquire-rhythm-pharmaceuticals-in-10-1-billion-rare-disease-deal.aspx",
+     "published": "2026-12-15T02:59:00Z"
+    },
+    {
+     "name": "Genetic Engineering & Biotechnology News",
+     "domain": "genengnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
+     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
+     "published": "2026-12-15T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AstraZeneca",
+    "role": "Acquirer / buyer",
+    "description": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Rhythm Pharmaceuticals",
+    "role": "Target / seller",
+    "description": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals.",
+     "price": "Figures quoted in the sources: $11.2 Billion · $10.1 B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Rhythm's $11.2 billion AstraZeneca deal caps upside, while IMCIVREE sales rose 29% sequentially and early Prader-Willi data suggest expansion potential.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11.2 Billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Equity value",
+      "value": "$10.1 billion",
+      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$128 per share",
+      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "48%",
+      "quote": "The upfront cash purchase price of the consideration represents a 48% premium to Rhythm's closing market price of $86.44 on 3 November 2026, the last full day of trading prior to the first media report of a potential acquisition, and a 41% premium to the 30-day volume-weighted average price (VWAP) of $90.56 prior to that unaffected date.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "128 shares",
+      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including Rhythm shareholder approval and receipt of regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "BofA Securities, Inc., Goldman Sachs Bank USA and JPMorgan Chase Bank, N.A., London Branch are acting as lead debt financing underwriters.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Securities plc. are acting as financial advisors to AstraZeneca, with Freshfields LLP serving as legal advisor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "125 countries",
+      "quote": "Based in Cambridge, UK, AstraZeneca's innovative medicines are sold in more than 125 countries and used by millions of patients worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AstraZeneca and Rhythm Pharmaceuticals, Inc. have entered into a definitive agreement for AstraZeneca to acquire Rhythm.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm shareholders will also receive one non-tradeable contingent value right (CVR) per share entitling holders to a potential additional payment of $14 per share in cash, totaling approximately $1.1 billion, upon achievement of the first of certain regulatory milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Information about the directors and executive officers of Rhythm and their ownership of Rhythm shares is set forth in the definitive proxy statement for Rhythm's 2026 annual meeting of stockholders, as filed with the SEC on 29 April, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "RYTM shareholders would receive $128 per share in cash and a non-tradeable CVR worth $14 if regulatory milestones are met.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Acquisition adds sustainable, multi-billion dollar revenue opportunity, powered by Alexion, AstraZeneca Rare Disease's global reach",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm has established a global leadership position in rare MC4R pathway diseases, with proven commercial capabilities and deep scientific and clinical development expertise.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "The proposed acquisition would complement AstraZeneca's product portfolio and pipeline, adding a new rare obesity franchise to the Alexion, AstraZeneca Rare Disease platform.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Promptly after filing the definitive Proxy Statement with the SEC, Rhythm will mail the definitive Proxy Statement and a proxy card to each stockholder entitled to vote at the special meeting to consider the proposed transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "These statements are based upon the current beliefs and expectations of AstraZeneca's and Rhythm's management and are subject to significant risks and uncertainties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "The deal requires regulatory and shareholder approval, with closing expected in the first half of 2027; RM-718 and bivamelagon offer additional pipeline opportunities.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
+     }
+    ],
+    "details": [
+     {
+      "text": "AstraZeneca will pay approximately $10.1 billion in cash upfront and a contingent value right (CVR) entitling holders to a potential payment of approximately $1.1 billion",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Combined, the upfront and maximum potential contingent value payments represent a 64% premium to Rhythm's closing market price on 3 November 2026, and a 57% premium to the unaffected 30-day VWAP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "This communication does not constitute an offer to buy or sell or the solicitation of an offer to buy or sell any securities or a solicitation of any vote or approval.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm, its directors, and certain of its executive officers and employees may be deemed participants in the solicitation of proxies from Rhythm stockholders in connection with the proposed transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
+     }
+    ]
+   }
   },
   {
    "id": "9b947d906e19",
