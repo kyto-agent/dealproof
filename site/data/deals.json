@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:10:17Z",
+ "generated_at": "2026-12-20T08:37:01Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
@@ -7,25 +7,25 @@
   "deals": 95,
   "recent_deals": 86,
   "archived_deals": 9,
-  "source_links": 237,
-  "outlets": 62,
+  "source_links": 236,
+  "outlets": 60,
   "official_deals": 42,
   "news_only_deals": 53,
-  "leads_checked": 1028,
-  "relevance_filtered": 219,
-  "queries": 175
+  "leads_checked": 1031,
+  "relevance_filtered": 221,
+  "queries": 179
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 482,
+   "items": 491,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 546,
+   "items": 538,
    "detail": "16/16 feeds"
   },
   {
@@ -43,14 +43,14 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 219,
-   "detail": "1028 leads fetched, 219 M&A-relevant with allowed sources"
+   "items": 221,
+   "detail": "1031 leads fetched, 221 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 110,
-   "detail": "checked 116 single-source leads"
+   "items": 114,
+   "detail": "checked 120 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -1119,7 +1119,7 @@
    "primary_source": "Newswire Canada",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-19T00:12:00Z",
+   "date": "2026-12-18T22:15:00Z",
    "first_seen": "2026-12-17T14:10:00Z",
    "verification": "Company release + news",
    "official_count": 1,
@@ -1156,7 +1156,7 @@
      "label": "News",
      "title": "Chorus Aviation Agrees to Acquire Air Tindi and Discovery Mining Services for Approximately $149 Million",
      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/",
-     "published": "2026-12-19T00:12:00Z"
+     "published": "2026-12-18T22:15:00Z"
     },
     {
      "name": "RTTNews",
@@ -2368,7 +2368,7 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-18T15:56:44Z",
-   "first_seen": "2026-12-18T08:02:00Z",
+   "first_seen": "2026-12-17T19:37:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -2383,7 +2383,7 @@
      "label": "News",
      "title": "China's Geely takes over two Volvo Cars factories, expanding European production",
      "url": "https://www.reuters.com/business/volvo-cars-divest-chengdu-plant-geely-auto-2026-12-18/",
-     "published": "2026-12-18T08:02:00Z"
+     "published": "2026-12-17T19:37:00Z"
     },
     {
      "name": "The Straits Times",
@@ -2395,6 +2395,7 @@
      "published": "2026-12-18T15:56:44Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "China's Geely",
     "role": "Acquirer / buyer",
@@ -2491,8 +2492,7 @@
       "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "fa0869284363",
@@ -7155,7 +7155,7 @@
   {
    "id": "8e5ed6d98df0",
    "title": "Beijer Alma acquires Hindle Gears",
-   "primary_url": "https://markets.ft.com/data/announce/detail?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA",
+   "primary_url": "https://markets.ft.com/data/announce/full?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA",
    "primary_source": "Financial Times",
    "status": "announced",
    "kind": "Acquisition",
@@ -7174,7 +7174,7 @@
      "tier": "news",
      "label": "News",
      "title": "Beijer Alma acquires Hindle Gears",
-     "url": "https://markets.ft.com/data/announce/detail?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA",
+     "url": "https://markets.ft.com/data/announce/full?dockey=3272-1b5f943b_6e1e_4c4a_8c26_2e4067786a43-2KCKF1DEN1VP250VF1U7266ULA",
      "published": "2026-12-17T23:15:00Z"
     },
     {
@@ -10306,6 +10306,7 @@
      "published": "2026-12-17T08:58:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "LeMaitre Vascular",
     "role": "Acquirer / buyer",
@@ -10385,8 +10386,7 @@
       "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "96d29b158306",
@@ -11424,15 +11424,6 @@
      "published": "2026-12-16T11:18:00Z"
     },
     {
-     "name": "BioXconomy",
-     "domain": "bioxconomy.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca confirms $10.1bn Rhythm buy",
-     "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
-     "published": "2026-12-16T02:27:00Z"
-    },
-    {
      "name": "Genetic Engineering & Biotechnology News",
      "domain": "genengnews.com",
      "tier": "news",
@@ -11440,6 +11431,15 @@
      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
      "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
      "published": "2026-12-15T16:00:00Z"
+    },
+    {
+     "name": "PYMNTS",
+     "domain": "pymnts.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca to Buy Rhythm for Up to $11.2 Billion",
+     "url": "https://www.pymnts.com/cpi-posts/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion/",
+     "published": "2026-12-15T09:04:00Z"
     }
    ],
    "archived": false,
@@ -13806,10 +13806,10 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-16T23:30:06Z",
-   "first_seen": "2026-12-14T15:06:00Z",
+   "first_seen": "2026-12-16T13:28:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -13831,15 +13831,6 @@
      "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
      "url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
      "published": "2026-12-16T13:28:00Z"
-    },
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-     "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-     "published": "2026-12-14T15:06:00Z"
     }
    ],
    "archived": false,
