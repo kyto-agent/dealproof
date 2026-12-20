@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-19T23:17:47Z",
+ "generated_at": "2026-12-20T02:10:17Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 94,
-  "recent_deals": 85,
+  "deals": 95,
+  "recent_deals": 86,
   "archived_deals": 9,
-  "source_links": 236,
+  "source_links": 237,
   "outlets": 62,
   "official_deals": 42,
-  "news_only_deals": 52,
-  "leads_checked": 1055,
-  "relevance_filtered": 221,
-  "queries": 180
+  "news_only_deals": 53,
+  "leads_checked": 1028,
+  "relevance_filtered": 219,
+  "queries": 175
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 482,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 553,
+   "items": 546,
    "detail": "16/16 feeds"
   },
   {
@@ -43,14 +43,14 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 221,
-   "detail": "1055 leads fetched, 221 M&A-relevant with allowed sources"
+   "items": 219,
+   "detail": "1028 leads fetched, 219 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 115,
-   "detail": "checked 121 single-source leads"
+   "items": 110,
+   "detail": "checked 116 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -60,6 +60,173 @@
   }
  ],
  "deals": [
+  {
+   "id": "c0bc2c6c33a8",
+   "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+   "primary_url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+   "primary_source": "National Herald",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-20T01:35:07Z",
+   "first_seen": "2026-12-18T05:29:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$3 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
+     "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html",
+     "published": "2026-12-20T01:35:07Z"
+    },
+    {
+     "name": "National Herald",
+     "domain": "nationalheraldindia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
+     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
+     "published": "2026-12-18T05:29:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cow Group",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "SpiceJet",
+    "role": "Target / seller",
+    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
+    "country": "India",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% stake.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
+    "overview_source": "Moneycontrol",
+    "stake": "49% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "49% stake",
+      "quote": "In 2021, it announced an agreement to acquire a 49% stake in TruJet, although the proposed transaction did not materialise.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The development follows Cow Group's earlier announcement that it intended to formally express interest in acquiring a significant stake in SpiceJet by 18 December.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The announcement follows Palaypu's December 16 statement that Cow Group intended to submit a formal Expression of Interest (EoI) for acquiring a 'significant' stake in the cash-strapped carrier by December 18 in India.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "The proposal also envisages increasing SpiceJet's fleet to approximately 180 aircraft, acquiring a substantial stake, clearing legacy financial debt and participating actively in the airline's management.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited,\" he wrote.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group has indicated that it intends to pursue an ownership position through an open offer.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "text": "The proposal includes a €3-billion investment plan for SpiceJet.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group previously outlined its proposed entry into SpiceJet through its 'Vision 180' programme, which envisages a €3 billion investment, equivalent to approximately Rs 30,143 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     },
+     {
+      "text": "Cow Group, headquartered in Redwood City, California, describes itself as a diversified multi-service holding company.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+     },
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ]
+   }
+  },
   {
    "id": "3bfc33d8982b",
    "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
@@ -1958,7 +2125,7 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -1980,6 +2147,15 @@
      "title": "Harmony Biosciences to Buy Neurelis, Adding Seizure Drug VALTOCO to Its Portfolio",
      "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-buy-neurelis-adding-011211418.html",
      "published": "2026-12-18T16:00:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez",
+     "published": "2026-12-16T04:00:00Z"
     }
    ],
    "archived": false,
@@ -3642,180 +3818,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "c0bc2c6c33a8",
-   "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
-   "primary_url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
-   "primary_source": "National Herald",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T08:41:00Z",
-   "first_seen": "2026-12-18T02:40:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 3,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Laxmi Prasad Palaypu-led Cow Group submits acquisition offer for SpiceJet to govt, DGCA",
-     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/laxmi-prasad-palaypu-led-cow-group-submits-acquisition-offer-for-spicejet/articleshow/136858153.cms",
-     "published": "2026-12-18T08:41:00Z"
-    },
-    {
-     "name": "National Herald",
-     "domain": "nationalheraldindia.com",
-     "tier": "news",
-     "label": "News",
-     "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
-     "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government",
-     "published": "2026-12-18T05:29:00Z"
-    },
-    {
-     "name": "Moneycontrol",
-     "domain": "moneycontrol.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Cow Group submits SpiceJet acquisition offer to aviation ministry, DGCA",
-     "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
-     "published": "2026-12-18T02:40:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Cow Group",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Transport & Logistics"
-    ]
-   },
-   "target": {
-    "name": "SpiceJet",
-    "role": "Target / seller",
-    "description": "SpiceJet is an Indian low-cost airline headquartered in Gurgaon, Haryana. As of May 2025, it is the fourth largest airline in India by number of domestic passengers carried, with a market share of 4%.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/SpiceJet",
-    "country": "India",
-    "sectors": [
-     "Transport & Logistics"
-    ]
-   },
-   "countries": [
-    "United States",
-    "India"
-   ],
-   "sectors": [
-    "Transport & Logistics"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Cow Group has made a takeover offer for SpiceJet. It is a bid, not a finished deal.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% stake.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
-    "overview_source": "Moneycontrol",
-    "stake": "49% stake",
-    "numbers": [
-     {
-      "label": "Stake acquired",
-      "value": "49% stake",
-      "quote": "In 2021, it announced an agreement to acquire a 49% stake in TruJet, although the proposed transaction did not materialise.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "US-based financial services holding company Cow Group Inc. has formally submitted a proposal to acquire financially troubled SpiceJet, seeking government support for a turnaround of the Indian airline.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The development follows Cow Group's earlier announcement that it intended to formally express interest in acquiring a significant stake in SpiceJet by 18 December.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The announcement follows Palaypu's December 16 statement that Cow Group intended to submit a formal Expression of Interest (EoI) for acquiring a 'significant' stake in the cash-strapped carrier by December 18 in India.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "The proposal also envisages increasing SpiceJet's fleet to approximately 180 aircraft, acquiring a substantial stake, clearing legacy financial debt and participating actively in the airline's management.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Cow Group founder Laxmi Prasad Palaypu said the proposal was sent through the respective official email channels of the two government authorities and covers the airline's strategic acquisition, financial revival and international expansion.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "In fulfilment of our earlier announcement, I am pleased to share that Cow Group has today, December 17, 2026, formally submitted its Acquisition Offer for the strategic acquisition, financial revival and global expansion of SpiceJet Limited,\" he wrote.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group has indicated that it intends to pursue an ownership position through an open offer.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "The US-based company has outlined a €3 billion restructuring programme, titled Vision 180, to revive SpiceJet.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The company had previously unveiled a proposed €3 billion restructuring programme, named Vision 180, intended to address the airline's financial challenges, rebuild its operations and support fleet expansion.",
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "text": "The proposal includes a €3-billion investment plan for SpiceJet.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group previously outlined its proposed entry into SpiceJet through its 'Vision 180' programme, which envisages a €3 billion investment, equivalent to approximately Rs 30,143 crore.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     },
-     {
-      "text": "Cow Group, headquartered in Redwood City, California, describes itself as a diversified multi-service holding company.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "National Herald",
-      "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
-     },
-     {
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "b5d38121e86c",
@@ -7487,162 +7489,6 @@
    }
   },
   {
-   "id": "217d951f895f",
-   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T02:12:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$4.2bn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-     "published": "2026-12-16T02:12:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
-     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "CVR Energy",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "two Marathon refineries",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
-     "price": "Figures quoted in the sources: $4.2bn.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$4.2bn",
-      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ]
-   }
-  },
-  {
    "id": "c0ab7f313900",
    "title": "Metso agrees to acquire TOMRA Mining business",
    "primary_url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
@@ -8001,6 +7847,162 @@
      }
     ]
    }
+  },
+  {
+   "id": "217d951f895f",
+   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T02:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$4.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+     "published": "2026-12-16T02:12:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
+     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$4.2bn",
+      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ]
+   },
+   "archived": false
   },
   {
    "id": "46c4a4205030",
@@ -8836,6 +8838,225 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "a15a23580e30",
+   "title": "OptimumBank Holdings, Inc. Announces Strategic Acquisition of Florida Bancshares, Inc., Expanding Its Florida Banking Franchise into the Greater Tampa Bay Market",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T13:29:00Z",
+   "first_seen": "2026-12-17T07:16:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "OptimumBank Holdings, Inc. Announces Strategic Acquisition of Florida Bancshares, Inc., Expanding Its Florida Banking Franchise into the Greater Tampa Bay Market",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+     "published": "2026-12-17T13:29:00Z"
+    },
+    {
+     "name": "Business Observer",
+     "domain": "businessobserverfl.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Sarasota media company acquires Tampa Bay Magazine",
+     "url": "https://www.businessobserverfl.com/news/2026/dec/17/sarasota-tampa-bay-magazine-acquisition/",
+     "published": "2026-12-17T07:16:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "OptimumBank Holdings, Inc",
+    "role": "Acquirer / buyer",
+    "description": "OptimumBank Holdings, Inc. is the corporate parent company of OptimumBank, formed in 2004. OptimumBank was founded in 2000 in Ft. Lauderdale, Florida. Our customers found a bank that is strongly service oriented with reasonable fees, unseen at larger financial institutions. OptimumBank is committed to supporting economic development through responsible banking and community partnerships. OptimumBank's business and financial solutions include: Business Banking, Business Lending, SBA Lending Solutions, Treasury Management, and Personal Banking. The Company is traded on the NYSE American under the symbol \"OPHC\". Abo…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Florida Bancshares",
+    "role": "Target / seller",
+    "description": "Florida Bancshares, Inc. is the corporate parent company of First National Bank of Pasco, a nationally chartered community bank established in 1986 and headquartered in Dade City, Florida.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "OptimumBank Holdings, Inc has agreed to acquire Florida Bancshares.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The projected financial benefits reflect estimated expense savings of approximately 45% of FNB Pasco's noninterest expense base and anticipated purchase accounting adjustments. OptimumBank is expected to maintain a strong regulatory capital position following completion of the transaction, with a projected bank-level Tier 1 leverage ratio of approximately 11.6% at closing.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$26.6 million",
+      "quote": "Based on a negotiated reference price of $9.22 per share of OptimumBank common stock, established in connection with the original Letter of Intent dated August 26, 2026, the aggregate implied transaction value is approximately $26.6 million, or $22.36 per fully diluted share of Florida Bancshares common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$13.5 million",
+      "quote": "Under the terms of the definitive merger agreement, OptimumBank Holdings, Inc. will acquire Florida Bancshares, Inc. for aggregate consideration consisting of $13.5 million in cash and 1,423,445 shares of OptimumBank Holdings, Inc. common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$9.22 per share",
+      "quote": "Based on a negotiated reference price of $9.22 per share of OptimumBank common stock, established in connection with the original Letter of Intent dated August 26, 2026, the aggregate implied transaction value is approximately $26.6 million, or $22.36 per fully diluted share of Florida Bancshares common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "445 shares",
+      "quote": "Under the terms of the definitive merger agreement, OptimumBank Holdings, Inc. will acquire Florida Bancshares, Inc. for aggregate consideration consisting of $13.5 million in cash and 1,423,445 shares of OptimumBank Holdings, Inc. common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The definitive merger agreement has been unanimously approved by the boards of directors of both OptimumBank Holdings, Inc. and Florida Bancshares, Inc. The transaction is expected to close during the second quarter of 2027, subject to receipt of required regulatory approvals, approval by Florida Bancshares shareholders and the satisfaction of other customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Brean Capital, LLC served as financial advisor and Dickinson Wright PLLC served as legal counsel to OptimumBank Holdings, Inc.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Transaction creates a projected $2.3 billion banking organization at closing and is expected to deliver approximately 15% earnings per share accretion in 2028.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "On a blended, fully diluted per-share basis, the consideration is equivalent to approximately $11.33 in cash and 1.1964 shares of OptimumBank common stock for each share of Florida Bancshares common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The aggregate consideration consists of approximately 51% cash and 49% stock and represents approximately 119% of Florida Bancshares' tangible book value excluding accumulated other comprehensive income (\"AOCI\"), or approximately 222% of stated tangible book value.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The transaction is expected to be approximately 15.1% accretive to OptimumBank's 2028 earnings per share, the first full calendar year following the anticipated closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition represents a strategic expansion of OptimumBank's Florida banking franchise into the greater Tampa-St. Petersburg-Clearwater metropolitan market, enhancing the Company's core deposit base, diversifying its loan portfolio and providing an established platform for continued profitable growth.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The transaction complements OptimumBank's established strategy of disciplined, profitable growth and brings together two Florida-based financial institutions with approximately 66 years of combined community banking experience.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Geographic Expansion: FNB Pasco's four banking locations establish an immediate presence in the greater Tampa Bay market, complementing OptimumBank's existing South Florida operations and providing a platform for further expansion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Expanded Capabilities: FNB Pasco customers will benefit from OptimumBank's larger capital base, increased lending capacity and broader commercial banking and treasury management capabilities.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "At the anticipated closing of the transaction in the second quarter of 2027, the combined organization is projected to have approximately $2.3 billion in total assets, $2.0 billion in total deposits and $1.9 billion in total loans.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Loan Portfolio Diversification: The acquisition would increase OptimumBank's commercial and industrial loan portfolio from approximately $55.6 million to $101.1 million, an increase of approximately 82%, based on September 30, 2026 balances.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The transaction is expected to generate an internal rate of return exceeding 25%, with estimated tangible book value dilution of approximately 7.4% at closing and an anticipated earnback period of 2.6 years using the crossover method.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "OptimumBank is expected to maintain a strong regulatory capital position following completion of the transaction, with a projected bank-level Tier 1 leverage ratio of approximately 11.6% at closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Following completion of the transaction, existing OptimumBank shareholders are expected to own approximately 95% of the combined company, with Florida Bancshares shareholders expected to own approximately 5%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Florida Bancshares, Inc. is the corporate parent company of First National Bank of Pasco, a nationally chartered community bank established in 1986 and headquartered in Dade City, Florida.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "source": "Business Observer",
+      "url": "https://www.businessobserverfl.com/news/2026/dec/17/sarasota-tampa-bay-magazine-acquisition/"
+     }
+    ]
+   }
   },
   {
    "id": "edf85dd1e4c1",
@@ -10085,7 +10306,6 @@
      "published": "2026-12-17T08:58:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "LeMaitre Vascular",
     "role": "Acquirer / buyer",
@@ -10165,7 +10385,8 @@
       "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "96d29b158306",
@@ -13840,13 +14061,12 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
-    "$29.1B",
-    "$29B"
+    "$29.1B"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -13865,15 +14085,6 @@
      "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
      "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
      "published": "2026-12-16T15:03:00Z"
-    },
-    {
-     "name": "Law360",
-     "domain": "law360.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
-     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
-     "published": "2026-12-16T14:39:00Z"
     }
    ],
    "archived": false,
@@ -14296,7 +14507,6 @@
      "published": "2026-12-16T04:53:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Glow Holdings",
     "role": "Acquirer / buyer",
@@ -14437,7 +14647,8 @@
       "url": "https://finance.yahoo.com/technology/articles/glow-holdings-completes-acquisition-quantum-125333276.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2e1f0a2eee56",

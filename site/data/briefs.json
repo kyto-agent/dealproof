@@ -13625,6 +13625,191 @@
     ]
    },
    "_v": 13
+  },
+  "a15a23580e30": {
+   "acquirer": {
+    "name": "OptimumBank Holdings, Inc",
+    "role": "Acquirer / buyer",
+    "description": "OptimumBank Holdings, Inc. is the corporate parent company of OptimumBank, formed in 2004. OptimumBank was founded in 2000 in Ft. Lauderdale, Florida. Our customers found a bank that is strongly service oriented with reasonable fees, unseen at larger financial institutions. OptimumBank is committed to supporting economic development through responsible banking and community partnerships. OptimumBank's business and financial solutions include: Business Banking, Business Lending, SBA Lending Solutions, Treasury Management, and Personal Banking. The Company is traded on the NYSE American under the symbol \"OPHC\". Abo…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Florida Bancshares",
+    "role": "Target / seller",
+    "description": "Florida Bancshares, Inc. is the corporate parent company of First National Bank of Pasco, a nationally chartered community bank established in 1986 and headquartered in Dade City, Florida.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "OptimumBank Holdings, Inc has agreed to acquire Florida Bancshares.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The projected financial benefits reflect estimated expense savings of approximately 45% of FNB Pasco's noninterest expense base and anticipated purchase accounting adjustments. OptimumBank is expected to maintain a strong regulatory capital position following completion of the transaction, with a projected bank-level Tier 1 leverage ratio of approximately 11.6% at closing.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$26.6 million",
+      "quote": "Based on a negotiated reference price of $9.22 per share of OptimumBank common stock, established in connection with the original Letter of Intent dated August 26, 2026, the aggregate implied transaction value is approximately $26.6 million, or $22.36 per fully diluted share of Florida Bancshares common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$13.5 million",
+      "quote": "Under the terms of the definitive merger agreement, OptimumBank Holdings, Inc. will acquire Florida Bancshares, Inc. for aggregate consideration consisting of $13.5 million in cash and 1,423,445 shares of OptimumBank Holdings, Inc. common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$9.22 per share",
+      "quote": "Based on a negotiated reference price of $9.22 per share of OptimumBank common stock, established in connection with the original Letter of Intent dated August 26, 2026, the aggregate implied transaction value is approximately $26.6 million, or $22.36 per fully diluted share of Florida Bancshares common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "445 shares",
+      "quote": "Under the terms of the definitive merger agreement, OptimumBank Holdings, Inc. will acquire Florida Bancshares, Inc. for aggregate consideration consisting of $13.5 million in cash and 1,423,445 shares of OptimumBank Holdings, Inc. common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The definitive merger agreement has been unanimously approved by the boards of directors of both OptimumBank Holdings, Inc. and Florida Bancshares, Inc. The transaction is expected to close during the second quarter of 2027, subject to receipt of required regulatory approvals, approval by Florida Bancshares shareholders and the satisfaction of other customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Brean Capital, LLC served as financial advisor and Dickinson Wright PLLC served as legal counsel to OptimumBank Holdings, Inc.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Transaction creates a projected $2.3 billion banking organization at closing and is expected to deliver approximately 15% earnings per share accretion in 2028.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "On a blended, fully diluted per-share basis, the consideration is equivalent to approximately $11.33 in cash and 1.1964 shares of OptimumBank common stock for each share of Florida Bancshares common stock.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The aggregate consideration consists of approximately 51% cash and 49% stock and represents approximately 119% of Florida Bancshares' tangible book value excluding accumulated other comprehensive income (\"AOCI\"), or approximately 222% of stated tangible book value.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The transaction is expected to be approximately 15.1% accretive to OptimumBank's 2028 earnings per share, the first full calendar year following the anticipated closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition represents a strategic expansion of OptimumBank's Florida banking franchise into the greater Tampa-St. Petersburg-Clearwater metropolitan market, enhancing the Company's core deposit base, diversifying its loan portfolio and providing an established platform for continued profitable growth.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The transaction complements OptimumBank's established strategy of disciplined, profitable growth and brings together two Florida-based financial institutions with approximately 66 years of combined community banking experience.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Geographic Expansion: FNB Pasco's four banking locations establish an immediate presence in the greater Tampa Bay market, complementing OptimumBank's existing South Florida operations and providing a platform for further expansion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Expanded Capabilities: FNB Pasco customers will benefit from OptimumBank's larger capital base, increased lending capacity and broader commercial banking and treasury management capabilities.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "At the anticipated closing of the transaction in the second quarter of 2027, the combined organization is projected to have approximately $2.3 billion in total assets, $2.0 billion in total deposits and $1.9 billion in total loans.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Loan Portfolio Diversification: The acquisition would increase OptimumBank's commercial and industrial loan portfolio from approximately $55.6 million to $101.1 million, an increase of approximately 82%, based on September 30, 2026 balances.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "The transaction is expected to generate an internal rate of return exceeding 25%, with estimated tangible book value dilution of approximately 7.4% at closing and an anticipated earnback period of 2.6 years using the crossover method.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "OptimumBank is expected to maintain a strong regulatory capital position following completion of the transaction, with a projected bank-level Tier 1 leverage ratio of approximately 11.6% at closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Following completion of the transaction, existing OptimumBank shareholders are expected to own approximately 95% of the combined company, with Florida Bancshares shareholders expected to own approximately 5%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "text": "Florida Bancshares, Inc. is the corporate parent company of First National Bank of Pasco, a nationally chartered community bank established in 1986 and headquartered in Dade City, Florida.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/optimumbank-holdings-inc-announces-strategic-213000616.html"
+     },
+     {
+      "source": "Business Observer",
+      "url": "https://www.businessobserverfl.com/news/2026/dec/17/sarasota-tampa-bay-magazine-acquisition/"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
