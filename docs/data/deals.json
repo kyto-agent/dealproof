@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-20T08:37:01Z",
+ "generated_at": "2026-12-20T15:05:22Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 95,
-  "recent_deals": 86,
-  "archived_deals": 9,
-  "source_links": 236,
-  "outlets": 60,
+  "deals": 96,
+  "recent_deals": 88,
+  "archived_deals": 8,
+  "source_links": 243,
+  "outlets": 59,
   "official_deals": 42,
-  "news_only_deals": 53,
-  "leads_checked": 1031,
-  "relevance_filtered": 221,
-  "queries": 179
+  "news_only_deals": 54,
+  "leads_checked": 1041,
+  "relevance_filtered": 223,
+  "queries": 178
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 491,
+   "items": 495,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 538,
+   "items": 533,
    "detail": "16/16 feeds"
   },
   {
@@ -43,23 +43,224 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 221,
-   "detail": "1031 leads fetched, 221 M&A-relevant with allowed sources"
+   "items": 223,
+   "detail": "1041 leads fetched, 223 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 114,
-   "detail": "checked 120 single-source leads"
+   "items": 113,
+   "detail": "checked 119 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 1,
-   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. Takeover target Imperial should seek £52 a share or walk away, investo)"
+   "items": 2,
+   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. TAT Technologies Acquisition of TurbineAero)"
   }
  ],
  "deals": [
+  {
+   "id": "c73e5e4991d2",
+   "title": "Perion Announces Expiration of \"Go-Shop\" Period Under Merger Agreement with Affle",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-20T03:00:00Z",
+   "first_seen": "2026-12-14T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Perion Announces Expiration of \"Go-Shop\" Period Under Merger Agreement with Affle",
+     "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
+     "published": "2026-12-14T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Perion Announces Next Steps in Merger with Affle",
+     "url": "https://finance.yahoo.com/media-advertising/articles/perion-announces-next-steps-merger-110000783.html",
+     "published": "2026-12-20T03:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Affle",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Perion",
+    "role": "Merger partner",
+    "description": "Perion is an advanced technology leader redefining advertising through AI-native infrastructure, delivering real-time media execution across CTV, digital out-of-home, commerce and retail media, social and digital environments. Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale. For more information, visit www.perion.com",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Israel"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Affle and Perion have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The Competing Proposal is non-binding and is subject to several conditions, including completion of confirmatory due diligence, delivery of executed equity and debt financing commitments, the negotiation and execution of a mutually acceptable definitive merger agreement and the receipt of required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Perion's Annual General Meeting of Shareholders, at which Perion's shareholders will be asked to vote on, among other things, the approval of the Merger Agreement and the Merger, will be held as scheduled on December 31, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "After consultation with its outside legal counsel and financial advisor, the Board determined on December 11, 2026, in good faith, in accordance with the terms of the Merger Agreement, that the Competing Proposal could reasonably be expected to lead to a Superior Proposal, and therefore the third party that submitted the Competing Proposal is an \"Excluded Party\" (as defined in the Merger Agreement).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Termination fee",
+      "value": "Termination fee in source",
+      "quote": "According to the Competing Proposal, the proposed price per share would not be reduced by the termination fee that would be payable to Parent under the Merger Agreement in connection with the termination thereof.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Go-shop",
+      "value": "Included",
+      "quote": "The go-shop period expired at 11:59 p.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "During the Go-Shop Period, Perion received a non-binding Competing Proposal (as defined in the Merger Agreement) from a third party to acquire all of the outstanding ordinary shares of Perion for cash by way of a merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "As a result of this determination, Perion is permitted, subject to compliance with the provisions of the Merger Agreement, to continue to furnish information to, and engage in further discussions and negotiations with, the Excluded Party.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "The Merger Agreement sets forth requirements and limitations with respect to the Board's process in addressing the Competing Proposal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "The Board has not determined that the Competing Proposal constitutes a Superior Proposal under the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Such statements reflect the current views, assumptions and expectations of Perion with respect to future events and are subject to risks and uncertainties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "The forecasts are based on numerous assumptions, judgments, estimates and expectations of management as of the date hereof, many of which are inherently uncertain, subjective, beyond the Company's control, and subject to risks and to change without notice.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "Perion Network announced on November 25, 2026, that it would hold its annual general meeting on December 31, 2026, to seek shareholder approval of its merger agreement with Affle 3IL Ltd. Perion entered the merger agreement on November 1, 2026; under the proposed transaction, Affle's subsidiary would merge into Perion, with Perion surviving as Affle's wholly owned subsidiary, subject to the agreement's conditions.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
+     }
+    ],
+    "details": [
+     {
+      "text": "Perion executed a confidentiality agreement with 16 of those 138 prospective transaction partners.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "The Board continues to recommend, and has reaffirmed its recommendation, that Perion's shareholders vote to approve the Merger Agreement, the Merger and the other transactions contemplated by the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "text": "The proposed merger consideration is $11.70 in cash per Perion ordinary share, excluding specified shares and applicable withholding taxes.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
+     },
+     {
+      "text": "Shareholders will also vote on director re-election and auditor reappointment, while Perion's board unanimously recommended approval of the merger and the other proposals.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
+     }
+    ]
+   }
+  },
   {
    "id": "c0bc2c6c33a8",
    "title": "SpiceJet crisis: US-based Cow Group submits formal acquisition proposal to government",
@@ -223,6 +424,164 @@
      {
       "source": "Moneycontrol",
       "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fb7124f435cd",
+   "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
+   "primary_url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
+   "primary_source": "Seeking Alpha",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-19T23:19:00Z",
+   "first_seen": "2026-12-18T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 4,
+   "has_sec": true,
+   "figures": [
+    "$100 million",
+    "US$500 Million"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Tilray Brands, Inc. (TLRY) - Form 8-K filing (Item 1.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1731348/000114036126048855/ef20088144_8k.htm",
+     "published": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray Announces Agreement to Acquire Carlsberg's Canadian Business",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TLRY/pressreleases/9369505/tilray-announces-agreement-to-acquire-carlsbergs-canadian-business/",
+     "published": "2026-12-19T23:19:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray buying Carlsberg's Canadian business for $100 million",
+     "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html",
+     "published": "2026-12-18T08:26:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
+     "published": "2026-12-18T05:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
+     "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
+     "published": "2026-12-18T11:05:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Tilray Brands declines 3% as it",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Carlsberg's Canadian business",
+    "role": "Target / seller",
+    "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Carlsberg's Canadian business has rejected a takeover approach from Tilray Brands declines 3% as it.",
+     "price": "Figures quoted in the sources: $100-million.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Tilray Brands shares fall 7% as it agrees to acquire Carlsberg's Canadian business for C$100 million and a 20-year Carlsberg and Tuborg license.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$100-million",
+      "quote": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027 but is subject to conditions and regulatory approvals.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cannabis and beverage company Tilray Brands (TLRY) shed 3% on Friday after it announced an agreement to acquire Carlsberg Group's Canadian business.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Tilray agreed to pay C$100 million for the business, according to",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     },
+     {
+      "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     },
+     {
+      "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
      }
     ]
    }
@@ -2140,6 +2499,15 @@
      "published": "2026-12-16T00:00:00Z"
     },
     {
+     "name": "Financial Times",
+     "domain": "ft.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=1330-9897103en-30L9RTEBO7SFB7LDHBVMM5QH56",
+     "published": "2026-12-16T03:00:00Z"
+    },
+    {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
@@ -2147,15 +2515,6 @@
      "title": "Harmony Biosciences to Buy Neurelis, Adding Seizure Drug VALTOCO to Its Portfolio",
      "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-buy-neurelis-adding-011211418.html",
      "published": "2026-12-18T16:00:00Z"
-    },
-    {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez",
-     "published": "2026-12-16T04:00:00Z"
     }
    ],
    "archived": false,
@@ -2395,7 +2754,6 @@
      "published": "2026-12-18T15:56:44Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "China's Geely",
     "role": "Acquirer / buyer",
@@ -2492,7 +2850,8 @@
       "url": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "fa0869284363",
@@ -2649,164 +3008,6 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/small-business/articles/oatey-acquires-brasscraft-manufacturing-company-213000873.html"
-     }
-    ]
-   }
-  },
-  {
-   "id": "fb7124f435cd",
-   "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
-   "primary_url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
-   "primary_source": "Seeking Alpha",
-   "status": "rejected",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T13:01:00Z",
-   "first_seen": "2026-12-18T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 4,
-   "has_sec": true,
-   "figures": [
-    "$100-million",
-    "US$500 Million"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Tilray Brands, Inc. (TLRY) - Form 8-K filing (Item 1.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1731348/000114036126048855/ef20088144_8k.htm",
-     "published": "2026-12-18T00:00:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Cannabis and alcohol company Tilray to buy Carlsberg's Canadian unit for $100-million",
-     "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-     "published": "2026-12-18T13:01:00Z"
-    },
-    {
-     "name": "Toronto Star",
-     "domain": "thestar.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tilray buying Carlsberg's Canadian business for $100 million",
-     "url": "https://www.thestar.com/life/tilray-buying-carlsberg-s-canadian-business-for-100-million/article_50396f78-3dc5-5859-9c32-199640c19f3a.html",
-     "published": "2026-12-18T08:26:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
-     "published": "2026-12-18T05:00:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg's Canadian business",
-     "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business",
-     "published": "2026-12-18T11:05:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Tilray Brands declines 3% as it",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": []
-   },
-   "target": {
-    "name": "Carlsberg's Canadian business",
-    "role": "Target / seller",
-    "description": "Also part of the sale is a 20-year licence to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley's Garage and Holsten products in Canada.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Canada",
-    "sectors": []
-   },
-   "countries": [
-    "Canada"
-   ],
-   "sectors": [
-    "Other / not stated"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Carlsberg's Canadian business has rejected a takeover approach from Tilray Brands declines 3% as it.",
-     "price": "Figures quoted in the sources: $100-million.",
-     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "Tilray Brands shares fall 7% as it agrees to acquire Carlsberg's Canadian business for C$100 million and a 20-year Carlsberg and Tuborg license.",
-    "overview_source": "Seeking Alpha",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$100-million",
-      "quote": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The transaction is expected to close in the first quarter of 2027 but is subject to conditions and regulatory approvals.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Cannabis and beverage company Tilray Brands (TLRY) shed 3% on Friday after it announced an agreement to acquire Carlsberg Group's Canadian business.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
-     }
-    ],
-    "rationale": [],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Tilray agreed to pay C$100 million for the business, according to",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
-     },
-     {
-      "text": "Tilray Brands Inc. TLRY-T says it is purchasing beer brand Carlsberg's Canadian business for $100-million.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
-     },
-     {
-      "text": "Tilray's portfolio already includes several breweries and beer brands including Shock Top, SweetWater, Montauk, Terrapin and BrewDog.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684637-tilray-brands-declines-3-as-it-agrees-to-acquire-carlsbergs-canadian-business"
-     },
-     {
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-tilray-to-buy-carlsbergs-canadian-unit-for-100-million/"
      }
     ]
    }
@@ -3325,7 +3526,6 @@
      "published": "2026-12-18T12:37:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Olin",
     "role": "Acquirer / buyer",
@@ -3473,7 +3673,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "1c2338aa894e",
@@ -3483,10 +3684,10 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-18T12:12:00Z",
-   "first_seen": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-16T08:26:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
     "$8 Billion"
@@ -3510,6 +3711,15 @@
      "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
      "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
      "published": "2026-12-18T12:12:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Rocket Lab drops 10% alongside FCC approval of Iridium acquisition",
+     "url": "https://seekingalpha.com/news/4683438-rocket-lab-drops-10-percent-alongside-fcc-approval-of-iridium-acquisition",
+     "published": "2026-12-16T08:26:00Z"
     }
    ],
    "archived": false,
@@ -6768,6 +6978,259 @@
    "archived": false
   },
   {
+   "id": "cd766f96028c",
+   "title": "Enlight makes €370 million German acquisition in major European expansion",
+   "primary_url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+   "primary_source": "Calcalist",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-18T03:38:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 4,
+   "has_sec": true,
+   "figures": [
+    "€370 million",
+    "$400mn"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Enlight Renewable Energy Ltd. (ENLT) - Form 6-K filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Calcalist",
+     "domain": "calcalistech.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Enlight makes €370 million German acquisition in major European expansion",
+     "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+     "published": "2026-12-17T02:46:00Z"
+    },
+    {
+     "name": "Renewables Now",
+     "domain": "renewablesnow.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Enlight to buy 90% stake in German renewables platform EEF",
+     "url": "https://renewablesnow.com/news/enlight-to-buy-90-percent-stake-in-german-renewables-platform-eef-1307019/",
+     "published": "2026-12-18T03:38:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Enlight Renewable Energy climbs 8% amid agreement to acquire German developer",
+     "url": "https://seekingalpha.com/news/4683920-enlight-renewable-energy-climbs-8-percent-amid-agreement-to-acquire-german-developer",
+     "published": "2026-12-17T08:11:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Israel's Enlight buys 90% of German wind developer EEF for $400mn",
+     "url": "https://www.intellinews.com/israels-enlight-buys-90-of-german-wind-developer-eef-for-400mn/",
+     "published": "2026-12-17T04:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Enlight",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Germany",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Germany",
+    "Israel"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Enlight has agreed to acquire EEF.",
+     "price": "Figures quoted in the sources: €370 million · $400mn. Stake covered: 10% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The Israeli renewable energy company is acquiring 90% of German developer EEF, gaining access to a pipeline of approximately 2.5 GW of wind, solar and energy storage projects. The founders will retain a 10% stake and continue to manage the business.",
+    "overview_source": "Calcalist",
+    "stake": "10% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$400mn",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Transaction value",
+      "value": "€370 million",
+      "quote": "The company announced Thursday that it has signed a binding agreement to acquire a controlling stake in German renewable energy developer EEF (Erneuerbare Energien Fabrik) in a transaction valued at approximately €370 million (NIS 1.34 billion).",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "10% stake",
+      "quote": "Following completion of the transaction, the founders are expected to retain a 10% stake and continue managing the company.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "€3.7 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": true,
+      "note": "DealProof calculation: €370 million quoted for a 10% stake, divided by 10% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "The founders will retain a 10% stake and continue to manage the business.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     },
+     {
+      "text": "Under the terms of the agreement, Enlight, led by CEO Adi Leviatan, will acquire a 90% stake in EEF, based on a company valuation of approximately €80 million (NIS 289 million).",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     },
+     {
+      "text": "Previous major transactions in Israel's renewable energy sector include Doral's announcement in August of a NIS 2.2 billion deal to increase its stake in its U.S. subsidiary, Doral LLC, from 26% to 53.2%.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     },
+     {
+      "text": "In April, Doral acquired a controlling stake in Zephyrus for approximately NIS 1 billion.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The remaining €298 million of the total transaction value will go toward acquiring shareholder loans previously extended to EEF to finance the development and construction of its projects.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     }
+    ]
+   }
+  },
+  {
    "id": "f34b6a9b10a7",
    "title": "Madison Air and ebm-papst Begin New Chapter Following Acquisition",
    "primary_url": "https://www.prnewswire.com/news-releases/madison-air-and-ebm-papst-begin-new-chapter-following-acquisition-302971684.html",
@@ -7032,7 +7495,6 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -7150,7 +7612,8 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8e5ed6d98df0",
@@ -7484,6 +7947,162 @@
      {
       "source": "BioSpace",
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "217d951f895f",
+   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T02:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$4.2bn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+     "published": "2026-12-16T02:12:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
+     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "CVR Energy",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "two Marathon refineries",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
+     "price": "Figures quoted in the sources: $4.2bn.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$4.2bn",
+      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
+     },
+     {
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
      }
     ]
    }
@@ -7849,162 +8468,6 @@
    }
   },
   {
-   "id": "217d951f895f",
-   "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-   "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T02:12:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$4.2bn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-     "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-     "published": "2026-12-16T02:12:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "CVR Energy completes $4.2bn US refinery acquisition from Marathon",
-     "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "CVR Energy",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "two Marathon refineries",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "CVR Energy has completed its acquisition of two Marathon refineries.",
-     "price": "Figures quoted in the sources: $4.2bn.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The transaction nearly doubles CVR Energy's crude processing capacity and adds an integrated fuel marketing business across the Upper Midwest.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$4.2bn",
-      "quote": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Midstream infrastructure supporting the two plants also transferred as part of the agreement, taking in a stake in a crude oil pipeline, storage assets and three distribution terminals.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "CVR Energy has finalised its roughly $4.2bn purchase of two Midwest refineries and a connected fuel marketing operation in the US from subsidiaries of Marathon Petroleum and its midstream affiliate MPLX.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The transaction additionally secures a retail and wholesale fuel marketing channel that serves as many as 590 branded outlets spanning the Upper Midwest and Northern Great Plains, complemented by a sizeable unbranded distribution network.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "The marketing arm accounts for roughly 85% of combined output from both refineries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "CVR Energy president and CEO Dane Neumann said: \"As we look ahead to 2027 and beyond, we believe the near doubling of our refining capacity, the diversification of our footprint outside of the southern Mid Con, and the addition of a well-established marketing business should significantly improve CVR Energy's cash flow generation through the cycle.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Disclosed in November 2026, the deal encompasses a 105,000 barrels per day (bpd) facility at St. Paul Park, Minnesota, and a 72,000bpd plant at Mandan, North Dakota, both situated in the northern portion of PADD II.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On top of the headline price, CVR Energy paid approximately $644m to cover inventory and net working capital adjustments.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the equity side, Trafigura US injected $800m, while CVR Energy itself generated $500m through a share offering conducted in early November.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "On the seller side, Marathon disclosed that the company received $4.1bn for the refining operations while MPLX collected $748m for the associated midstream assets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "text": "Eastern Europe · Energy CORPWATCH: Ukraine's DTEK readies €1.2bn Poltava wind farm for construction, seeks debt for 70% of financing",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html"
-     },
-     {
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "46c4a4205030",
    "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
    "primary_url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
@@ -8127,6 +8590,229 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "bebca00387d4",
+   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+   "primary_url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
+   "primary_source": "Business Insider",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T15:03:00Z",
+   "first_seen": "2026-12-16T13:03:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$1.5 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin Announces $1.5 Billion Acquisition Offer for Criteo",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/APP/pressreleases/9340100/applovin-announces-15-billion-acquisition-offer-for-criteo/",
+     "published": "2026-12-17T15:03:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+     "url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
+     "published": "2026-12-16T13:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AppLovin",
+    "role": "Acquirer / buyer",
+    "description": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Criteo",
+    "role": "Target / seller",
+    "description": "Criteo S.A. is an advertising technology company.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Criteo",
+    "country": "France",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "France"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AppLovin has made a takeover offer for Criteo. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $1.5 billion.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "AppLovin is flexing its muscles as publicly traded adtech companies struggle to impress Wall Street.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.5 billion",
+      "quote": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$27.50 per share, in cash",
+      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "55%",
+      "quote": "The offer represents a 55% premium to Criteo's unaffected 30-day volume-weighted average share price through July 2, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "AppLovin, adtech's standout star performer, said on Wednesday it had made a binding $1.5 billion all-cash bid to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "27.50 shares",
+      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "898 employees",
+      "quote": "AppLovin runs a remarkably lean operation for a company of its size, with 898 employees worldwide as of December 31, 2025, compared with Criteo's 3,649 employees on the same date.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bringing Criteo's commerce intelligence platform together with AppLovin's AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "As we move through this process, we remain focused on serving our clients and executing our strategy.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "We base forward-looking statements on our current assumptions, expectations, estimates and projections about the companies and the markets that we serve in light of our industry experience, as well as our perception of historical trends, current conditions, expected future developments and other factors that we believe are appropriate under the circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "The deal would expand AppLovin's e-commerce customer base and geographic footprint.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Our expectations and beliefs regarding these matters may not materialize, and actual results in future periods are subject to risks and uncertainties, including changes in our plans or assumptions, which could cause actual results to differ materially from those projected.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "Promptly after filing its definitive Merger Proxy with the SEC, Criteo will mail or provide the definitive Merger Proxy and a proxy card to each stockholder of Criteo entitled to vote at the meeting relating to the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "The companies said they expect the proposed deal to close in mid-2027, subject to regulatory and Criteo shareholder approval and other conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Criteo, AppLovin and Criteo's directors, executive officers and other members of management and employees may each be deemed to be a \"participant\" in the solicitation of proxies from the stockholders of Criteo in connection with the Transaction under SEC rules.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "Already a $140-plus billion behemoth by market capitalization, with a net profit margin of 65.9% in its latest quarter, AppLovin's outsize financial success leaves the rest of the publicly traded adtech companies trailing far behind.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "AppLovin's stock was trading up around 3% on Wednesday afternoon after the Criteo bid was announced.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "AppLovin's $27.50-a-share offer represents a roughly 55% premium to Criteo's 30-day volume-weighted average share price through July 2, the companies said.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "Back in 2017, Criteo's market value topped $3 billion during the boom in third-party cookie-based ad retargeting - those ads that follow you around the internet, showing you products you previously looked at.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ]
+   }
   },
   {
    "id": "ba7882e08df3",
@@ -8874,7 +9560,6 @@
      "published": "2026-12-17T07:16:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "OptimumBank Holdings, Inc",
     "role": "Acquirer / buyer",
@@ -9056,7 +9741,8 @@
       "url": "https://www.businessobserverfl.com/news/2026/dec/17/sarasota-tampa-bay-magazine-acquisition/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "edf85dd1e4c1",
@@ -9093,7 +9779,6 @@
      "published": "2026-12-17T13:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CohnReznick",
     "role": "Acquirer / buyer",
@@ -9174,7 +9859,8 @@
       "url": "https://finance.yahoo.com/small-business/articles/cohnreznick-completes-acquisition-aldrich-group-173300611.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "a442ebb91ff5",
@@ -9187,12 +9873,13 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
-    "US$2.6 Billion"
+    "US$2.6 Billion",
+    "$2.6 billion"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -9211,6 +9898,15 @@
      "title": "First Majestic Agrees to Acquire Endeavour Silver for Approximately US$2.6 Billion",
      "url": "https://www.theglobeandmail.com/investing/markets/stocks/EXK-N/pressreleases/9337241/first-majestic-agrees-to-acquire-endeavour-silver-for-approximately-us2-6-billion/",
      "published": "2026-12-17T12:06:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "First Majestic Silver agrees to buy Endeavour Silver for $2.6 billion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/first-majestic-silver-agrees-buy-154900340.html",
+     "published": "2026-12-16T07:48:00Z"
     }
    ],
    "archived": false,
@@ -10306,7 +11002,6 @@
      "published": "2026-12-17T08:58:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "LeMaitre Vascular",
     "role": "Acquirer / buyer",
@@ -10386,7 +11081,8 @@
       "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "96d29b158306",
@@ -11424,13 +12120,13 @@
      "published": "2026-12-16T11:18:00Z"
     },
     {
-     "name": "Genetic Engineering & Biotechnology News",
-     "domain": "genengnews.com",
+     "name": "BioXconomy",
+     "domain": "bioxconomy.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-     "published": "2026-12-15T16:00:00Z"
+     "title": "AstraZeneca confirms $10.1bn Rhythm buy",
+     "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
+     "published": "2026-12-16T02:27:00Z"
     },
     {
      "name": "PYMNTS",
@@ -13266,7 +13962,7 @@
   },
   {
    "id": "ab341a8b9619",
-   "title": "Barclays To Acquire Investec's UK Corporate Broking And Equities Business",
+   "title": "Barclays buys Investec's UK broking and equities unit",
    "primary_url": "https://finance.yahoo.com/markets/stocks/articles/barclays-buys-investecs-uk-broking-083324938.html",
    "primary_source": "Yahoo Finance",
    "status": "announced",
@@ -13299,6 +13995,7 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -13411,8 +14108,7 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "d7338cf1001a",
@@ -13799,170 +14495,6 @@
    }
   },
   {
-   "id": "c5fb4331bb35",
-   "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
-   "primary_url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
-   "primary_source": "MarketWatch",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-16T23:30:06Z",
-   "first_seen": "2026-12-16T13:28:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The New York Times",
-     "domain": "nytimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
-     "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
-     "published": "2026-12-16T23:30:06Z"
-    },
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
-     "url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
-     "published": "2026-12-16T13:28:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Trump Media",
-    "role": "Acquirer / buyer",
-    "description": "Trump Media & Technology Group Corp. (TMTG) is an American media and technology company headquartered in Sarasota, Florida.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trump_Media_%26_Technology_Group",
-    "country": "United States",
-    "sectors": [
-     "Media & Telecom"
-    ]
-   },
-   "target": {
-    "name": "TAE Technologies",
-    "role": "Merger partner",
-    "description": "TAE Technologies, Inc., formerly Tri Alpha Energy, is an American company based in Foothill Ranch, California developing aneutronic fusion power reactors. The company's designs are all based on field-reversed configurations (FRCs) for plasma confinement and are optimized to react…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/TAE_Technologies",
-    "country": "United States",
-    "sectors": [
-     "Media & Telecom"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Media & Telecom"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Trump Media has completed its acquisition of TAE Technologies.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
-    "overview_source": "CNBC",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Transaction value",
-      "value": "$6 billion",
-      "quote": "Trump Media shareholders approved the company's merger with nuclear fusion developer TAE Technologies, a deal valued at more than $6 billion when announced.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "TAE's financial advisor, Barclays, would not issue a fairness opinion - an assessment of whether the deal's financial terms were fair to shareholders - because it lacked sufficient financial projections from Trump Media.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The merger, valued at more than $6 billion when announced last December, would give the president a sizable financial stake in an emerging energy industry his administration is working to develop.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The company said the merger would improve its access to capital and accelerate the commercialization of its technology.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "The merger will provide a favorable path to public capital, which will help TAE accelerate the commercialization of its technologies,\" TAE told CNBC on Monday.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "But the bitcoin holdings Trump Media plans to tap to fund the combined company's operations have plunged in value - a risk TAE's directors flagged during merger negotiations in 2025.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "However, the combined company could also benefit from the Trump administration's push to commercialize fusion energy.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Shareholders of President Donald Trump's media company on Monday approved a merger with a cash-strapped nuclear fusion developer that has an accumulated deficit of $1.8 billion and has yet to develop a commercially viable reactor, two people with knowledge of the vote told CNBC.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "Trump Media & Technology Group shares closed down about 4% Monday.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "TAE's auditors have warned of \"substantial doubt about its ability to continue as a going concern,\" while Trump Media, which has lent the fusion developer $300 million, recently borrowed hundreds of millions of dollars to repay its own debt.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "Founded in 1998, TAE has raised more than $1.7 billion from investors including Google, Chevron and Goldman Sachs but has never generated positive operating cash flow, according to the merger prospectus.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "TAE said it has built and operated six fusion reactors, holds more than 1,800 patents and has developed technologies in power management and cancer therapy that are being commercially deployed.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     },
-     {
-      "text": "TAE also disclosed a material weakness in its financial reporting controls that led to accounting errors involving assets, expenses and employee compensation and may not be resolved until the third quarter of 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "c1193adc2a74",
    "title": "Korean Air completes merger with Asiana Airlines",
    "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
@@ -14241,227 +14773,168 @@
    }
   },
   {
-   "id": "bebca00387d4",
-   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-   "primary_url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-   "primary_source": "Yahoo Finance",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-16T13:03:00Z",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$1.5 billion"
-   ],
+   "id": "c5fb4331bb35",
+   "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
+   "primary_url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
+   "primary_source": "MarketWatch",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-16T13:28:00Z",
+   "first_seen": "2026-12-16T13:05:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Criteo S.A. (CRTO) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-     "published": "2026-12-16T00:00:00Z"
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trump Media Closes Merger With TAE Technologies, Starts Review of Media Business",
+     "url": "https://www.marketwatch.com/story/trump-media-closes-merger-with-tae-technologies-starts-review-of-media-business-eff6e4fc",
+     "published": "2026-12-16T13:28:00Z"
     },
     {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-     "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-     "published": "2026-12-16T13:03:00Z"
+     "title": "Trump Media & Technology Group and TAE Technologies Close Merger",
+     "url": "https://finance.yahoo.com/technology/articles/trump-media-technology-group-tae-210500861.html",
+     "published": "2026-12-16T13:05:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
-    "name": "AppLovin",
+    "name": "Trump Media",
     "role": "Acquirer / buyer",
-    "description": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
-    "description_source": "Linked sources",
-    "description_url": "",
+    "description": "Trump Media & Technology Group Corp. (TMTG) is an American media and technology company headquartered in Sarasota, Florida.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trump_Media_%26_Technology_Group",
     "country": "United States",
     "sectors": [
-     "Technology"
+     "Media & Telecom"
     ]
    },
    "target": {
-    "name": "Criteo",
-    "role": "Target / seller",
-    "description": "Criteo S.A. is an advertising technology company.",
+    "name": "TAE Technologies",
+    "role": "Merger partner",
+    "description": "TAE Technologies, Inc., formerly Tri Alpha Energy, is an American company based in Foothill Ranch, California developing aneutronic fusion power reactors. The company's designs are all based on field-reversed configurations (FRCs) for plasma confinement and are optimized to react…",
     "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Criteo",
-    "country": "France",
+    "description_url": "https://en.wikipedia.org/wiki/TAE_Technologies",
+    "country": "United States",
     "sectors": [
-     "Technology"
+     "Media & Telecom"
     ]
    },
    "countries": [
-    "United States",
-    "France"
+    "United States"
    ],
    "sectors": [
-    "Technology"
+    "Media & Telecom"
    ],
    "brief": {
     "plain": {
-     "what": "AppLovin has made a takeover offer for Criteo. It is a bid, not a finished deal.",
-     "price": "Figures quoted in the sources: $1.5 billion.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
+     "what": "Trump Media has completed its acquisition of TAE Technologies.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
     },
-    "overview": "AppLovin is flexing its muscles as publicly traded adtech companies struggle to impress Wall Street.",
-    "overview_source": "Yahoo Finance",
+    "overview": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+    "overview_source": "CNBC",
     "stake": "",
     "numbers": [
      {
-      "label": "Figure quoted in headlines",
-      "value": "$1.5 billion",
-      "quote": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "label": "Transaction value",
+      "value": "$6 billion",
+      "quote": "Trump Media shareholders approved the company's merger with nuclear fusion developer TAE Technologies, a deal valued at more than $6 billion when announced.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Per share",
-      "value": "$27.50 per share, in cash",
-      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "55%",
-      "quote": "The offer represents a 55% premium to Criteo's unaffected 30-day volume-weighted average share price through July 2, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "AppLovin, adtech's standout star performer, said on Wednesday it had made a binding $1.5 billion all-cash bid to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "27.50 shares",
-      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "898 employees",
-      "quote": "AppLovin runs a remarkably lean operation for a company of its size, with 898 employees worldwide as of December 31, 2025, compared with Criteo's 3,649 employees on the same date.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "TAE's financial advisor, Barclays, would not issue a fairness opinion - an assessment of whether the deal's financial terms were fair to shareholders - because it lacked sufficient financial projections from Trump Media.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
       "computed": false,
       "note": ""
      }
     ],
     "terms": [
      {
-      "text": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "text": "The merger, valued at more than $6 billion when announced last December, would give the president a sizable financial stake in an emerging energy industry his administration is working to develop.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      }
     ],
     "rationale": [
      {
-      "text": "Bringing Criteo's commerce intelligence platform together with AppLovin's AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+      "text": "The company said the merger would improve its access to capital and accelerate the commercialization of its technology.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "As we move through this process, we remain focused on serving our clients and executing our strategy.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+      "text": "The merger will provide a favorable path to public capital, which will help TAE accelerate the commercialization of its technologies,\" TAE told CNBC on Monday.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "We base forward-looking statements on our current assumptions, expectations, estimates and projections about the companies and the markets that we serve in light of our industry experience, as well as our perception of historical trends, current conditions, expected future developments and other factors that we believe are appropriate under the circumstances.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+      "text": "But the bitcoin holdings Trump Media plans to tap to fund the combined company's operations have plunged in value - a risk TAE's directors flagged during merger negotiations in 2025.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "The deal would expand AppLovin's e-commerce customer base and geographic footprint.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "text": "However, the combined company could also benefit from the Trump administration's push to commercialize fusion energy.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      }
     ],
-    "next_steps": [
-     {
-      "text": "Our expectations and beliefs regarding these matters may not materialize, and actual results in future periods are subject to risks and uncertainties, including changes in our plans or assumptions, which could cause actual results to differ materially from those projected.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "Promptly after filing its definitive Merger Proxy with the SEC, Criteo will mail or provide the definitive Merger Proxy and a proxy card to each stockholder of Criteo entitled to vote at the meeting relating to the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "The companies said they expect the proposed deal to close in mid-2027, subject to regulatory and Criteo shareholder approval and other conditions.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
+    "next_steps": [],
     "details": [
      {
-      "text": "Criteo, AppLovin and Criteo's directors, executive officers and other members of management and employees may each be deemed to be a \"participant\" in the solicitation of proxies from the stockholders of Criteo in connection with the Transaction under SEC rules.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+      "text": "Shareholders of President Donald Trump's media company on Monday approved a merger with a cash-strapped nuclear fusion developer that has an accumulated deficit of $1.8 billion and has yet to develop a commercially viable reactor, two people with knowledge of the vote told CNBC.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "text": "Trump Media & Technology Group shares closed down about 4% Monday.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "Already a $140-plus billion behemoth by market capitalization, with a net profit margin of 65.9% in its latest quarter, AppLovin's outsize financial success leaves the rest of the publicly traded adtech companies trailing far behind.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "text": "TAE's auditors have warned of \"substantial doubt about its ability to continue as a going concern,\" while Trump Media, which has lent the fusion developer $300 million, recently borrowed hundreds of millions of dollars to repay its own debt.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "AppLovin's stock was trading up around 3% on Wednesday afternoon after the Criteo bid was announced.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "text": "Founded in 1998, TAE has raised more than $1.7 billion from investors including Google, Chevron and Goldman Sachs but has never generated positive operating cash flow, according to the merger prospectus.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "AppLovin's $27.50-a-share offer represents a roughly 55% premium to Criteo's 30-day volume-weighted average share price through July 2, the companies said.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "text": "TAE said it has built and operated six fusion reactors, holds more than 1,800 patents and has developed technologies in power management and cancer therapy that are being commercially deployed.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      },
      {
-      "text": "Back in 2017, Criteo's market value topped $3 billion during the boom in third-party cookie-based ad retargeting - those ads that follow you around the internet, showing you products you previously looked at.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "text": "TAE also disclosed a material weakness in its financial reporting controls that led to accounting errors involving assets, expenses and employee compensation and may not be resolved until the third quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      }
     ],
     "pages_read": [
      {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "da6eac2022e6",
@@ -14498,6 +14971,7 @@
      "published": "2026-12-16T04:53:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Glow Holdings",
     "role": "Acquirer / buyer",
@@ -14638,8 +15112,7 @@
       "url": "https://finance.yahoo.com/technology/articles/glow-holdings-completes-acquisition-quantum-125333276.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "2e1f0a2eee56",
@@ -15543,207 +16016,6 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nnup-sticking-formula-nocopi-completes-140200795.html"
-     }
-    ]
-   },
-   "archived": true
-  },
-  {
-   "id": "c73e5e4991d2",
-   "title": "Perion Announces Expiration of \"Go-Shop\" Period Under Merger Agreement with Affle",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-14T00:00:00Z",
-   "first_seen": "2026-11-26T13:57:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Perion Announces Expiration of \"Go-Shop\" Period Under Merger Agreement with Affle",
-     "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
-     "published": "2026-12-14T00:00:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Perion Calls Dec. 31 Vote on Affle Merger",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/",
-     "published": "2026-11-26T13:57:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Affle",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Media & Telecom"
-    ]
-   },
-   "target": {
-    "name": "Perion",
-    "role": "Merger partner",
-    "description": "Perion is an advanced technology leader redefining advertising through AI-native infrastructure, delivering real-time media execution across CTV, digital out-of-home, commerce and retail media, social and digital environments. Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale. For more information, visit www.perion.com",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Israel",
-    "sectors": [
-     "Media & Telecom"
-    ]
-   },
-   "countries": [
-    "Israel"
-   ],
-   "sectors": [
-    "Media & Telecom"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Affle and Perion have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The Competing Proposal is non-binding and is subject to several conditions, including completion of confirmatory due diligence, delivery of executed equity and debt financing commitments, the negotiation and execution of a mutually acceptable definitive merger agreement and the receipt of required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Perion's Annual General Meeting of Shareholders, at which Perion's shareholders will be asked to vote on, among other things, the approval of the Merger Agreement and the Merger, will be held as scheduled on December 31, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "After consultation with its outside legal counsel and financial advisor, the Board determined on December 11, 2026, in good faith, in accordance with the terms of the Merger Agreement, that the Competing Proposal could reasonably be expected to lead to a Superior Proposal, and therefore the third party that submitted the Competing Proposal is an \"Excluded Party\" (as defined in the Merger Agreement).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Termination fee",
-      "value": "Termination fee in source",
-      "quote": "According to the Competing Proposal, the proposed price per share would not be reduced by the termination fee that would be payable to Parent under the Merger Agreement in connection with the termination thereof.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Go-shop",
-      "value": "Included",
-      "quote": "The go-shop period expired at 11:59 p.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "During the Go-Shop Period, Perion received a non-binding Competing Proposal (as defined in the Merger Agreement) from a third party to acquire all of the outstanding ordinary shares of Perion for cash by way of a merger.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "text": "As a result of this determination, Perion is permitted, subject to compliance with the provisions of the Merger Agreement, to continue to furnish information to, and engage in further discussions and negotiations with, the Excluded Party.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "text": "The Merger Agreement sets forth requirements and limitations with respect to the Board's process in addressing the Competing Proposal.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "text": "The Board has not determined that the Competing Proposal constitutes a Superior Proposal under the Merger Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Such statements reflect the current views, assumptions and expectations of Perion with respect to future events and are subject to risks and uncertainties.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "text": "The forecasts are based on numerous assumptions, judgments, estimates and expectations of management as of the date hereof, many of which are inherently uncertain, subjective, beyond the Company's control, and subject to risks and to change without notice.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "text": "Perion Network announced on November 25, 2026, that it would hold its annual general meeting on December 31, 2026, to seek shareholder approval of its merger agreement with Affle 3IL Ltd. Perion entered the merger agreement on November 1, 2026; under the proposed transaction, Affle's subsidiary would merge into Perion, with Perion surviving as Affle's wholly owned subsidiary, subject to the agreement's conditions.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
-     }
-    ],
-    "details": [
-     {
-      "text": "Perion executed a confidentiality agreement with 16 of those 138 prospective transaction partners.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "text": "The Board continues to recommend, and has reaffirmed its recommendation, that Perion's shareholders vote to approve the Merger Agreement, the Merger and the other transactions contemplated by the Merger Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "text": "The proposed merger consideration is $11.70 in cash per Perion ordinary share, excluding specified shares and applicable withholding taxes.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
-     },
-     {
-      "text": "Shareholders will also vote on director re-election and auditor reappointment, while Perion's board unanimously recommended approval of the merger and the other proposals.",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm"
-     },
-     {
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
      }
     ]
    },

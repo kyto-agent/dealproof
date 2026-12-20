@@ -13810,6 +13810,361 @@
     ]
    },
    "_v": 13
+  },
+  "cd766f96028c": {
+   "acquirer": {
+    "name": "Enlight",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Germany",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Germany",
+    "Israel"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Enlight has agreed to acquire EEF.",
+     "price": "Figures quoted in the sources: €370 million · $400mn. Stake covered: 10% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The Israeli renewable energy company is acquiring 90% of German developer EEF, gaining access to a pipeline of approximately 2.5 GW of wind, solar and energy storage projects. The founders will retain a 10% stake and continue to manage the business.",
+    "overview_source": "Calcalist",
+    "stake": "10% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$400mn",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Transaction value",
+      "value": "€370 million",
+      "quote": "The company announced Thursday that it has signed a binding agreement to acquire a controlling stake in German renewable energy developer EEF (Erneuerbare Energien Fabrik) in a transaction valued at approximately €370 million (NIS 1.34 billion).",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "10% stake",
+      "quote": "Following completion of the transaction, the founders are expected to retain a 10% stake and continue managing the company.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "€3.7 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": true,
+      "note": "DealProof calculation: €370 million quoted for a 10% stake, divided by 10% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "The founders will retain a 10% stake and continue to manage the business.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     },
+     {
+      "text": "Under the terms of the agreement, Enlight, led by CEO Adi Leviatan, will acquire a 90% stake in EEF, based on a company valuation of approximately €80 million (NIS 289 million).",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     },
+     {
+      "text": "Previous major transactions in Israel's renewable energy sector include Doral's announcement in August of a NIS 2.2 billion deal to increase its stake in its U.S. subsidiary, Doral LLC, from 26% to 53.2%.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     },
+     {
+      "text": "In April, Doral acquired a controlling stake in Zephyrus for approximately NIS 1 billion.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The remaining €298 million of the total transaction value will go toward acquiring shareholder loans previously extended to EEF to finance the development and construction of its projects.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "15ca5eb919d5": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "TurbineAero",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "TurbineAero is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $264M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "TAT Technologies is pivoting to expand its capacity to APU MRO with a growing distribution business and the TurbineAero acquisition.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$264M",
+      "quote": "EBITDA margin ( 1 ) $ 842 m $ 265 m ( 2 ) $ 577 m Backlog & LTAs Sep 30 , 2026 5 2 3 Operating sites 2 Continents Asia & North America North America Focus Global Presence OEM & DER Independent OEM Licensed MRO Offering 9 5 4 Certified test cells ( 1 ) TurbineAero adjusted EBITDA removes non - conveying expenses related to board, management and lender fees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "EBITDA; (after add - back of $ 2.5 m of non - conveying expenses) Funding Cash on hand and $ 1 20 M debt; on an illustrative basis 2.1 x net leverage at close , expected 1.5 x at the end of year 1 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "Management TurbineAero ' s CEO and site GMs will remain with the business Timing Expected close H 1 2027 , subject to CFIUS approval and other closing conditions STRATEGIC RATIONALE New MRO F ootprint in Asia Closer to the fastest - growing fleet 3 N ew APU models Capabilities Serviceable models incl.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$ 56.7 m",
+      "quote": "2 TTM revenue $ 56.7 m ( 3 ) $ 22.4 m $ 34.3 TTM Adj.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$ 2.5 m",
+      "quote": "EBITDA; (after add - back of $ 2.5 m of non - conveying expenses) Funding Cash on hand and $ 1 20 M debt; on an illustrative basis 2.1 x net leverage at close , expected 1.5 x at the end of year 1 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "20 Customers",
+      "quote": "( 2 ) As of September 30 , 2026 , Top 20 Customers ( 3 ) Includes a one - time pre - tax gain of $ 4.3 million from the sale of TAT's investment in First Aviation Services Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Non - U.S. GAAP Financial Measures and Information Concerning the Acquired Business This presentation includes Adjusted EBITDA, adjusted earnings per share and net leverage, which are non - U.S. GAAP measures.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "Combined figures assume completion of t he Transaction on the terms of the definitive agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "EBITDA margin / incl. day - 1 non - conveying expenses 2.1 x net leverage at close (on an illustrative basis) KEY TRANSACTION TERMS Consideration $ 255 million in cash and approximately $ 9 million of certain debt - like liabilities Valuation 11.8 x TTM Adj.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Reco nciliations of the Adjusted EBITDA of TAT, the acquired business and the illustrative combined company to the most directly comparable financial measures are included in th e a ppendix to this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "Industry and Market Data; Trademarks Market data, including estimates of the size and growth of the APU MRO market, is based on public filings, industry publicati ons and management estimates, and is inherently imprecise.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "Pratt & Whitney and Honeywell New Offering to Customers Licensed + Independent, with 750 DERs approved repairs $ 10 M synergies in Annual Run Rate $ 2.5 M day - 1 non - conveying expenses ; Adj.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "EPS accretive on close Transformative transaction delivering significant value to TAT shareholders",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Illustrative combined figures are a simple aggre gat ion of the historical results of TAT and the acquired business, are presented for informational purposes only, have not been prepared in accordance with Article 11 of Regulation S - X and do not purport to represent the results that would have been achieved had the Transaction been completed at the beginning of the period presented.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "EBITDA margin ( 1 ) $ 842 m $ 265 m ( 2 ) $ 577 m Backlog & LTAs Sep 30 , 2026 5 2 3 Operating sites 2 Continents Asia & North America North America Focus Global Presence OEM & DER Independent OEM Licensed MRO Offering 9 5 4 Certified test cells ( 1 ) TurbineAero adjusted EBITDA removes non - conveying expenses related to board, management and lender fees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "TurbineAero is treated as 100 % APU MRO (all MRO); geography per TurbineAero management (U.S. 46 % / Thailand 54 %); TAT OEM/MRO per Q 3 - 26 ( 72 % MRO).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "text": "The $264 million TurbineAero acquisition expands APU capacity and capabilities, but roughly 33% share dilution raises the bar for earnings-per-share growth.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979227-tat-technologies-buying-growth-where-it-matters-most"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979227-tat-technologies-buying-growth-where-it-matters-most"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
