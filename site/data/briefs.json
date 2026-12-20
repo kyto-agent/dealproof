@@ -14165,6 +14165,267 @@
     ]
    },
    "_v": 13
+  },
+  "8dd1f6c533f5": {
+   "acquirer": {
+    "name": "Kotak Mahindra Bank gets RBI nod",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "IndusInd Bank",
+    "role": "Target / seller",
+    "description": "IndusInd Bank Limited is an Indian banking and financial services company based in Mumbai. It was established in April 1994 and promoted by the Hinduja Group.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/IndusInd_Bank",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kotak Mahindra Bank gets RBI nod has agreed to acquire IndusInd Bank.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 9.99% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "RBI approves Kotak Mahindra Bank's up to 9.99% stake in IndusInd Bank with a one-year deadline to gain major shareholding.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "9.99% stake",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "The Reserve Bank of India (RBI) on Friday approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in IndusInd Bank.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval, conveyed through a letter dated December 18, 2026, allows Kotak Mahindra Bank to acquire up to 9.99 per cent of the paid-up share capital or voting rights in IndusInd Bank, according to a regulatory filing.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The central bank has also clarified that if Kotak Mahindra Bank's aggregate holding falls below 5 per cent, it will need prior RBI approval to raise its stake to 5 per cent or above.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "IndusInd Bank on Friday said that the Reserve Bank of India (RBI) has approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in the lender.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "News Money & Banking BL Explainer Info-tech BL On Campus Data Stories Marketing Video Podcast Package Books Latest News Cartoons Resources Contacts Webinar ePaper Brandhub Live News",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "Live News Stock Market Live Updates Budget 2026 Highlights Gold Price Today Petrol Price Today Diesel Price Today RBI MPC June 2026 Highlights Silver Rate Today Find Voter ID Number Online Stock Recommendation Today",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval is subject to compliance with applicable banking, foreign exchange and securities market regulations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Tech Mahindra overtakes Wipro in market capitalisation at ₹1.88 trillion",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The approval is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Sebi regulations and other applicable laws and guidelines.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "RBI stipulates that Kotak Mahindra Bank must acquire a major shareholding within one year from the date of its approval, failing which the permission will stand cancelled",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval follows an application made by Kotak Mahindra Bank to the RBI. | Photo Credit: ADNAN ABIDI",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The RBI has stipulated that Kotak Mahindra Bank must acquire a major shareholding within one year from the date of its approval, failing which the permission will stand cancelled, IndusInd Bank's filing said.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval follows an application made by Kotak Mahindra Bank to the RBI, it added.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "In an exchange filing, IndusInd Bank said the RBI communicated its approval through a letter dated December 18, 2026.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "1a49ae843ad2": {
+   "acquirer": {
+    "name": "Ixigo",
+    "role": "Acquirer / buyer",
+    "description": "ixigo is an Indian online travel portal headquartered in Gurgaon. Launched in 2007, ixigo aggregates real-time travel information, prices and availability for flights, trains, buses, and hotels, and allows ticket booking through its associate websites and apps.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Ixigo",
+    "country": "India",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "up to 62.66% stake in Yatra",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ixigo has agreed to acquire up to 62.66% stake in Yatra.",
+     "price": "Figures quoted in the sources: Rs 1,082 crore · $150 million. Stake covered: 62.66% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed par",
+    "overview_source": "Bar and Bench",
+    "stake": "62.66% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 1,082 crore",
+      "quote": "",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$150 million",
+      "quote": "",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$110 million",
+      "quote": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "62.66% stake",
+      "quote": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$175.55 million",
+      "quote": "",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+      "computed": true,
+      "note": "DealProof calculation: $110 million quoted for a 62.66% stake, divided by 62.66% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "In addition, ixigo will undertake a mandatory open offer for 26% of Yatra's total issued share capital, for an additional consideration of upto ~$40 million.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The deal would bring together ixigo's consumer travel platforms and Yatra's corporate travel business and hotel network.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     },
+     {
+      "text": "The deal would bring together ixigo's consumer travel platforms and Yatra's corporate travel business and hotel network, spanning 1,300 large and mid-sized corporate customers and 80,000+ hotel listings.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     },
+     {
+      "text": "The proposed acquisition would give ixigo a platform to serve these businesses across flights, hotels, trains, buses and ground transportation, while leveraging Yatra's hotel inventory to augment ixigo's supply and create synergies for both companies.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html"
+     },
+     {
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

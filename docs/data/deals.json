@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-20T15:05:22Z",
+ "generated_at": "2026-12-20T19:28:42Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 96,
-  "recent_deals": 88,
+  "deals": 98,
+  "recent_deals": 90,
   "archived_deals": 8,
   "source_links": 243,
-  "outlets": 59,
+  "outlets": 61,
   "official_deals": 42,
-  "news_only_deals": 54,
-  "leads_checked": 1041,
-  "relevance_filtered": 223,
-  "queries": 178
+  "news_only_deals": 56,
+  "leads_checked": 1028,
+  "relevance_filtered": 217,
+  "queries": 179
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 495,
+   "items": 493,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 533,
+   "items": 528,
    "detail": "16/16 feeds"
   },
   {
@@ -43,20 +43,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 223,
-   "detail": "1041 leads fetched, 223 M&A-relevant with allowed sources"
+   "items": 217,
+   "detail": "1028 leads fetched, 217 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 113,
-   "detail": "checked 119 single-source leads"
+   "items": 114,
+   "detail": "checked 120 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 2,
-   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. TAT Technologies Acquisition of TurbineAero)"
+   "items": 1,
+   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. TAT Technologies Acquisition of TurbineAero)"
   }
  ],
  "deals": [
@@ -462,7 +462,7 @@
      "tier": "news",
      "label": "News",
      "title": "Tilray Announces Agreement to Acquire Carlsberg's Canadian Business",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TLRY/pressreleases/9369505/tilray-announces-agreement-to-acquire-carlsbergs-canadian-business/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TLRY-Q/pressreleases/9369505/",
      "published": "2026-12-19T23:19:00Z"
     },
     {
@@ -475,12 +475,12 @@
      "published": "2026-12-18T08:26:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
      "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt",
      "published": "2026-12-18T05:00:00Z"
     },
     {
@@ -1125,7 +1125,6 @@
      "published": "2026-12-18T16:27:29Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "RBI approves Kotak Mahindra Bank's proposal",
     "role": "Acquirer / buyer",
@@ -1263,7 +1262,8 @@
       "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b7e331a6b2cc",
@@ -1467,6 +1467,176 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "8dd1f6c533f5",
+   "title": "Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd Bank stake acquisition",
+   "primary_url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece",
+   "primary_source": "The Hindu BusinessLine",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-19T01:53:00Z",
+   "first_seen": "2026-12-18T16:27:29Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd Bank stake acquisition",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece",
+     "published": "2026-12-19T01:53:00Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+     "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+     "published": "2026-12-18T16:27:29Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Kotak Mahindra Bank gets RBI nod",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "IndusInd Bank",
+    "role": "Target / seller",
+    "description": "IndusInd Bank Limited is an Indian banking and financial services company based in Mumbai. It was established in April 1994 and promoted by the Hinduja Group.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/IndusInd_Bank",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kotak Mahindra Bank gets RBI nod has agreed to acquire IndusInd Bank.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 9.99% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "RBI approves Kotak Mahindra Bank's up to 9.99% stake in IndusInd Bank with a one-year deadline to gain major shareholding.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "9.99% stake",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "The Reserve Bank of India (RBI) on Friday approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in IndusInd Bank.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval, conveyed through a letter dated December 18, 2026, allows Kotak Mahindra Bank to acquire up to 9.99 per cent of the paid-up share capital or voting rights in IndusInd Bank, according to a regulatory filing.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The central bank has also clarified that if Kotak Mahindra Bank's aggregate holding falls below 5 per cent, it will need prior RBI approval to raise its stake to 5 per cent or above.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "IndusInd Bank on Friday said that the Reserve Bank of India (RBI) has approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99 per cent in the lender.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "News Money & Banking BL Explainer Info-tech BL On Campus Data Stories Marketing Video Podcast Package Books Latest News Cartoons Resources Contacts Webinar ePaper Brandhub Live News",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "Live News Stock Market Live Updates Budget 2026 Highlights Gold Price Today Petrol Price Today Diesel Price Today RBI MPC June 2026 Highlights Silver Rate Today Find Voter ID Number Online Stock Recommendation Today",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval is subject to compliance with applicable banking, foreign exchange and securities market regulations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "Tech Mahindra overtakes Wipro in market capitalisation at ₹1.88 trillion",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The approval is subject to compliance with the provisions of the Banking Regulation Act, 1949, RBI's Commercial Banks - Acquisition and Holding of Shares or Voting Rights Directions, 2025, the Foreign Exchange Management Act, 1999, Sebi regulations and other applicable laws and guidelines.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "RBI stipulates that Kotak Mahindra Bank must acquire a major shareholding within one year from the date of its approval, failing which the permission will stand cancelled",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval follows an application made by Kotak Mahindra Bank to the RBI. | Photo Credit: ADNAN ABIDI",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The RBI has stipulated that Kotak Mahindra Bank must acquire a major shareholding within one year from the date of its approval, failing which the permission will stand cancelled, IndusInd Bank's filing said.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The approval follows an application made by Kotak Mahindra Bank to the RBI, it added.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "text": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     },
+     {
+      "text": "In an exchange filing, IndusInd Bank said the RBI communicated its approval through a letter dated December 18, 2026.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
      }
     ]
    }
@@ -2484,7 +2654,7 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -2497,15 +2667,6 @@
      "title": "Harmony Biosciences to Acquire Neurelis, Establishing COMMERCIAL EPILEPSY Franchise with Market-Leading Acute Seizure Therapy",
      "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm",
      "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "name": "Financial Times",
-     "domain": "ft.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
-     "url": "https://markets.ft.com/data/announce/detail?dockey=1330-9897103en-30L9RTEBO7SFB7LDHBVMM5QH56",
-     "published": "2026-12-16T03:00:00Z"
     },
     {
      "name": "Yahoo Finance",
@@ -3526,6 +3687,7 @@
      "published": "2026-12-18T12:37:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Olin",
     "role": "Acquirer / buyer",
@@ -3673,8 +3835,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "1c2338aa894e",
@@ -3684,10 +3845,10 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-18T12:12:00Z",
-   "first_seen": "2026-12-16T08:26:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
     "$8 Billion"
@@ -3711,15 +3872,6 @@
      "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
      "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
      "published": "2026-12-18T12:12:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Rocket Lab drops 10% alongside FCC approval of Iridium acquisition",
-     "url": "https://seekingalpha.com/news/4683438-rocket-lab-drops-10-percent-alongside-fcc-approval-of-iridium-acquisition",
-     "published": "2026-12-16T08:26:00Z"
     }
    ],
    "archived": false,
@@ -7042,7 +7194,6 @@
      "published": "2026-12-17T04:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Enlight",
     "role": "Acquirer / buyer",
@@ -7228,7 +7379,8 @@
       "url": "https://www.calcalistech.com/ctechnews/article/twvgsgy8k"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "f34b6a9b10a7",
@@ -7495,6 +7647,7 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -7612,8 +7765,7 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "8e5ed6d98df0",
@@ -8590,229 +8742,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "bebca00387d4",
-   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-   "primary_url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
-   "primary_source": "Business Insider",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-17T15:03:00Z",
-   "first_seen": "2026-12-16T13:03:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$1.5 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "AppLovin Announces $1.5 Billion Acquisition Offer for Criteo",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/APP/pressreleases/9340100/applovin-announces-15-billion-acquisition-offer-for-criteo/",
-     "published": "2026-12-17T15:03:00Z"
-    },
-    {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
-     "tier": "news",
-     "label": "News",
-     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-     "url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
-     "published": "2026-12-16T13:03:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "AppLovin",
-    "role": "Acquirer / buyer",
-    "description": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "Criteo",
-    "role": "Target / seller",
-    "description": "Criteo S.A. is an advertising technology company.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Criteo",
-    "country": "France",
-    "sectors": [
-     "Technology"
-    ]
-   },
-   "countries": [
-    "United States",
-    "France"
-   ],
-   "sectors": [
-    "Technology"
-   ],
-   "brief": {
-    "plain": {
-     "what": "AppLovin has made a takeover offer for Criteo. It is a bid, not a finished deal.",
-     "price": "Figures quoted in the sources: $1.5 billion.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "AppLovin is flexing its muscles as publicly traded adtech companies struggle to impress Wall Street.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1.5 billion",
-      "quote": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$27.50 per share, in cash",
-      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "55%",
-      "quote": "The offer represents a 55% premium to Criteo's unaffected 30-day volume-weighted average share price through July 2, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "AppLovin, adtech's standout star performer, said on Wednesday it had made a binding $1.5 billion all-cash bid to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "27.50 shares",
-      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "898 employees",
-      "quote": "AppLovin runs a remarkably lean operation for a company of its size, with 898 employees worldwide as of December 31, 2025, compared with Criteo's 3,649 employees on the same date.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Bringing Criteo's commerce intelligence platform together with AppLovin's AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "As we move through this process, we remain focused on serving our clients and executing our strategy.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "We base forward-looking statements on our current assumptions, expectations, estimates and projections about the companies and the markets that we serve in light of our industry experience, as well as our perception of historical trends, current conditions, expected future developments and other factors that we believe are appropriate under the circumstances.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "The deal would expand AppLovin's e-commerce customer base and geographic footprint.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Our expectations and beliefs regarding these matters may not materialize, and actual results in future periods are subject to risks and uncertainties, including changes in our plans or assumptions, which could cause actual results to differ materially from those projected.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "Promptly after filing its definitive Merger Proxy with the SEC, Criteo will mail or provide the definitive Merger Proxy and a proxy card to each stockholder of Criteo entitled to vote at the meeting relating to the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "The companies said they expect the proposed deal to close in mid-2027, subject to regulatory and Criteo shareholder approval and other conditions.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "Criteo, AppLovin and Criteo's directors, executive officers and other members of management and employees may each be deemed to be a \"participant\" in the solicitation of proxies from the stockholders of Criteo in connection with the Transaction under SEC rules.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "Already a $140-plus billion behemoth by market capitalization, with a net profit margin of 65.9% in its latest quarter, AppLovin's outsize financial success leaves the rest of the publicly traded adtech companies trailing far behind.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "AppLovin's stock was trading up around 3% on Wednesday afternoon after the Criteo bid was announced.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "AppLovin's $27.50-a-share offer represents a roughly 55% premium to Criteo's 30-day volume-weighted average share price through July 2, the companies said.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "Back in 2017, Criteo's market value topped $3 billion during the boom in third-party cookie-based ad retargeting - those ads that follow you around the internet, showing you products you previously looked at.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ]
-   }
   },
   {
    "id": "ba7882e08df3",
@@ -9873,13 +9802,12 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
-    "US$2.6 Billion",
-    "$2.6 billion"
+    "US$2.6 Billion"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -9898,15 +9826,6 @@
      "title": "First Majestic Agrees to Acquire Endeavour Silver for Approximately US$2.6 Billion",
      "url": "https://www.theglobeandmail.com/investing/markets/stocks/EXK-N/pressreleases/9337241/first-majestic-agrees-to-acquire-endeavour-silver-for-approximately-us2-6-billion/",
      "published": "2026-12-17T12:06:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "First Majestic Silver agrees to buy Endeavour Silver for $2.6 billion",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/first-majestic-silver-agrees-buy-154900340.html",
-     "published": "2026-12-16T07:48:00Z"
     }
    ],
    "archived": false,
@@ -11002,6 +10921,7 @@
      "published": "2026-12-17T08:58:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "LeMaitre Vascular",
     "role": "Acquirer / buyer",
@@ -11081,8 +11001,7 @@
       "url": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "96d29b158306",
@@ -11410,10 +11329,10 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-17T08:23:00Z",
-   "first_seen": "2026-12-15T04:16:00Z",
+   "first_seen": "2026-12-16T18:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$36.74 billion"
@@ -11428,15 +11347,6 @@
      "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
      "published": "2026-12-16T18:59:00Z"
-    },
-    {
-     "name": "The Kansas City Star",
-     "domain": "kansascity.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-     "url": "https://www.kansascity.com/news/business/article318568388.html",
-     "published": "2026-12-15T04:16:00Z"
     },
     {
      "name": "CSP Daily News",
@@ -11883,7 +11793,6 @@
      "published": "2026-12-17T06:41:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Guidewire",
     "role": "Acquirer / buyer",
@@ -12062,7 +11971,8 @@
       "url": "https://finance.yahoo.com/news/guidewire-completes-1-7bn-acquisition-144042432.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "25d642ca8c71",
@@ -12075,7 +11985,7 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 5,
+   "news_count": 4,
    "has_sec": true,
    "figures": [
     "$11.2 Billion",
@@ -12120,22 +12030,13 @@
      "published": "2026-12-16T11:18:00Z"
     },
     {
-     "name": "BioXconomy",
-     "domain": "bioxconomy.com",
+     "name": "Genetic Engineering & Biotechnology News",
+     "domain": "genengnews.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "AstraZeneca confirms $10.1bn Rhythm buy",
-     "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy",
-     "published": "2026-12-16T02:27:00Z"
-    },
-    {
-     "name": "PYMNTS",
-     "domain": "pymnts.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca to Buy Rhythm for Up to $11.2 Billion",
-     "url": "https://www.pymnts.com/cpi-posts/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion/",
-     "published": "2026-12-15T09:04:00Z"
+     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
+     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
+     "published": "2026-12-15T16:00:00Z"
     }
    ],
    "archived": false,
@@ -13634,6 +13535,85 @@
    "archived": false
   },
   {
+   "id": "c1193adc2a74",
+   "title": "Korean Air completes merger with Asiana Airlines",
+   "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+   "primary_source": "UPI",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-17T01:59:00Z",
+   "first_seen": "2026-12-16T19:43:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "UPI",
+     "domain": "upi.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Korean Air completes merger with Asiana Airlines",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+     "published": "2026-12-17T01:59:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Korean Air completes Asiana merger in South Korea",
+     "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/",
+     "published": "2026-12-16T19:43:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Korean Air",
+    "role": "Acquirer / buyer",
+    "description": "Korean Air Lines Co., Ltd. is the flag carrier of South Korea and its largest airline based on fleet size, international destinations, and international flights.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Korean_Air",
+    "country": "South Korea",
+    "sectors": []
+   },
+   "target": {
+    "name": "Asiana Airlines",
+    "role": "Merger partner",
+    "description": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
+    "country": "South Korea",
+    "sectors": []
+   },
+   "countries": [
+    "South Korea",
+    "South Korea"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Korean Air has completed its acquisition of Asiana Airlines.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   }
+  },
+  {
    "id": "ef1fd9386ed1",
    "title": "GSK To Acquire Clement Therapeutics In $1.4 Billion Deal For Experimental Respiratory Drug",
    "primary_url": "https://www.rttnews.com/3723959/gsk-to-acquire-clement-therapeutics-in-1-4-billion-deal-for-experimental-respiratory-drug.aspx",
@@ -13995,7 +13975,6 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -14106,6 +14085,169 @@
      {
       "source": "RTTNews",
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "1a49ae843ad2",
+   "title": "Ixigo to acquire up to 62.66% stake in Yatra for Rs 1,082 crore",
+   "primary_url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+   "primary_source": "Moneycontrol",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T00:03:00Z",
+   "first_seen": "2026-12-14T23:56:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "Rs 1,082 crore",
+    "$150 million"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ixigo to acquire up to 62.66% stake in Yatra for Rs 1,082 crore",
+     "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+     "published": "2026-12-14T23:56:00Z"
+    },
+    {
+     "name": "Bar and Bench",
+     "domain": "barandbench.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Resolüt Partners, AZB act on ixigo's ~$150 million majority acquisition and open offer of Yatra India",
+     "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+     "published": "2026-12-17T00:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ixigo",
+    "role": "Acquirer / buyer",
+    "description": "ixigo is an Indian online travel portal headquartered in Gurgaon. Launched in 2007, ixigo aggregates real-time travel information, prices and availability for flights, trains, buses, and hotels, and allows ticket booking through its associate websites and apps.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Ixigo",
+    "country": "India",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "up to 62.66% stake in Yatra",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ixigo has agreed to acquire up to 62.66% stake in Yatra.",
+     "price": "Figures quoted in the sources: Rs 1,082 crore · $150 million. Stake covered: 62.66% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed par",
+    "overview_source": "Bar and Bench",
+    "stake": "62.66% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 1,082 crore",
+      "quote": "",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$150 million",
+      "quote": "",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$110 million",
+      "quote": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "62.66% stake",
+      "quote": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$175.55 million",
+      "quote": "",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+      "computed": true,
+      "note": "DealProof calculation: $110 million quoted for a 62.66% stake, divided by 62.66% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "In addition, ixigo will undertake a mandatory open offer for 26% of Yatra's total issued share capital, for an additional consideration of upto ~$40 million.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The deal would bring together ixigo's consumer travel platforms and Yatra's corporate travel business and hotel network.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     },
+     {
+      "text": "The deal would bring together ixigo's consumer travel platforms and Yatra's corporate travel business and hotel network, spanning 1,300 large and mid-sized corporate customers and 80,000+ hotel listings.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     },
+     {
+      "text": "The proposed acquisition would give ixigo a platform to serve these businesses across flights, hotels, trains, buses and ground transportation, while leveraging Yatra's hotel inventory to augment ixigo's supply and create synergies for both companies.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html"
+     },
+     {
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india"
      }
     ]
    }
@@ -14495,85 +14637,6 @@
    }
   },
   {
-   "id": "c1193adc2a74",
-   "title": "Korean Air completes merger with Asiana Airlines",
-   "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
-   "primary_source": "UPI",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-16T19:43:00Z",
-   "first_seen": "2026-12-16T16:00:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "UPI",
-     "domain": "upi.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Korean Air completes merger with Asiana Airlines",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
-     "published": "2026-12-16T16:00:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Korean Air completes Asiana merger in South Korea",
-     "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/",
-     "published": "2026-12-16T19:43:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Korean Air",
-    "role": "Acquirer / buyer",
-    "description": "Korean Air Lines Co., Ltd. is the flag carrier of South Korea and its largest airline based on fleet size, international destinations, and international flights.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Korean_Air",
-    "country": "South Korea",
-    "sectors": []
-   },
-   "target": {
-    "name": "Asiana Airlines",
-    "role": "Merger partner",
-    "description": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
-    "country": "South Korea",
-    "sectors": []
-   },
-   "countries": [
-    "South Korea",
-    "South Korea"
-   ],
-   "sectors": [
-    "Transport & Logistics"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Korean Air has completed its acquisition of Asiana Airlines.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [],
-    "pages_read": []
-   }
-  },
-  {
    "id": "3586d4541470",
    "title": "Sysco Completes Acquisition of Jetro Restaurant",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
@@ -14584,12 +14647,13 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
-    "$29.1B"
+    "$29.1B",
+    "$29B"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -14608,6 +14672,15 @@
      "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
      "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
      "published": "2026-12-16T15:03:00Z"
+    },
+    {
+     "name": "Law360",
+     "domain": "law360.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Split FTC Vote Allows Sysco To Complete $29B Jetro Buy",
+     "url": "https://www.law360.com/articles/2568075/split-ftc-vote-allows-sysco-to-complete-29b-jetro-buy",
+     "published": "2026-12-16T14:39:00Z"
     }
    ],
    "archived": false,
@@ -14932,6 +15005,229 @@
      {
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bebca00387d4",
+   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+   "primary_url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
+   "primary_source": "Business Insider",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-16T13:03:00Z",
+   "first_seen": "2026-12-16T13:03:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$1.5 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+     "url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
+     "published": "2026-12-16T13:03:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+     "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+     "published": "2026-12-16T13:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AppLovin",
+    "role": "Acquirer / buyer",
+    "description": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Criteo",
+    "role": "Target / seller",
+    "description": "Criteo S.A. is an advertising technology company.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Criteo",
+    "country": "France",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "France"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AppLovin has made a takeover offer for Criteo. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $1.5 billion.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "AppLovin is flexing its muscles as publicly traded adtech companies struggle to impress Wall Street.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.5 billion",
+      "quote": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$27.50 per share, in cash",
+      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "55%",
+      "quote": "The offer represents a 55% premium to Criteo's unaffected 30-day volume-weighted average share price through July 2, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "AppLovin, adtech's standout star performer, said on Wednesday it had made a binding $1.5 billion all-cash bid to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "27.50 shares",
+      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "898 employees",
+      "quote": "AppLovin runs a remarkably lean operation for a company of its size, with 898 employees worldwide as of December 31, 2025, compared with Criteo's 3,649 employees on the same date.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bringing Criteo's commerce intelligence platform together with AppLovin's AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "As we move through this process, we remain focused on serving our clients and executing our strategy.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "We base forward-looking statements on our current assumptions, expectations, estimates and projections about the companies and the markets that we serve in light of our industry experience, as well as our perception of historical trends, current conditions, expected future developments and other factors that we believe are appropriate under the circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "The deal would expand AppLovin's e-commerce customer base and geographic footprint.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Our expectations and beliefs regarding these matters may not materialize, and actual results in future periods are subject to risks and uncertainties, including changes in our plans or assumptions, which could cause actual results to differ materially from those projected.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "Promptly after filing its definitive Merger Proxy with the SEC, Criteo will mail or provide the definitive Merger Proxy and a proxy card to each stockholder of Criteo entitled to vote at the meeting relating to the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "The companies said they expect the proposed deal to close in mid-2027, subject to regulatory and Criteo shareholder approval and other conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Criteo, AppLovin and Criteo's directors, executive officers and other members of management and employees may each be deemed to be a \"participant\" in the solicitation of proxies from the stockholders of Criteo in connection with the Transaction under SEC rules.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "Already a $140-plus billion behemoth by market capitalization, with a net profit margin of 65.9% in its latest quarter, AppLovin's outsize financial success leaves the rest of the publicly traded adtech companies trailing far behind.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "AppLovin's stock was trading up around 3% on Wednesday afternoon after the Criteo bid was announced.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "AppLovin's $27.50-a-share offer represents a roughly 55% premium to Criteo's 30-day volume-weighted average share price through July 2, the companies said.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "Back in 2017, Criteo's market value topped $3 billion during the boom in third-party cookie-based ad retargeting - those ads that follow you around the internet, showing you products you previously looked at.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
      }
     ]
    }
