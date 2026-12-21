@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-21T01:52:26Z",
+ "generated_at": "2026-12-21T08:30:56Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 100,
+  "deals": 104,
   "recent_deals": 92,
-  "archived_deals": 8,
-  "source_links": 246,
-  "outlets": 60,
-  "official_deals": 43,
-  "news_only_deals": 57,
-  "leads_checked": 1032,
-  "relevance_filtered": 217,
-  "queries": 177
+  "archived_deals": 12,
+  "source_links": 252,
+  "outlets": 58,
+  "official_deals": 44,
+  "news_only_deals": 60,
+  "leads_checked": 1011,
+  "relevance_filtered": 203,
+  "queries": 168
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 493,
+   "items": 494,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 531,
+   "items": 541,
    "detail": "16/16 feeds"
   },
   {
@@ -37,29 +37,782 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 130,
+   "items": 111,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 217,
-   "detail": "1032 leads fetched, 217 M&A-relevant with allowed sources"
+   "items": 203,
+   "detail": "1011 leads fetched, 203 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 112,
-   "detail": "checked 118 single-source leads"
-  },
-  {
-   "source": "Party completeness",
-   "ok": true,
-   "items": 1,
-   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. TAT Technologies Acquisition of TurbineAero)"
+   "items": 103,
+   "detail": "checked 109 single-source leads"
   }
  ],
  "deals": [
+  {
+   "id": "8911e1497436",
+   "title": "European Alpine Property Report 2026/27 by RealAdvisor: Same slopes, 67% cheaper: €1 million buys 41 m² in St. Moritz or 225 m² in the French Alps",
+   "primary_url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T08:00:00Z",
+   "first_seen": "2026-12-20T23:59:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [
+    "€1 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "European Alpine Property Report 2026/27 by RealAdvisor: Same slopes, 67% cheaper: €1 million buys 41 m² in St. Moritz or 225 m² in the French Alps",
+     "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+     "published": "2026-12-21T08:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "European Alpine Property Report 2026/27 by RealAdvisor: Same slopes, 67% cheaper: €1 million buys 41 m² in St. Moritz or 225 m² in the French Alps",
+     "url": "https://finance.yahoo.com/real-estate/articles/european-alpine-property-report-2026-080000029.html",
+     "published": "2026-12-20T23:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "European Alpine Property Report 2026/27 by RealAdvisor: Same slopes, 67% cheaper:",
+    "role": "Acquirer / buyer",
+    "description": "RealAdvisor is a European real estate data and valuation platform helping homeowners, buyers and estate agents make transparent, data-driven property decisions.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "41 m² in St. Moritz or 225 m² in the French Alps",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "countries": [
+    "France",
+    "Italy"
+   ],
+   "sectors": [
+    "Real Estate & Construction"
+   ],
+   "brief": {
+    "plain": {
+     "what": "European Alpine Property Report 2026/27 by RealAdvisor: Same slopes, 67% cheaper: has agreed to acquire 41 m² in St. Moritz or 225 m² in the French Alps.",
+     "price": "Figures quoted in the sources: €1 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Olympic effect: Prices jumped 9.8% in Dobbiaco and 7.3% in Cortina d'Ampezzo in 2026, nearly four times the Italian ski average (+2.5%), with France's 2030...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "€1 million",
+      "quote": "Vertical arbitrage within a single valley is just as stark: in Switzerland's 4 Vallées, an eight-minute gondola separates Verbier from Le Châble, where €1 million buys 101 m² instead of 43 m² (and standalone chalets jump 264% up the cable).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "28%",
+      "quote": "Inside the core Alps, apartment prices in glacier resorts climbed 28% over five years, compared with 19% in non-glacier valleys.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "60 people",
+      "quote": "Founded in 2017 and headquartered in Geneva, the company employs around 60 people.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The European Alpine Property Report 2026/27 by RealAdvisor compares 245 ski markets across seven countries, from the Alps to the Pyrenees and the Tatras.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Growth across six of seven countries",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "The fastest 2026 price growth came from more affordable mountain markets outside the core Alps: Poland (+7.8%) and Spain (+7.0%).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Across our 245 ski markets, crossing a single border or taking an eight-minute gondola can cut apartment prices by up to two-thirds on the exact same ski pass.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Olympic effect: Prices jumped 9.8% in Dobbiaco and 7.3% in Cortina d'Ampezzo in 2026, nearly four times the Italian ski average (+2.5%), with France's 2030 Olympic valleys next in line.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Same slopes, one-third of the price: Breuil-Cervinia shares 360 km of pistes with Zermatt, yet apartments cost 67% less (€427,000 vs. €1.3 million for 65 m²).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Rental reality check: Modelled holiday rental income covers running costs and mortgage payments in year one in only 34% of European ski resorts (led by Spain at 71% and Switzerland at 58%, vs.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "GENEVA , Dec. 21, 2026 /PRNewswire/ -- Ski property prices rose in six of seven European countries in 2026, led by gains above 7% in Poland and Spain, while a sharp gulf persists between marquee trophy resorts and neighbouring valleys on the exact same ski pass.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Austria (+4.6%), Switzerland (+3.8%) and Italy (+2.5%) also posted solid gains.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "France edged up 1.1%, while Germany was the only country to record a decline, at −1.5%.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/european-alpine-property-report-2026-080000029.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "67f13da2ad8c",
+   "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi's SFR",
+   "primary_url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
+   "primary_source": "The Wall Street Journal",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T00:08:00Z",
+   "first_seen": "2026-12-20T17:29:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$21.7 Billion",
+    "$24 bn"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi's SFR",
+     "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
+     "published": "2026-12-21T00:08:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "French telcos sign 'binding' deal for $24 bn takeover of SFR",
+     "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117",
+     "published": "2026-12-20T17:29:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "French Telecom Companies",
+    "role": "Acquirer / buyer",
+    "description": "The accord between SFR's owner Altice France and buyers Bouygues Telecom, Iliad (owner of Free), and Orange remains subject to approval by France's competition authority but is a new step in a major rationalisation of the country's saturated mobile phone market.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Drahi's SFR",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "France"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "French Telecom Companies has agreed to acquire Drahi's SFR.",
+     "price": "Figures quoted in the sources: $21.7 Billion · $24 bn.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The accord between SFR's owner Altice France and buyers Bouygues Telecom, Iliad (owner of Free), and Orange remains subject to approval by France's competition authority but is a new step in a major rationalisation of the country's saturated mobile phone market.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$21.7 Billion",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$24 bn",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Under a preliminary accord between the three buyers, Bouygues Telecom would account for 42% of the purchase price, Free-Groupe Iliad 31% and Orange 27%.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The accord between SFR's owner Altice France and buyers Bouygues Telecom, Iliad (owner of Free), and Orange remains subject to approval by France's competition authority but is a new step in a major rationalisation of the country's saturated mobile phone market.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "SFR, with 25 million subscribers, had a turnover of eight billion euros in 2025 but there is a widespread feeling in the industry that too many players are fighting for France's mobile market.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "As most French consumers now have mobile and home internet, the French market has seen a \"slight decline in volume,\" according to Sylvain Chevallier, a telecoms analyst and partner at consulting firm BearingPoint.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "A market with three players should help these companies \"regain the capacity for innovation and investment\", according to Chevallier.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The acquisition could be completed by the end of 2027, subject to approval by the relevant regulatory authorities,\" the companies confirmed in their statement.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "details": [
+     {
+      "text": "SFR Takeover: Bouygues, Iliad and Orange Sign Binding $24.6 Billion Deal to Take Over SFR, ETTelecom",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "REUTERS/Sarah MeyssonnierParis: After months of negotiations, three French mobile firms on Saturday announced a \"binding\" deal to complete the 20.3 billion euro ($24.6 billion) takeover of struggling rival SFR.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "They added that \"750 million euros will be paid upon the signing of the binding agreement, serving as an advance on the total price of the transaction.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ]
+   }
+  },
+  {
+   "id": "aeb2ecdbe5c8",
+   "title": "Silver Crown Royalties Signs Definitive Agreement to Acquire Silver Royalty on Thunderbolt Technologies' E-Waste Recovery Project",
+   "primary_url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-20T23:59:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Metalla Royalty & Streaming Ltd. (MTA) - Form 6-K filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Silver Crown Royalties Signs Definitive Agreement to Acquire Silver Royalty on Thunderbolt Technologies' E-Waste Recovery Project",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+     "published": "2026-12-20T23:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Silver Crown Royalties",
+    "role": "Acquirer / buyer",
+    "description": "Metalla offers shareholders long term value through the commodity cycle by focusing on a portfolio of royalties and streams on the metals that matter most.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Silver Royalty on Thunderbolt Technologies' E-Waste Recovery Project",
+    "role": "Target / seller",
+    "description": "Metalla (NYSE American: MTA) (TSX-V: MTA) is an emerging mid-tier precious and base metals royalty and streaming company.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Silver Crown Royalties has agreed to acquire Silver Royalty on Thunderbolt Technologies' E-Waste Recovery Project.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "TORONTO, ON - December 21, 2026 (NEWMEDIAWIRE) - Silver Crown Royalties Inc. (Cboe: SCRI; OTCQX: SLCRF; BF: QS0) (\"Silver Crown\", \"SCRi\" or the \"Company\") is pleased to announce that it has entered into a definitive silver royalty agreement (the \"Roy...",
+    "overview_source": "Yahoo Finance",
+    "stake": "100% interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "C$4,200,000",
+      "quote": "- Milestone-based capital deployment: The C$4,200,000 purchase price is payable in four tranches.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "100% interest",
+      "quote": "Red Hill: Longview announced it has completed its go-public transaction and is focused on advancing the Red Hill project and earning a 100% interest in the project.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "In particular, Silver Crown is not required to pay the second instalment of Tranche One or any later amount until Thunderbolt has secured unsecured equity financing or non-repayable government grants for at least 50% of the construction budget for its next prototype.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Closing of the Transaction is expected to occur on or before December 31, 2026, subject to customary closing conditions, including the grant and registration of security in favour of Silver Crown.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Metalla holds a 0.315% NSR royalty on Copper World with a right of first refusal to acquire an additional 0.360% of the NSR royalty.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Longview holds an earn-in option, granted by Metalla in November 2025, to acquire a 100% interest in Metalla's Red Hill project, a sediment-hosted gold exploration property in Eureka County, Nevada, contiguous with Nevada Gold Mines' Cortez property (see Figure 4).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla's strategy is to acquire high-quality royalties and streams on long-life assets, providing shareholders with exposure to gold, silver, and copper, while mitigating risks associated with operating and developing mines.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "If the conditions to a payment are not satisfied, Silver Crown may elect to stop funding, in which case the Royalty and the minimum deliveries will be reduced in proportion to the purchase price not paid.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "IAMGOLD also reported that it continues to evaluate further expansion of the operation, and that additional technical, infrastructure and permitting studies are ongoing to determine the optimal scale, configuration and development path.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "A further $1.0 million milestone payment, payable in cash or Longview shares, at Longview's election, is due upon the delineation of a mineral resource exceeding 1 Moz gold equivalent.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla holds a diversified portfolio of nearly 100 royalties and streams - covering approximately 660,000 hectares of geologically prospective land - on gold, silver, and copper assets operated by some of the leading mining companies operating in the world's premier mining jurisdictions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Thunderbolt's technology is at the prototype stage and has not yet been operated at pilot or commercial scale.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The shares and warrants are subject to an escrow agreement and will be released in stages over the 36 months following final TSXV acceptance of the transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Longview's shares are currently halted and are expected to resume trading in January 2027, subject to final TSXV acceptance.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Accordingly, the scientific and technical ‎information contained or referenced in this press ‎release may not be comparable to similar information made ‎public by U.S. companies subject to the reporting and ‎disclosure requirements of the SEC.‎",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Each payment after closing is tied to a date or to a defined Project milestone and is subject to conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "METALLA PROVIDES PORTFOLIO UPDATES: FIRST MINERAL RESERVES AT GOSSELIN, CONSTRUCTION START AT COPPER WORLD AND LONGVIEW GO-PUBLIC TRANSACTION AT RED HILL",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Vancouver, Canada: Metalla Royalty & Streaming Ltd. (\"Metalla\" or the \"Company\") (TSXV: MTA) (NYSE American: MTA) reports the following recent developments in its royalty portfolio:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla's 1.5% net smelter return (\"NSR\") royalty covers substantially all of Gosselin and approximately 7% of Côté;",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla holds a 0.315% NSR royalty on Copper World; and",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Longview must pay Metalla up to $5.0 million and spend a minimum of $7.0 million on exploration over seven years.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla now holds approximately 18.2% of Longview's shares and will hold a 3.0% gross overriding royalty (\"GOR\") on Red Hill upon completion of the earn-in.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "35ed682cc305",
+   "title": "Belrise Industries says aerospace revenue may more than double with Spain acquisition",
+   "primary_url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+   "primary_source": "CNBC-TV18",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-20T22:25:00Z",
+   "first_seen": "2026-12-20T22:10:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Belrise Industries says aerospace revenue may more than double with Spain acquisition",
+     "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+     "published": "2026-12-20T22:25:00Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
+     "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html",
+     "published": "2026-12-20T22:10:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "filing stated that Belrise Industries",
+    "role": "Acquirer / buyer",
+    "description": "He added that India's low share in global aerospace procurement provides an opportunity for domestic suppliers to increase their presence.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Aerospace & Defense",
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "of a Spanish aerostructures maker",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Spain",
+    "sectors": [
+     "Aerospace & Defense",
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "India",
+    "Spain"
+   ],
+   "sectors": [
+    "Aerospace & Defense",
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "filing stated that Belrise Industries has agreed to acquire of a Spanish aerostructures maker.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The auto components maker expects the newly acquired Spanish aerostructures firm to generate 14 million in EBITDA over the next four quarters, driven by high margins and a strong supply chain moat.",
+    "overview_source": "CNBC-TV18",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "€90.82 million",
+      "quote": "The deal has a disclosed purchase price of €90.82 million.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "68%",
+      "quote": "Belrise Industries has a market capitalisation of ₹26,156.62 crore and its shares have gained more than 68% over the last year.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "However, we value Aercal separately in our SoTP, thereby keeping our estimates unchanged as the deal needs Spanish FDI approval and is expected to close in Q1FY28.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€73",
+      "quote": "Belrise Industries' aerospace revenue is expected to more than double to €73-75 million following its proposed acquisition of a Spanish aerostructures maker, as the company looks to expand its presence in the aerospace and defence sectors, General Manager Swastid Badve said.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "€14 million",
+      "quote": "The company expects earnings before interest, taxes, depreciation and amortisation (EBITDA) of around €14 million based on estimates for the 2026-27 period around the expected acquisition closing.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Belrise Industries, an Indian Tier-1 automotive component manufacturer headquartered in Pune, has signed an agreement to acquire AE Group (Aercal), a Spanish aerostructures maker, through its wholly owned UK step-down subsidiary, Belrise UK Holdings Limited.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "An exchange filing stated that Belrise Industries has signed an agreement to acquire AE Group (Aercal) from CAPZA, which is a leading European private investment platform, part of BNP Paribas Asset Management Alts.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The company is also evaluating further organic and inorganic growth opportunities as it looks to combine its European capabilities with India's manufacturing base to tap rising demand from the aviation and defence sectors.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Belrise said the acquisition will also support its strategy of building a global aerospace supply chain.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Sumedh Badve, President - Strategy and Operations, Belrise Industries, said the company plans to combine European manufacturing capabilities with India-based production.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "He added that India's low share in global aerospace procurement provides an opportunity for domestic suppliers to increase their presence.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "On funding the acquisition, Swastid Badve said the company is comfortable taking on debt and also has funds from its ₹180 million QIP completed in July.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Belrise Industries aims to increase the contribution of aerospace and defence to around 10% of its business and continues to evaluate more acquisition opportunities.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Aerospace & defence business can reach €75 million revenue after acquisitions: Belrise Industries",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Belrise Industries' share price soared 13.9 per cent to a new peak of ₹275.90 following the acquisition of AE Group (Aercal).",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     },
+     {
+      "text": "Belrise Industries' share price soared 13.9 per cent to a new peak of ₹275.90 on the BSE.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     },
+     {
+      "text": "It was listed in May 2025 and currently trades 206.5 per cent over its offer price of ₹90.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     }
+    ]
+   }
+  },
   {
    "id": "d4f0ed8c8016",
    "title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
@@ -238,6 +991,121 @@
    }
   },
   {
+   "id": "ec2b98cf224d",
+   "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+   "primary_url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+   "primary_source": "The Charlotte Observer",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-20T16:00:00Z",
+   "first_seen": "2026-12-16T18:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$36.74 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Financial Times",
+     "domain": "ft.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands receives fourth takeover offer",
+     "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85",
+     "published": "2026-12-20T16:00:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+     "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+     "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "name": "CSP Daily News",
+     "domain": "csnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Imperial Tobacco Rebuffs Three Takeover Bids From Altria & Japan Tobacco",
+     "url": "https://csnews.com/imperial-tobacco-rebuffs-three-takeover-bids-altria-japan-tobacco",
+     "published": "2026-12-17T08:23:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Figures quoted in the sources: $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Imperial Brands rejects latest $37 billion takeover bid",
+    "overview_source": "The Charlotte Observer",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$36.74 billion",
+      "quote": "",
+      "source": "The Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Imperial Brands rejects latest $37 billion takeover bid",
+      "source": "The Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/business/article318599418.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/business/article318599418.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "1c2338aa894e",
    "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm",
@@ -245,10 +1113,10 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-20T12:13:00Z",
-   "first_seen": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-16T08:26:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
     "$8 Billion"
@@ -272,6 +1140,15 @@
      "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
      "url": "https://satnews.com/2026/12/20/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
      "published": "2026-12-20T12:13:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Rocket Lab drops 10% alongside FCC approval of Iridium acquisition",
+     "url": "https://seekingalpha.com/news/4683438-rocket-lab-drops-10-percent-alongside-fcc-approval-of-iridium-acquisition",
+     "published": "2026-12-16T08:26:00Z"
     }
    ],
    "archived": false,
@@ -456,7 +1333,6 @@
      "published": "2026-12-20T03:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Affle",
     "role": "Acquirer / buyer",
@@ -620,7 +1496,8 @@
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/PERI/pressreleases/9024540/perion-calls-dec-31-vote-on-affle-merger/"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "c0bc2c6c33a8",
@@ -659,7 +1536,6 @@
      "published": "2026-12-18T05:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cow Group",
     "role": "Acquirer / buyer",
@@ -787,7 +1663,8 @@
       "url": "https://www.moneycontrol.com/news/business/cow-group-submits-spicejet-acquisition-offer-to-aviation-ministry-dgca-14107133.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "fb7124f435cd",
@@ -823,7 +1700,7 @@
      "tier": "news",
      "label": "News",
      "title": "Tilray Announces Agreement to Acquire Carlsberg's Canadian Business",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TLRY-Q/pressreleases/9369505/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TLRY/pressreleases/9369505/tilray-announces-agreement-to-acquire-carlsbergs-canadian-business/",
      "published": "2026-12-19T23:19:00Z"
     },
     {
@@ -955,23 +1832,14 @@
    "status": "announced",
    "kind": "Merger",
    "date": "2026-12-19T16:00:00Z",
-   "first_seen": "2026-12-14T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
+   "first_seen": "2026-12-18T05:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
    "news_count": 3,
-   "has_sec": true,
+   "has_sec": false,
    "figures": [],
    "figure_conflict": false,
    "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
-     "published": "2026-12-14T00:00:00Z"
-    },
     {
      "name": "RTTNews",
      "domain": "rttnews.com",
@@ -3174,7 +4042,7 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -3196,6 +4064,15 @@
      "title": "Harmony Biosciences to Buy Neurelis, Adding Seizure Drug VALTOCO to Its Portfolio",
      "url": "https://finance.yahoo.com/healthcare/articles/harmony-biosciences-buy-neurelis-adding-011211418.html",
      "published": "2026-12-18T16:00:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy-gm7rez",
+     "published": "2026-12-16T04:00:00Z"
     }
    ],
    "archived": false,
@@ -4666,11 +5543,10 @@
    "first_seen": "2026-12-15T16:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$2.25bn",
-    "$2.3 b",
     "$525m"
    ],
    "figure_conflict": true,
@@ -4683,15 +5559,6 @@
      "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
      "published": "2026-12-18T08:34:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Japan's Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
-     "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
-     "published": "2026-12-17T21:47:00Z"
     },
     {
      "name": "Data Centre Dynamics",
@@ -4846,10 +5713,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-18T07:18:00Z",
-   "first_seen": "2026-12-18T01:38:00Z",
+   "first_seen": "2026-12-18T03:02:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -4871,15 +5738,6 @@
      "title": "Iberdrola to buy 403 MW of Greek wind assets from Aer Soleir",
      "url": "https://renewablesnow.com/news/iberdrola-to-buy-403-mw-of-greek-wind-assets-from-aer-soleir-1307011/",
      "published": "2026-12-18T03:02:00Z"
-    },
-    {
-     "name": "ESG Today",
-     "domain": "esgtoday.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
-     "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/",
-     "published": "2026-12-18T01:38:00Z"
     }
    ],
    "archived": false,
@@ -6316,7 +7174,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "f40e7bdbccc0",
@@ -7983,7 +8841,6 @@
      "published": "2026-12-17T00:20:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Barclays",
     "role": "Acquirer / buyer",
@@ -8101,7 +8958,8 @@
       "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8e5ed6d98df0",
@@ -8596,192 +9454,6 @@
    }
   },
   {
-   "id": "c0ab7f313900",
-   "title": "Metso agrees to acquire TOMRA Mining business",
-   "primary_url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
-   "primary_source": "Yahoo Finance",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-17T05:52:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Metso agrees to acquire TOMRA Mining business",
-     "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
-     "published": "2026-12-17T05:52:00Z"
-    },
-    {
-     "name": "Australian Mining",
-     "domain": "australianmining.com.au",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Metso to acquire TOMRA Mining",
-     "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Metso",
-    "role": "Acquirer / buyer",
-    "description": "Metso Corporation was a Finnish industrial machinery company focusing on providing technology and services for mining, and aggregates industries.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Metso",
-    "country": "Finland",
-    "sectors": [
-     "Materials & Mining"
-    ]
-   },
-   "target": {
-    "name": "TOMRA Mining business",
-    "role": "Target / seller",
-    "description": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Materials & Mining"
-    ]
-   },
-   "countries": [
-    "Finland"
-   ],
-   "sectors": [
-    "Materials & Mining"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Metso has agreed to acquire TOMRA Mining business.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, complementing its market-leading offering.",
-    "overview_source": "Australian Mining",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "mid-2027",
-      "quote": "The acquisition is expected to close in mid-2027.",
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Lazard is the financial adviser and DLA Piper is acting as the legal adviser to TOMRA in relation to the transaction.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "€30m",
-      "quote": "TOMRA Mining has reported an average annual revenue of about €30m.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "110 employees",
-      "quote": "Approximately 110 employees are anticipated to transfer from TOMRA Mining to Metso upon completion, which is expected in mid-2027.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Metso has reached an agreement to acquire the mining business of TOMRA, aiming to broaden its minerals processing portfolio with sensor-based ore sorting technology.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
-     },
-     {
-      "text": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, with the industrial company saying the acquisition will complement its market-leading offering for the crushing circuit with sensor-based ore sorting technology.",
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries, offering solutions that use X-ray transmission, laser, and colour sorting, enhanced with artificial intelligence and deep learning.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
-     },
-     {
-      "text": "The proposed divestment aligns with TOMRA Recycling's strategy to restore profitability and is expected to strengthen TOMRA's financial position.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
-     },
-     {
-      "text": "TOMRA Recycling executive vice president Lars Enge said: \"This agreement is about strategic fit and focus.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
-     },
-     {
-      "text": "TOMRA Mining is a strong business with leading sensor-based sorting technology and a highly skilled team, but it is a relatively small part of TOMRA.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "We look forward to welcoming the TOMRA Mining employees to Metso.",
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
-     },
-     {
-      "text": "Metso will also ensure continuity for our employees and customers, while creating opportunities to benefit from its broader capabilities and build on the expertise and relationships established by TOMRA Mining.",
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
-     },
-     {
-      "text": "The acquired products and technologies, currently sold under the TOMRA brand, will be integrated into Metso's crushing portfolio and rebranded under the Metso name.",
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
-     },
-     {
-      "text": "TOMRA Mining operates across Europe, Australia, Africa, and the Americas, and has test centres in Germany, Australia, and South Africa.",
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
-     },
-     {
-      "text": "Approximately 110 employees are expected to join Metso upon completion of the transaction.",
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
-     },
-     {
-      "source": "Australian Mining",
-      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
-     }
-    ]
-   }
-  },
-  {
    "id": "5673d1dda461",
    "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
    "primary_url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
@@ -8956,6 +9628,192 @@
    }
   },
   {
+   "id": "c0ab7f313900",
+   "title": "Metso agrees to acquire TOMRA Mining business",
+   "primary_url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-17T05:52:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Metso agrees to acquire TOMRA Mining business",
+     "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+     "published": "2026-12-17T05:52:00Z"
+    },
+    {
+     "name": "Australian Mining",
+     "domain": "australianmining.com.au",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Metso to acquire TOMRA Mining",
+     "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "Metso",
+    "role": "Acquirer / buyer",
+    "description": "Metso Corporation was a Finnish industrial machinery company focusing on providing technology and services for mining, and aggregates industries.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Metso",
+    "country": "Finland",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "TOMRA Mining business",
+    "role": "Target / seller",
+    "description": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Finland"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Metso has agreed to acquire TOMRA Mining business.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, complementing its market-leading offering.",
+    "overview_source": "Australian Mining",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "mid-2027",
+      "quote": "The acquisition is expected to close in mid-2027.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Lazard is the financial adviser and DLA Piper is acting as the legal adviser to TOMRA in relation to the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€30m",
+      "quote": "TOMRA Mining has reported an average annual revenue of about €30m.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "110 employees",
+      "quote": "Approximately 110 employees are anticipated to transfer from TOMRA Mining to Metso upon completion, which is expected in mid-2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Metso has reached an agreement to acquire the mining business of TOMRA, aiming to broaden its minerals processing portfolio with sensor-based ore sorting technology.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, with the industrial company saying the acquisition will complement its market-leading offering for the crushing circuit with sensor-based ore sorting technology.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "TOMRA Mining specialises in particle sorting technology for the mining and minerals industries, offering solutions that use X-ray transmission, laser, and colour sorting, enhanced with artificial intelligence and deep learning.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "The proposed divestment aligns with TOMRA Recycling's strategy to restore profitability and is expected to strengthen TOMRA's financial position.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "TOMRA Recycling executive vice president Lars Enge said: \"This agreement is about strategic fit and focus.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "text": "TOMRA Mining is a strong business with leading sensor-based sorting technology and a highly skilled team, but it is a relatively small part of TOMRA.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "We look forward to welcoming the TOMRA Mining employees to Metso.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "Metso will also ensure continuity for our employees and customers, while creating opportunities to benefit from its broader capabilities and build on the expertise and relationships established by TOMRA Mining.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "The acquired products and technologies, currently sold under the TOMRA brand, will be integrated into Metso's crushing portfolio and rebranded under the Metso name.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "TOMRA Mining operates across Europe, Australia, Africa, and the Americas, and has test centres in Germany, Australia, and South Africa.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     },
+     {
+      "text": "Approximately 110 employees are expected to join Metso upon completion of the transaction.",
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/metso-agrees-acquire-tomra-mining-135221287.html"
+     },
+     {
+      "source": "Australian Mining",
+      "url": "https://www.australianmining.com.au/metso-to-acquire-tomra-mining/"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
    "id": "46c4a4205030",
    "title": "Positive Zero acquires Marubeni stake in Oman solar power company",
    "primary_url": "https://www.zawya.com/en/business/positive-zero-acquires-marubeni-stake-in-oman-solar-power-company-3009301",
@@ -9080,6 +9938,229 @@
    "archived": false
   },
   {
+   "id": "bebca00387d4",
+   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+   "primary_url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+   "primary_source": "Yahoo Finance",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-17T15:03:00Z",
+   "first_seen": "2026-12-16T13:03:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$1.5 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin Announces $1.5 Billion Acquisition Offer for Criteo",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/APP/pressreleases/9340100/applovin-announces-15-billion-acquisition-offer-for-criteo/",
+     "published": "2026-12-17T15:03:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+     "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+     "published": "2026-12-16T13:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AppLovin",
+    "role": "Acquirer / buyer",
+    "description": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Criteo",
+    "role": "Target / seller",
+    "description": "Criteo S.A. is an advertising technology company.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Criteo",
+    "country": "France",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "France"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AppLovin has made a takeover offer for Criteo. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $1.5 billion.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "AppLovin is flexing its muscles as publicly traded adtech companies struggle to impress Wall Street.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.5 billion",
+      "quote": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$27.50 per share, in cash",
+      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "55%",
+      "quote": "The offer represents a 55% premium to Criteo's unaffected 30-day volume-weighted average share price through July 2, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "AppLovin, adtech's standout star performer, said on Wednesday it had made a binding $1.5 billion all-cash bid to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "27.50 shares",
+      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "898 employees",
+      "quote": "AppLovin runs a remarkably lean operation for a company of its size, with 898 employees worldwide as of December 31, 2025, compared with Criteo's 3,649 employees on the same date.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bringing Criteo's commerce intelligence platform together with AppLovin's AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "As we move through this process, we remain focused on serving our clients and executing our strategy.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "We base forward-looking statements on our current assumptions, expectations, estimates and projections about the companies and the markets that we serve in light of our industry experience, as well as our perception of historical trends, current conditions, expected future developments and other factors that we believe are appropriate under the circumstances.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "The deal would expand AppLovin's e-commerce customer base and geographic footprint.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Our expectations and beliefs regarding these matters may not materialize, and actual results in future periods are subject to risks and uncertainties, including changes in our plans or assumptions, which could cause actual results to differ materially from those projected.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "Promptly after filing its definitive Merger Proxy with the SEC, Criteo will mail or provide the definitive Merger Proxy and a proxy card to each stockholder of Criteo entitled to vote at the meeting relating to the Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "The companies said they expect the proposed deal to close in mid-2027, subject to regulatory and Criteo shareholder approval and other conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Criteo, AppLovin and Criteo's directors, executive officers and other members of management and employees may each be deemed to be a \"participant\" in the solicitation of proxies from the stockholders of Criteo in connection with the Transaction under SEC rules.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "text": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "Already a $140-plus billion behemoth by market capitalization, with a net profit margin of 65.9% in its latest quarter, AppLovin's outsize financial success leaves the rest of the publicly traded adtech companies trailing far behind.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "AppLovin's stock was trading up around 3% on Wednesday afternoon after the Criteo bid was announced.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "AppLovin's $27.50-a-share offer represents a roughly 55% premium to Criteo's 30-day volume-weighted average share price through July 2, the companies said.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     },
+     {
+      "text": "Back in 2017, Criteo's market value topped $3 billion during the boom in third-party cookie-based ad retargeting - those ads that follow you around the internet, showing you products you previously looked at.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "ba7882e08df3",
    "title": "Kwality Wall's to buy Go Zero stake, build wellness ice cream scale",
    "primary_url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
@@ -9116,7 +10197,6 @@
      "published": "2026-12-17T04:57:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Kwality Wall's",
     "role": "Acquirer / buyer",
@@ -9246,7 +10326,8 @@
       "url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "a0f31c9b4adb",
@@ -10138,12 +11219,13 @@
    "first_seen": "2026-12-16T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
-    "US$2.6 Billion"
+    "US$2.6 Billion",
+    "$2.6 billion"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -10162,6 +11244,15 @@
      "title": "First Majestic Agrees to Acquire Endeavour Silver for Approximately US$2.6 Billion",
      "url": "https://www.theglobeandmail.com/investing/markets/stocks/EXK-N/pressreleases/9337241/first-majestic-agrees-to-acquire-endeavour-silver-for-approximately-us2-6-billion/",
      "published": "2026-12-17T12:06:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "First Majestic Silver agrees to buy Endeavour Silver for $2.6 billion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/first-majestic-silver-agrees-buy-154900340.html",
+     "published": "2026-12-16T07:48:00Z"
     }
    ],
    "archived": false,
@@ -11638,121 +12729,6 @@
    "archived": false
   },
   {
-   "id": "ec2b98cf224d",
-   "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
-   "primary_url": "https://www.charlotteobserver.com/news/business/article318599418.html",
-   "primary_source": "The Charlotte Observer",
-   "status": "rejected",
-   "kind": "Takeover bid",
-   "date": "2026-12-17T08:23:00Z",
-   "first_seen": "2026-12-15T04:16:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 3,
-   "has_sec": false,
-   "figures": [
-    "$36.74 billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Charlotte Observer",
-     "domain": "charlotteobserver.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
-     "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
-     "published": "2026-12-16T18:59:00Z"
-    },
-    {
-     "name": "The Kansas City Star",
-     "domain": "kansascity.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-     "url": "https://www.kansascity.com/news/business/article318568388.html",
-     "published": "2026-12-15T04:16:00Z"
-    },
-    {
-     "name": "CSP Daily News",
-     "domain": "csnews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Imperial Tobacco Rebuffs Three Takeover Bids From Altria & Japan Tobacco",
-     "url": "https://csnews.com/imperial-tobacco-rebuffs-three-takeover-bids-altria-japan-tobacco",
-     "published": "2026-12-17T08:23:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Altria, Japan Tobacco",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Japan",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "target": {
-    "name": "Imperial Brands",
-    "role": "Target / seller",
-    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
-    "country": "United Kingdom",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "countries": [
-    "Japan",
-    "United Kingdom"
-   ],
-   "sectors": [
-    "Consumer & Retail"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
-     "price": "Figures quoted in the sources: $36.74 billion.",
-     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "Imperial Brands rejects latest $37 billion takeover bid",
-    "overview_source": "The Charlotte Observer",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$36.74 billion",
-      "quote": "",
-      "source": "The Charlotte Observer",
-      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Imperial Brands rejects latest $37 billion takeover bid",
-      "source": "The Charlotte Observer",
-      "url": "https://www.charlotteobserver.com/news/business/article318599418.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "The Charlotte Observer",
-      "url": "https://www.charlotteobserver.com/news/business/article318599418.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "a6b5807dd8f7",
    "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
    "primary_url": "https://www.calcalistech.com/ctechnews/article/1hystrdb2",
@@ -12298,293 +13274,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "25d642ca8c71",
-   "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-17T06:37:00Z",
-   "first_seen": "2026-12-15T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 4,
-   "has_sec": true,
-   "figures": [
-    "$11.2 Billion",
-    "$10.1 B"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
-     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-     "published": "2026-12-15T00:00:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Rhythm: Downgrading To 'Hold' - AstraZeneca Acquisition For $11.2 Billion Sets Floor",
-     "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor",
-     "published": "2026-12-17T06:37:00Z"
-    },
-    {
-     "name": "BioSpectrum Asia",
-     "domain": "biospectrumasia.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca acquires Rhythm Pharmaceuticals for $10.1 B expanding rare disease platform",
-     "url": "https://www.biospectrumasia.com/news/25/28816/astrazeneca-acquires-rhythm-pharmaceuticals-for-10-1-b-expanding-rare-disease-platform.html",
-     "published": "2026-12-16T16:00:00Z"
-    },
-    {
-     "name": "Contract Pharma",
-     "domain": "contractpharma.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca to Acquire Rhythm Pharmaceuticals for $10.1 Billion",
-     "url": "https://www.contractpharma.com/breaking-news/astrazeneca-to-acquire-rhythm-pharmaceuticals-for-10-1-billion/",
-     "published": "2026-12-16T11:18:00Z"
-    },
-    {
-     "name": "Genetic Engineering & Biotechnology News",
-     "domain": "genengnews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-     "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-     "published": "2026-12-15T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "AstraZeneca",
-    "role": "Acquirer / buyer",
-    "description": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Rhythm Pharmaceuticals",
-    "role": "Target / seller",
-    "description": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals.",
-     "price": "Figures quoted in the sources: $11.2 Billion · $10.1 B.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Rhythm's $11.2 billion AstraZeneca deal caps upside, while IMCIVREE sales rose 29% sequentially and early Prader-Willi data suggest expansion potential.",
-    "overview_source": "Seeking Alpha",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$11.2 Billion",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Equity value",
-      "value": "$10.1 billion",
-      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$128 per share",
-      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "48%",
-      "quote": "The upfront cash purchase price of the consideration represents a 48% premium to Rhythm's closing market price of $86.44 on 3 November 2026, the last full day of trading prior to the first media report of a potential acquisition, and a 41% premium to the 30-day volume-weighted average price (VWAP) of $90.56 prior to that unaffected date.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "128 shares",
-      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first half of 2027",
-      "quote": "The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including Rhythm shareholder approval and receipt of regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "BofA Securities, Inc., Goldman Sachs Bank USA and JPMorgan Chase Bank, N.A., London Branch are acting as lead debt financing underwriters.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Morgan Securities plc. are acting as financial advisors to AstraZeneca, with Freshfields LLP serving as legal advisor.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Footprint mentioned",
-      "value": "125 countries",
-      "quote": "Based in Cambridge, UK, AstraZeneca's innovative medicines are sold in more than 125 countries and used by millions of patients worldwide.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "AstraZeneca and Rhythm Pharmaceuticals, Inc. have entered into a definitive agreement for AstraZeneca to acquire Rhythm.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm shareholders will also receive one non-tradeable contingent value right (CVR) per share entitling holders to a potential additional payment of $14 per share in cash, totaling approximately $1.1 billion, upon achievement of the first of certain regulatory milestones.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Information about the directors and executive officers of Rhythm and their ownership of Rhythm shares is set forth in the definitive proxy statement for Rhythm's 2026 annual meeting of stockholders, as filed with the SEC on 29 April, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "RYTM shareholders would receive $128 per share in cash and a non-tradeable CVR worth $14 if regulatory milestones are met.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Acquisition adds sustainable, multi-billion dollar revenue opportunity, powered by Alexion, AstraZeneca Rare Disease's global reach",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm has established a global leadership position in rare MC4R pathway diseases, with proven commercial capabilities and deep scientific and clinical development expertise.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "The proposed acquisition would complement AstraZeneca's product portfolio and pipeline, adding a new rare obesity franchise to the Alexion, AstraZeneca Rare Disease platform.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Promptly after filing the definitive Proxy Statement with the SEC, Rhythm will mail the definitive Proxy Statement and a proxy card to each stockholder entitled to vote at the special meeting to consider the proposed transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "These statements are based upon the current beliefs and expectations of AstraZeneca's and Rhythm's management and are subject to significant risks and uncertainties.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "The deal requires regulatory and shareholder approval, with closing expected in the first half of 2027; RM-718 and bivamelagon offer additional pipeline opportunities.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
-     }
-    ],
-    "details": [
-     {
-      "text": "AstraZeneca will pay approximately $10.1 billion in cash upfront and a contingent value right (CVR) entitling holders to a potential payment of approximately $1.1 billion",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Combined, the upfront and maximum potential contingent value payments represent a 64% premium to Rhythm's closing market price on 3 November 2026, and a 57% premium to the unaffected 30-day VWAP.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "This communication does not constitute an offer to buy or sell or the solicitation of an offer to buy or sell any securities or a solicitation of any vote or approval.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "text": "Rhythm, its directors, and certain of its executive officers and employees may be deemed participants in the solicitation of proxies from Rhythm stockholders in connection with the proposed transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
-     },
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
-     }
-    ]
-   }
   },
   {
    "id": "06accafee10a",
@@ -13622,7 +14311,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "5da3aff235d9",
@@ -13857,7 +14546,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c1193adc2a74",
@@ -13946,10 +14635,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-17T01:27:00Z",
-   "first_seen": "2026-12-16T13:00:00Z",
+   "first_seen": "2026-12-16T14:26:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$1.4 Billion"
@@ -13964,15 +14653,6 @@
      "title": "GSK To Acquire Clement Therapeutics In $1.4 Billion Deal For Experimental Respiratory Drug",
      "url": "https://www.rttnews.com/3723959/gsk-to-acquire-clement-therapeutics-in-1-4-billion-deal-for-experimental-respiratory-drug.aspx",
      "published": "2026-12-17T01:27:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "GSK gains COPD drug in buyout of stealthy startup",
-     "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html",
-     "published": "2026-12-16T13:00:00Z"
     },
     {
      "name": "Seeking Alpha",
@@ -14962,6 +15642,284 @@
    }
   },
   {
+   "id": "25d642ca8c71",
+   "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-16T16:00:00Z",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 3,
+   "has_sec": true,
+   "figures": [
+    "$10.1 B",
+    "$11.2 Billion"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "ASTRAZENECA TO ACQUIRE RHYTHM PHARMACEUTICALS",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+     "published": "2026-12-15T00:00:00Z"
+    },
+    {
+     "name": "BioSpectrum Asia",
+     "domain": "biospectrumasia.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca acquires Rhythm Pharmaceuticals for $10.1 B expanding rare disease platform",
+     "url": "https://www.biospectrumasia.com/news/25/28816/astrazeneca-acquires-rhythm-pharmaceuticals-for-10-1-b-expanding-rare-disease-platform.html",
+     "published": "2026-12-16T16:00:00Z"
+    },
+    {
+     "name": "Contract Pharma",
+     "domain": "contractpharma.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca to Acquire Rhythm Pharmaceuticals for $10.1 Billion",
+     "url": "https://www.contractpharma.com/breaking-news/astrazeneca-to-acquire-rhythm-pharmaceuticals-for-10-1-billion/",
+     "published": "2026-12-16T11:18:00Z"
+    },
+    {
+     "name": "PYMNTS",
+     "domain": "pymnts.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "AstraZeneca to Buy Rhythm for Up to $11.2 Billion",
+     "url": "https://www.pymnts.com/cpi-posts/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion/",
+     "published": "2026-12-15T09:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AstraZeneca",
+    "role": "Acquirer / buyer",
+    "description": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Rhythm Pharmaceuticals",
+    "role": "Target / seller",
+    "description": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals.",
+     "price": "Figures quoted in the sources: $11.2 Billion · $10.1 B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Rhythm's $11.2 billion AstraZeneca deal caps upside, while IMCIVREE sales rose 29% sequentially and early Prader-Willi data suggest expansion potential.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11.2 Billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Equity value",
+      "value": "$10.1 billion",
+      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$128 per share",
+      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "48%",
+      "quote": "The upfront cash purchase price of the consideration represents a 48% premium to Rhythm's closing market price of $86.44 on 3 November 2026, the last full day of trading prior to the first media report of a potential acquisition, and a 41% premium to the 30-day volume-weighted average price (VWAP) of $90.56 prior to that unaffected date.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "128 shares",
+      "quote": "Under the terms of the transaction, AstraZeneca will acquire all of Rhythm's outstanding shares for $128 per share in upfront cash, corresponding to an equity value of approximately $10.1 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including Rhythm shareholder approval and receipt of regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "BofA Securities, Inc., Goldman Sachs Bank USA and JPMorgan Chase Bank, N.A., London Branch are acting as lead debt financing underwriters.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Securities plc. are acting as financial advisors to AstraZeneca, with Freshfields LLP serving as legal advisor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "125 countries",
+      "quote": "Based in Cambridge, UK, AstraZeneca's innovative medicines are sold in more than 125 countries and used by millions of patients worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AstraZeneca and Rhythm Pharmaceuticals, Inc. have entered into a definitive agreement for AstraZeneca to acquire Rhythm.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm shareholders will also receive one non-tradeable contingent value right (CVR) per share entitling holders to a potential additional payment of $14 per share in cash, totaling approximately $1.1 billion, upon achievement of the first of certain regulatory milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Information about the directors and executive officers of Rhythm and their ownership of Rhythm shares is set forth in the definitive proxy statement for Rhythm's 2026 annual meeting of stockholders, as filed with the SEC on 29 April, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "RYTM shareholders would receive $128 per share in cash and a non-tradeable CVR worth $14 if regulatory milestones are met.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Acquisition adds sustainable, multi-billion dollar revenue opportunity, powered by Alexion, AstraZeneca Rare Disease's global reach",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm is a commercial-stage biopharmaceutical company committed to transforming the lives of patients living with rare melanocortin-4 receptor (MC4R) pathway diseases that disrupt appetite regulation, leading to insatiable hunger (hyperphagia) and severe obesity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm has established a global leadership position in rare MC4R pathway diseases, with proven commercial capabilities and deep scientific and clinical development expertise.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "The proposed acquisition would complement AstraZeneca's product portfolio and pipeline, adding a new rare obesity franchise to the Alexion, AstraZeneca Rare Disease platform.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Promptly after filing the definitive Proxy Statement with the SEC, Rhythm will mail the definitive Proxy Statement and a proxy card to each stockholder entitled to vote at the special meeting to consider the proposed transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "These statements are based upon the current beliefs and expectations of AstraZeneca's and Rhythm's management and are subject to significant risks and uncertainties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "The deal requires regulatory and shareholder approval, with closing expected in the first half of 2027; RM-718 and bivamelagon offer additional pipeline opportunities.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
+     }
+    ],
+    "details": [
+     {
+      "text": "AstraZeneca will pay approximately $10.1 billion in cash upfront and a contingent value right (CVR) entitling holders to a potential payment of approximately $1.1 billion",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm is headquartered in Boston, Massachusetts, U.S. This further builds on AstraZeneca and Alexion's existing presence in the region, one of the world's most innovative life sciences ecosystems, where AstraZeneca recently opened its newest global strategic research and development centre in Kendall Square, Cambridge, Massachusetts.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Combined, the upfront and maximum potential contingent value payments represent a 64% premium to Rhythm's closing market price on 3 November 2026, and a 57% premium to the unaffected 30-day VWAP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "This communication does not constitute an offer to buy or sell or the solicitation of an offer to buy or sell any securities or a solicitation of any vote or approval.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "text": "Rhythm, its directors, and certain of its executive officers and employees may be deemed participants in the solicitation of proxies from Rhythm stockholders in connection with the proposed transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
+     }
+    ]
+   }
+  },
+  {
    "id": "3586d4541470",
    "title": "Sysco Completes Acquisition of Jetro Restaurant",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
@@ -15325,229 +16283,6 @@
    }
   },
   {
-   "id": "bebca00387d4",
-   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-   "primary_url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
-   "primary_source": "Business Insider",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-16T13:03:00Z",
-   "first_seen": "2026-12-16T13:03:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$1.5 billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
-     "tier": "news",
-     "label": "News",
-     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-     "url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
-     "published": "2026-12-16T13:03:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-     "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-     "published": "2026-12-16T13:03:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "AppLovin",
-    "role": "Acquirer / buyer",
-    "description": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "Criteo",
-    "role": "Target / seller",
-    "description": "Criteo S.A. is an advertising technology company.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Criteo",
-    "country": "France",
-    "sectors": [
-     "Technology"
-    ]
-   },
-   "countries": [
-    "United States",
-    "France"
-   ],
-   "sectors": [
-    "Technology"
-   ],
-   "brief": {
-    "plain": {
-     "what": "AppLovin has made a takeover offer for Criteo. It is a bid, not a finished deal.",
-     "price": "Figures quoted in the sources: $1.5 billion.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "AppLovin is flexing its muscles as publicly traded adtech companies struggle to impress Wall Street.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1.5 billion",
-      "quote": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$27.50 per share, in cash",
-      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "55%",
-      "quote": "The offer represents a 55% premium to Criteo's unaffected 30-day volume-weighted average share price through July 2, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "AppLovin, adtech's standout star performer, said on Wednesday it had made a binding $1.5 billion all-cash bid to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "27.50 shares",
-      "quote": "Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "898 employees",
-      "quote": "AppLovin runs a remarkably lean operation for a company of its size, with 898 employees worldwide as of December 31, 2025, compared with Criteo's 3,649 employees on the same date.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "AppLovin made a $1.5 billion binding offer to acquire fellow adtech firm Criteo.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Bringing Criteo's commerce intelligence platform together with AppLovin's AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "As we move through this process, we remain focused on serving our clients and executing our strategy.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "We base forward-looking statements on our current assumptions, expectations, estimates and projections about the companies and the markets that we serve in light of our industry experience, as well as our perception of historical trends, current conditions, expected future developments and other factors that we believe are appropriate under the circumstances.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "The deal would expand AppLovin's e-commerce customer base and geographic footprint.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Our expectations and beliefs regarding these matters may not materialize, and actual results in future periods are subject to risks and uncertainties, including changes in our plans or assumptions, which could cause actual results to differ materially from those projected.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "Promptly after filing its definitive Merger Proxy with the SEC, Criteo will mail or provide the definitive Merger Proxy and a proxy card to each stockholder of Criteo entitled to vote at the meeting relating to the Transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "The companies said they expect the proposed deal to close in mid-2027, subject to regulatory and Criteo shareholder approval and other conditions.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "Criteo, AppLovin and Criteo's directors, executive officers and other members of management and employees may each be deemed to be a \"participant\" in the solicitation of proxies from the stockholders of Criteo in connection with the Transaction under SEC rules.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "text": "AppLovin, which operates an AI-driven mobile advertising platform, said the Criteo acquisition would boost its advertiser customer base and help it expand into the European Union from the US, where AppLovin is largely concentrated.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "Already a $140-plus billion behemoth by market capitalization, with a net profit margin of 65.9% in its latest quarter, AppLovin's outsize financial success leaves the rest of the publicly traded adtech companies trailing far behind.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "AppLovin's stock was trading up around 3% on Wednesday afternoon after the Criteo bid was announced.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "AppLovin's $27.50-a-share offer represents a roughly 55% premium to Criteo's 30-day volume-weighted average share price through July 2, the companies said.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     },
-     {
-      "text": "Back in 2017, Criteo's market value topped $3 billion during the boom in third-party cookie-based ad retargeting - those ads that follow you around the internet, showing you products you previously looked at.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/d195833d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovins-1-5-billion-bid-210353019.html"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "da6eac2022e6",
    "title": "Glow Holdings Completes Acquisition of Quantum Stratos Mining Software and Intellectual Property Assets",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm",
@@ -15582,6 +16317,7 @@
      "published": "2026-12-16T04:53:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Glow Holdings",
     "role": "Acquirer / buyer",
@@ -15722,8 +16458,7 @@
       "url": "https://finance.yahoo.com/technology/articles/glow-holdings-completes-acquisition-quantum-125333276.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "2e1f0a2eee56",

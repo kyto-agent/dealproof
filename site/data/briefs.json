@@ -14685,6 +14685,624 @@
     ]
    },
    "_v": 13
+  },
+  "35ed682cc305": {
+   "acquirer": {
+    "name": "filing stated that Belrise Industries",
+    "role": "Acquirer / buyer",
+    "description": "He added that India's low share in global aerospace procurement provides an opportunity for domestic suppliers to increase their presence.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Aerospace & Defense",
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "of a Spanish aerostructures maker",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Spain",
+    "sectors": [
+     "Aerospace & Defense",
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "India",
+    "Spain"
+   ],
+   "sectors": [
+    "Aerospace & Defense",
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "filing stated that Belrise Industries has agreed to acquire of a Spanish aerostructures maker.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The auto components maker expects the newly acquired Spanish aerostructures firm to generate 14 million in EBITDA over the next four quarters, driven by high margins and a strong supply chain moat.",
+    "overview_source": "CNBC-TV18",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "€90.82 million",
+      "quote": "The deal has a disclosed purchase price of €90.82 million.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "68%",
+      "quote": "Belrise Industries has a market capitalisation of ₹26,156.62 crore and its shares have gained more than 68% over the last year.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "However, we value Aercal separately in our SoTP, thereby keeping our estimates unchanged as the deal needs Spanish FDI approval and is expected to close in Q1FY28.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€73",
+      "quote": "Belrise Industries' aerospace revenue is expected to more than double to €73-75 million following its proposed acquisition of a Spanish aerostructures maker, as the company looks to expand its presence in the aerospace and defence sectors, General Manager Swastid Badve said.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "€14 million",
+      "quote": "The company expects earnings before interest, taxes, depreciation and amortisation (EBITDA) of around €14 million based on estimates for the 2026-27 period around the expected acquisition closing.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Belrise Industries, an Indian Tier-1 automotive component manufacturer headquartered in Pune, has signed an agreement to acquire AE Group (Aercal), a Spanish aerostructures maker, through its wholly owned UK step-down subsidiary, Belrise UK Holdings Limited.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "An exchange filing stated that Belrise Industries has signed an agreement to acquire AE Group (Aercal) from CAPZA, which is a leading European private investment platform, part of BNP Paribas Asset Management Alts.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The company is also evaluating further organic and inorganic growth opportunities as it looks to combine its European capabilities with India's manufacturing base to tap rising demand from the aviation and defence sectors.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Belrise said the acquisition will also support its strategy of building a global aerospace supply chain.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Sumedh Badve, President - Strategy and Operations, Belrise Industries, said the company plans to combine European manufacturing capabilities with India-based production.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "He added that India's low share in global aerospace procurement provides an opportunity for domestic suppliers to increase their presence.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "On funding the acquisition, Swastid Badve said the company is comfortable taking on debt and also has funds from its ₹180 million QIP completed in July.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Belrise Industries aims to increase the contribution of aerospace and defence to around 10% of its business and continues to evaluate more acquisition opportunities.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Aerospace & defence business can reach €75 million revenue after acquisitions: Belrise Industries",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "text": "Belrise Industries' share price soared 13.9 per cent to a new peak of ₹275.90 following the acquisition of AE Group (Aercal).",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     },
+     {
+      "text": "Belrise Industries' share price soared 13.9 per cent to a new peak of ₹275.90 on the BSE.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     },
+     {
+      "text": "It was listed in May 2025 and currently trades 206.5 per cent over its offer price of ₹90.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/belrise-industries-spanish-aerospace-acquisition-targets-growth-rs-900-crore-defence-automotive-component-alpha-article-20057936.htm"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "aeb2ecdbe5c8": {
+   "acquirer": {
+    "name": "Silver Crown Royalties",
+    "role": "Acquirer / buyer",
+    "description": "Metalla offers shareholders long term value through the commodity cycle by focusing on a portfolio of royalties and streams on the metals that matter most.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Silver Royalty on Thunderbolt Technologies' E-Waste Recovery Project",
+    "role": "Target / seller",
+    "description": "Metalla (NYSE American: MTA) (TSX-V: MTA) is an emerging mid-tier precious and base metals royalty and streaming company.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Silver Crown Royalties has agreed to acquire Silver Royalty on Thunderbolt Technologies' E-Waste Recovery Project.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "TORONTO, ON - December 21, 2026 (NEWMEDIAWIRE) - Silver Crown Royalties Inc. (Cboe: SCRI; OTCQX: SLCRF; BF: QS0) (\"Silver Crown\", \"SCRi\" or the \"Company\") is pleased to announce that it has entered into a definitive silver royalty agreement (the \"Roy...",
+    "overview_source": "Yahoo Finance",
+    "stake": "100% interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "C$4,200,000",
+      "quote": "- Milestone-based capital deployment: The C$4,200,000 purchase price is payable in four tranches.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "100% interest",
+      "quote": "Red Hill: Longview announced it has completed its go-public transaction and is focused on advancing the Red Hill project and earning a 100% interest in the project.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "In particular, Silver Crown is not required to pay the second instalment of Tranche One or any later amount until Thunderbolt has secured unsecured equity financing or non-repayable government grants for at least 50% of the construction budget for its next prototype.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Closing of the Transaction is expected to occur on or before December 31, 2026, subject to customary closing conditions, including the grant and registration of security in favour of Silver Crown.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Metalla holds a 0.315% NSR royalty on Copper World with a right of first refusal to acquire an additional 0.360% of the NSR royalty.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Longview holds an earn-in option, granted by Metalla in November 2025, to acquire a 100% interest in Metalla's Red Hill project, a sediment-hosted gold exploration property in Eureka County, Nevada, contiguous with Nevada Gold Mines' Cortez property (see Figure 4).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla's strategy is to acquire high-quality royalties and streams on long-life assets, providing shareholders with exposure to gold, silver, and copper, while mitigating risks associated with operating and developing mines.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "If the conditions to a payment are not satisfied, Silver Crown may elect to stop funding, in which case the Royalty and the minimum deliveries will be reduced in proportion to the purchase price not paid.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "IAMGOLD also reported that it continues to evaluate further expansion of the operation, and that additional technical, infrastructure and permitting studies are ongoing to determine the optimal scale, configuration and development path.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "A further $1.0 million milestone payment, payable in cash or Longview shares, at Longview's election, is due upon the delineation of a mineral resource exceeding 1 Moz gold equivalent.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla holds a diversified portfolio of nearly 100 royalties and streams - covering approximately 660,000 hectares of geologically prospective land - on gold, silver, and copper assets operated by some of the leading mining companies operating in the world's premier mining jurisdictions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Thunderbolt's technology is at the prototype stage and has not yet been operated at pilot or commercial scale.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The shares and warrants are subject to an escrow agreement and will be released in stages over the 36 months following final TSXV acceptance of the transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Longview's shares are currently halted and are expected to resume trading in January 2027, subject to final TSXV acceptance.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Accordingly, the scientific and technical ‎information contained or referenced in this press ‎release may not be comparable to similar information made ‎public by U.S. companies subject to the reporting and ‎disclosure requirements of the SEC.‎",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Each payment after closing is tied to a date or to a defined Project milestone and is subject to conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "METALLA PROVIDES PORTFOLIO UPDATES: FIRST MINERAL RESERVES AT GOSSELIN, CONSTRUCTION START AT COPPER WORLD AND LONGVIEW GO-PUBLIC TRANSACTION AT RED HILL",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Vancouver, Canada: Metalla Royalty & Streaming Ltd. (\"Metalla\" or the \"Company\") (TSXV: MTA) (NYSE American: MTA) reports the following recent developments in its royalty portfolio:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla's 1.5% net smelter return (\"NSR\") royalty covers substantially all of Gosselin and approximately 7% of Côté;",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla holds a 0.315% NSR royalty on Copper World; and",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Longview must pay Metalla up to $5.0 million and spend a minimum of $7.0 million on exploration over seven years.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "text": "Metalla now holds approximately 18.2% of Longview's shares and will hold a 3.0% gross overriding royalty (\"GOR\") on Red Hill upon completion of the earn-in.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722606/000106299326006569/exhibit99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-crown-royalties-signs-definitive-080000873.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "8911e1497436": {
+   "acquirer": {
+    "name": "European Alpine Property Report 2026/27 by RealAdvisor: Same slopes, 67% cheaper:",
+    "role": "Acquirer / buyer",
+    "description": "RealAdvisor is a European real estate data and valuation platform helping homeowners, buyers and estate agents make transparent, data-driven property decisions.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "41 m² in St. Moritz or 225 m² in the French Alps",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "countries": [
+    "France",
+    "Italy"
+   ],
+   "sectors": [
+    "Real Estate & Construction"
+   ],
+   "brief": {
+    "plain": {
+     "what": "European Alpine Property Report 2026/27 by RealAdvisor: Same slopes, 67% cheaper: has agreed to acquire 41 m² in St. Moritz or 225 m² in the French Alps.",
+     "price": "Figures quoted in the sources: €1 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Olympic effect: Prices jumped 9.8% in Dobbiaco and 7.3% in Cortina d'Ampezzo in 2026, nearly four times the Italian ski average (+2.5%), with France's 2030...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "€1 million",
+      "quote": "Vertical arbitrage within a single valley is just as stark: in Switzerland's 4 Vallées, an eight-minute gondola separates Verbier from Le Châble, where €1 million buys 101 m² instead of 43 m² (and standalone chalets jump 264% up the cable).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "28%",
+      "quote": "Inside the core Alps, apartment prices in glacier resorts climbed 28% over five years, compared with 19% in non-glacier valleys.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "60 people",
+      "quote": "Founded in 2017 and headquartered in Geneva, the company employs around 60 people.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The European Alpine Property Report 2026/27 by RealAdvisor compares 245 ski markets across seven countries, from the Alps to the Pyrenees and the Tatras.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Growth across six of seven countries",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "The fastest 2026 price growth came from more affordable mountain markets outside the core Alps: Poland (+7.8%) and Spain (+7.0%).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Across our 245 ski markets, crossing a single border or taking an eight-minute gondola can cut apartment prices by up to two-thirds on the exact same ski pass.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Olympic effect: Prices jumped 9.8% in Dobbiaco and 7.3% in Cortina d'Ampezzo in 2026, nearly four times the Italian ski average (+2.5%), with France's 2030 Olympic valleys next in line.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Same slopes, one-third of the price: Breuil-Cervinia shares 360 km of pistes with Zermatt, yet apartments cost 67% less (€427,000 vs. €1.3 million for 65 m²).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Rental reality check: Modelled holiday rental income covers running costs and mortgage payments in year one in only 34% of European ski resorts (led by Spain at 71% and Switzerland at 58%, vs.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "GENEVA , Dec. 21, 2026 /PRNewswire/ -- Ski property prices rose in six of seven European countries in 2026, led by gains above 7% in Poland and Spain, while a sharp gulf persists between marquee trophy resorts and neighbouring valleys on the exact same ski pass.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "Austria (+4.6%), Switzerland (+3.8%) and Italy (+2.5%) also posted solid gains.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "text": "France edged up 1.1%, while Germany was the only country to record a decline, at −1.5%.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/european-alpine-property-report-202627-by-realadvisor-same-slopes-67-cheaper-1-million-buys-41-m-in-st-moritz-or-225-m-in-the-french-alps-302971826.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/european-alpine-property-report-2026-080000029.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "67f13da2ad8c": {
+   "acquirer": {
+    "name": "French Telecom Companies",
+    "role": "Acquirer / buyer",
+    "description": "The accord between SFR's owner Altice France and buyers Bouygues Telecom, Iliad (owner of Free), and Orange remains subject to approval by France's competition authority but is a new step in a major rationalisation of the country's saturated mobile phone market.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Drahi's SFR",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "France"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "French Telecom Companies has agreed to acquire Drahi's SFR.",
+     "price": "Figures quoted in the sources: $21.7 Billion · $24 bn.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The accord between SFR's owner Altice France and buyers Bouygues Telecom, Iliad (owner of Free), and Orange remains subject to approval by France's competition authority but is a new step in a major rationalisation of the country's saturated mobile phone market.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$21.7 Billion",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$24 bn",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Under a preliminary accord between the three buyers, Bouygues Telecom would account for 42% of the purchase price, Free-Groupe Iliad 31% and Orange 27%.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The accord between SFR's owner Altice France and buyers Bouygues Telecom, Iliad (owner of Free), and Orange remains subject to approval by France's competition authority but is a new step in a major rationalisation of the country's saturated mobile phone market.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "SFR, with 25 million subscribers, had a turnover of eight billion euros in 2025 but there is a widespread feeling in the industry that too many players are fighting for France's mobile market.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "As most French consumers now have mobile and home internet, the French market has seen a \"slight decline in volume,\" according to Sylvain Chevallier, a telecoms analyst and partner at consulting firm BearingPoint.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "A market with three players should help these companies \"regain the capacity for innovation and investment\", according to Chevallier.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The acquisition could be completed by the end of 2027, subject to approval by the relevant regulatory authorities,\" the companies confirmed in their statement.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "details": [
+     {
+      "text": "SFR Takeover: Bouygues, Iliad and Orange Sign Binding $24.6 Billion Deal to Take Over SFR, ETTelecom",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "REUTERS/Sarah MeyssonnierParis: After months of negotiations, three French mobile firms on Saturday announced a \"binding\" deal to complete the 20.3 billion euro ($24.6 billion) takeover of struggling rival SFR.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     },
+     {
+      "text": "They added that \"750 million euros will be paid upon the signing of the binding agreement, serving as an advance on the total price of the transaction.",
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
