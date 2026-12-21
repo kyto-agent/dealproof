@@ -15303,6 +15303,2178 @@
     ]
    },
    "_v": 13
+  },
+  "1c4df0f0be5e": {
+   "acquirer": {
+    "name": "BKF",
+    "role": "Acquirer / buyer",
+    "description": "By pairing Otak's 45-year history with BKF's 110-year legacy of engineering and infrastructure excellence, the unified firm delivers comprehensive, end-to-end project lifecycle solutions.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Otak",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "BKF has agreed to acquire Otak.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- BKF today announced the strategic acquisition of Otak, an award-winning multidisciplinary design, architecture, planning, engineering, and...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Employees mentioned",
+      "value": "1,200 employees",
+      "quote": "As the largest in a strategic series of acquisitions for BKF this year, this landmark transaction unites nearly 1,200 employees across California, Oregon, Washington, and Colorado.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "OAKLAND, Calif. and PORTLAND, Ore., Dec. 21, 2026 /PRNewswire/ -- BKF today announced the strategic acquisition of Otak, an award-winning multidisciplinary design, architecture, planning, engineering, and project and construction management firm.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+     },
+     {
+      "text": "BKF has announced the strategic acquisition of Otak, an award-winning multidisciplinary design, architecture, planning, engineering, and project and construction management firm.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+     },
+     {
+      "text": "The combination expands BKF's footprint into the Pacific Northwest and Rocky Mountain regions, while introducing new service capabilities in architecture, landscape architecture, urban planning, and program and construction management, alongside expanded water resources expertise.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+     },
+     {
+      "text": "This partnership represents a cornerstone of BKF's ongoing strategy to become a full-service infrastructure leader across the Western U.S. We now offer our clients an unprecedented depth of resources, technical capabilities, and geographic reach.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Now with over 1,200 people across more than two dozen offices in four states, the firm provides planning, engineering, surveying, program and construction management, and consulting services for transportation, water, government, and land development projects.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+     },
+     {
+      "text": "Otak is an award-winning multidisciplinary AEC firm headquartered in Portland, Oregon for the past 45+ years, with offices in Washington, Oregon, and Colorado.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/bkf-acquires-otak-creating-premier-171300800.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "ff6666d17c5c": {
+   "acquirer": {
+    "name": "Capital One",
+    "role": "Acquirer / buyer",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cars.com",
+    "role": "Target / seller",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Capital One has agreed to acquire Cars.com.",
+     "price": "Figures quoted in the sources: $993 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$993 million",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.01 per share",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "964 shares",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Entry Into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "3f66edf94513": {
+   "acquirer": {
+    "name": "MaxCyte",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Akron Bio",
+    "role": "Target / seller",
+    "description": "Akron, headquartered in Boca Raton, Florida, is a leading supplier of GMP-grade reagents and ancillary materials used throughout the cell therapy manufacturing workflow, from expansion through cryopreservation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "MaxCyte has completed its acquisition of Akron Bio.",
+     "price": "Figures quoted in the sources: $157.6 M.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "MaxCyte, Inc. (MXCT), a life sciences company, announced that it has completed its previously announced acquisition of Akron BioProducts LLC from affiliates of Arcline Investment Management.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$157.6 million",
+      "quote": "The total consideration for the acquisition was $157.6 million, consisting of $105.0 million in cash, subject to customary post-closing adjustments, plus 20,639,733 shares of MaxCyte common stock valued at approximately $32.6 million based on the closing price as of December 18, 2026, and $20.0 million in guaranteed deferred payments, consisting of $10.0 million in each of January 2028 and January 2029.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$105.0 million",
+      "quote": "The total consideration for the acquisition was $157.6 million, consisting of $105.0 million in cash, subject to customary post-closing adjustments, plus 20,639,733 shares of MaxCyte common stock valued at approximately $32.6 million based on the closing price as of December 18, 2026, and $20.0 million in guaranteed deferred payments, consisting of $10.0 million in each of January 2028 and January 2029.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "MaxCyte funded the cash consideration paid at closing with its existing cash, cash equivalents and investments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "733 shares",
+      "quote": "The total consideration for the acquisition was $157.6 million, consisting of $105.0 million in cash, subject to customary post-closing adjustments, plus 20,639,733 shares of MaxCyte common stock valued at approximately $32.6 million based on the closing price as of December 18, 2026, and $20.0 million in guaranteed deferred payments, consisting of $10.0 million in each of January 2028 and January 2029.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "As previously announced, MaxCyte concurrently entered into a credit facility with MidCap Financial of up to $75.0 million, which includes a $55.0 million term loan and a $20.0 million revolving credit facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Stifel served as both exclusive financial advisor and exclusive financing agent, and Sidley Austin LLP served as legal counsel, to MaxCyte.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$8.1 M",
+      "quote": "MaxCyte Sees Preliminary Q3 Core Revenue Of About $8.1 Mln, Raises FY26 Guidance; Shares Up",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724755/maxcyte-mxct-completes-157-6-mln-acquisition-of-akron-bio.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "MaxCyte announced on November 10, 2026 that it had reached an agreement to acquire Akron Bio from affiliates of Arcline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Akron, headquartered in Boca Raton, Florida, is a leading supplier of GMP-grade reagents and ancillary materials used throughout the cell therapy manufacturing workflow, from expansion through cryopreservation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm"
+     },
+     {
+      "text": "Akron is expected to nearly double our revenue base and accelerate our path to profitability.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm"
+     },
+     {
+      "text": "We are excited that our commercial team can now offer Akron's reagents and materials alongside our Flow Electroporation® platform, supporting customers at more steps of the cell therapy workflow, from research through commercialization.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm"
+     },
+     {
+      "text": "Akron will continue to operate under its existing brand, with its leadership team and employees playing an important role in the combined company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "At closing, MaxCyte drew $20.0 million under the term loan and $2.0 million under the revolving loan, the minimum required under the credit facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm"
+     },
+     {
+      "text": "MaxCyte, Inc. (MXCT), a life sciences company, announced that it has completed its previously announced acquisition of Akron BioProducts LLC from affiliates of Arcline Investment Management.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724755/maxcyte-mxct-completes-157-6-mln-acquisition-of-akron-bio.aspx"
+     },
+     {
+      "text": "Akron, headquartered in Boca Raton, Florida, supplies reagents and ancillary materials used in cell therapy manufacturing workflows.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724755/maxcyte-mxct-completes-157-6-mln-acquisition-of-akron-bio.aspx"
+     },
+     {
+      "text": "In addition, as previously announced, MaxCyte also entered into a credit facility with MidCap Financial of up to $75.0 million, which includes a $55.0 million term loan and a $20.0 million revolving credit facility.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724755/maxcyte-mxct-completes-157-6-mln-acquisition-of-akron-bio.aspx"
+     },
+     {
+      "text": "Akron will continue to operate under its existing brand, with its leadership team and employees playing a crucial role in the combined company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724755/maxcyte-mxct-completes-157-6-mln-acquisition-of-akron-bio.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/tm2632423d1_ex99-1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724755/maxcyte-mxct-completes-157-6-mln-acquisition-of-akron-bio.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "e71c0f14e867": {
+   "acquirer": {
+    "name": "PureStar",
+    "role": "Acquirer / buyer",
+    "description": "Joining PureStar's nationwide portfolio of brands and facilities provides us with the scale and resources to continue to build on our strong foundation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "CORE Linen Services",
+    "role": "Target / seller",
+    "description": "CORE Linen Services is a leading national linen management platform operating 13 full-service processing plants and 17 on-site facilities across 22 states.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "PureStar has agreed to acquire CORE Linen Services.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- December 21, 2026 - PureStar, the leading national hospitality and healthcare laundry services provider in the United States, today announced...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Rothschild & Co and Citizens served as financial advisors and Davis Polk & Wardwell LLP served as legal counsel to PureStar and Cornell Capital.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "88 locations",
+      "quote": "The combined PureStar and CORE organization brings together 19 best-in-class regional brands across 88 locations, backed by hundreds of years of combined industry expertise.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "LAS VEGAS, Dec. 21, 2026 /PRNewswire/ -- December 21, 2026 - PureStar, the leading national hospitality and healthcare laundry services provider in the United States, today announced its acquisition of CORE Linen Services (\"CORE\"), a leading national linen management platform.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "text": "The combination of PureStar and CORE reinforces PureStar's position as the #1 US commercial laundry provider and the only diversified provider at scale across hospitality and healthcare.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "text": "CORE Linen Services is a leading national linen management platform operating 13 full-service processing plants and 17 on-site facilities across 22 states.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "text": "Servicing hospitals, health systems, surgery centers and long-term care facilities, CORE has built long-standing relationships with leading healthcare systems, while also bringing the same service focus to hospitality customers.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "CORE has built lasting customer relationships through a distinctive operating model and strong technological capabilities, and we are excited to integrate their best-in-class technology expertise into the broader PureStar portfolio,\" said Brian Herington, CEO of PureStar.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "text": "Joining PureStar's nationwide portfolio of brands and facilities provides us with the scale and resources to continue to build on our strong foundation.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "text": "The company operates a nationwide network of full-service laundry facilities and delivers high-quality linen and textile services with a focus on reliability, efficiency, and customer service.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "text": "Cornell Capital is a U.S.-based private investment firm with approximately $5 billion of AUM and offices in New York and Hong Kong.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "text": "Founded in 2013 by Senior Partner Henry Cornell, the former Vice Chairman of Goldman Sachs' Merchant Banking Division, the firm is led by a highly seasoned team with significant shared investment experience.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/purestar-announces-acquisition-core-linen-140000638.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "1c1c70ebcd6d": {
+   "acquirer": {
+    "name": "Vox Royalty",
+    "role": "Acquirer / buyer",
+    "description": "Vox Royalty Corp. (NASDAQ: VOXR) (TSX: VOXR) is a returns-focused mining royalty and streaming company built on disciplined capital allocation and risk-adjusted value creation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Cash-Flowing Australian Royalty",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Australia",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Australia",
+    "United States"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Vox Royalty has agreed to acquire Cash-Flowing Australian Royalty.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "DENVER, CO / ACCESS Newswire / December 21, 2026 / (NASDAQ:VOXR)(TSX:VOXR) (\"Vox\" or the \"Company\"), a returns-focused mining royalty and streaming company, is pleased to announce that its wholly owned subsidiary, Vox Royalty Australia Pty Ltd. (\"Vox Australia\"), has entered into a binding agreement to acquire an additional uncapped 1.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "A$3.35 million",
+      "quote": "Vox Australia entered into a binding royalty sale and purchase agreement with Talisman Mining Limited (\"Talisman\") to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine (\"Wonmunna\"), operated by Mineral Resources Limited (\"MinRes\"), for total cash consideration of A$3.35 million (approximately $2.2 million)(1) (the \"Wonmunna Acquisition\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Vox Australia entered into a binding royalty sale and purchase agreement with Talisman Mining Limited (\"Talisman\") to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine (\"Wonmunna\"), operated by Mineral Resources Limited (\"MinRes\"), for total cash consideration of A$3.35 million (approximately $2.2 million)(1) (the \"Wonmunna Acquisition\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Combined with A$117 million of equity raised, Boab has secured more than A$350 million in total funding and has stated that Sorby Hills is fully funded through to first production(6).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Agreed to acquire the Kalman copper-gold 2.0% production royalty in Queensland and the Sylvania 1.0% NSR (precious minerals) and 1.5% NSR (all other minerals) royalty in Western Australia from Latitude 66 Limited for up to A$3.4 million; completion announced September 14th (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Agreed to acquire a 2.0% NSR royalty over the producing White Dam gold mine in South Australia for A$5.0 million; completion announced September 14th (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Agreed to acquire an effective 0.75% NSR royalty over the construction-stage Sorby Hills silver-lead project in Western Australia for $13.0 million; completion expected by the end of January 2027 (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Agreed to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine in Western Australia, operated by MinRes, for A$3.35 million, increasing Vox's combined royalty interest at Wonmunna to an uncapped 2.25% - 2.50% GRR.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "We believe the strong momentum in 2026 will be followed by another successful year in 2027 as the transaction pipeline remains robust and the organic growth continues to progress very positively.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Wonmunna's lower-phosphorus ore has historically complemented higher-phosphorus Iron Valley ore in that blend(4).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Vox Royalty Corp. (NASDAQ: VOXR) (TSX: VOXR) is a returns-focused mining royalty and streaming company built on disciplined capital allocation and risk-adjusted value creation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "None of the TSX, its Regulation Services Provider (as that term is defined in policies of the TSX) or The Nasdaq Stock Market LLC accepts responsibility for the adequacy or accuracy of this press release.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Wonmunna Acquisition is Vox's eighth transaction of 2026, reflecting the Company's disciplined approach of acquiring and divesting royalties and streams to maximise shareholder returns.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Completion of the Wonmunna Acquisition remains subject to the satisfaction or waiver of conditions precedent customary for a royalty transaction of this nature, and is expected to occur by January 31, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Completion of the Sorby Hills Acquisition remains subject to the satisfaction of final conditions precedent, which is expected to occur by January 31, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Accordingly, mineral reserve and mineral resource information contained or incorporated by reference herein may not be comparable to similar information disclosed by companies domiciled in the U.S. subject to U.S. federal securities laws and the rules and regulations thereunder.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "We lift our combined Wonmunna interest to an uncapped 2.25% - 2.50% GRR over a mine that Vox management expects to resume significant production in 2029/2030.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "In 2026, we purchased 6 new royalties largely over gold and copper assets, we have recycled capital by selling capped gold assets at premium gold prices near $5,000/oz meanwhile we have acquired iron ore royalties at countercyclical prices.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Restructured Vox's 35% gold offtake over Equinox Gold's Brazilian mines, converting the ~226,000 ounces remaining under the original offtake-stream agreement to a 29% production-linked gold offtake-stream over the Greenstone gold mine in Ontario, Canada (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Acquired a capped 4.5% gold royalty over the Hera tenement in New South Wales, together with an uncapped feasibility-stage copper tonnage royalty in Western Australia, for up to A$650,000, of which A$550,000 has been paid to date (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Sold the Federation royalty for A$8.0 million in cash, a ~14x return on invested capital over a holding period of less than four months (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Sold Vox's capped i-80 Gold offtake-stream for $4.8 million in i-80 Gold shares, realizing approximately 2x carrying value after a nine-month holding period (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "f71a3a98d539": {
+   "acquirer": {
+    "name": "Knutsen NYK Offshore Tankers AS for",
+    "role": "Acquirer / buyer",
+    "description": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Brazil",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "KNOT Offshore Partners LP",
+    "role": "Target / seller",
+    "description": "Knutsen NYK Offshore Tankers (KNOT) is the second largest shuttle tanker operator in the world. KNOT is a joint venture between Norwegian-based Knutsen OAS Shipping and Japanese-based Nippon Yusen Kabushiki Kaisha (NYK), and was set up in 2010 following NYK's acquisition of 50 pe…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Knutsen_NYK_Offshore_Tankers",
+    "country": "Norway",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Brazil",
+    "Norway"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Knutsen NYK Offshore Tankers AS for has made a takeover offer for KNOT Offshore Partners LP. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $12.50.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$12.50",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction would also be subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Information contained herein contains certain forward-looking statements concerning future events and the Partnership's strategy, operations, performance and financial condition, or assumptions related thereto.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These statements involve known and unknown risks and are based upon a number of assumptions and estimates that are inherently subject to significant uncertainties and contingencies, many of which are beyond the Partnership's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "eab0a5db00f9": {
+   "acquirer": {
+    "name": "Aurobindo Pharma",
+    "role": "Acquirer / buyer",
+    "description": "The deal provides Aurobindo Pharma access to Lightning Intermediate's established direct-to-consumer (DTC) and e-commerce capabilities.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "supplements company",
+    "role": "Target / seller",
+    "description": "Lightning Intermediate is headquartered in Florida and operates in the supplements sector.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "India",
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aurobindo Pharma has agreed to acquire supplements company.",
+     "price": "Figures quoted in the sources: $115.5 million. Stake covered: 70% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Aurobindo Pharma buys 70% of US VMS firm Lightning Intermediate for $115.5M to boost consumer health, e-commerce, and international expansion.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "70% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$115.5 million",
+      "quote": "Aurobindo Pharma has acquired a 70% stake in US-based vitamins, minerals and supplements (VMS) company Lightning Intermediate I for $115.5 million, as part of plans to scale its consumer health business, The Hindu reported.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹2.8 per share",
+      "quote": "Lightning Intermediate has EBITDA margins of more than 32%, with expected EPS accretion of approximately ₹2.8 per share from year one.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "The all-cash transaction, which includes an additional USD 7 million milestone payment and pegs the enterprise value at USD 165 million, was executed through Vespyr Brands, LLC, a wholly owned subsidiary of Aurobindo Pharma USA Inc., the company said in a regulatory filing.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "2.8 shares",
+      "quote": "Lightning Intermediate has EBITDA margins of more than 32%, with expected EPS accretion of approximately ₹2.8 per share from year one.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "December 18, 2026",
+      "quote": "The acquisition was funded through internal accruals and was completed on December 18, 2026.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition was funded through internal accruals and was completed on December 18, 2026.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$120 million",
+      "quote": "The acquisition creates a platform with combined revenues expected to exceed $120 million, Aurobindo Pharma said in a stock exchange filing on December 19, 2026.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "₹2.8",
+      "quote": "Lightning Intermediate has EBITDA margins of more than 32%, with expected EPS accretion of approximately ₹2.8 per share from year one.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Aurobindo Pharma has acquired a 70% stake in US-based vitamins, minerals and supplements (VMS) company Lightning Intermediate I for $115.5 million, as part of plans to scale its consumer health business, The Hindu reported.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21"
+     },
+     {
+      "text": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate for $115.5 million - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "FILE PHOTO: Aurobindo Pharma has acquired a 70 per cent stake in US-based Lightning Intermediate I, LLC for $115.5 million.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     },
+     {
+      "text": "Aurobindo Pharma on Saturday said it has acquired a 70 per cent stake in US-based vitamins, minerals and supplements (VMS) firm Lightning Intermediate I, LLC for USD 115.5 million.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition, through subsidiary Vespyr Brands, also involves a potential $7 million milestone payment at an enterprise valuation of $165 million, Aurobindo Pharma said.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21"
+     },
+     {
+      "text": "Aurobindo Pharma said there will also be opportunities to enhance margins through manufacturing, operations, supply chain, distribution, product research and development, and regulatory synergies.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21"
+     },
+     {
+      "text": "BT Closing Bell: Sensex, Nifty slip; will markets remain rangebound?",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21"
+     },
+     {
+      "text": "The transaction will strengthen the Hyderabad-based drugmaker's consumer health portfolio, expand its e-commerce capabilities and support entry into international markets",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The company is expected to close FY2026 with $85.5 million.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21"
+     }
+    ],
+    "details": [
+     {
+      "text": "Lightning Intermediate is headquartered in Florida and operates in the supplements sector.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21"
+     },
+     {
+      "text": "Headquartered in Florida, Lightning Intermediate I operates in the global direct-to-consumer (DTC) VMS industry, creating clean supplements focused on mental health, immunity, and mobility.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "8a19aafe997e": {
+   "acquirer": {
+    "name": "Blackstone Digital",
+    "role": "Acquirer / buyer",
+    "description": "Blackstone Digital Infrastructure Trust is a recently listed company focused on acquiring and owning mission-critical data center assets that power the modern digital economy.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Center Portfolio",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Blackstone Digital has completed its acquisition of Center Portfolio.",
+     "price": "Figures quoted in the sources: $6.75 billion. Stake covered: Majority Interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Blackstone Digital Infrastructure Trust Inc. (BXDC) said it has completed acquisition of a 75% majority interest in two joint ventures with Amazon Web Services, in a transaction valued at approximately $5 billion reflecting an initial capitalization rate of 7.",
+    "overview_source": "RTTNews",
+    "stake": "Majority Interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Majority Interest",
+      "quote": "Blackstone Digital Infrastructure Trust Inc. (BXDC) said it has completed acquisition of a 75% majority interest in two joint ventures with Amazon Web Services, in a transaction valued at approximately $5 billion reflecting an initial capitalization rate of 7.0%.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724689/blackstone-digital-completes-acquisition-of-majority-interest-in-data-center-portfolio.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Blackstone Digital To Acquire 75% Stake In Two AWS Data Center Joint Ventures For $5 Bln",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724689/blackstone-digital-completes-acquisition-of-majority-interest-in-data-center-portfolio.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "In pre-market trading on NYSE, Blackstone Digital Infrastructure Trust shares are down 1.7 percent to $15.00.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724689/blackstone-digital-completes-acquisition-of-majority-interest-in-data-center-portfolio.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724689/blackstone-digital-completes-acquisition-of-majority-interest-in-data-center-portfolio.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "9212755cee55": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Corebridge Financial, Equitable Holdings set closing date for merger creating $22B Houston company",
+     "price": "Figures quoted in the sources: $22B.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$22B",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All stock",
+      "quote": "Houston, TX and New York, NY - December 21, 2026 - Corebridge Financial, Inc. (NYSE: CRBG) (\"Corebridge Financial\") and Equitable Holdings, Inc. (NYSE: EQH) (\"Equitable Holdings\") today announced that they have received all required approvals and consents to complete their previously announced all-stock merger (the \"Transaction\"), as described in the March 2026 Merger Announcement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "January 1, 2027",
+      "quote": "The Transaction is expected to close on January 1, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions (step cleared)",
+      "quote": "Corebridge Financial and Equitable Holdings Receive All Required Approvals and Consents;",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Equitable Holdings, Inc. (NYSE: EQH) is a leading financial services holding company comprised of complementary and well-established businesses, Equitable, AllianceBernstein and Equitable Advisors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     },
+     {
+      "text": "Founded in 1859, Equitable provides retirement and protection strategies to individuals, families and small businesses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Such forward-looking statements are subject to known and unknown risks, uncertainties, assumptions and other factors that may cause the actual results, level of activity, performance or achievements to be materially different from those expressed or implied by such forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     },
+     {
+      "text": "The companies said the transaction, first announced in March 2026, is expected to close on January 1, 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724706/corebridge-financial-equitable-holdings-merger-clears-required-approvals.aspx"
+     }
+    ],
+    "details": [
+     {
+      "text": "With more than $380 billion in assets under management and administration as of September 30, 2026, Corebridge Financial is one of the largest providers of retirement solutions and insurance products in the United States.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     },
+     {
+      "text": "Equitable Holdings has $1.2 trillion in assets under management and administration (as of 9/30/2026) and more than 5 million client relationships globally.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724706/corebridge-financial-equitable-holdings-merger-clears-required-approvals.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "0cced740f466": {
+   "acquirer": {
+    "name": "Kioxia",
+    "role": "Acquirer / buyer",
+    "description": "What didn't go with it is the Philippine SSD work, which stayed with Toshiba under TIP, and that part has continued to build SSDs for Kioxia as a contract manufacturer ever since.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Philippines"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kioxia has agreed to acquire Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea.",
+     "price": "Figures quoted in the sources: $186 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$186 million",
+      "quote": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The deal is expected to close in November 2027, Kioxia said in its release.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "TOKYO -- Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen ($186 million) or more, bringing previously outsourced production in-house as it strengthens its supply capacity to meet growing AI-driven demand.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The reason is pretty good - SSDs and storage made up almost two-thirds of Kioxia's revenue in the July - September quarter, with data center and enterprise customers in the mid-60% range of that segment.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "From Toshiba's side, the sale will help it focus on areas with high growth potential, namely its nearline hard drives, a business it's actively building up.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Kioxia has not given a figure for added output, only saying that this move will \"strengthen its supply capabilities.\" Assembly is important, but it doesn't involve making more flash, so this alone will not specifically ease supply or prices for PC or consumer SSD buyers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "SK Hynix to become Kioxia's top shareholder with bond conversion",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "details": [
+     {
+      "text": "TIP already assembles Kioxia's data center and enterprise SSDs under contract, but Kioxia seeks its own base for these drives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Kioxia's own annual report lists outsourced SSD assembly as a risk, pointing to a 2022 Shanghai lockdown that temporarily closed facilities assembling its memory products.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "The line is part of a Philippine hard drive expansion that will reportedly cost about 60 billion yen ($380 million).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Japanese memory maker to bring production in-house through $186m deal",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     },
+     {
+      "text": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "af0fe9d16b70": {
+   "acquirer": {
+    "name": "Perion",
+    "role": "Acquirer / buyer",
+    "description": "Perion is an advanced technology leader redefining advertising through AI-native infrastructure, delivering real-time media execution across CTV, digital out-of-home, commerce and retail media, social and digital environments. Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale. For more information, visit www.perion.com",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Affle Annual General Meeting to Proceed as Scheduled on December 31",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Israel"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Perion and Affle Annual General Meeting to Proceed as Scheduled on December 31 have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "TEL AVIV, Israel, December 20, 2026--Perion Network Ltd. (\"Perion\" or the \"Company\") (Nasdaq & TASE: PERI), an advanced technology leader solving for the complexities of digital advertising through AI-native execution infrastructure, today announced that the third party that submitted the non-binding Competing Proposal during the go-shop period has withdrawn its proposal.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$11.70 per share, in cash",
+      "quote": "Perion continues to work toward completing the Merger pursuant to the Merger Agreement, which remains in full force and effect and pursuant to which Parent will acquire Perion for $11.70 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "11.70 shares",
+      "quote": "Perion continues to work toward completing the Merger pursuant to the Merger Agreement, which remains in full force and effect and pursuant to which Parent will acquire Perion for $11.70 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory + Shareholder approval",
+      "quote": "The Merger remains subject to the satisfaction of closing conditions, including shareholder approval and required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Canaccord is serving as financial advisor and Meitar Law Offices is serving as legal advisor to Perion in connection with the Merger and related matters.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Go-shop",
+      "value": "Included",
+      "quote": "TEL AVIV, Israel, December 20, 2026 - Perion Network Ltd. (\"Perion\" or the \"Company\") (Nasdaq & TASE: PERI), an advanced technology leader solving for the complexities of digital advertising through AI-native execution infrastructure, today announced that the third party that submitted the non-binding Competing Proposal during the go-shop period has withdrawn its proposal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "As previously announced on December 13, 2026, Perion received a non-binding Competing Proposal (as defined in the Agreement and Plan of Merger, dated November 1, 2026 (the \"Merger Agreement\"), by and among Perion, Affle 3IL Ltd. (\"Parent\") and Affle 3IL Investco Ltd.) during the go-shop period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     },
+     {
+      "text": "On December 11, 2026, the Board of Directors determined that the Competing Proposal could reasonably be expected to lead to a Superior Proposal (as defined in the Merger Agreement), and that the third party was therefore an \"Excluded Party.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     },
+     {
+      "text": "As a result, the third party no longer qualifies as an Excluded Party under the Merger Agreement, and there are no other Excluded Parties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     },
+     {
+      "text": "Perion is now subject to the \"no-shop\" provisions of the Merger Agreement without the Excluded Party exception, subject to customary exceptions, including \"fiduciary out\" provisions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Powered by Outmax, the company's proprietary AI engine, Perion helps brands, agencies, and retailers optimize spend and performance, driving measurable outcomes at scale.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Such statements reflect the current views, assumptions and expectations of Perion with respect to future events and are subject to risks and uncertainties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     },
+     {
+      "text": "The forecasts are based on numerous assumptions, judgments, estimates and expectations of management as of the date hereof, many of which are inherently uncertain, subjective, beyond the Company's control, and subject to risks and to change without notice.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The Board continues to recommend that Perion's shareholders vote to approve the Merger Agreement, the Merger and the other transactions contemplated by the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     },
+     {
+      "text": "Perion's Annual General Meeting of Shareholders, at which shareholders will be asked to vote on, among other things, the approval of the Merger Agreement and the Merger, will be held as scheduled on December 31, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/perion-announces-next-steps-merger-110000783.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "963649726d82": {
+   "acquirer": {
+    "name": "Serapha Bio",
+    "role": "Acquirer / buyer",
+    "description": "Serapha's lead product candidate, SERP-01, is an investigational in vivo base editing therapy currently in a Phase 1 clinical trial for the treatment of alpha-1 antitrypsin deficiency (AATD) with the PiZZ genotype.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Boundless Bio and Previously Announced $230M Private Financings",
+    "role": "Merger partner",
+    "description": "About Serapha BioSerapha Bio is a clinical-stage genetic medicines company developing a proprietary base editing therapy, SERP-01, for patients with AATD, the leading genetic cause of serious, progressive lung and liver disease.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Serapha Bio has completed its acquisition of Boundless Bio and Previously Announced $230M Private Financings.",
+     "price": "Figures quoted in the sources: $230M.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Serapha Bio, Inc., a clinical-stage genetic medicines company, announced the completion of its merger with Boundless Bio, Inc. (BOLD), a clinical-stage oncology company, and previously announced private financings totalling approximately $230 million.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$230M",
+      "quote": "Serapha Bio, Inc., a clinical-stage genetic medicines company, announced the completion of its merger with Boundless Bio, Inc. (BOLD), a clinical-stage oncology company, and previously announced private financings totalling approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724597/boundless-bio-bold-serapha-bio-complete-merger-expects-serp-01-data-in-2027.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The combined company will operate under the name Serapha Bio, Inc., and its shares are expected to begin trading on the Nasdaq Capital Market on December 22, 2026, under the ticker symbol \"AATD\".",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724597/boundless-bio-bold-serapha-bio-complete-merger-expects-serp-01-data-in-2027.aspx"
+     },
+     {
+      "text": "Following the reverse stock split, private financings and merger, the combined company has approximately 22.2 million shares and common stock equivalents outstanding, or 25.1 million on a fully diluted basis.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724597/boundless-bio-bold-serapha-bio-complete-merger-expects-serp-01-data-in-2027.aspx"
+     },
+     {
+      "text": "Serapha is advancing SERP-01, a potential best-in-class in vivo base editor for the treatment of alpha-1 antitrypsin deficiency (AATD)",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
+     },
+     {
+      "text": "Following the completion of the reverse stock split, the private financings and the merger, there are approximately 22.2 million shares of the combined company's common stock and common stock equivalents outstanding, including shares of common stock underlying pre-funded warrants and other warrants, and excluding shares underlying equity awards, or approximately 25.1 million shares on a fully-diluted basis.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Serapha Bio, Inc., a clinical-stage genetic medicines company, announced the completion of its merger with Boundless Bio, Inc. (BOLD), a clinical-stage oncology company, and previously announced private financings totalling approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724597/boundless-bio-bold-serapha-bio-complete-merger-expects-serp-01-data-in-2027.aspx"
+     },
+     {
+      "text": "Serapha completed its previously announced private financings totalling approximately $230 million in gross proceeds from a syndicate of healthcare investors and mutual funds co-led by RTW Investments and RA Capital Management.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724597/boundless-bio-bold-serapha-bio-complete-merger-expects-serp-01-data-in-2027.aspx"
+     },
+     {
+      "text": "Serapha's product candidate, SERP-01, is a proprietary, investigational in vivo base editing therapy currently in a Phase 1 clinical trial for the treatment of AATD with the PiZZ genotype, the most severe genetic mutation responsible for >90% of AATD cases.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724597/boundless-bio-bold-serapha-bio-complete-merger-expects-serp-01-data-in-2027.aspx"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "cf13b552f476": {
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "The latest proposal would allow Imperial shareholders to receive three quarterly payments rather than two under the previous offers.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Figures quoted in the sources: £29bn · $38 billion · $37B.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "LONDON/BENGALURU, Dec 21 : Imperial Brands on Monday rejected a fourth takeover offer from Altria and Japan Tobacco, saying the latest approach continued to significantly undervalue the British tobacco group.The board has unanimously rejected the latest proposal of £39.77 ($50.79) per share, up from £38 pre",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£29bn",
+      "quote": "The latest proposal values Imperial Brands at £29.1 billion ($37.2 billion), with the buyers offering £38.50 in cash per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$38 billion",
+      "quote": "The revised offer valued Imperial at £29.87 billion ($38.1 billion).",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$37B",
+      "quote": "",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "£38.50 per share, in cash",
+      "quote": "The board has unanimously rejected the latest proposal of £39.77 ($50.79) per share, up from £38 previously, comprising £38.50 per share in cash and up to £1.27 in dividends, the company said.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "27%",
+      "quote": "This represents a slightly over 27% premium to Imperial's closing price on November 25, before Altria confirmed its takeover interest.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "38.50 shares",
+      "quote": "The board has unanimously rejected the latest proposal of £39.77 ($50.79) per share, up from £38 previously, comprising £38.50 per share in cash and up to £1.27 in dividends, the company said.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "Other large tobacco companies would face antitrust hurdles in buying Imperial, while private equity buyers have not historically been interested in tobacco firms, leaving no clear rivals to enter the fray, analysts say.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Other analysts and investors saw scope for a deal soon, with some expecting an agreement above £40 per share.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "If successful, Altria plans to reduce Imperial's stake in Spanish logistics firm Logista to below 30 per cent to avoid having to buy the remaining shares under Spanish takeover rules.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "The latest proposal values Imperial Brands at £29.1 billion ($37.2 billion), with the buyers offering £38.50 in cash per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The rejection comes as all three companies grapple with declining smoking rates in some markets, tightening tobacco regulations and competition from bigger rivals that have moved faster into newer products such as vapes.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "A combined Altria and Imperial would have more firepower to try to grow in smoking alternatives, and also give Altria an international business to offset challenges in its home market.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "Stifel previously estimated the acquisition could generate around $200 million in synergies for Altria, while strengthening its international presence and smoke-free product portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Imperial, whose brands include Davidoff, Gauloises and Kool, said its progressive dividend policy was a \"core component of shareholder returns\" and added that the dividends included in the latest proposal were payments investors would receive irrespective of any takeover.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "The Board is considering the latest proposal with its advisers and is clear in its duty of aiming to maximize shareholder value,\" Imperial's statement read.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The revised offer valued Imperial at £29.87 billion ($38.1 billion).",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "Imperial's shares were down nearly 5 per cent at £34.01 at 1507 GMT, while Altria's stock was down about 1 per cent in early US trading.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "The potential buyers said their offer had taken into account feedback from Imperial's shareholders, the concerns of its board and the need for an attractive premium, but also that they had a duty to their own shareholders for acceptable returns.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "It said in a statement the acquisition price should be guided by Imperial's annual £2.6 billion in free cash flows attributable to shareholders rather than premiums linked to past share prices.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "text": "Including permitted dividend payments, shareholders could receive up to £39.77 per share, representing a 31% premium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco-6729216"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "b001f65bb1d5": {
+   "acquirer": {
+    "name": "Chorus",
+    "role": "Acquirer / buyer",
+    "description": "Chorus Aviation operates an aviation, aerospace and defence platform with specialty aviation capabilities, while the businesses covered by the agreement provide passenger, cargo, medical evacuation and remote logistics services in Canada's North.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Air Tindi",
+    "role": "Target / seller",
+    "description": "Air Tindi operates scheduled passenger and cargo flights, medical evacuation and specialty charter services, while DMS supports remote mining and exploration with camp, staffing, equipment and logistics services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Chorus has agreed to acquire Air Tindi.",
+     "price": "Figures quoted in the sources: $103.2M · $149 Million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Chorus Agrees to Buy Air Tindi, Discovery Mining Services for About $103.2M",
+    "overview_source": "MarketWatch",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$103.2M",
+      "quote": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$149 Million",
+      "quote": "Chorus agreed to acquire Air Tindi, Discovery Mining Services and aviation-related real estate in Yellowknife, Northwest Territories, from Clairvest Group and Clairvest Equity Partners IV for approximately $149 million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "US$103.2 million",
+      "quote": "Chorus Aviation has agreed to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate from Clairvest Group for about 149 Canadian dollars (US$103.2 million).",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition is expected to be funded with cash on hand, including the proceeds from the company's recently completed senior unsecured notes offering, Chorus said.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The transaction is subject to regulatory approval and customary closing conditions.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Chorus agreed to acquire Air Tindi, Discovery Mining Services and aviation-related real estate in Yellowknife, Northwest Territories, from Clairvest Group and Clairvest Equity Partners IV for approximately $149 million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Canadian aviation holding company said the acquisition will strengthen its specialty aviation platform with passenger, cargo, medical evacuation and remote logistics services into Canada's North.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1"
+     },
+     {
+      "text": "Chorus Aviation operates an aviation, aerospace and defence platform with specialty aviation capabilities, while the businesses covered by the agreement provide passenger, cargo, medical evacuation and remote logistics services in Canada's North.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Air Tindi operates scheduled passenger and cargo flights, medical evacuation and specialty charter services, while DMS supports remote mining and exploration with camp, staffing, equipment and logistics services.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/"
+     },
+     {
+      "text": "Air Tindi and DMS generated approximately $115 million in revenue in the last 12 months ending October 2026, while Chorus said the transaction diversifies revenue and cash-flow sources without issuing equity.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/chorus-agrees-to-buy-air-tindi-discovery-mining-services-for-about-103-2m-64ae94d1"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CHRRF/pressreleases/9360181/chorus-aviation-agrees-to-acquire-air-tindi-and-discovery-mining-services-for-approximately-149-million/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "5f4f1edd8cf0": {
+   "acquirer": {
+    "name": "DuPont",
+    "role": "Acquirer / buyer",
+    "description": "DuPont de Nemours, Inc., commonly shortened to DuPont, is a company headquartered and organized in Delaware that produces products for the healthcare, water, construction and industrial markets. It was formed in 1802 by French-American chemist and industrialist Éleuthère Irénée d…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/DuPont",
+    "country": "France",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Packaging Firm Nelipak From Kohlberg",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "France"
+   ],
+   "sectors": [
+    "Healthcare & Pharma",
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "DuPont has agreed to acquire Packaging Firm Nelipak From Kohlberg.",
+     "price": "Figures quoted in the sources: $1.63 Billion · $1.6B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.63 Billion",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.6B",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   },
+   "_v": 13
   }
  }
 }
