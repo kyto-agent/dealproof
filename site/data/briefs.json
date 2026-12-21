@@ -14426,6 +14426,265 @@
     ]
    },
    "_v": 13
+  },
+  "78d2b66277f6": {
+   "acquirer": {
+    "name": "Werewolf Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Ambros Therapeutics",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Werewolf Therapeutics and Ambros Therapeutics have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Werewolf Therapeutics (HOWL) board approved a 1-for-16 reverse stock split effective December 28, 2026, in connection with its proposed merger with Ambros Therapeutics.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The Ambros merger is expected to close around December 28, subject to satisfaction or waiver of remaining closing conditions.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Werewolf signed the merger agreement with Ambros Therapeutics on August 21, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Related Reading: Werewolf Therapeutics And Ambros Therapeutics Announce Merger; Secure $150M Financing",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d4f0ed8c8016": {
+   "acquirer": {
+    "name": "Innovent",
+    "role": "Acquirer / buyer",
+    "description": "Innovent is a leading biopharmaceutical company founded in 2011 with the mission to empower patients worldwide with affordable, high-quality biopharmaceuticals.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Puhe Biopharma",
+    "role": "Target / seller",
+    "description": "Founded in 2021, Puhe Biopharma is a platform-based biotechnology company focused on small-molecule precision therapies, with differentiated innovation at its core.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma",
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Innovent has agreed to acquire Puhe Biopharma.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Innovent Biologics, Inc. (HKEX: 01801), a biopharmaceutical company dedicated to the R&D, manufacturing, and marketing of innovative drugs for...",
+    "overview_source": "PR Newswire",
+    "stake": "100% equity",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "100% equity",
+      "quote": "PALO ALTO, Calif. and SUZHOU, China, Dec. 20, 2026 /PRNewswire/ -- Innovent Biologics, Inc. (HKEX: 01801), a biopharmaceutical company dedicated to the R&D, manufacturing, and marketing of innovative drugs for oncology, autoimmunity, metabolism, cardiovascular diseases, ophthalmology, and other major diseases, announces that it will acquire 100% equity interest in Suzhou Puhe Biopharma Co., Ltd. ('Puhe Biopharma').",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The closing of the Transaction is subject to the satisfaction of customary closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction consideration comprises a cash payment of RMB1.5 billion, and future potential contingent payments linked to out-licensing revenues.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This strategic acquisition represents an important initiative for Innovent in the small-molecule precision therapy sector.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "Innovent will obtain an early-stage pipeline asset portfolio covering the RAS asset portfolio, key targets in synthetic lethality pathways, including PRMT5[1] and MAT2A, and other cutting-edge targets such as STAT6, as well as a differentiated small-molecule technology platform and an experienced small-molecule R&D team.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "The Transaction will also be strategically complementary to Innovent's advantageous large-molecule platform, enabling the Company to continue building a diversified and scalable therapeutic asset portfolio in oncology and chronic diseases.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "Upon completion of the transaction, Puhe's core R&D team will join Innovent in its entirety to continue advancing early-stage small-molecule discovery and optimization, fully powering the build-out of Innovent's small-molecule platform and consistently delivering high-quality innovation programs.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These statements are not a guarantee of future developments and are subject to risks, uncertainties and other factors, some of which are beyond Innovent's control and are difficult to predict.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "In 2025, Puhe Biopharma announced an agreement with Bayer, granting Bayer an exclusive global license to develop, manufacture and commercialize its PRMT5 inhibitor (PH020), reflecting recognition of Puhe's pipeline and R&D capabilities by an international pharmaceutical company.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "Founded in 2021, Puhe Biopharma is a platform-based biotechnology company focused on small-molecule precision therapies, with differentiated innovation at its core.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "Puhe Biopharma has established well-equipped CMC R&D facilities in Suzhou and R&D offices in Beijing and Shanghai.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "RAS asset portfolio, with the panRAS molecular glue PH033 about to submit an IND: RAS is a core target family in classical tumour signalling pathways and a key focus area for global oncology drug R&D.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "Synthetic lethality asset portfolio, with the PRMT5 inhibitor in Phase I clinical development and the MAT2A inhibitor at the IND-enabling stage: Synthetic lethality is an important R&D approach in precision oncology.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "text": "Innovent is a leading biopharmaceutical company founded in 2011 with the mission to empower patients worldwide with affordable, high-quality biopharmaceuticals.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
