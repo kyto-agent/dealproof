@@ -17475,6 +17475,222 @@
     "pages_read": []
    },
    "_v": 13
+  },
+  "8bc9dc9525a5": {
+   "acquirer": {
+    "name": "Caliber",
+    "role": "Acquirer / buyer",
+    "description": "Collision Works has built something special in South Louisiana, and that is a testament to the pride its teammates take in their work, their customers and one another,\" said Tom Sadler, senior vice president of Caliber Collision.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Louisiana company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Caliber has agreed to acquire Louisiana company.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition welcomes approximately 68 teammates and five collision repair centers in Metairie, Baton Rouge, Hammond, Harvey and Lafayette, Louisiana, to the Caliber family and strengthens Caliber's presence throughout South Louisiana.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html"
+     },
+     {
+      "text": "The acquisition brings together two companies with shared values and a commitment to caring for their customers, teammates and the communities they serve.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html"
+     },
+     {
+      "text": "Collision Works has built something special in South Louisiana, and that is a testament to the pride its teammates take in their work, their customers and one another,\" said Tom Sadler, senior vice president of Caliber Collision.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html"
+     },
+     {
+      "text": "The acquisition reflects Caliber's deliberate approach to growth, investing in communities where customers can benefit from the full Caliber family of automotive services, backed by a commitment to quality repairs done the right way, an outstanding customer experience, advanced repair technology and local community involvement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 1997, the Caliber portfolio of brands has grown to more than 1,800 centers nationwide and features a full range of complementary automotive services, including Caliber Collision, the nation's largest auto collision repair provider across 44 states, Caliber Auto Glass for glass repair and replacement, and Caliber Fleet Solutions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "60691fbdbc0c": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Hugging Face",
+    "role": "Target / seller",
+    "description": "Hugging Face, Inc., is an American company based in New York City. Its online platform allows users to share datasets and machine learning models.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Hugging_Face",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Hugging Face is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $13 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dec 21 : Democratic US Senator Elizabeth Warren on Monday called on the Department of Justice to \"closely scrutinize\" Nvidia's $12.93 billion acquisition of Hugging Face, warning the deal could further entrench the AI chipmaker's dominance.• \"NVIDIA already dominates the AI chip market,\" Warren wrote on X.",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$13 billion",
+      "quote": "",
+      "source": "The Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/business/article318673280.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Hugging Face CEO Clement Delangue pushed back on X, saying Nvidia had committed to keeping the platform neutral and open in an SEC filing, adding that the acquisition had already faced nearly four months of intense scrutiny",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Nvidia expects the acquisition to close in the first half of 2027",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+     }
+    ],
+    "details": [
+     {
+      "text": "Dec 21 : Democratic US Senator Elizabeth Warren on Monday called on the Department of Justice to \"closely scrutinize\" Nvidia's $12.93 billion acquisition of Hugging Face, warning the deal could further entrench the AI chipmaker's dominance.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "133c2679d7de": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Senate Democrat Cantwell raises concerns about proposed US railroad merger",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "The STB is reviewing the deal amid opposition from rival railroads and state attorneys general, and is investigating comments by Union Pacific's CEO about retaliatory pricing.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Senator Maria Cantwell has asked the STB to assess whether the merger is good for Washington, as well as for the railroad industry and employees.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685506-incoming-senate-commerce-chair-raises-concerns-over-union-pacific-norfolk-southern-merger"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685506-incoming-senate-commerce-chair-raises-concerns-over-union-pacific-norfolk-southern-merger"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
