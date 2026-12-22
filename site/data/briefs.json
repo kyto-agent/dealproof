@@ -18717,6 +18717,2248 @@
     ]
    },
    "_v": 13
+  },
+  "c6cac5185b98": {
+   "acquirer": {
+    "name": "Apollo Funds",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Strategic Minority Interest in Silicon Ranch",
+    "role": "Target / seller",
+    "description": "Founded in 2011 and headquartered in Nashville, Silicon Ranch develops, owns and operates utility-scale solar and battery storage projects, with more than 8.5 gigawatts contracted, under construction or operating through more than 200 projects across the US and Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Apollo Funds has agreed to acquire Strategic Minority Interest in Silicon Ranch.",
+     "price": "Figures quoted in the sources: $1.5 Billion. Stake covered: Minority Interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Global alternative investment manager Apollo announced an agreement by Apollo-managed funds to acquire Shell's interest in U.S.-based renewable energy, carbon, and battery storage solutions provider Silicon Ranch, with the transaction valued at $1.46 billion. Founded in 2011, Nashville, Tennessee-based Silicon Ranch is one of the largest independent power producers (IPP) in the U.S. The company […]",
+    "overview_source": "ESG Today",
+    "stake": "Minority Interest",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.5 Billion",
+      "quote": "",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Transaction value",
+      "value": "$1.46 billion",
+      "quote": "Global alternative investment manager Apollo announced an agreement by Apollo-managed funds to acquire Shell's interest in U.S.-based renewable energy, carbon, and battery storage solutions provider Silicon Ranch, with the transaction valued at $1.46 billion.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "Subject to customary regulatory approvals, the transaction is expected to close in the first half of 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "National Bank of Canada served as financial advisor and Latham & Watkins served as legal counsel to the Apollo Funds.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "CIP Acquires 50% Stake in 1.4 GW Scottish Offshore Wind Project from SSE",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Founded in 2011 and headquartered in Nashville, Silicon Ranch develops, owns and operates utility-scale solar and battery storage projects, with more than 8.5 gigawatts contracted, under construction or operating through more than 200 projects across the US and Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "Built on deep relationships with utilities, electric cooperatives and local communities, the Company pioneered utility-scale solar in multiple markets across the Southeast and remains a market leader throughout the region, with long-term contracts in markets where electricity demand is growing rapidly.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "Population growth, industrial reshoring and digital infrastructure are accelerating demand for power across the Southeast, and we believe Silicon Ranch is well-positioned to help meet that demand with its scaled, contracted portfolio and growing pipeline.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "We are excited to join Silicon Ranch's other long-term partners in helping drive more reliable power and storage solutions to utility customers across the region.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Upon closing, Apollo Funds are expected to be the Company's largest shareholder.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "Upon the closing of the transaction, anticipated in the first half of 2027, Apollo funds are expected to become the largest shareholder in Silicon Ranch.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/"
+     }
+    ],
+    "details": [
+     {
+      "text": "Since inception, Silicon Ranch has developed, owned and operated every project in our portfolio - a disciplined business model grounded in responsible stewardship of the land we own and strengthened by strategic partners who share our long-term perspective,\" said Reagan Farr, Co-Founder, President and CEO of Silicon Ranch.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "As of September 30, 2026, Apollo had approximately $1.07 trillion of assets under management.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "The company is one of the largest independent power producers in the US, with a portfolio that includes more than 8.5 gigawatts of solar and battery storage systems that are contracted, under construction, or operating across the US and Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "Silicon Ranch owns and operates every project in its portfolio and has maintained an unrivalled track record of project execution.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "Silicon Ranch has the largest wholly owned agrivoltaics portfolio in the country under Regenerative Energy®, its nationally recognized agribusiness and holistic approach to project design, construction, and land stewardship.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "text": "Founded in 2011, Nashville, Tennessee-based Silicon Ranch is one of the largest independent power producers (IPP) in the U.S. The company owns and operates utility-scale solar and battery storage projects, with an 8.5 GW portfolio, including 4.5 GW operating and 4 GW contracted or under construction, spanning more than 200 projects across the US and Canada.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html"
+     },
+     {
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d08396a81fdf": {
+   "acquirer": {
+    "name": "Bridge Green Upcycle",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Ampersand Power Systems",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Bridge Green Upcycle has agreed to acquire Ampersand Power Systems.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Bridge Green Upcycle (\"Bridge Green\"), a waste-to-value company that converts used lithium-ion batteries into second-life energy storage...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$500 million",
+      "quote": "In September, the company signed a lithium carbonate agreement with Hartree Partners valued at more than $500 million.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition further enhances Bridge Green's current AI-based technology to augment the seamless integration of different types of used batteries into one safe, efficient energy storage system for data center and C&I applications; SER Capital Partners joins the cap table as a new investor.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     },
+     {
+      "text": "The technology advances Bridge Green's efforts to enable batteries of different makes, capacities and ages to orchestrate and operate together safely as one energy storage system serving customers.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     },
+     {
+      "text": "SER Capital Partners, a private equity firm focused on businesses driving North American industrial sustainability, received an equity position in Bridge Green as part of the transaction.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     },
+     {
+      "text": "The International Energy Agency expects data centers alone to roughly double their electricity use between 2025 and 2030, and in the United States they are on track to drive almost half the growth in power demand.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "As part of the acquisition, Bridge Green becomes a shareholder in Enodam Co., Ltd., a South Korean developer of battery management system (BMS) technology, and gains the ability to integrate and commercialize Enodam's technology in North America.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Bridge Green already prequalifies used batteries with its patented AI-based state-of-health model, which estimates how much useful life each battery has left, and runs its systems on its own BMS.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     },
+     {
+      "text": "In December 2026, it inaugurated a new second-life battery facility in Chennai, India, with the capacity to process 100 MWh of batteries per year.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     },
+     {
+      "text": "Bridge Green and Hartree Announce Transformational $500 Million+ Agreement for Recycled Lithium to Strengthen Domestic Critical Mineral Supply Chains",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/bridge-green-upcycle-acquires-ampersand-133000457.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "eedc381faa4e": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "MarketAxess Common Stock",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "MarketAxess Common Stock is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "The aggregate cash consideration payable to the former holders of MarketAxess Common Stock pursuant to the Merger was approximately $5.9 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "As previously announced on November 24, 2026, Colibri proposes to acquire all the issued and outstanding shares of Cobre 4H S.A. de C.V., the Mexican subsidiary of MAI holding the projects, through the issuance of 20,000,000 common shares of Colibri, with no cash acquisition consideration.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Completion remains subject to satisfactory due diligence, execution of definitive agreements, required board and shareholder approvals, final TSXV acceptance and satisfaction of other applicable closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "On December 18, 2026, pursuant to the Merger Agreement, Merger Sub merged with and into MarketAxess (the \"Merger\"), with MarketAxess continuing as the surviving corporation and as a wholly owned subsidiary of ICE.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "Except as otherwise provided in the Merger Agreement, each ICE Option and ICE RSU remains subject to the same terms and conditions applicable immediately prior to the Effective Time, and any accumulated but unpaid dividend equivalent rights with respect to each MarketAxess RSU became accumulated but unpaid dividend equivalent rights with respect to the corresponding ICE RSU.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "Following the Effective Time, no such Director RSU that was outstanding immediately prior to the Effective Time remains outstanding and each former holder of any such Director RSU has ceased to have any rights with respect thereto, except the right to receive the consideration in accordance with the terms and conditions set forth in the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "In connection with the completion of the Merger, all outstanding obligations under the Amended and Restated Credit Agreement, dated as of February 4, 2026, among MarketAxess Holdings Inc., the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent, were repaid in full, the commitments thereunder were terminated and all guarantees thereunder were released.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "At the Effective Time, each outstanding performance-based restricted stock unit in respect of MarketAxess Common Stock (a \"MarketAxess PSU\") was converted into an ICE RSU.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "At or prior to the Effective Time, ICE reserved for future issuance a number of shares of ICE Common Stock at least equal to the number of shares of ICE Common Stock subject to ICE Options and ICE RSUs as a result of the actions contemplated by the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "ICE intends to file with the SEC a registration statement on Form S-8 with respect to the shares of ICE Common Stock subject to such ICE Options and ICE RSUs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "These forward-looking statements are subject to risks and uncertainties that may cause actual results to differ materially from those projected.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "Targeting completion of a new PEA in 2027: Following completion of the Transaction, Colibri intends to establish current mineral resources and complete a new PEA incorporating modern development alternatives and current economic inputs, subject to satisfactory technical results and available funding.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The foregoing description of the Merger Agreement and the Merger does not purport to be complete and is qualified in its entirety by reference to the Merger Agreement, which was filed as Exhibit 2.1 to ICE's Current Report on Form 8-K filed with the SEC on July 30, 2026, and is incorporated herein by reference.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "Agreement and Plan of Merger, dated as of July 29, 2026, among MarketAxess Holdings Inc., Intercontinental Exchange, Inc. and Igloo Merger Sub II, Inc. (incorporated by reference to Exhibit 2.1 to ICE's Current Report on Form 8-K filed with the SEC on July 30, 2026).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "text": "The Company is also advancing the legal, financial and regulatory work required to satisfy the remaining conditions of the Transaction and obtain disinterested shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html"
+     },
+     {
+      "text": "Upon completion of the Transaction, Mining Americas would become a new Control Person of Colibri, holding approximately 35.2% of the Company's outstanding common shares, assuming no intervening share issuances, and would have the right to nominate two members of Colibri's proposed six-member Board of Directors.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html"
+     },
+     {
+      "text": "There can be no assurance that the Transaction will be completed as proposed or at all.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html"
+     },
+     {
+      "text": "There can be no assurance that the Transaction will be completed, current mineral resources will be established, anticipated development benefits will be demonstrated or the Company's objectives will be achieved within the targeted timeframe.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-receives-tsx-venture-exchange-142100805.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "dbeb7c3f8f55": {
+   "acquirer": {
+    "name": "Arcline Investment Management for Approximately",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Sifco",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Arcline Investment Management for Approximately has completed its acquisition of Sifco.",
+     "price": "Figures quoted in the sources: $230 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$230 million",
+      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$32.34 per share, in cash",
+      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "90%",
+      "quote": "Under the terms of the agreement, SIFCO stockholders will receive $32.34 per share in cash, representing a premium of approximately 90% to SIFCO's 30-day VWAP of $17.02 as of December 18, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "32.34 shares",
+      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The transaction is expected to close by the end of March 2027, subject to the satisfaction of customary closing conditions, including approval by SIFCO stockholders and the receipt of required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "The definitive proxy statement will be sent to the stockholders of the Company seeking their approval of the Transaction and other related matters.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Lincoln International LLC is serving as SIFCO's exclusive financial advisor and Benesch, Friedlander, Coplan & Aronoff LLP (\"Benesch\") is serving as legal advisor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The definitive agreement follows the comprehensive strategic alternatives review undertaken by SIFCO's Board of Directors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "The SIFCO Board has unanimously approved the agreement and recommends that SIFCO stockholders vote their shares to approve the transaction and adopt the merger agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "As per the terms of the deal, expected to close by the end of March 2027, SIFCO stockholders will receive $32.34 per share in cash.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This transaction marks an exciting milestone for SIFCO and is a testament to the dedication of our talented team and the exceptional business we have built together,\" said George Scherff, Chief Executive Officer of SIFCO.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Arcline's long-term investment philosophy, deep understanding of our end markets, and commitment to our growth make them an ideal partner for SIFCO's next chapter.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "With Arcline's support, we look forward to accelerating investment in our people and capabilities to deliver excellence for our customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "We are excited to partner with the SIFCO team to address growing customer demand through continued investment in their capacity, technology and talent.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In consultation with management and its financial and legal advisors, the SIFCO Board considered a range of potential alternatives to ensure the Company is best positioned for continued success and to maximize stockholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "This transaction is not subject to any financing contingency.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "As such, they are \"forward-looking statements\" within the meaning of Section 27A of the Securities Act, and Section 21E of the Exchange Act, and are subject to the safe harbor created thereby under the Private Securities Litigation Reform Act of 1995.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "We have based these forward-looking statements on our current expectations, and these statements are subject to known and unknown risks, uncertainties and assumptions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "SIFCO will further strengthen our growing portfolio of casting and forging businesses, which includes American Casting Company and Thompson Aluminum Company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Silk and certain of his affiliated shareholders, who collectively own 805,969 shares of SIFCO common stock, have entered into a Voting Agreement (\"Voting Agreement\") under which they have agreed to vote their shares in favor of the transaction and against any competing proposal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "The Voting Agreement will terminate in certain circumstances, including upon termination of the agreement or a change in the SIFCO Board's recommendation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Arcline Investment Management is a private investment firm with over $30 billion in assets under management.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Google To Pay $1 Bln To Settle FTC Children's Privacy Charges; Agrees For AI-free Search",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "8d3b81b1cd98": {
+   "acquirer": {
+    "name": "AAR",
+    "role": "Acquirer / buyer",
+    "description": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "controlling",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AAR has completed its acquisition of controlling.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the...",
+    "overview_source": "PR Newswire",
+    "stake": "controlling interest",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$4.0 billion",
+      "quote": "AAR previously announced on September 28, 2026 that it had entered into a definitive agreement to acquire a controlling interest in MRO Holdings at an implied enterprise value of $4.0 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$945 million",
+      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$135 per share",
+      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "20%",
+      "quote": "EBITDA margins to 19% to 20% over the next three to four years.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "135 shares",
+      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "controlling interest",
+      "quote": "Wood Dale, Illinois - AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "10,000 team members",
+      "quote": "We are excited to welcome the more than 10,000 team members from MRO Holdings to AAR, and I look forward to all that we can achieve together.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "20 countries",
+      "quote": "AAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AAR has the option to acquire the remaining 35% ownership interest in MRO Holdings, with 5% exercisable at any time and the remaining 30% exercisable in three equal tranches of 10% on the second, third, and fourth anniversaries of the closing of the initial acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction expands and strengthens AAR's leading aviation aftermarket platform and creates significant additional growth opportunities across AAR's core Parts, Repair, and Software activities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "The combination of AAR's Airframe MRO operations and MRO Holdings creates a significant heavy maintenance footprint across the Americas and brings industry leading quality and efficiency to a vital part of the aviation aftermarket.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "This scale, along with planned expansions, allows us to support additional heavy maintenance customers in the Americas but also pursue new customers in Europe, the Middle East, and Asia for service in the Americas.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The forward-looking statements included herein are subject to risks and uncertainties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The cash portion of the transaction was financed with proceeds from AAR's previously announced offerings of $955 million of 7.125% senior notes and $960 million of 7.375% senior notes, approximately $230 million of proceeds from a private investment in public equity (PIPE) offering, and borrowings under AAR's amended revolving credit facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "AAR expects to achieve approximately $75 million of run-rate cost synergies by the end of its fiscal year ending May 31, 2030.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "Headquartered in the Chicago area, AAR supports commercial and government customers through three primary operating segments: Parts Supply; Repair, Engineering, and Software; and Government Solutions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "WOOD DALE, Ill., Dec. 22, 2026 /PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     },
+     {
+      "text": "About AARAAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     },
+     {
+      "text": "AAR signs multi-year radome repair agreement with Airbus Avionics",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "56a22b68e2c1": {
+   "acquirer": {
+    "name": "Infleqtion",
+    "role": "Acquirer / buyer",
+    "description": "Quantum RF is the first fundamental shift in how we detect radio signals in decades, and it will transform the systems that connect and protect the world,\" said Matthew Kinsella, CEO of Infleqtion.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Rydberg Technologies",
+    "role": "Target / seller",
+    "description": "Based in Ann Arbor, Michigan, Rydberg Technologies develops advanced quantum sensing and measurement systems, high-precision atomic and optical devices, and subsystem hardware for research, government, and commercial applications.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Infleqtion has agreed to acquire Rydberg Technologies.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Infleqtion (INFQ) has entered into a definitive agreement to acquire Rydberg Technologies. Based in Ann Arbor, Michigan, Rydberg Technologies develops advanced quantum sensing and measurement systems, high-precision atomic and optical devices, and subsystem hardware for research, government, and commercial applications.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The companies expect the transaction to close in 2027, subject to required regulatory approvals and other closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Infleqtion (INFQ) has entered into a definitive agreement to acquire Rydberg Technologies.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724975/infleqtion-to-acquire-rydberg-technologies.aspx"
+     },
+     {
+      "text": "LOUISVILLE, Colo., December 22, 2026--(BUSINESS WIRE)--Infleqtion (NYSE: INFQ), a global leader in quantum computing and quantum sensing powered by neutral atoms, today announced that it has entered into a definitive agreement to acquire Rydberg Technologies Inc. of Ann Arbor, Michigan.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition will expand Infleqtion's U.S. presence to Michigan.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724975/infleqtion-to-acquire-rydberg-technologies.aspx"
+     },
+     {
+      "text": "In pre-market trading on NYSE, Infleqtion shares are down 4.65 percent to $9.95.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724975/infleqtion-to-acquire-rydberg-technologies.aspx"
+     },
+     {
+      "text": "Expands Infleqtion's quantum RF portfolio with precision measurement instruments, RF imaging and compact laser systems",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     },
+     {
+      "text": "Anderson, Ph.D., to lead Infleqtion's expanded quantum RF business following closing",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Infleqtion Wins £14 Mln UK Contract To Build Next-Generation 1,000-Qubit Quantum Computer",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724975/infleqtion-to-acquire-rydberg-technologies.aspx"
+     },
+     {
+      "text": "In October, the U.K. government awarded Infleqtion £9 million (approximately $12 million) to advance its Quantum Spectrum technology for determining the direction of incoming radio signals, with applications ranging from national security to emergency response and critical infrastructure protection.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     },
+     {
+      "text": "Infleqtion's sensing portfolio spans optical clocks, inertial sensors, gravity gradiometers, and RF receivers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     },
+     {
+      "text": "They will continue to operate independently until closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     },
+     {
+      "text": "With a product portfolio spanning quantum computers, quantum optical clocks, RF receivers, and inertial sensors, Infleqtion's full-stack approach combines high-performance hardware with the company's proprietary Superstaq quantum computing software platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724975/infleqtion-to-acquire-rydberg-technologies.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-acquire-rydberg-technologies-accelerating-130000972.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "342d39fba666": {
+   "acquirer": {
+    "name": "Aditya Birla Group",
+    "role": "Acquirer / buyer",
+    "description": "Aditya Birla Renewables Limited (ABRen), a subsidiary of Grasim Industries, completed the acquisition of 100 per cent of the equity shares and securities of Solenergi Power Private Limited, which owns the Sprng Energy group of companies, from Shell Overseas Investment B.V., a wholly owned subsidiary of Shell plc, the company said on Tuesday.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF Erneuerbare Energien Fabrik GmbH",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aditya Birla Group has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
+     "price": "Figures quoted in the sources: ₹17,200 crore · Rs 17,200-cr. Stake covered: 70% stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "70% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 17,200-cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "₹17,200 crore",
+      "quote": "The transaction, which was announced on July 13, 2026, valued Sprng Energy at an enterprise value of ₹17,200 crore.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "It has been funded through a combination of debt financing and equity capital from Grasim Industries Limited and funds managed by Global Infrastructure Partners, a part of BlackRock.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "₹245.71 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": true,
+      "note": "DealProof calculation: ₹17,200 crore quoted for a 70% stake, divided by 70% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html"
+     },
+     {
+      "text": "Bandhan Financial Services eyes IPO in 2027 after shelving stake sale plans",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "3aefc67e7008": {
+   "acquirer": {
+    "name": "Inventus",
+    "role": "Acquirer / buyer",
+    "description": "Inventus Mining Corp. is a Canadian mineral exploration and development company focused on the Sudbury mining district in Ontario, Canada. The Company's key strategic shareholders include Rob McEwen, Eric Sprott, McEwen Inc. (NYSE: MUX) (TSX: MUX), and Inventus insiders, who together hold approximately 52% of the Company. The Qualified Person responsible for the technical content of this news release is Wesley Whymark, P.Geo., who has reviewed and approved the",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Inventus has completed its acquisition of Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "TORONTO, Ontario - December 22, 2026 - Leads & Copy - Inventus Mining Corp. announced today it has finalized the acquisition of a 100% stake in the Belfast-Teck Mag property, which includes the historical high-grade Golden Rose Gold Mine. The acquisition was made from Conquest Resources Limited...",
+    "overview_source": "Yahoo Finance",
+    "stake": "100% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "100% stake",
+      "quote": "TORONTO, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Inventus Mining Corp. (\"Inventus\" or the \"Company\") (TSXV: IVS) (OTC: GNGXF) is pleased to announce that it has completed the acquisition of a 100% interest in the Belfast-Teck Mag property package, including the historic high-grade Golden Rose Gold Mine (\"Golden Rose\") from Conquest Resources Limited (\"Conquest\") (TSXV: CQR).",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "In consideration for the acquisition, Inventus issued 8,000,000 common shares to Conquest and granted a 2.0% net smelter return royalty on mining claims that were free of an existing royalty.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "TORONTO, Ontario - December 22, 2026 - Leads & Copy - Inventus Mining Corp. announced today it has finalized the acquisition of a 100% stake in the Belfast-Teck Mag property, which includes the historical high-grade Golden Rose Gold Mine.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition expands the Company's regional land position to 681 square kilometres (Figure 1).",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "Just 14 km up the road from Pardo, Golden Rose gives us a high-grade historic resource, underground infrastructure and potential to expand the gold system with drilling.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "Strategic location: Golden Rose and Pardo are connected by 14 kilometres of provincial highway, providing opportunities to share personnel, equipment and exploration infrastructure.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "Inventus believes considerable potential remains to expand the known footprint of gold mineralization, particularly below the historic mine workings and along the approximately 2.2-kilometre strike length of the prospective iron formation.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Significant historical gold endowment*: A 1985 historical estimate reported 2,483,200 short tons grading 0.242 oz Au/short ton, equivalent to approximately 2.25 million tonnes grading 8.30 g/t gold and containing 600,900 ounces of gold(1).*A qualified person has not completed sufficient work to classify the historical estimate as a current mineral resource or mineral reserve.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "Existing mine infrastructure: Historical infrastructure includes a shaft, a decline ramp extending to approximately 200 metres vertical depth, seven underground levels and a previously permitted tailings facility.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "Inventus retains the right to buy back 0.5% of the royalty for CAD$1 million.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "Bulk Sampling: Inventus has completed hauling the approximately 10,000-tonne Trench 1 North bulk sample to McEwen Inc.'s Stock Mill near Timmins, Ontario.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "Hauling resumed in November following provincial approval for the Stock Mill to deposit tailings from the remaining approximately 30,000 tonnes of material under Pardo's advanced exploration bulk sampling program (see news release Nov. 25, 2026).",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "text": "The estimate will incorporate the completed Phase 2 drilling program and represent an important milestone in evaluating the scale of the Pardo gold system and advancing the Company's development strategy.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d4259aeafca1": {
+   "acquirer": {
+    "name": "Advantage Services Group",
+    "role": "Acquirer / buyer",
+    "description": "Advantage Services Group is a residential services platform specializing in HVAC, plumbing, and electrical services across Oregon, California, Colorado, Virginia, and Maryland.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Cool Breeze",
+    "role": "Target / seller",
+    "description": "Established in 1981, Cool Breeze Heating & Air Conditioning is a Gaithersburg, Maryland-based provider of HVAC and plumbing services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Advantage Services Group has agreed to acquire Cool Breeze.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Advantage Services Group (\"ASG\"), a growing residential services platform, announced its acquisition of Cool Breeze Heating & Air Conditioning...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Acquisition marks ASG's entry into Maryland and strengthens its growing presence in the Mid-Atlantic region.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+     },
+     {
+      "text": "GAITHERSBURG, Md., Dec. 21, 2026 /PRNewswire/ -- Advantage Services Group (\"ASG\"), a growing residential services platform, announced its acquisition of Cool Breeze Heating & Air Conditioning (\"Cool Breeze\"), effective November 9, 2026.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+     },
+     {
+      "text": "The Gaithersburg-based company has built its reputation on technical expertise, quality workmanship, and dependable customer care.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+     },
+     {
+      "text": "Cool Breeze joins Brooks Heating & Air under the regional leadership of Brad Fletcher, expanding ASG's Mid-Atlantic operations into the greater Washington, D.C. metropolitan area.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "With this acquisition, Advantage Services Group expands its operations to five states, further diversifying its geographic portfolio and strengthening its position as a national residential services provider.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+     },
+     {
+      "text": "Through its family of locally operated brands, ASG invests in employee development, technical excellence, and exceptional customer experiences.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/advantage-services-group-expands-mid-211000848.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "624fb066a92c": {
+   "acquirer": {
+    "name": "Crystal Crop",
+    "role": "Acquirer / buyer",
+    "description": "Quoting Ankur Aggarwal, Executive Chairman and Managing Director of Crystal Crop Protection Ltd, the statement said the acquisition of FMC India is a significant strategic milestone for Crystal and an important step towards building a stronger, more integrated and innovation-led crop solutions company.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Food & Agriculture"
+    ]
+   },
+   "target": {
+    "name": "FMC India",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Food & Agriculture"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Food & Agriculture"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Crystal Crop has completed its acquisition of FMC India.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Crystal Crop completes FMC India acquisition, boosting its crop protection portfolio, innovation, and pan-India capabilities with FMC's brands and team.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Premium",
+      "value": "5%",
+      "quote": "The company maintains its guidance to outpace the broader market, projecting growth 4% to 5% above the industry average.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/crystal-crop-branded-revenue-growth-fmc-india-acquisition-alpha-article-20058695.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "It follows the definitive agreement signed between both companies on May 7, and follows the fulfilment of the necessary closing conditions and receipt of regulatory approvals",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "₹1,450 crore",
+      "quote": "Crystal Crop Protection expects its branded crop protection revenue to nearly double in the medium term following its ₹1,450 crore acquisition of FMC India, according Executive Chairman and MD, Ankur Aggarwal.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/crystal-crop-branded-revenue-growth-fmc-india-acquisition-alpha-article-20058695.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Crystal Crop Protection Ltd on Monday announced the completion of its acquisition of FMC India Pvt Ltd. The acquisition follows the definitive agreement signed between FMC Corporation and Crystal Crop Protection Ltd on May 7, 2026, and was completed following the fulfilment of the necessary closing conditions and receipt of regulatory approvals.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "India's core infrastructure sector growth rises 4.5% in November",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     },
+     {
+      "text": "A media statement said the acquisition strengthens Crystal's crop protection business with FMC India's established product portfolio, recognised brands, technical expertise and experienced workforce.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     },
+     {
+      "text": "It further enhances Crystal's integrated capabilities across crop protection, seeds, research and development, manufacturing and pan-India distribution.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     },
+     {
+      "text": "The addition of FMC India's formulation facility and research and development farms in Gujarat will further strengthen Crystal's innovation and product development capabilities.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "FMC India brings an established portfolio of brands, innovative technologies, strong market relationships and, most importantly, an experienced team that complements our existing strengths.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     },
+     {
+      "text": "Our focus will remain on strengthening our product portfolio, expanding access to differentiated crop protection solutions and delivering greater value to Indian farmers and our channel partners.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     },
+     {
+      "text": "FMC India generated over $100 million, or roughly ₹800 crore to ₹900 crore, in sales during the first nine months of the current fiscal year.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/crystal-crop-branded-revenue-growth-fmc-india-acquisition-alpha-article-20058695.htm"
+     },
+     {
+      "text": "Integrating these operations is expected to expand Crystal's current EBITDA margin of approximately 15% by 100 to 150 basis points.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/crystal-crop-branded-revenue-growth-fmc-india-acquisition-alpha-article-20058695.htm"
+     },
+     {
+      "text": "To finance the transaction, the company utilised 75% bank debt and 25% internal accruals.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/crystal-crop-branded-revenue-growth-fmc-india-acquisition-alpha-article-20058695.htm"
+     },
+     {
+      "text": "Crystal Crop targets 4-5% higher growth than industry despite weak Rabi season",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/crystal-crop-branded-revenue-growth-fmc-india-acquisition-alpha-article-20058695.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece"
+     },
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/companies/crystal-crop-branded-revenue-growth-fmc-india-acquisition-alpha-article-20058695.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "2286334d85cf": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Merger Transaction Expected to Close on January 1, 2027",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Consideration",
+      "value": "All stock",
+      "quote": "Houston, TX and New York, NY - December 21, 2026 - Corebridge Financial, Inc. (NYSE: CRBG) (\"Corebridge Financial\") and Equitable Holdings, Inc. (NYSE: EQH) (\"Equitable Holdings\") today announced that they have received all required approvals and consents to complete their previously announced all-stock merger (the \"Transaction\"), as described in the March 2026 Merger Announcement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "January 1, 2027",
+      "quote": "The Transaction is expected to close on January 1, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Equitable Holdings, Inc. (NYSE: EQH) is a leading financial services holding company comprised of complementary and well-established businesses, Equitable, AllianceBernstein and Equitable Advisors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     },
+     {
+      "text": "Founded in 1859, Equitable provides retirement and protection strategies to individuals, families and small businesses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Such forward-looking statements are subject to known and unknown risks, uncertainties, assumptions and other factors that may cause the actual results, level of activity, performance or achievements to be materially different from those expressed or implied by such forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "With more than $380 billion in assets under management and administration as of September 30, 2026, Corebridge Financial is one of the largest providers of retirement solutions and insurance products in the United States.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     },
+     {
+      "text": "Equitable Holdings has $1.2 trillion in assets under management and administration (as of 9/30/2026) and more than 5 million client relationships globally.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/eh260867375_ex9901.htm"
+     },
+     {
+      "source": "Financial Times",
+      "url": "https://markets.ft.com/data/announce/full?dockey=600-202612210645BIZWIRE_USPRX____20261221_BW004962-1"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "4a8bccd63a9e": {
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Figures quoted in the sources: $38 billion · £29.1 B · $37B · $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "British tobacco firm Imperial Brands PLC (IMBBY.PK, IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$38 billion",
+      "quote": "",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/altria-japan-tobacco-submit-fourth-sweetened-bid-uks-imperial-brands-2026-12-21/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£29.1 B",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$37B",
+      "quote": "",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/altria-japan-tobacco-submit-fourth-sweetened-bid-uks-imperial-brands-2026-12-21/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "£38.50",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "£38 per share",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "27%",
+      "quote": "This represents a slightly over 27% premium to Imperial's closing price on November 25, before Altria confirmed its takeover interest.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "British tobacco firm Imperial Brands PLC (IMBBY.PK,IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc. (MO), acting together with Japan Tobacco Inc. (JAPAY.PK,JAPAF.PK,2914.T), as significantly undervaluing the company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "38 shares",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The cash Proposal reflects a further modest increase of 1.3 percent in per share value against the just previous proposal.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "The latest proposal values Imperial Brands at £29.1 billion ($37.2 billion), with the buyers offering £38.50 in cash per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Including permitted dividend payments, shareholders could receive up to £39.77 per share, representing a 31% premium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Meanwhile, Jefferies said Altria could consider divesting its stake in Anheuser-Busch InBev (BUD) to help finance the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "John Rishton, the Chair of Imperial Brands, said, \"We have considered this latest Proposal carefully and constructively, but it does not reflect the value of Imperial Brands or the strength of a strategy that is delivering, and will continue to deliver, returns for our shareholders.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "Stifel previously estimated the acquisition could generate around $200 million in synergies for Altria, while strengthening its international presence and smoke-free product portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Board is considering the latest proposal with its advisers and is clear in its duty of aiming to maximize shareholder value,\" Imperial's statement read.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The new offer represents a premium of 27.1 percent to Imperial Brands' closing share price of £30.30 on November 25, the last business day before the offer period began.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "In the overnight activity on the NYSE, Altria shares were gaining around 0.62 percent, trading at $76.27, after closing Monday's regular trading 0.77 percent lower.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "00d7fc0e3999": {
+   "acquirer": {
+    "name": "Bass Pro Shops Parent",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Sportsman's Warehouse",
+    "role": "Merger partner",
+    "description": "Sportsman's Warehouse is an American outdoor sporting goods retailer which operates 140 stores in 32 states across the United States.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Sportsman's_Warehouse",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Bass Pro Shops Parent and Sportsman's Warehouse have agreed to merge.",
+     "price": "Figures quoted in the sources: $2.58M · $101.21 M · $691.89 M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Sportsman's Warehouse Holdings, Inc. (SPWH): $2.58Market Cap: $101.21 MDeal Value: $691.89 MSportsman's Warehouse, a hunting and outdoor sporting goods...",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.58M",
+      "quote": "Sportsman's Warehouse Holdings, Inc. (SPWH): $2.58Market Cap: $101.21 MDeal Value: $691.89 MSportsman's Warehouse, a hunting and outdoor sporting goods retailer, entered into a merger agreement on December 14, 2026, to be acquired by Great American Outdoors Group, the parent company of Bass Pro Shop ...",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6374609-second-time-s-the-charm-with-sportsman-s-warehouse-merger-arbitrage-mondays",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$101.21 M",
+      "quote": "Sportsman's Warehouse Holdings, Inc. (SPWH): $2.58Market Cap: $101.21 MDeal Value: $691.89 MSportsman's Warehouse, a hunting and outdoor sporting goods retailer, entered into a merger agreement on December 14, 2026, to be acquired by Great American Outdoors Group, the parent company of Bass Pro Shop ...",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6374609-second-time-s-the-charm-with-sportsman-s-warehouse-merger-arbitrage-mondays",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$691.89 M",
+      "quote": "Sportsman's Warehouse Holdings, Inc. (SPWH): $2.58Market Cap: $101.21 MDeal Value: $691.89 MSportsman's Warehouse, a hunting and outdoor sporting goods retailer, entered into a merger agreement on December 14, 2026, to be acquired by Great American Outdoors Group, the parent company of Bass Pro Shop ...",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6374609-second-time-s-the-charm-with-sportsman-s-warehouse-merger-arbitrage-mondays",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$119 million",
+      "quote": "Great American Outdoors Group, the parent company of Bass Pro Shops and Cabela's, has agreed to acquire Sportsman's Warehouse Holdings Inc. for approximately $119 million, renewing an effort to consolidate the outdoor sporting goods retail industry, according to Wired2Fish.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$3.05 per share, in cash",
+      "quote": "Under the agreement, Sportsman's Warehouse shareholders would receive $3.05 per share in cash, about 83% below the $18 per share offered in a proposed acquisition announced in 2020 that was subsequently abandoned amid federal antitrust scrutiny.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "3.05 shares",
+      "quote": "Under the agreement, Sportsman's Warehouse shareholders would receive $3.05 per share in cash, about 83% below the $18 per share offered in a proposed acquisition announced in 2020 that was subsequently abandoned amid federal antitrust scrutiny.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The agreement includes a $15 million reverse termination fee payable by the buyer if antitrust intervention prevents the transaction from proceeding, Wired2Fish reported, citing Nasdaq.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Termination fee",
+      "value": "$15 million",
+      "quote": "The agreement includes a $15 million reverse termination fee payable by the buyer if antitrust intervention prevents the transaction from proceeding, Wired2Fish reported, citing Nasdaq.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Sportsman's Warehouse Holdings, Inc. (SPWH): $2.58Market Cap: $101.21 MDeal Value: $691.89 MSportsman's Warehouse, a hunting and outdoor sporting goods retailer, entered into a merger agreement on December 14, 2026, to be acquired by Great American Outdoors Group, the parent company of Bass Pro Shop ...",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6374609-second-time-s-the-charm-with-sportsman-s-warehouse-merger-arbitrage-mondays"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Sportsman's Warehouse Chairman Richard McBee said the board evaluated several strategic options before unanimously endorsing the transaction, according to Wired2Fish.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Shares of Sportsman's Warehouse climbed 96.5% to $2.73 in extended trading on Dec. 14, Wired2Fish reported, citing The Wall Street Journal.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     },
+     {
+      "text": "Regulatory approval remains a potential obstacle.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     },
+     {
+      "text": "Sportsman's Warehouse would join a portfolio that already includes Bass Pro Shops, Cabela's and White River Marine Group.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     },
+     {
+      "text": "Boston Scientific Wins EU Approval for $14.5 Billion Penumbra Deal Dec 21, 2026 by CPI",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6374609-second-time-s-the-charm-with-sportsman-s-warehouse-merger-arbitrage-mondays"
+     },
+     {
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d265c66d87ee": {
+   "acquirer": {
+    "name": "Trane Technologies",
+    "role": "Acquirer / buyer",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Baltimore Aircoil Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Ireland"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "e420b6352b5a": {
+   "acquirer": {
+    "name": "ByteDance, Tencent, Alibaba among firms",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "China",
+    "sectors": []
+   },
+   "target": {
+    "name": "Intel's Crescent Island chip",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "China"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "ByteDance, Tencent, Alibaba among firms has agreed to acquire Intel's Crescent Island chip.",
+     "price": "Figures quoted in the sources: $13 billion. Stake covered: 9.9% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Intel has reportedly secured purchase commitments for over two million Crescent Island AI chips from Chinese tech giants, including ByteDance, Alibaba and Tencent. The deal could help Intel gain ground as Nvidia faces mounting scrutiny and US export restrictions in China.",
+    "overview_source": "Mint",
+    "stake": "9.9% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$13 billion",
+      "quote": "",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Subsequently, the US government took a 9.9% stake in Intel.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The development could provide Intel with a massive opportunity to regain ground in the AI chip market after years of struggling to keep pace with Nvidia.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     },
+     {
+      "text": "According to Reuters, companies such as ByteDance, Alibaba and Tencent are among Intel's latest customers and have committed to purchasing more than two million of its Crescent Island chips, potentially worth over $20 billion.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     },
+     {
+      "text": "Nearly two months ago, Chinese technology giants were keenly seeking lower-powered Nvidia chips, creating an opportunity for Intel to enter a market facing a shortage of AI computing capacity and domestic alternatives.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     },
+     {
+      "text": "While Intel refused to reveal details about customers who had not agreed to be identified publicly, the chipmaker said it was committed to \"serving customers worldwide while strictly adhering to applicable laws and regulations.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Reuters reported that the opportunity was significant, with Nvidia CEO Jensen Huang estimating China's AI chip market to be worth around $50 billion annually.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     },
+     {
+      "text": "However, Intel's prospects in China remain uncertain, as US export restrictions that have disrupted Nvidia's business in the country could also threaten its own expansion plans.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     },
+     {
+      "text": "Additionally, in November, it paused sales of a much more advanced chip that had received approval from the Trump administration in January.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     },
+     {
+      "text": "Intel, which began marketing its Crescent Island chip before Nvidia suspended RTX Pro 5500 shipments, is reportedly offering the chips for between $8,000 and $11,000 apiece, keeping them below Nvidia's $11,400 price.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
