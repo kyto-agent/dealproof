@@ -20959,6 +20959,1051 @@
     ]
    },
    "_v": 13
+  },
+  "99ca17248c27": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: EQT outlines plans for first days of Range acquisition as the $13B all-stock deal moves toward closing",
+     "price": "Figures quoted in the sources: $13B.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Our goal is to build the strongest organization possible by bringing together the strengths of EQT and Range. We recognize that there is a great deal we can learn from one another, and this assessment period will give us the opportunity to make informed decisions about how we move forward as an even stronger combined company.",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$13B",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "We continue to work toward an anticipated closing in the first quarter of 2027, subject to the satisfaction of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "As we move through this process, EQT remains committed to honoring its obligations to Range under the Merger Agreement relating to employee matters, including compensation, benefits and severance arrangements of Range employees, as applicable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "To the extent such person's ownership of EQT's securities has changed since the filing of such proxy statement, such changes have been or will be reflected on Statements of Changes in Beneficial Ownership on Form 4 filed with the SEC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "To the extent such person's ownership of Range's securities has changed since the filing of such proxy statement, such changes have been or will be reflected on Statements of Changes in Beneficial Ownership on Form 4 filed with the SEC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Our goal is to make sure you continue to receive information as it becomes available throughout this process, and we felt this was a good opportunity for you to hear directly from their team about the months ahead.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "When we announced this transaction, we spoke about the tremendous opportunity to bring together two of the highest-quality natural gas asset bases in North America and create America's undisputed natural gas champion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "For more than 20 years, we have watched Range pioneer the development of the Marcellus Shale and establish itself as a world-class operator.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "That is a testament to the talent, innovation and hard work of your team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Although EQT believes its forward-looking statements are based on reasonable expectations and assumptions, statements made regarding future results are not guarantees of future performance and are inherently subject to significant business, economic, competitive, regulatory and other risks and uncertainties, many of which are difficult to predict and beyond EQT's and Range's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Until closing, EQT and Range must continue to operate as separate and independent companies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "These meetings will be an opportunity for you to hear directly from our leaders, learn more about EQT, our culture and how we operate, ask questions and begin building relationships with your new teammates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "At closing, the substantial majority of Range employees will be onboarded to EQT and are expected to remain employed throughout a comprehensive assessment of the combined organization.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     },
+     {
+      "text": "EQT and Range and their respective directors, executive officers and other members of management and employees may be deemed to be participants in the solicitation of proxies in connection with the proposed transaction contemplated by the joint proxy statement/prospectus.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/ea0316138-425_eqtcorp.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "0147ae482baa": {
+   "acquirer": {
+    "name": "SAP",
+    "role": "Acquirer / buyer",
+    "description": "SAP offers a portfolio of enterprise planning applications that span finance, supply chain, cost management and project portfolios.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Germany",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "Pigment",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Germany",
+    "France"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "SAP has agreed to acquire Pigment.",
+     "price": "Figures quoted in the sources: €3 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SAP has agreed to buy Pigment, a French enterprise business planning platform. No financial terms were disclosed, but Axios understands the price tag to be around $3 billion.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$3 billion",
+      "quote": "Editor's note: This story has been corrected to show that SAP's proposed acquisition of Pigment is valued at around $3 billion (not €3 billion).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-agrees-buy-pigment-3-163227948.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "SAP said the planned transaction is subject to \"consultation with Pigment's works council\" and customary closing conditions and regulatory approvals.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Software giant SAP said it has entered into \"exclusive discussions\" to acquire Pigment, developer of an AI-native enterprise business planning and performance management platform, with plans to complete the acquisition in the first half of 2027.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     },
+     {
+      "text": "SAP specifically announced that it had entered into \"exclusive negotiations\" with Pigment shareholders to acquire the company.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "SAP has agreed to buy Pigment, a French enterprise business planning platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-agrees-buy-pigment-3-163227948.html"
+     },
+     {
+      "text": "Zoom in: Pigment has raised around $650 million in VC funding, including a recent $250 million round at a $2.3 billion valuation from Scaleup Europe Fund, World Innovation Labs, Greenoaks, Iconiq, IVP, Nvidia, and Meritech.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-agrees-buy-pigment-3-163227948.html"
+     },
+     {
+      "text": "It's the first major exit for Scaleup Europe Fund, and SAP's largest deal since buying Qualtrics for $8 billion in 2018.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-agrees-buy-pigment-3-163227948.html"
+     },
+     {
+      "text": "With Pigment, we are leapfrogging traditional enterprise planning and accelerating toward a new era of AI-driven decision-making,\" SAP CEO Christian Klein said in a statement announcing the planned acquisition.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "With the planned acquisition SAP, headquartered in Walldorf, Germany, said it intends to \"close the gap between planning and execution\" and provide AI-driven enterprise planning as a core capability of the company's business AI strategy, according to the acquisition announcement.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     },
+     {
+      "text": "Pigment, headquartered in Paris, France, raised $250 million in a Series E funding round in October that put the company's valuation at $2.3 billion.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     },
+     {
+      "text": "The addition of Pigment's software to SAP's product portfolio will provide enterprise-wide \"real-time forecasting, scenario analysis, long-range strategic planning, and AI-assisted model building,\" SAP said.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     },
+     {
+      "text": "SAP offers a portfolio of enterprise planning applications that span finance, supply chain, cost management and project portfolios.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     },
+     {
+      "text": "SAP said once the acquisition is completed Pigment \"is intended to become SAP's enterprise planning platform of choice\" with SAP's current planning software integrated with the Pigment planning portfolio, \"ensuring a non-disruptive adoption path for SAP customers.",
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-agrees-buy-pigment-3-163227948.html"
+     },
+     {
+      "source": "CRN",
+      "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d10366358b4c": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Galaxy Digital must pay $100 million to BitGo over failed crypto merger",
+     "price": "Figures quoted in the sources: $100 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Galaxy Wrongly Ended BitGo Merger Deal and Owes $100 Million, Delaware Court Rules",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$100 million",
+      "quote": "",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/galaxy-digital-must-pay-100-million-bitgo-over-failed-crypto-merger-2026-12-22/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$1.2 billion",
+      "quote": "The companies signed the deal, valued at roughly $1.2 billion, in May 2021.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/galaxy-wrongly-ended-bitgo-merger-094505639.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Galaxy continues to believe it had the right to terminate the merger agreement and will continue to defend its position as the matter proceeds.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/galaxy-wrongly-ended-bitgo-merger-094505639.html"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/galaxy-wrongly-ended-bitgo-merger-094505639.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "7e0811934c6a": {
+   "acquirer": {
+    "name": "DuPont",
+    "role": "Acquirer / buyer",
+    "description": "Nelipak® is a compelling addition to DuPont's portfolio, reinforcing our strategy to deliver differentiated, high-value solutions in attractive markets with strong, long-term secular growth drivers, and is expected to expand our total addressable market by more than 20%.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "will strengthen DuPont's presence",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "DuPont has agreed to acquire will strengthen DuPont's presence.",
+     "price": "Figures quoted in the sources: $1.625 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "DD's $1.625 billion deal for Nelipak would expand its medical packaging business and lift healthcare's share of net sales above 30%.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.625 billion",
+      "quote": "DuPont de Nemours, Inc. DD has agreed to acquire Nelipak Corporation from Kohlberg for $1.625 billion in an all-cash transaction as a step toward building a differentiated, higher-growth portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "DuPont de Nemours, Inc. DD has agreed to acquire Nelipak Corporation from Kohlberg for $1.625 billion in an all-cash transaction as a step toward building a differentiated, higher-growth portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second half of 2027",
+      "quote": "The deal is expected to close in the second half of 2027, subject to regulatory approvals and customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The transaction is expected to close in the second half of 2027, subject to the receipt of regulatory approvals and the satisfaction of other customary closing conditions.",
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Zacks Consensus Estimate for RS' 2026 earnings is pegged at $26.54 per share, indicating an 86.1% year-over-year surge.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "text": "The Zacks Consensus Estimate for ASM's 2026 earnings is pegged at 26 cents per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "text": "The Zacks Consensus Estimate for BCPC's 2026 earnings is pegged at $5.86 per share, indicating a 13.79% year-over-year surge.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "text": "DuPont de Nemours Inc. (Wilmington, Del.) has entered into a definitive agreement to acquire Nelipak® Corp. (Cranston, R.I.) from Kohlberg & Co. L.L.C.",
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition will strengthen DuPont's presence in attractive healthcare markets, particularly medical packaging and medical devices, while expanding its capabilities in high-value solutions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "text": "The company is expected to generate approximately $550 million in revenues in 2026, with strong mid-single-digit growth projected to continue in 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "text": "Its advanced packaging design capabilities, global manufacturing footprint and deep customer relationships with leading medical technology OEMs and pharmaceutical customers make it a meaningful addition to DuPont's portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "text": "The acquisition will complement DuPont's Tyvek business and Healthcare Solutions portfolio, expanding its total addressable market by more than 20%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The transaction is valued at approximately 15 times Nelipak's 2026 forecast adjusted EBITDA, subject to adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Following the deal closure, healthcare markets are expected to account for more than 30% of DD's consolidated net sales, strengthening its exposure to higher-growth end markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "text": "Nelipak® is a compelling addition to DuPont's portfolio, reinforcing our strategy to deliver differentiated, high-value solutions in attractive markets with strong, long-term secular growth drivers, and is expected to expand our total addressable market by more than 20%.",
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
+     },
+     {
+      "text": "Following the acquisition, more than 30% of DuPont's consolidated net sales will be in higher-growth healthcare markets.",
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
+     },
+     {
+      "text": "The acquisition of Nelipak® represents another step forward in DuPont's transformation toward a more differentiated, higher-growth portfolio,\" said Lori Koch, chief executive officer of DuPont.",
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
+     },
+     {
+      "text": "By combining Nelipak®'s leading medical packaging capabilities and deep customer relationships with our Tyvek® business and Healthcare Solutions portfolio, we expect to accelerate growth, expand our value proposition to customers, and create meaningful long-term value for shareholders.",
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
+     },
+     {
+      "text": "We are excited about the opportunity to partner with DuPont and believe this will provide our customers with an expanded portfolio of product and service capabilities while also providing our employees with enhanced career development opportunities.",
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html"
+     },
+     {
+      "source": "Chemical Engineering",
+      "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "1f449ff25470": {
+   "acquirer": {
+    "name": "Guardian Pharmacy Services: Upgrade",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "As Future Acquisitions Could Drive Growth",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Guardian Pharmacy Services: Upgrade has agreed to acquire As Future Acquisitions Could Drive Growth.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Guardian Pharmacy Services' stronger results and acquisition capacity support earnings upside despite a premium valuation.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Womble Bond Dickinson (US) LLP serves as legal advisor to FMAC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Additional information regarding the Proposed Transaction and pro forma ownership will be included in the registration statement and other transaction-related materials to be filed in connection with the Proposed Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Lumina, through its wholly owned subsidiaries, specializes in generative artificial intelligence (\"AI\") for visual content creation and provides an all-in-one AI-powered video and image creation platform for content creators, film production teams, brands, and enterprises worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The Company provides an all-in-one AI-powered video and image creation platform for customers such as content creators, film production teams, brands, and enterprises worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "By integrating multiple generative AI models, Lumina's platform facilitates various stages of visual content creation, offering capabilities such as storyboarding, video generation, cinematic camera movements, character consistency, visual effects, and AI-powered editing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "It supports a wide range of applications across filmmaking, commercial advertising, e-commerce marketing, and social media content production.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Pursuant to the Agreement, FMAC will merge with and into the Purchaser, its wholly-owned subsidiary, with the Purchaser surviving the merger and becoming the publicly listed company, and immediately thereafter Merger Sub will merge with and into Lumina, with Lumina surviving the merger as a wholly-owned subsidiary of the Purchaser, in each case subject to the terms and conditions of the Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Lumina AI Group Inc. and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The Agreement provides for a Company Net Value of $500 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The number of Closing Payment Shares to be issued to the Company's shareholders will be equal to the Company Net Value divided by $10.00.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The description of the Proposed Transaction contained herein is only a summary and is qualified in its entirety by reference to the Agreement relating to the Proposed Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "A more detailed description of the Proposed Transaction and a copy of the Agreement will be included in a Current Report on Form 8-K to be filed by FMAC with the SEC and will be available on the SEC's website at www.sec.gov.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "FMAC, Lumina and their respective directors, executive officers, other members of management, and employees, under SEC rules, may be deemed to be participants in the solicitation of proxies from FMAC's shareholders in connection with the proposed business combination.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979570-guardian-pharmacy-services-upgrade-to-buy-as-future-acquisitions-could-drive-growth"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "fb33187ae8f2": {
+   "acquirer": {
+    "name": "Barclays",
+    "role": "Acquirer / buyer",
+    "description": "For Barclays, the acquisition offers an opportunity to build on its existing large-cap and cross-border UK Investment Bank franchise by adding a substantial presence among listed mid-sized companies.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Investec UK corporate broking",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Barclays has agreed to acquire Investec UK corporate broking.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Barclays has agreed to acquire Investec Bank's UK Corporate Broking and Equities franchise, in a deal that will strengthen its position.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "early 2027",
+      "quote": "The transaction is expected to complete as soon as practicable in early 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Barclays [LON:BARC] has agreed to acquire Investec Bank's [LON:INVR] UK Corporate Broking and Equities franchise, in a deal that will strengthen its position in the UK mid-cap market and expand its investment banking coverage of listed companies.",
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     },
+     {
+      "text": "Barclays PLC (BARC.L), a financial services company, on Thursday announced that it has entered into an agreement to acquire Investec Group (INVP.L) Investec Bank PLC's UK Corporate Broking and Equities franchise.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction includes Investec's corporate broking and advisory services for listed businesses, equity capital markets activities, equity research, and equity sales and trading.",
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     },
+     {
+      "text": "For Barclays, the acquisition offers an opportunity to build on its existing large-cap and cross-border UK Investment Bank franchise by adding a substantial presence among listed mid-sized companies.",
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     },
+     {
+      "text": "The transaction is expected to increase Barclays' corporate broking client base and add to its FTSE 350 mandates, reinforcing its position in a market where relationships with listed companies can provide opportunities across advisory, capital raising and trading services.",
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     },
+     {
+      "text": "Investec has built a recognised position in the UK mid-cap market, where specialist research and close relationships with management teams can be important in supporting companies seeking access to capital and investor attention.",
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The deal remains subject to completion processes, with the parties targeting early 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Investec's wider banking operations in the UK and internationally are excluded from the agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     },
+     {
+      "text": "On Wednesday, Barclays closed trading 0.75% lesser at GBp 383 on the London Stock Exchange.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     },
+     {
+      "text": "Barclays To Cut 5,000 Jobs, Sees £1.1 Bln Savings After Higher Q3, Positive Outlook - Update",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     },
+     {
+      "text": "Barclays Q3 Results Rise, To Buy Back £500 Mln Shares; Confirms FY26, FY28 Targets",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/barclays-acquire-investec-uk-corporate-095048304.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3723940/barclays-to-acquire-investec-s-uk-corporate-broking-and-equities-business.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "bacf23587222": {
+   "acquirer": {
+    "name": "Werewolf Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "Werewolf Therapeutics, Inc., is an innovative biopharmaceutical company pioneering the development of therapeutics engineered to stimulate the body's immune system for the treatment of cancer and other immune-mediated conditions.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Ambros Therapeutics",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Werewolf Therapeutics and Ambros Therapeutics have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "December 28, 2026",
+      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the Merger Agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Important factors that could cause actual results to differ materially include, but are not limited to: (i) the satisfaction or waiver of closing conditions to the Merger in the anticipated timeframe or at all; (ii)",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm"
+     },
+     {
+      "text": "In connection with the Reverse Stock Split, every sixteen shares of Werewolf's common stock issued and outstanding as of the Effective Time will automatically be combined into one share of common stock, without any change to the par value per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html"
+     },
+     {
+      "text": "In addition, the Reverse Stock Split will effect a reduction in the number of shares of common stock issuable upon the exercise of stock options outstanding immediately prior to the effectiveness of the Reverse Stock Split and there will be a corresponding increase in the exercise price per share applicable to outstanding stock options.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm"
+     },
+     {
+      "text": "Werewolf following the Merger is referred to herein as the \"Combined Company.\" In connection with the Merger, Werewolf filed with the Securities and Exchange Commission (the \"SEC\") a final prospectus pursuant to Rule 424(b)(3) (the \"Proxy Statement/Prospectus\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm"
+     },
+     {
+      "text": "Werewolf and Ambros are providing an update regarding the anticipated composition of the board of directors of the Combined Company following the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties, and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm"
+     },
+     {
+      "text": "The Reverse Stock Split will affect all stockholders uniformly and, by itself, will not alter any stockholder's percentage interest in Werewolf's equity, except to the extent that the Reverse Stock Split results in a stockholder receiving cash in lieu of a fractional share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "bade0ec93a4d": {
+   "acquirer": {
+    "name": "Leonard Blavatnik",
+    "role": "Acquirer / buyer",
+    "description": "Versant, the cable TV-focused spinoff from NBCUniversal that runs CNBC, MS NOW, USA, Golf Channel and other assets, will now come under the banner of Access Industries, the investment company run by Blavatnik.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Comcast chief's stake in CNBC owner Versant",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Leonard Blavatnik has agreed to acquire Comcast chief's stake in CNBC owner Versant.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "The deal takes Blavatnik's share in the media company to a 33.1 percent voting stake.",
+    "overview_source": "The Hollywood Reporter",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "These shares represent 33⅓% of Versant's voting power, and we understand the transaction is expected to close in the first quarter of 2027, subject to regulatory clearance and customary closing conditions.I wanted to take a moment to talk about what this means for us.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The agreement, subject to regulatory and closing conditions, will hand Blavatnik a 33 1/3 percent voting stake in Versant, the CNBC and MS NOW owner led by Mark Lazarus, as well as specified consent rights.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The deal takes Blavatnik's share in the media company to a 33.1 percent voting stake.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "Blavatnik is believed to have approached Roberts with the idea of acquiring the Versant stake.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "Lazarus, in an internal memo obtained by The Hollywood Reporter welcomed the stake acquisition by Blavatnik, whose media holdings include stakes in Warner Music Group, the sports streamer DAZN and A24.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "The stake agreement also comes as Versant looks to move beyond traditional pay TV channels to invest more in streaming TV platforms and new digital business lines.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Versant has a respected brand portfolio, trusted independent journalism, and an extraordinary position in the market,\" Blavatnik, founder of Access Industries, said in a statement.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "Our new relationship with Len and Access Industries may even open new opportunities for growth,\" Lazarus told Versant employees.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "We have spent the past year building Versant as an independent company with a clear vision for where we want to go and have created some great momentum across the whole company.I want to thank Brian for giving us the opportunity to have created Versant and helping us successfully get to this point.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "It will make him the largest individual shareholder in the company.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "While Roberts was Versant's largest shareholder, he did not have a board seat given the conflict between owning both Versant and NBCUniversal.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     }
+    ],
+    "details": [
+     {
+      "text": "In a major pre-Christmas media deal, Comcast chief Brian Roberts has unveiled an agreement to sell all the shares in Versant Media held by his BRCC holding company to Len Blavatnik's AI Media Investments.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "Brian Roberts, looking to focus on Comcast, in his own statement tied his stock sale to the media conglomerate's pending NBCUniversal spin-off: \"I have great confidence in Versant, its board, and its management team.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "I look forward to watching Versant grow, succeed, and deliver for its employees and shareholders.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "Versant is creating direct-to-consumer extensions for CNBC and MS NOW and completed a recent overhaul of Fandango to battle Tubi, Pluto and Roku Channel in the free, advertising-based video-on-demand arena.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     },
+     {
+      "text": "Team,You may have seen the news this morning that Brian Roberts has reached an agreement to sell all of his Class B shares in Versant to an affiliate of Access Industries, an investment company founded and run by Len Blavatnik.",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc"
+     },
+     {
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
