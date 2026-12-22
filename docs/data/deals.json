@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-22T01:13:08Z",
+ "generated_at": "2026-12-22T07:48:04Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 119,
-  "recent_deals": 106,
-  "archived_deals": 13,
-  "source_links": 304,
-  "outlets": 62,
-  "official_deals": 53,
-  "news_only_deals": 66,
-  "leads_checked": 1039,
-  "relevance_filtered": 218,
-  "queries": 161
+  "deals": 128,
+  "recent_deals": 113,
+  "archived_deals": 15,
+  "source_links": 323,
+  "outlets": 64,
+  "official_deals": 57,
+  "news_only_deals": 71,
+  "leads_checked": 1029,
+  "relevance_filtered": 221,
+  "queries": 160
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 494,
+   "items": 495,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 542,
+   "items": 548,
    "detail": "16/16 feeds"
   },
   {
@@ -37,29 +37,1161 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 130,
+   "items": 123,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 218,
-   "detail": "1039 leads fetched, 218 M&A-relevant with allowed sources"
+   "items": 221,
+   "detail": "1029 leads fetched, 221 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 96,
-   "detail": "checked 100 single-source leads"
+   "items": 95,
+   "detail": "checked 99 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 3,
-   "detail": "dropped 3 deal(s) missing a named acquirer or target (e.g. Senate Democrat Cantwell raises concerns about proposed US railroad me)"
+   "items": 2,
+   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging F)"
   }
  ],
  "deals": [
+  {
+   "id": "0653667bc53d",
+   "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+   "primary_url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T07:30:00Z",
+   "first_seen": "2026-12-21T23:31:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+     "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+     "published": "2026-12-22T07:30:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+     "url": "https://finance.yahoo.com/technology/ai/articles/entering-exclusive-negotiations-pigment-shareholders-073000837.html",
+     "published": "2026-12-21T23:31:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP",
+    "role": "Acquirer / buyer",
+    "description": "Pigment is an AI business planning and performance management platform.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Pigment",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP has agreed to acquire Pigment.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- SAP SE (NYSE: SAP) and Pigment today announced they have entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The planned transaction is subject to consultation with Pigment's works council as well as customary closing conditions, including regulatory approvals.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "WALLDORF, Germany and PARIS, Dec. 22, 2026 /PRNewswire/ -- SAP SE (NYSE: SAP) and Pigment today announced they have entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise planning platform.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bringing Pigment into SAP will help customers overcome these shortcomings.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     },
+     {
+      "text": "The acquisition is designed to connect the core disciplines of enterprise planning - finance, supply chain, HR, spend and sales - and financial consolidation on a single, AI-native platform deeply integrated into SAP Autonomous Suite and SAP Business AI Platform.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     },
+     {
+      "text": "This will establish AI-driven enterprise planning as a core capability of SAP's Business AI strategy with Pigment being closely connected to SAP Business Data Cloud and Joule.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     },
+     {
+      "text": "With Pigment, we are leapfrogging traditional enterprise planning and accelerating toward a new era of AI-driven decision-making,\" said Christian Klein, CEO of SAP SE.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These statements are based on current expectations, forecasts, and assumptions that are subject to risks and uncertainties that could cause actual results and outcomes to materially differ.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "SAP is expected to integrate its planning solutions with Pigment's planning portfolio, ensuring a non-disruptive adoption path for SAP customers.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     },
+     {
+      "text": "Pigment's portfolio will remain available to their customers.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/entering-exclusive-negotiations-pigment-shareholders-073000837.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7df75698ac9",
+   "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+   "primary_url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-22T07:19:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 2,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Brookfield Infrastructure Partners Inc. (BIP) - Form 6-K/A filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+     "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html",
+     "published": "2026-12-22T07:19:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+     "url": "https://finance.yahoo.com/energy/articles/copenhagen-infrastructure-partners-acquires-50-071900121.html",
+     "published": "2026-12-21T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Copenhagen Infrastructure Partners",
+    "role": "Acquirer / buyer",
+    "description": "About Copenhagen Infrastructure PartnersFounded in 2012, Copenhagen Infrastructure Partners P/S (CIP) is a global fund manager and leading investor in energy infrastructure.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Denmark",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "1.4 GW Scottish offshore wind project from SSE",
+    "role": "Target / seller",
+    "description": "Berwick Bank B is a high-quality, fully developed project, which will deliver homegrown, clean and affordable power to the UK grid.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Denmark",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Copenhagen Infrastructure Partners has agreed to acquire 1.4 GW Scottish offshore wind project from SSE.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 50% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "/PRNewswire/ -- Copenhagen Infrastructure Partners (CIP), through its sixth flagship fund, Copenhagen Infrastructure VI (CI VI), has acquired a 50% stake from...",
+    "overview_source": "PR Newswire",
+    "stake": "50% stake",
+    "numbers": [
+     {
+      "label": "Revenue mentioned",
+      "value": "$177 million",
+      "quote": "Transaction accounting adjustments include the following historical operating results of Colonial for July 2025: revenue of $177 million, direct operating costs of $88 million, interest expense of $11 million, share of earnings from investments in associates and joint ventures of $2 million, and current and deferred income tax expenses of $11 million and $2 million, respectively.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "14,500 people",
+      "quote": "We employ more than 14,500 people and are proud to be a Living Wage, Living Hours and Living Pension employer and to be accredited with the Fair Tax Mark.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "30 countries",
+      "quote": "CIP has projects in more than 30 countries, with presence on the ground through a network of +2,300 professionals.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "LONDON, Dec. 22, 2026 /PRNewswire/ -- Copenhagen Infrastructure Partners (CIP), through its sixth flagship fund, Copenhagen Infrastructure VI (CI VI), has acquired a 50% stake from SSE in the Berwick Bank B offshore wind project in Scotland.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "Copenhagen Infrastructure Partners (CIP), through its sixth flagship fund, Copenhagen Infrastructure VI (CI VI), has acquired a 50% stake from SSE in ...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "The Corporation calculates basic income (loss) per share by dividing net income (loss) attributable to shareholders by the weighted average number of Corporation Class A Shares and Corporation Class B Shares outstanding during the period.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     },
+     {
+      "text": "Please refer to Note 7 of the partnership's consolidated financial statements as of and for the year ended December 31, 2025 for the purchase price allocation of the Colonial acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Located in the UK North Sea, approximately 38 km offshore from St Abb's Head, Scotland, Berwick Bank B has development consent in place for 90 planned turbine positions with a total capacity of 1.4 GW.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "This partnership brings together SSE's extensive experience in developing, constructing and operating world-class offshore wind projects with CIP's expertise as a leading global investor and renewable energy infrastructure developer.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "CI VI is the sixth vintage in CIP's flagship strategy, building on the success of its predecessor flagship funds.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "With the recent Berwick Bank B acquisition, CI VI is off to a very strong start with an investment into a market and technology, where CIP has extensive experience and track record, alongside a long-standing partner.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Subject to FID, preparatory offshore construction could begin in 2028, with turbine installation expected to commence in 2030.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "Some of the views expressed herein are the opinions of CIP and should not be construed as absolute statements and are subject to change without notice.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "SSE will retain the remaining 50% and will continue to lead the project's development, construction, and operation.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "Once operational, Berwick Bank B is expected to generate enough electricity to meet the needs of over two million UK homes annually, equivalent to around 2% of Great Britain's annual electricity demand.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "Stephen Wheeler, Managing Director of SSE Renewables, said: \"Berwick Bank B is a hugely important project for the UK's energy future, and this agreement represents another significant step following our success in AR7.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "We develop, build, operate and invest in electricity infrastructure and businesses needed in the energy transition.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "Our Transforming for Growth investment plan sees us investing £33bn in critical electricity infrastructure across the five years to 2030.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "text": "A FTSE-100 company headquartered in Scotland with operations across the UK and Ireland, SSE also has a presence in carefully selected international markets.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html"
+     },
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ff92bfff7947",
+   "title": "SKF strengthens its lubrication business through acquisition in India",
+   "primary_url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T06:54:00Z",
+   "first_seen": "2026-12-21T23:04:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "SKF strengthens its lubrication business through acquisition in India",
+     "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html",
+     "published": "2026-12-22T06:54:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SKF strengthens its lubrication business through acquisition in India",
+     "url": "https://finance.yahoo.com/technology/articles/skf-strengthens-lubrication-business-acquisition-070400544.html",
+     "published": "2026-12-21T23:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "SKF",
+    "role": "Acquirer / buyer",
+    "description": "India is an important growth market for SKF, with continued investments in industrial production and infrastructure driving demand for automatic lubrication solutions.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "in India",
+    "role": "Target / seller",
+    "description": "India offers significant growth opportunities for us, and the acquisition of Luberr is an important step in expanding our position in the region.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "SKF has agreed to acquire in India.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- SKF has completed the acquisition of Luberr, an India-based manufacturer of Automatic Lubrication Systems (ALS). The acquisition strengthens...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Employees mentioned",
+      "value": "170 employees",
+      "quote": "Luberr is headquartered in Chennai, India, has around 170 employees and annual sales of approximately MSEK 100.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "SKF to acquire Dynamox; accelerating growth in services and AI-driven predictive maintenance",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     },
+     {
+      "text": "SKF has signed an agreement to acquire Dynamox, a leading provider of wireless condition monitoring and predictive maintenance solutions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition strengthens SKF's position in ALS in India and expands access to customers and installed base in key industrial segments.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     },
+     {
+      "text": "Luberr has deep customer relationships and presence in both the OEM and aftermarket segments and a portfolio of ALS which expands SKF's existing offering.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     },
+     {
+      "text": "Luberr also brings local engineering, manufacturing and sourcing capabilities that will support further growth in India as well as enhance and expand SKF's global lubrication business.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     },
+     {
+      "text": "India offers significant growth opportunities for us, and the acquisition of Luberr is an important step in expanding our position in the region.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "GOTHENBURG, Sweden, Dec. 22, 2026 /PRNewswire/ -- SKF has completed the acquisition of Luberr, an India-based manufacturer of Automatic Lubrication Systems (ALS).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     },
+     {
+      "text": "Combining our strong customer relationships and expertise with SKF's global reach and capabilities creates new opportunities for further growth and innovation, benefiting our customers and employees\", says Sujatha Venkatesan, Managing Director, Luberr Private Limited.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     },
+     {
+      "text": "SKF has completed the acquisition of Luberr, an India-based manufacturer of Automatic Lubrication Systems (ALS).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/skf-strengthens-lubrication-business-acquisition-070400544.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "0cf399da63a3",
+   "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+   "primary_url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T06:35:00Z",
+   "first_seen": "2026-12-21T22:36:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [
+    "$5.8M"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+     "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html",
+     "published": "2026-12-22T06:35:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+     "url": "https://finance.yahoo.com/technology/articles/sivers-semiconductors-announces-5-8m-063500206.html",
+     "published": "2026-12-21T22:36:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Sivers Semiconductors",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Order from WT Microelectronics",
+    "role": "Target / seller",
+    "description": "WT Microelectronics is a global top three electronic components distributor with end-to-end capabilities and a diversified geographic presence across Asia Pacific, the Americas and EMEA.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sivers Semiconductors has agreed to acquire Order from WT Microelectronics.",
+     "price": "Figures quoted in the sources: $5.8M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Following the global distribution agreement announced on November 11, Sivers Semiconductors AB (NASDAQ: SIVE) today announced a significant...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$5.8M",
+      "quote": "",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "25,000 customers",
+      "quote": "Together with Future Electronics, WT Microelectronics is partnering with over 400 suppliers across major technology segments to serve a highly diversified customer base of over 25,000 customers worldwide.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Purchase order supports production opportunities across multiple customers for high-speed 800G+ optical interconnects in AI data centers",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html"
+     },
+     {
+      "text": "The order supports ongoing demand creation activities across multiple customers targeting 800G and 1.6T pluggable optical transceivers for AI data centres.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html"
+     },
+     {
+      "text": "Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html"
+     },
+     {
+      "text": "We are excited to watch our collaboration kick into high gear from the very start, as WT focuses on driving our key 100mW InP laser opportunities towards qualification and production ramps through the course of 2027,\" said Alex McCann, Managing Director of the Photonics business at Sivers Semiconductors.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "KISTA, Sweden, Dec. 22, 2026 /PRNewswire/ -- Following the global distribution agreement announced on November 11, Sivers Semiconductors AB (NASDAQ: SIVE) today announced a significant purchase order from WT Microelectronics Co., Ltd. (TWSE: 3036) for its 100mW continuous-wave (CW) distributed feedback (DFB) lasers.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html"
+     },
+     {
+      "text": "Founded in 1993 initially as a Taiwan-based semiconductor components distributor, WT Microelectronics' position is further strengthened by the acquisition of Future Electronics to become a truly global player.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/sivers-semiconductors-announces-5-8m-063500206.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9bc09f5d83ff",
+   "title": "Innovent (IVBXF) Gets China Review For Sintbilo Expansion; Plans To Acquire Puhe Biopharma",
+   "primary_url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx",
+   "primary_source": "RTTNews",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T22:42:00Z",
+   "first_seen": "2026-12-20T16:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Innovent (IVBXF) Gets China Review For Sintbilo Expansion; Plans To Acquire Puhe Biopharma",
+     "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx",
+     "published": "2026-12-21T22:42:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
+     "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html",
+     "published": "2026-12-20T16:00:00Z"
+    },
+    {
+     "name": "Contract Pharma",
+     "domain": "contractpharma.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Innovent to Acquire Puhe Biopharma, Expanding Small-Molecule Precision Therapy Offerings",
+     "url": "https://www.contractpharma.com/breaking-news/innovent-to-acquire-puhe-biopharma-expanding-small-molecule-precision-therapy-offerings/",
+     "published": "2026-12-21T08:22:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Innovent",
+    "role": "Acquirer / buyer",
+    "description": "Innovent is a leading biopharmaceutical company founded in 2011 with the mission to empower patients worldwide with affordable, high-quality biopharmaceuticals.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Puhe Biopharma",
+    "role": "Target / seller",
+    "description": "Founded in 2021, Puhe Biopharma is a platform-based biotechnology company focused on small-molecule precision therapies, with differentiated innovation at its core.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "China"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Innovent has agreed to acquire Puhe Biopharma.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Innovent Biologics (IVBXF, 1801.HK) announced the China's National Medical Products Administration has accepted a new indication application for Sintbilo as a first-line monotherapy for non-familial hypercholesterolemia and mixed dyslipidemia.",
+    "overview_source": "RTTNews",
+    "stake": "100% equity",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "100% equity",
+      "quote": "PALO ALTO, Calif. and SUZHOU, China, Dec. 20, 2026 /PRNewswire/ -- Innovent Biologics, Inc. (HKEX: 01801), a biopharmaceutical company dedicated to the R&D, manufacturing, and marketing of innovative drugs for oncology, autoimmunity, metabolism, cardiovascular diseases, ophthalmology, and other major diseases, announces that it will acquire 100% equity interest in Suzhou Puhe Biopharma Co., Ltd. ('Puhe Biopharma').",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The closing of the Transaction is subject to the satisfaction of customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Separately, the company announced plans to acquire Suzhou Puhe Biopharma Co., Ltd. for RMB1.5 billion in cash, plus potential contingent payments linked to future out-licensing revenues.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "text": "The transaction consideration comprises a cash payment of RMB1.5 billion, and future potential contingent payments linked to out-licensing revenues.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Innovent said that, if approved, the new indication would expand tafolecimab's use in cardiovascular and metabolic care and support long-term lipid management.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "text": "Under the separate acquisition, Innovent will purchase all equity in Suzhou Puhe Biopharma, and the transaction will add Puhe's small-molecule discovery platform.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "text": "Innovent said the acquisition would complement its large-molecule platform and expand its pipeline.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "text": "This strategic acquisition represents an important initiative for Innovent in the small-molecule precision therapy sector.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Closing remains subject to customary conditions, after which Puhe will become a wholly owned subsidiary.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "text": "These statements are not a guarantee of future developments and are subject to risks, uncertainties and other factors, some of which are beyond Innovent's control and are difficult to predict.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Innovent(IVBXF) Reports 84.6% Response Rate For IBI3003 In Phase 1 Trial For Multiple Myeloma",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "text": "Innovent's Sintbilo Cuts LDL Cholesterol Over 60% In Phase 3 Trial",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "text": "Innovent will obtain an early-stage pipeline asset portfolio covering the RAS asset portfolio, key targets in synthetic lethality pathways, including PRMT5[1] and MAT2A, and other cutting-edge targets such as STAT6, as well as a differentiated small-molecule technology platform and an experienced small-molecule R&D team.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     },
+     {
+      "text": "The Transaction will also be strategically complementary to Innovent's advantageous large-molecule platform, enabling the Company to continue building a diversified and scalable therapeutic asset portfolio in oncology and chronic diseases.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     },
+     {
+      "text": "In 2025, Puhe Biopharma announced an agreement with Bayer, granting Bayer an exclusive global license to develop, manufacture and commercialize its PRMT5 inhibitor (PH020), reflecting recognition of Puhe's pipeline and R&D capabilities by an international pharmaceutical company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     },
+     {
+      "text": "Founded in 2021, Puhe Biopharma is a platform-based biotechnology company focused on small-molecule precision therapies, with differentiated innovation at its core.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724856/innovent-ivbxf-gets-china-review-for-sintbilo-expansion-plans-to-acquire-puhe-biopharma.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cdb868e5cfad",
+   "title": "NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio",
+   "primary_url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-21T20:35:00Z",
+   "first_seen": "2026-12-21T16:00:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio",
+     "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html",
+     "published": "2026-12-21T20:35:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio",
+     "url": "https://finance.yahoo.com/technology/articles/nec-software-solutions-india-completes-043300562.html",
+     "published": "2026-12-21T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "NEC Software Solutions India",
+    "role": "Acquirer / buyer",
+    "description": "NEC Software Solutions India is part of NEC Software Solutions UK and NEC Corporation. We specialise in product engineering, AI, cloud, SAP, Salesforce, and data, working closely with customer teams to deliver secure, scalable, and production-ready solutions. Our experience spans across industries including publishing, media, fintech, healthcare, retail, and technology, supporting organisations from early-stage startups to large global enterprises. Supported by more than 1500 exceptionally talented manpower, the company is a hub for offshore support and technology services. For more information, visit www.necsws.…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "A5E Consulting to enhance SAP Services and Digital Solutions Portfolio",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Professional Services",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Professional Services",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "NEC Software Solutions India has completed its acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- NEC Software Solutions India Private Limited (NECSWS India) has today announced the completion of its acquisition of A5E Consulting Private...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Employees mentioned",
+      "value": "3,100 employees",
+      "quote": "Based in the UK and working around the world, NEC Software Solutions UK's 3,100 employees help improve the services that matter most.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition of A5E Consulting strengthens NEC Software Solutions India's SAP capabilities by bringing together the expertise of both organisations to deliver enhanced SAP solutions and services to customers.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     },
+     {
+      "text": "MUMBAI, India, Dec. 22, 2026 /PRNewswire/ -- NEC Software Solutions India Private Limited (NECSWS India) has today announced the completion of its acquisition of A5E Consulting Private Limited (A5E Consulting), strengthening its SAP services portfolio and enhancing its ability to deliver SAP solutions and services to both new and existing customers across the UK, the US, Europe and India.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     },
+     {
+      "text": "Additionally, it will bring together the capabilities of both organisations in Salesforce, AI, Data Analytics and Enterprise Technology to accelerate end-to-end digital transformation, modernise core platforms and drive measurable business outcomes for global enterprises.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     },
+     {
+      "text": "Their offering perfectly complements our mission to develop market-ready software products, modernise digital platforms and solve complex technology challenges.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "A5E Consulting will become part of NECSWS India while continuing to operate as a separate entity under the leadership of Saurabh Bhatt, Founder and CEO of A5E Consulting.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     },
+     {
+      "text": "This acquisition brings additional expertise to NECSWS India's SAP portfolio, enabling both organisations to offer a broader range of SAP services and digital solutions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     },
+     {
+      "text": "Our ability to put vital information into the hands of those that need it is the reason why more than 50% of local authorities use us to collect revenues and administer benefits.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     },
+     {
+      "text": "Headquartered in Mumbai, India, A5E Consulting operates across the US, UK, Europe, and India.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/nec-software-solutions-india-completes-043300562.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e709ad1e06ca",
+   "title": "Guardian Pharmacy Services, Inc. Class A (GRDN) Receives a Buy from Oppenheimer",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/",
+   "primary_source": "The Globe and Mail",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T20:30:00Z",
+   "first_seen": "2026-12-16T03:54:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Guardian Pharmacy Services, Inc. Class A (GRDN) Receives a Buy from Oppenheimer",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/",
+     "published": "2026-12-16T03:54:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Guardian Pharmacy Services: Upgrade To Buy As Future Acquisitions Could Drive Growth",
+     "url": "https://seekingalpha.com/article/4979570-guardian-pharmacy-services-upgrade-to-buy-as-future-acquisitions-could-drive-growth",
+     "published": "2026-12-21T20:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Guardian Pharmacy Services, Inc. Class A (GRDN)",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "from Oppenheimer",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Guardian Pharmacy Services, Inc. Class A (GRDN) has agreed to acquire from Oppenheimer.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Guardian Pharmacy Services' stronger results and acquisition capacity support earnings upside despite a premium valuation.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Revenue mentioned",
+      "value": "$371.07 million",
+      "quote": "Based on Guardian Pharmacy Services, Inc. Class A's latest earnings release for the quarter ending September 30, the company reported a quarterly revenue of $371.07 million and a net profit of $18.68 million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$136",
+      "quote": "GRDN raised 2026 revenue guidance to $1.44 - $1.46 billion and EBITDA guidance to $136 - $138 million after a stronger-than-expected third quarter.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979570-guardian-pharmacy-services-upgrade-to-buy-as-future-acquisitions-could-drive-growth",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Guardian Pharmacy Services' Strong Results and Growth Prospects Support Unchanged $47 Price Target and Buy Rating",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "In a report released today, from Oppenheimer maintained a Buy rating on Guardian Pharmacy Services, Inc. Class A, with a price target of $58.00.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     },
+     {
+      "text": "The word on The Street in general, suggests a Strong Buy analyst consensus rating for Guardian Pharmacy Services, Inc. Class A with a $54.25 average price target.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     },
+     {
+      "text": "In comparison, last year the company earned a revenue of $377.43 million and had a net profit of $9.82 million",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     },
+     {
+      "text": "Last month, Martin David Norman, the SVP, Technology, Data & Senior Security Officer of GRDN sold 5,000.00 shares for a total of $251,268.00.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     },
+     {
+      "text": "Guardian Pharmacy price target raised to $53 from $50 at Stephens",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     },
+     {
+      "text": "Closing Bell Movers: HP Enterprise down over 7% despite beat and raise",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979570-guardian-pharmacy-services-upgrade-to-buy-as-future-acquisitions-could-drive-growth"
+     }
+    ]
+   }
+  },
   {
    "id": "ff6666d17c5c",
    "title": "Capital One to buy Cars.com for about $993 million",
@@ -68,25 +1200,16 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-21T19:15:48Z",
-   "first_seen": "2026-12-17T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
+   "first_seen": "2026-12-21T04:47:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
    "news_count": 6,
-   "has_sec": true,
+   "has_sec": false,
    "figures": [
     "$993 million"
    ],
    "figure_conflict": false,
    "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "WILLIS LEASE FINANCE CORP (WLFC) - Form 8-K filing (Item 1.01, 3.03, 5.03, 5.07, 8.01, 9.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-     "published": "2026-12-17T00:00:00Z"
-    },
     {
      "name": "CNBC",
      "domain": "cnbc.com",
@@ -115,15 +1238,6 @@
      "published": "2026-12-21T19:15:48Z"
     },
     {
-     "name": "Miami Herald",
-     "domain": "miamiherald.com",
-     "tier": "news",
-     "label": "News",
-     "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
-     "url": "https://www.miamiherald.com/news/business/article318662483.html",
-     "published": "2026-12-21T07:47:00Z"
-    },
-    {
      "name": "RTTNews",
      "domain": "rttnews.com",
      "tier": "news",
@@ -131,6 +1245,24 @@
      "title": "Capital One To Acquire Cars.com For $993 Mln In All-Cash Deal",
      "url": "https://www.rttnews.com/3724737/capital-one-to-acquire-cars-com-for-993-mln-in-all-cash-deal.aspx",
      "published": "2026-12-21T06:03:00Z"
+    },
+    {
+     "name": "The Sacramento Bee",
+     "domain": "sacbee.com",
+     "tier": "news",
+     "label": "News",
+     "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
+     "url": "https://www.sacbee.com/news/business/article318662483.html",
+     "published": "2026-12-21T04:47:00Z"
+    },
+    {
+     "name": "PYMNTS",
+     "domain": "pymnts.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Capital One Acquires Cars.com in $993 Million Deal",
+     "url": "https://www.pymnts.com/news/acquiring/2026/capital-one-acquires-cars-com-in-993-million-deal/",
+     "published": "2026-12-21T09:53:00Z"
     }
    ],
    "archived": false,
@@ -343,6 +1475,111 @@
    }
   },
   {
+   "id": "d3e1022e6852",
+   "title": "Mexico's antitrust authority approves Viva-Volaris merger with conditions",
+   "primary_url": "https://www.reuters.com/legal/litigation/mexico-said-approve-viva-volaris-merger-with-conditions-bloomberg-news-reports-2026-12-22/",
+   "primary_source": "Reuters",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-21T16:00:00Z",
+   "first_seen": "2026-12-21T16:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Mexico's antitrust authority approves Viva-Volaris merger with conditions",
+     "url": "https://www.reuters.com/legal/litigation/mexico-said-approve-viva-volaris-merger-with-conditions-bloomberg-news-reports-2026-12-22/",
+     "published": "2026-12-21T16:00:00Z"
+    },
+    {
+     "name": "Bloomberg",
+     "domain": "bloomberg.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Volaris, Viva Aerobus Merger Approved With Conditions",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-is-said-to-approve-viva-volaris-merger-with-conditions",
+     "published": "2026-12-21T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Mexico's antitrust authority approves Viva-Volaris",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Mexico",
+    "sectors": []
+   },
+   "target": {
+    "name": "conditions",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Mexico"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Mexico's antitrust authority approves Viva-Volaris and conditions have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "Mexico's antitrust regulator approved the merger of low-cost airlines Volaris and Viva Aerobus with conditions, paving the way for the creation of an airline group that will account for about three-quarters of the country's domestic air traffic.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-is-said-to-approve-viva-volaris-merger-with-conditions",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-is-said-to-approve-viva-volaris-merger-with-conditions"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Volaris was notified by Mexico's antitrust body that the merger had been approved, though it is subject to satisfying remaining closing conditions, it said in a statement, confirming an earlier Bloomberg News report.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-is-said-to-approve-viva-volaris-merger-with-conditions"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-is-said-to-approve-viva-volaris-merger-with-conditions"
+     }
+    ]
+   }
+  },
+  {
    "id": "cf13b552f476",
    "title": "Imperial Brands rejects new £29bn takeover proposal",
    "primary_url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85",
@@ -350,10 +1587,10 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-21T15:55:36Z",
-   "first_seen": "2026-12-15T04:16:00Z",
+   "first_seen": "2026-12-16T18:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 6,
+   "news_count": 5,
    "has_sec": false,
    "figures": [
     "£29bn",
@@ -398,15 +1635,6 @@
      "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
      "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
      "published": "2026-12-16T18:59:00Z"
-    },
-    {
-     "name": "The Kansas City Star",
-     "domain": "kansascity.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-     "url": "https://www.kansascity.com/news/business/article318568388.html",
-     "published": "2026-12-15T04:16:00Z"
     },
     {
      "name": "CSP Daily News",
@@ -648,7 +1876,6 @@
      "published": "2026-12-21T14:11:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Caliber",
     "role": "Acquirer / buyer",
@@ -719,6 +1946,133 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "be7e1d65dc2d",
+   "title": "CaixaBank to buy BNP Paribas' personal finance business in Portugal",
+   "primary_url": "https://www.reuters.com/business/finance/caixabank-buy-bnp-paribas-personal-finance-business-portugal-2026-12-21/",
+   "primary_source": "Reuters",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T11:34:00Z",
+   "first_seen": "2026-12-21T02:28:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "€620 Million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CaixaBank to buy BNP Paribas' personal finance business in Portugal",
+     "url": "https://www.reuters.com/business/finance/caixabank-buy-bnp-paribas-personal-finance-business-portugal-2026-12-21/",
+     "published": "2026-12-21T11:34:00Z"
+    },
+    {
+     "name": "Bloomberg",
+     "domain": "bloomberg.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CaixaBank Buys BNP's Portugal Consumer Unit for €620 Million",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/bnp-to-sell-portugal-consumer-unit-to-caixabank-for-620-million",
+     "published": "2026-12-21T02:28:00Z"
+    },
+    {
+     "name": "FinTech Futures",
+     "domain": "fintechfutures.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CaixaBank buys BNP Paribas' Portuguese consumer finance arm in €620m deal",
+     "url": "https://www.fintechfutures.com/m-a/caixabank-buys-bnp-paribas-portuguese-finance-arm-for-620m",
+     "published": "2026-12-21T05:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "CaixaBank",
+    "role": "Acquirer / buyer",
+    "description": "CaixaBank, S.A., formerly Criteria CaixaCorp, is a Spanish multinational financial services company. CaixaBank is based in Valencia, with operations offices in Barcelona and Madrid.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/CaixaBank",
+    "country": "Spain",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "BNP Paribas' personal finance business in Portugal",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Portugal",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Spain",
+    "Portugal"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CaixaBank has agreed to acquire BNP Paribas' personal finance business in Portugal.",
+     "price": "Figures quoted in the sources: €620 Million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CaixaBank SA agreed to buy BNP Paribas SA's consumer finance operations in Portugal for €620 million ($662 million), boosting the Spanish bank's portfolio in the country.",
+    "overview_source": "Bloomberg",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "€620 Million",
+      "quote": "CaixaBank SA agreed to buy BNP Paribas SA's consumer finance operations in Portugal for €620 million ($662 million), boosting the Spanish bank's portfolio in the country.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bnp-to-sell-portugal-consumer-unit-to-caixabank-for-620-million",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bnp-to-sell-portugal-consumer-unit-to-caixabank-for-620-million"
+     },
+     {
+      "text": "The transaction will give CaixaBank a 12% market share in consumer finance, according to a statement from the lender on Monday.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bnp-to-sell-portugal-consumer-unit-to-caixabank-for-620-million"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "CaixaBank SA agreed to buy BNP Paribas SA's consumer finance operations in Portugal for €620 million ($662 million), boosting the Spanish bank's portfolio in the country.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bnp-to-sell-portugal-consumer-unit-to-caixabank-for-620-million"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bnp-to-sell-portugal-consumer-unit-to-caixabank-for-620-million"
      }
     ]
    }
@@ -911,7 +2265,6 @@
      "published": "2026-12-20T19:52:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Innovent",
     "role": "Acquirer / buyer",
@@ -1051,7 +2404,8 @@
       "url": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8911e1497436",
@@ -1432,7 +2786,6 @@
      "published": "2026-12-16T08:26:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Rocket Lab",
     "role": "Acquirer / buyer",
@@ -1577,7 +2930,8 @@
       "url": "https://finance.yahoo.com/technology/articles/rocket-lab-completes-iridium-acquisition-140000257.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "67f13da2ad8c",
@@ -1587,15 +2941,14 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-21T07:29:00Z",
-   "first_seen": "2026-12-19T04:09:00Z",
+   "first_seen": "2026-12-21T00:08:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$21.7 Billion",
-    "$24 bn",
-    "€20.35 b"
+    "$24 bn"
    ],
    "figure_conflict": true,
    "sources": [
@@ -1616,15 +2969,6 @@
      "title": "French telcos sign 'binding' deal for $24 bn takeover of SFR",
      "url": "https://telecom.economictimes.indiatimes.com/news/industry/french-telcos-sign-binding-deal-for-24-bn-takeover-of-sfr/136908117",
      "published": "2026-12-21T07:29:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Bouygues, Iliad's Free, Orange sign deal to buy SFR for €20.35 bln",
-     "url": "https://finance.yahoo.com/technology/articles/bouygues-iliad-free-orange-sign-120933990.html",
-     "published": "2026-12-19T04:09:00Z"
     }
    ],
    "archived": false,
@@ -1758,7 +3102,7 @@
    "first_seen": "2026-12-20T21:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": true,
    "figures": [
     "$157.6 M"
@@ -1782,6 +3126,15 @@
      "title": "MaxCyte (MXCT) Completes $157.6 Mln Acquisition Of Akron Bio",
      "url": "https://www.rttnews.com/3724755/maxcyte-mxct-completes-157-6-mln-acquisition-of-akron-bio.aspx",
      "published": "2026-12-21T07:19:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "MaxCyte Completes Acquisition of Akron Bio",
+     "url": "https://finance.yahoo.com/healthcare/articles/maxcyte-completes-acquisition-akron-bio-130000229.html",
+     "published": "2026-12-21T05:00:00Z"
     },
     {
      "name": "BioSpace",
@@ -2168,8 +3521,8 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html",
+     "title": "Vox Royalty Corp. Acquires Additional Royalty on Wonmunna Iron Ore Mine (NASDAQ:VOXR)",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-corp-acquires-additional-140015940.html",
      "published": "2026-12-21T06:00:00Z"
     }
    ],
@@ -2761,10 +4114,10 @@
    "status": "announced",
    "kind": "Stake purchase",
    "date": "2026-12-21T05:27:00Z",
-   "first_seen": "2026-12-19T10:03:00Z",
+   "first_seen": "2026-12-19T12:34:12Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$115.5 million",
@@ -2798,15 +4151,6 @@
      "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
      "published": "2026-12-19T12:34:12Z"
-    },
-    {
-     "name": "Financial Express",
-     "domain": "financialexpress.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn",
-     "url": "https://www.financialexpress.com/business/news/aurobindo-pharma-buys-70-stake-in-us-firm-for-115-5-mn/4415017/",
-     "published": "2026-12-19T10:03:00Z"
     }
    ],
    "archived": false,
@@ -3042,7 +4386,6 @@
      "published": "2026-12-21T05:17:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Glow Holdings",
     "role": "Acquirer / buyer",
@@ -3183,7 +4526,8 @@
       "url": "https://finance.yahoo.com/technology/articles/glow-holdings-completes-acquisition-quantum-125333276.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "5f4f1edd8cf0",
@@ -3299,7 +4643,7 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-21T00:27:00Z",
-   "first_seen": "2026-12-20T21:00:00Z",
+   "first_seen": "2026-12-18T05:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -3319,13 +4663,13 @@
      "published": "2026-12-21T00:27:00Z"
     },
     {
-     "name": "BioSpace",
-     "domain": "biospace.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
-     "label": "Trade press",
+     "label": "News",
      "title": "Serapha Bio Completes Closing of Merger with Boundless Bio and Previously Announced $230M Private Financings",
-     "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings",
-     "published": "2026-12-20T21:00:00Z"
+     "url": "https://finance.yahoo.com/healthcare/articles/serapha-bio-completes-closing-merger-140000591.html",
+     "published": "2026-12-18T05:59:00Z"
     }
    ],
    "archived": false,
@@ -4732,12 +6076,12 @@
      "published": "2026-12-19T23:19:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
      "title": "Tilray Brands to Acquire Carlsberg's Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-acquire-carlsberg-canadian-130000141.html",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt",
      "published": "2026-12-18T05:00:00Z"
     },
     {
@@ -10345,7 +11689,6 @@
      "published": "2026-12-18T05:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AIFU",
     "role": "Acquirer / buyer",
@@ -10502,7 +11845,8 @@
       "url": "https://finance.yahoo.com/technology/articles/aifu-announces-proposed-acquisition-ty-130000479.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "361728652369",
@@ -12353,6 +13697,180 @@
    "archived": false
   },
   {
+   "id": "5673d1dda461",
+   "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
+   "primary_url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
+   "primary_source": "Zawya",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-16T23:14:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Zawya",
+     "domain": "zawya.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
+     "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
+     "published": "2026-12-16T23:14:00Z"
+    },
+    {
+     "name": "MEED",
+     "domain": "meed.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Positive Zero acquires majority stake in Oman solar plant",
+     "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant",
+     "published": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Positive Zero",
+    "role": "Acquirer / buyer",
+    "description": "The project is an important, long-term contributor to Oman's National Net Zero Program, which aims for carbon neutrality by 2050.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Oman",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "125 MWp Oman solar plant",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Oman",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Oman"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Positive Zero has agreed to acquire 125 MWp Oman solar plant.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: majority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Positive Zero has acquired a majority stake in Amin Renewable Energy Company SAOC (\"AREC\"), owner of an operational 125 MWp solar plant supplying rene...",
+    "overview_source": "Zawya",
+    "stake": "majority stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "majority stake",
+      "quote": "Positive Zero has acquired a majority stake in Amin Renewable Energy Company SAOC (\"AREC\"), owner of an operational 125 MWp solar plant supplying renewable electricity to Petroleum Development Oman (\"PDO\") under a long-term power purchase agreement",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Dubai, United Arab Emirates - Positive Zero, the GCC's leading energy transition platform, has acquired a majority stake in Amin Renewable Energy Company SAOC (\"AREC\") from Marubeni Corporation.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "AREC owns a 125 MWp operational solar plant in Oman, supplying renewable electricity to Petroleum Development Oman LLC (\"PDO\") under a long-term power purchase agreement.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "The plant supplies renewable electricity to PDO under a 23-year power purchase agreement.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "INVESTMENT VIDEO: Investment Corporation of Dubai transfers entire Emaar stake to Dubai Holding unit",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition represents the largest individual solar asset in Positive Zero's portfolio, bolstering its presence in Oman and expanding its renewable energy operations across the Gulf.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "PDO, the project's long-term offtaker, is Oman's leading oil and gas exploration and production company.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "As majority shareholder, Positive Zero will take a leading role in the management and strategic oversight of AREC, working alongside its fellow shareholders to support the plant's continued operational performance and long-term value creation.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "For media enquiries, please contact: Carine Bouery Head of Marketing cbouery@positivezero.com APCO Positivezero@apcoworldwide.com",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The solar plant, located near Nimr, 300 kilometers northeast of Salalah, represents Positive Zero's largest individual solar asset acquisition to date and a significant expansion of its operational renewable energy portfolio.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "Positive Zero builds, finances, and operates site-integrated energy systems in distributed generation, energy efficiency and clean mobility, requiring no upfront investment from clients.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "The company has the largest distributed solar capacity of around 500 MW in the GCC region, and its efficiency solutions have saved over 100 million kWh in energy consumption across its client portfolio to date.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "POWER Oman extends qualification deadline for $3.65bln hydrogen-ready independent power projects",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "FUNDS Oman Investment Authority launches third Spanish-Omani fund targeting $224mln",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "text": "The 125MWp Amin solar plant supplies electricity to Petroleum Development Oman under a 23-year power-purchase agreement",
+      "source": "MEED",
+      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
+     },
+     {
+      "source": "MEED",
+      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
+     }
+    ]
+   }
+  },
+  {
    "id": "217d951f895f",
    "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
    "primary_url": "https://finance.yahoo.com/news/cvr-energy-completes-4-2bn-101213944.html",
@@ -12503,180 +14021,6 @@
      {
       "source": "bne IntelliNews",
       "url": "https://www.intellinews.com/cvr-energy-completes-4-2bn-us-refinery-acquisition-from-marathon/"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
-   "id": "5673d1dda461",
-   "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
-   "primary_url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
-   "primary_source": "Zawya",
-   "status": "announced",
-   "kind": "Stake purchase",
-   "date": "2026-12-17T16:00:00Z",
-   "first_seen": "2026-12-16T23:14:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Zawya",
-     "domain": "zawya.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Positive Zero acquires majority stake in 125 MWp Oman solar plant as it expands portfolio across the Gulf",
-     "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
-     "published": "2026-12-16T23:14:00Z"
-    },
-    {
-     "name": "MEED",
-     "domain": "meed.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Positive Zero acquires majority stake in Oman solar plant",
-     "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant",
-     "published": "2026-12-17T16:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Positive Zero",
-    "role": "Acquirer / buyer",
-    "description": "The project is an important, long-term contributor to Oman's National Net Zero Program, which aims for carbon neutrality by 2050.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Oman",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "125 MWp Oman solar plant",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Oman",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Oman"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Positive Zero has agreed to acquire 125 MWp Oman solar plant.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: majority stake.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a stake purchase."
-    },
-    "overview": "Positive Zero has acquired a majority stake in Amin Renewable Energy Company SAOC (\"AREC\"), owner of an operational 125 MWp solar plant supplying rene...",
-    "overview_source": "Zawya",
-    "stake": "majority stake",
-    "numbers": [
-     {
-      "label": "Stake acquired",
-      "value": "majority stake",
-      "quote": "Positive Zero has acquired a majority stake in Amin Renewable Energy Company SAOC (\"AREC\"), owner of an operational 125 MWp solar plant supplying renewable electricity to Petroleum Development Oman (\"PDO\") under a long-term power purchase agreement",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Dubai, United Arab Emirates - Positive Zero, the GCC's leading energy transition platform, has acquired a majority stake in Amin Renewable Energy Company SAOC (\"AREC\") from Marubeni Corporation.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "AREC owns a 125 MWp operational solar plant in Oman, supplying renewable electricity to Petroleum Development Oman LLC (\"PDO\") under a long-term power purchase agreement.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "The plant supplies renewable electricity to PDO under a 23-year power purchase agreement.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "INVESTMENT VIDEO: Investment Corporation of Dubai transfers entire Emaar stake to Dubai Holding unit",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The acquisition represents the largest individual solar asset in Positive Zero's portfolio, bolstering its presence in Oman and expanding its renewable energy operations across the Gulf.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "PDO, the project's long-term offtaker, is Oman's leading oil and gas exploration and production company.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "As majority shareholder, Positive Zero will take a leading role in the management and strategic oversight of AREC, working alongside its fellow shareholders to support the plant's continued operational performance and long-term value creation.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "For media enquiries, please contact: Carine Bouery Head of Marketing cbouery@positivezero.com APCO Positivezero@apcoworldwide.com",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "The solar plant, located near Nimr, 300 kilometers northeast of Salalah, represents Positive Zero's largest individual solar asset acquisition to date and a significant expansion of its operational renewable energy portfolio.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "Positive Zero builds, finances, and operates site-integrated energy systems in distributed generation, energy efficiency and clean mobility, requiring no upfront investment from clients.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "The company has the largest distributed solar capacity of around 500 MW in the GCC region, and its efficiency solutions have saved over 100 million kWh in energy consumption across its client portfolio to date.",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "POWER Oman extends qualification deadline for $3.65bln hydrogen-ready independent power projects",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "FUNDS Oman Investment Authority launches third Spanish-Omani fund targeting $224mln",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "text": "The 125MWp Amin solar plant supplies electricity to Petroleum Development Oman under a 23-year power-purchase agreement",
-      "source": "MEED",
-      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017"
-     },
-     {
-      "source": "MEED",
-      "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
      }
     ]
    },
@@ -13410,12 +14754,12 @@
      "published": "2026-12-17T00:00:00Z"
     },
     {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
      "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
-     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/37107857/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/",
+     "url": "https://finance.yahoo.com/energy/articles/south-bow-acquire-remaining-50-220000074.html",
      "published": "2026-12-17T14:00:00Z"
     }
    ],
@@ -17709,6 +19053,7 @@
      "published": "2026-12-16T14:26:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "GSK",
     "role": "Acquirer / buyer",
@@ -17810,8 +19155,7 @@
       "url": "https://finance.yahoo.com/healthcare/articles/gsk-gains-copd-drug-buyout-210000864.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "08dcacbbbc2c",
@@ -18300,7 +19644,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "d7338cf1001a",
@@ -18742,7 +20086,6 @@
      "published": "2026-12-15T09:04:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AstraZeneca",
     "role": "Acquirer / buyer",
@@ -18962,7 +20305,8 @@
       "url": "https://seekingalpha.com/article/4978650-rhythm-downgrading-to-hold-astrazeneca-acquisition-for-11_2-billion-sets-floor"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "3586d4541470",
