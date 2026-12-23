@@ -24659,6 +24659,1123 @@
     ]
    },
    "_v": 13
+  },
+  "cfd1dae15ea9": {
+   "acquirer": {
+    "name": "Edelweiss Alternatives' fund",
+    "role": "Acquirer / buyer",
+    "description": "It is the fund's eighth acquisition and fourth in Bengaluru, taking its commercial real estate portfolio to about 6.5 million sq ft.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Tablespace Towers in Bengaluru",
+    "role": "Target / seller",
+    "description": "Located off ITPL Main Road in Whitefield, Tablespace Towers is a Grade A+ commercial office asset spanning approximately 5.53 lakh sq ft of gross leasable area (GLA).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Edelweiss Alternatives' fund has agreed to acquire Tablespace Towers in Bengaluru.",
+     "price": "Figures quoted in the sources: ₹700 crore · Rs 700 cr.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Edelweiss Alternatives' Rental Yield Plus Fund has acquired Tablespace Towers, a commercial office asset spread across 5.53 lakh sq ft in Bengaluru's Whitefield, from Hillhouse Investments at an enterprise value of approximately ₹700 crore. The acquisition takes the fund's commercial real estate portfolio to approximately 6.5 million sq ft.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 700 cr",
+      "quote": "",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "₹700 crore",
+      "quote": "Edelweiss Alternatives' Rental Yield Plus Fund has acquired Tablespace Towers, a commercial office asset spread across 5.53 lakh sq ft in Bengaluru's Whitefield, from Hillhouse Investments at an enterprise value of approximately ₹700 crore.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Representative AI imageNEW DELHI: Edelweiss Alternatives' flagship commercial real estate fund, Rental Yield Plus (RYP), has acquired Tablespace Towers in Bengaluru from Hillhouse Investments at an enterprise value of approximately ₹700 crore.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "The transaction translates into an enterprise value of approximately ₹12,658 per sq ft of gross leasable area.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction was executed on behalf of Hillhouse Investments by Alta Capital, its sole operating partner for its real assets strategy in India.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "Gautam Hora, managing director, commercial real estate, EAAA India Alternatives, said, \"With this acquisition our commercial real estate portfolio expands to ~ 6.5 million sq ft, reflecting our conviction in premium, income-generating office assets.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "Bengaluru remains a key market for us, supported by strong occupier demand and an established commercial real estate ecosystem.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "Bengaluru remains a key market because of strong occupier demand, he said.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Edelweiss Alternatives Acquires Bengaluru's Tablespace Towers for ₹700 Crore, ETRealty",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "The acquisition takes the fund's commercial real estate portfolio to approximately 6.5 million sq ft.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "This marks the fund's eighth acquisition overall and fourth in Bengaluru, taking its commercial real estate portfolio to approximately 6.5 million sq ft.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "As of September 30, 2026, Edelweiss Alternatives had fee-paying assets under management (FPAUM) of ₹49,164 crore.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "It is the fund's eighth acquisition and fourth in Bengaluru, taking its commercial real estate portfolio to about 6.5 million sq ft.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "text": "Chief Executive Officer Amit Agarwal said the company remains focused on building a quality portfolio in established commercial markets.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "86b61a2766f8": {
+   "acquirer": {
+    "name": "CCI",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "or Disposition of Assets",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CCI has agreed to acquire or Disposition of Assets.",
+     "price": "Figures quoted in the sources: $8 Billion · $800M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$8 Billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$800M",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Purchase price",
+      "value": "$519.9 million",
+      "quote": "With the completion of the Final Closings, the aggregate purchase price for the 12 Properties and the MPSI Acquisition was approximately $519.9 million, including the assumption or repayment of existing mortgage indebtedness, and is subject to post-closing adjustment based on final net closing date assets and proration items.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$10.00 per share",
+      "quote": "The Series 2025 Preferred Stock is being offered for cash at a purchase price of $10.00 per share (with discounts available to certain categories of purchasers).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "10.00 shares",
+      "quote": "The Series 2025 Preferred Stock is being offered for cash at a purchase price of $10.00 per share (with discounts available to certain categories of purchasers).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "CCI funded the cash portion of the consideration, the repayment of existing indebtedness and transaction costs for the 12 Properties and the MPSI Acquisition with the proceeds of new Fannie Mae mortgage loans, cash on hand and borrowings under its credit facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "12 Properties",
+      "quote": "As a result of the Final Closings, CCI has completed the acquisition of all 12 Properties contemplated by the Merger Agreements, and MPSI's management of the Remaining Properties is no longer conducted on behalf of entities affiliated with Mandel.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Concurrently, CROP entered into a Membership Interest Purchase Agreement (the \"MPSI Acquisition Agreement\") with MPSI Holdings, LLC, Mandel Property Services, LLC (\"MPSI\") and, for limited purposes, Mandel, for the acquisition of all of the issued and outstanding membership interests of MPSI, Mandel's property management platform (the \"MPSI Acquisition\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "The aggregate consideration for the 12 Properties and the MPSI Acquisition consisted of approximately $161.5 million in cash and an aggregate of 11,416,719 CROP Units, valued at $11.3574 per CROP Unit, in each case after giving effect to the elections and proration procedures described in the Prior 8-K and the Contribution Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "A portion of the consideration was deposited into escrow or is held as restricted CROP Units subject to clawback, as described in the Prior 8-K, to secure post-closing adjustments and seller indemnification obligations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "On December 15, 2026, CROP issued an aggregate of 2,937,145 CROP Units to certain direct and indirect investors in the applicable Owner Entities as a portion of the consideration for the Final Closings, including approximately 97,398 CROP Units issued as restricted units subject to clawback.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Subject to the terms of CROP's limited partnership agreement, as amended, holders of CROP Units may, after a one-year holding period and no more than once per calendar quarter, require CROP to redeem their CROP Units for cash or, at the election of CROP's general partner, shares of CCI's Class I common stock, generally on a one-for-one basis, subject to certain limitations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Mandel (\"Mandel\") and his affiliates (each, an \"Owner Entity\" and, collectively, the \"Owner Entities\"), each of which owns a multifamily residential property (each, a \"Property\" and, collectively, the \"Properties\"), pursuant to which a Merger Sub would merge with and into each Owner Entity (each, a \"Merger\" and, collectively, the \"Mergers\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "As previously disclosed in CCI's Current Report on Form 8-K filed on November 23, 2026 (the \"Initial Closing 8-K\"), between November 18, 2026 and November 20, 2026, the CCI Parties completed the Mergers with respect to nine of the Owner Entities and acquired the nine Properties owned by such Owner Entities, and on November 19, 2026, CROP completed the MPSI Acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "The 12 Properties consist of multifamily properties located primarily in the greater Milwaukee, Wisconsin metropolitan area, comprising an aggregate of 1,988 units with an average year built of 2013, average monthly rent of $1,848 and average occupancy of 96.9% as of December 16, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "In connection with the Final Closings, CROP entered into the Tax Protection Agreement described in the Prior 8-K with certain recipients of CROP Units, pursuant to which CROP agreed to certain tax indemnification, covenants and debt maintenance obligations for the benefit of such recipients.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "In an offering launched December 9, 2024, we are offering a maximum of $150,000,000 in shares of our Series 2025 Preferred Stock (the \"Series 2025 Private Offering\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "text": "During the period from December 9, 2026 through December 17, 2026, we issued and sold 305,746 shares of Series 2025 Preferred Stock in the Series 2025 Private Offering and received aggregate proceeds of $3,038,409.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/cci-20261214.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/standard-communities-surpasses-8-billion-182200653.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "b2615c6471bb": {
+   "acquirer": {
+    "name": "Palo Alto",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "two-year-old Israeli AI cyber startup Terra",
+    "role": "Target / seller",
+    "description": "Founded in 2024, Terra is an offensive security company - its technology simulates cyberattacks to help companies identify vulnerabilities in their networks before a bad actor can exploit them.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Palo Alto has agreed to acquire two-year-old Israeli AI cyber startup Terra.",
+     "price": "Figures quoted in the sources: $550 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$550 million",
+      "quote": "Palo Alto Networks has confirmed its agreement to acquire Israeli cybersecurity startup Terra Security, in a transaction valued at approximately $550 million, according to information obtained by Calcalist.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All stock",
+      "quote": "In November, the company announced a $4.5 billion all-stock deal for Applied Compute, a platform for training and deploying open-weight AI models.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "third quarter of 2027",
+      "quote": "The transaction is expected to close in the company's fiscal third quarter of 2027, subject to customary closing conditions.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On Wednesday, the company announced plans to acquire Terra Security for an undisclosed sum, suggesting the deal is on the smaller side.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     },
+     {
+      "text": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "The announcement follows a November 22 report by Calcalist that Palo Alto was negotiating to acquire Terra in a transaction that could exceed $500 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Palo Alto in talks to acquire Israeli AI cyber startup Terra in deal that could exceed $500 million",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Here's an excerpt: Shahar Peled, CEO of agentic offensive security startup Terra Security , said demand for his company's tools is resulting in accelerated deals.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     },
+     {
+      "text": "Normally it would take a year to come to terms with that kind of customer, he said.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     },
+     {
+      "text": "Once the deal closes, expected in the first half of 2027, Terra will be incorporated into Palo Alto's Cortex security operations platform, bolstering the company's efforts to encourage customers to consolidate their cybersecurity spending with fewer vendors.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     },
+     {
+      "text": "That strategy is known as \"platformization,\" and chief executive Arora has aggressively pursued acquisitions to expand Palo Alto's suite of security tools.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The November core PCE index, which excludes more volatile food and energy prices, rose 3.4% from a year ago, the fastest clip in three years and still well above the Federal Reserve's 2% target.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     },
+     {
+      "text": "Founded in 2024, Terra is an offensive security company - its technology simulates cyberattacks to help companies identify vulnerabilities in their networks before a bad actor can exploit them.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     },
+     {
+      "text": "Founded in 2024 by CEO Shahar Peled and CTO Gal Malachi, Terra has developed a platform that uses artificial intelligence agents to simulate cyberattacks and continuously test organizations' defenses, identifying vulnerabilities that attackers could actually exploit.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "The acquisition will bring Terra's technology into Palo Alto's cybersecurity portfolio as the company moves to address the growing use of AI by both attackers and defenders.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "AI startup Terra Security raises $30M Series A for continuous penetration testing",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Terra Security raises $8 million in Seed to expand its AI-driven penetration testing platform",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+     },
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d96b33b911ad": {
+   "acquirer": {
+    "name": "L&T",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Mitsubishi's 49% stakes in two power equipment joint ventures",
+    "role": "Target / seller",
+    "description": "L&T-MHI Power Boilers designs, manufactures, erects and commissions supercritical and ultra-supercritical boilers used in power generation projects.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "L&T has agreed to acquire Mitsubishi's 49% stakes in two power equipment joint ventures.",
+     "price": "Figures quoted in the sources: ₹661.5 crore · Rs 662 Crore. Stake covered: 49% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses. The deals are expected to close by March 2027.",
+    "overview_source": "Mint",
+    "stake": "49% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹661.5 crore",
+      "quote": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 662 Crore",
+      "quote": "",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "March 31, 2027",
+      "quote": "The acquisitions are expected to be completed by March 31, 2027, subject to customary closing conditions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "Larsen & Toubro (L&T) will acquire Mitsubishi Heavy Industries' and Mitsubishi Electric Corporation's remaining stakes in two power equipment joint ventures for ₹661.50 crore, taking its ownership in both companies to 100%.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "The engineering major signed share purchase agreements on December 22 to acquire the 49% stakes held by its Japanese partners in L&T-MHI Power Boilers Private Limited (LMB) and L&T-MHI Power Turbine Generators Private Limited (LMTG), according to a regulatory filing.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "L&T will pay ₹561.55 crore to Mitsubishi Heavy Industries for its 49% stake in L&T-MHI Power Boilers.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition of the turbine and generator business is also expected to provide greater operational and strategic flexibility.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "The transactions will strengthen L&T's domestic manufacturing capabilities in power generation equipment, in line with the government's Atmanirbhar Bharat objectives.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "In L&T-MHI Power Turbine Generators, L&T will acquire Mitsubishi Heavy Industries' stake for ₹79.55 crore and Mitsubishi Electric Corporation's stake for ₹20.40 crore.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "Both companies were incorporated in 2006 and operate in India's power equipment sector.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "Together, the two businesses reported a turnover of ₹1,960.40 crore in FY26, compared with ₹1,212 crore in FY25.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "In FY26, L&T-MHI Power Boilers reported intra-group sales of ₹1,082.56 crore, while L&T-MHI Power Turbine Generators reported ₹415.70 crore in such sales.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "95d844be7ff5": {
+   "acquirer": {
+    "name": "Horizon Industrial Parks",
+    "role": "Acquirer / buyer",
+    "description": "The portfolio offers significant embedded growth, with Net Operating Income (NOI) projected to rise 2.4x to `425 crore over the next 3 - 4 years, Horizon said in a release.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "Hiranandani Group's 20% stake in logistics JV",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Horizon Industrial Parks has agreed to acquire Hiranandani Group's 20% stake in logistics JV.",
+     "price": "Figures quoted in the sources: Rs 353 crore · Rs 353 cr. Stake covered: 20% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Blackstone's Horizon Industrial Parks to acquire Hiranandani Group's remaining 20% stake for Rs 353 crore, gaining full ownership of 13 million sq. ft industrial and logistics parks across five major Indian cities.",
+    "overview_source": "Financial Express",
+    "stake": "20% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 353 crore",
+      "quote": "Blackstone's Horizon Industrial Parks to acquire Hiranandani Group's remaining 20% stake for Rs 353 crore, gaining full ownership of 13 million sq. ft industrial and logistics parks across five major Indian cities.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 353 cr",
+      "quote": "Blackstone's Horizon Industrial Parks to acquire Hiranandani Group's remaining 20% stake for Rs 353 crore, gaining full ownership of 13 million sq. ft industrial and logistics parks across five major Indian cities.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "20% stake",
+      "quote": "Blackstone's Horizon Industrial Parks to acquire Hiranandani Group's remaining 20% stake for Rs 353 crore, gaining full ownership of 13 million sq. ft industrial and logistics parks across five major Indian cities.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Blackstone promoted Horizon Industrial Parks on Wednesday said it will acquire Hiranandani Group's balance 20% stake in the industrial & logistics joint venture (JV) for around Rs 353 crore.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The portfolio offers significant embedded growth, with Net Operating Income (NOI) projected to rise 2.4x to `425 crore over the next 3 - 4 years, Horizon said in a release.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
+     },
+     {
+      "text": "Urvish Rambhia, CEO & Whole-Time Director, Horizon Industrial Parks, said, \"This is an important step in Horizon's growth journey.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
+     },
+     {
+      "text": "The portfolio gives us a stronger presence in five key markets across established industrial hubs as well as emerging growth centres.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The JV portfolio comprises of 13 million sq. ft. of industrial and logistics real estate across five cities - Mumbai, Pune, Chennai, Bengaluru and Nashik.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
+     },
+     {
+      "text": "Post acquisition, Horizon will own 100% of this portfolio.",
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Financial Express",
+      "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "b070cdaf12da": {
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes has agreed to acquire Agreement.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$43.15 per share",
+      "quote": "Based on the $38.87 closing price of Peoples common shares on September 29, 2026, the last trading day before the Merger was announced, the exchange ratio implied a value of $43.15 for each share of Capital common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "43.15 shares",
+      "quote": "Based on the $38.87 closing price of Peoples common shares on September 29, 2026, the last trading day before the Merger was announced, the exchange ratio implied a value of $43.15 for each share of Capital common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory + Shareholder approval",
+      "quote": "Completion of the Merger is conditioned on, among other things, approval of the Merger Proposal by Capital shareholders, approval by Peoples shareholders of the proposals to be voted on at the Peoples special meeting and receipt of the required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "11 People",
+      "quote": "Merger Consideration: Each share of Capital common stock will be converted into the right to receive 1.11 Peoples common shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Because the exchange ratio is fixed, the implied value will fluctuate with the market price of Peoples common shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Broader Range of Products and Services: Capital's commercial banking franchise in the Washington, D.C. metropolitan area, and its nationwide mortgage lending, government-guaranteed loan servicing, and credit card businesses, will be combined with Peoples' community banking, trust and investment services, insurance and specialty financing platforms.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "We believe joining Peoples will combine our commercial banking franchise and nationwide lending businesses with a larger, more diversified financial institution, and give our customers access to a broader range of products and services, including trust, wealth management and insurance,\" stated Edward F.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "As Peoples shareholders, Capital shareholders will have the opportunity to participate in the future performance of the combined company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "These factors are not necessarily all of the factors that could cause Peoples, Capital, or the combined company's actual results, performance, or achievements to differ materially from those expressed in or implied by any of the forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "CAPITAL BANCORP, INC. ANNOUNCES IT HAS MAILED PROXY MATERIALS FOR SPECIAL MEETING OF SHAREHOLDERS",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "ROCKVILLE, MARYLAND - December 16, 2026 (WIRE SERVICE) - Capital Bancorp, Inc. (Nasdaq: CBNK) (\"Capital\" or the \"Company\"), the bank holding company for Capital Bank, N.A., today announced that it has commenced mailing its joint proxy statement/prospectus and related materials for its upcoming Special Meeting of Shareholders (the \"Special Meeting\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "Shareholders of record as of the close of business on December 4, 2026 are entitled to vote at the Special Meeting, which will be held virtually on Thursday, January 21, 2027 at 5:00 p.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "Board Representation: Three current members of the Capital Board of Directors will be appointed to the Peoples Board of Directors following the Merger, subject to Peoples' standard corporate governance practices.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "On September 29, 2026, Capital entered into an Agreement and Plan of Merger with Peoples, a Marietta, Ohio-based financial holding company with total assets of approximately $9.65 billion at September 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "Shareholders should consult their own tax advisors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "Our Board unanimously recommends that shareholders vote 'FOR' the Merger, and we encourage every shareholder to vote today, no matter how many shares they own.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "The Merger Proposal: To approve the Agreement and Plan of Merger, dated as of September 29, 2026, by and between Peoples Bancorp Inc. and Capital Bancorp, Inc., and the Merger contemplated thereby.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "Approval of the Merger Proposal requires the affirmative vote of a majority of the outstanding shares of Capital common stock entitled to vote.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "text": "Capital Bancorp, Inc. (Nasdaq: CBNK) is a bank holding company headquartered in Rockville, Maryland, with total consolidated assets of $3.8 billion at September 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "8bbe9f8911cd": {
+   "acquirer": {
+    "name": "National Bank Sticks to Their",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Rating for Tidewater Midstream and Infrastructure (TWM)",
+    "role": "Target / seller",
+    "description": "Tidewater Midstream and Infrastructure (TWMIF) (TWM:CA) is a Canadian operator of midstream and refining assets.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "National Bank Sticks to Their has agreed to acquire Rating for Tidewater Midstream and Infrastructure (TWM).",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Tidewater Midstream and Infrastructure looks exceptionally cheap at 3.38x 2027 EBITDA, with sub-2x leverage and a potential 50% share-price upside.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Revenue mentioned",
+      "value": "C$628.2 million",
+      "quote": "Based on Tidewater Midstream and Infrastructure's latest earnings release for the quarter ending September 30, the company reported a quarterly revenue of C$628.2 million and a GAAP net loss of C$26.2 million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/TWMIF/pressreleases/9403924/national-bank-sticks-to-their-buy-rating-for-tidewater-midstream-and-infrastructure-twm/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Analyst's Disclosure: I/we have a beneficial long position in the shares of TWMIF either through stock ownership, options, or other derivatives.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Renewables merger simplifies TWM's structure and consolidates operations, with C$30 - 40 million in expected synergies on a net present value basis.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "In a report released yesterday, from National Bank maintained a Buy rating on Tidewater Midstream and Infrastructure, with a price target of C$32.00.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/TWMIF/pressreleases/9403924/national-bank-sticks-to-their-buy-rating-for-tidewater-midstream-and-infrastructure-twm/"
+     },
+     {
+      "text": "The word on The Street in general, suggests a Strong Buy analyst consensus rating for Tidewater Midstream and Infrastructure with a C$31.75 average price target.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/TWMIF/pressreleases/9403924/national-bank-sticks-to-their-buy-rating-for-tidewater-midstream-and-infrastructure-twm/"
+     },
+     {
+      "text": "In comparison, last year the company earned a revenue of C$353.9 million and had a GAAP net loss of C$34.1 million",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/TWMIF/pressreleases/9403924/national-bank-sticks-to-their-buy-rating-for-tidewater-midstream-and-infrastructure-twm/"
+     },
+     {
+      "text": "Tidewater Midstream price target lowered to C$28 from C$31 at Scotiabank",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/TWMIF/pressreleases/9403924/national-bank-sticks-to-their-buy-rating-for-tidewater-midstream-and-infrastructure-twm/"
+     },
+     {
+      "text": "Tidewater Midstream and Infrastructure looks exceptionally cheap at 3.38x 2027 EBITDA, with sub-2x leverage and a potential 50% share-price upside.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger"
+     },
+     {
+      "text": "TWM guides to C$330 - 360 million of 2027 EBITDA.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/TWMIF/pressreleases/9403924/national-bank-sticks-to-their-buy-rating-for-tidewater-midstream-and-infrastructure-twm/"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "7345b39fd647": {
+   "acquirer": {
+    "name": "Trane Technologies",
+    "role": "Acquirer / buyer",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Baltimore Aircoil",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Trane Technologies' deal adds roughly four points of data center exposure and could lift organic growth by two; shares trade at roughly 25x earnings.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$6.75 Billion",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Time to establish an investment thesis on Trane Technologies plc (TT), as the company announced a multi-billion deal to acquire Baltimore Aircoil Company.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Baltimore Aircoil acquisition adds roughly four points of data center exposure and could lift organic growth by two points.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
+     },
+     {
+      "text": "Baltimore's effective $6.23 billion price looks largely fair given forecasted 50% sales growth, while pro forma leverage remains manageable.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
