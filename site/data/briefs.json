@@ -22625,6 +22625,1377 @@
     ]
    },
    "_v": 13
+  },
+  "af090d049b26": {
+   "acquirer": {
+    "name": "Sembcorp",
+    "role": "Acquirer / buyer",
+    "description": "Under a separate commercial arrangement, Sembcorp Cogen will source part of its oil storage needs for its power plants from Aster Ports & Terminal, which operates more than 4.3 million cubic meters of storage capacity in Singapore, alongside marine and terminal facilities.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Aster Power",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sembcorp has agreed to acquire Aster Power.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: minority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sembcorp expands its Singapore energy business with a natural gas supply agreement and a minority stake in Aster Power.",
+    "overview_source": "Yahoo Finance",
+    "stake": "minority stake",
+    "numbers": [
+     {
+      "label": "Footprint mentioned",
+      "value": "11 countries",
+      "quote": "Sembcorp currently has a gross energy portfolio of 35.2 gigawatts across 11 countries, including 21.9 GW of renewable energy capacity, excluding the pending B.Grimm acquisition.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Sembcorp Industries has expanded its presence in Singapore's industrial energy market, signing a natural gas supply agreement with Aster Power and completing the acquisition of a 20% stake in the company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Earlier in December, the company announced plans to acquire a 33% stake in Thailand's B.Grimm Power Holding and B.Grimm LNG Company, a transaction that remains pending.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Shell Agrees to Sell U.S. Solar Stake to Apollo for $1.46 Billion",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Sembcorp said the gas agreement gives it access to one of Singapore's largest industrial energy customers, with Aster's presence on Bukom offering opportunities for further commercial partnerships.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "The transaction comes as Sembcorp expands its regional gas and electricity portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Create a free account to maintain access to faster prices.",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The Singapore-listed energy group announced on December 23 that its wholly owned subsidiary, Sembcorp Fuels (Singapore), will supply natural gas to Aster Power's Singapore operations, while Sembcorp Utilities has completed the equity acquisition.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Under a separate commercial arrangement, Sembcorp Cogen will source part of its oil storage needs for its power plants from Aster Ports & Terminal, which operates more than 4.3 million cubic meters of storage capacity in Singapore, alongside marine and terminal facilities.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "5 days South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "eec11138cdca": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "was really born of the fact that",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "was really born of the fact that is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $43.9B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Investing.com -- CrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43.9B. Each Zscaler share converts into 1.135 CrowdStrike shares, and closing is expected in the second half of 2027. It is the largest cybersecurity deal on record. Read more (Nov 23, 2026)",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$43.9B",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2028",
+      "quote": "The transaction is expected to close in the second half of CrowdStrike's fiscal year 2028.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On November 23rd, CrowdStrike announced a definitive agreement to acquire Zscaler.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     },
+     {
+      "text": "One of the top questions we've also received for customers, no surprise, is if they can use their Falcon Flex to acquire and buy Zscaler.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "And I've always had admiration for what you built, and of course, the people behind Zscaler and the innovation and the market changing technologies that you've created.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     },
+     {
+      "text": "We've seen working together with each other, how compatible we are, disruptive technologies, redefining technologies, great teams, and great solution for customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     },
+     {
+      "text": "Well, I think it starts with the customer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     },
+     {
+      "text": "And for many years, customers have said, \"Well, we love Zscaler.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Closing is subject to approval by a majority of Zscaler shareholders, receipt of regulatory approvals and other customary conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     },
+     {
+      "text": "So this transaction, we would anticipate closing sometime in, in '27.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Until closing, both companies will continue to operate independently.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     },
+     {
+      "text": "And obviously until close, you know, we, we have to operate independently, which we will.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "13a54c735c78": {
+   "acquirer": {
+    "name": "Except as set out above, neither ANI nor any party closely related to ANI has",
+    "role": "Acquirer / buyer",
+    "description": "ANY REPRESENTATION TO THE CONTRARY IS A CRIMINAL OFFENCE IN THE UNITED STATES.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "any Egetis shares or any financial instruments that give a financial exposure to Egetis' s",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Mexico"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Except as set out above, neither ANI nor any party closely related to ANI has has agreed to acquire any Egetis shares or any financial instruments that give a financial exposure to Egetis' s.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 90 percent.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dieppe, New Brunswick - December 22, 2026 - Leads & Copy - Colibri Resource Corporation (TSXV: CBI.V) has received conditional acceptance from the TSX Venture Exchange (TSXV) for its proposed acquisition of the Los Verdes and Potreritos copper-molybdenum projects in Sonora, Mexico. The projects...",
+    "overview_source": "Yahoo Finance",
+    "stake": "90 percent",
+    "numbers": [
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "In exchange, Colibri will issue 20,000,000 of its common shares, with no cash consideration required.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "90 percent",
+      "quote": "At the end of the acceptance period of the Offer on December 18, 2026, a total of 428,169,149 shares in Egetis, corresponding to approximately 92.086 percent of the total number of outstanding shares in Egetis1, the Convertible2 and all 1,090,977 Warrants, had been tendered in the Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Completion is subject to satisfactory due diligence, execution of definitive agreements, required board and shareholder approvals, final TSXV acceptance, and other closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "We look forward to working closely with the Egetis team to successfully bring EMCITATE® to the U.S. market and create value for patients, caregivers, society, and shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "The Offer and the information and documents contained in this press release are not being made by, and have not been approved by, an \"authorised person\" for the purposes of section 21 of the UK Financial Services and Markets Act 2000 (the \"FSMA\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Statements in this press release relating to future status or circumstances, including statements regarding future performance, growth and other trend projections and other benefits of the Offer, are forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "These purchases may occur either in the open market at prevailing prices or in private transactions at negotiated prices, and information about such purchases will be disclosed by means of a press release or other means reasonably calculated to inform U.S. Holders of such information.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "We are pleased that the Offer has received sufficient shareholder acceptances to enable ANI to successfully complete the acquisition of Egetis.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "The Offer described in this press release is being made for the issued and outstanding shares of Egetis, and the Convertible and the Warrants issued by Egetis, a company incorporated under Swedish law, and is subject to Swedish disclosure and procedural requirements, which may be different from those of the United States.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Each shareholder and holder of the Convertible and the Warrants is urged to consult an independent professional adviser regarding the tax consequences of accepting the Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Colibri is also progressing the legal, financial, and regulatory work necessary to meet the conditions for the transaction and secure disinterested shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Shareholders and holder of the Convertible and the Warrants in the United States (the \"U.S. Holders\") are encouraged to consult with their own advisors regarding the Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Neither ANI nor any of its affiliates and their respective directors, officers, employees or agents or any other person acting on their behalf in connection with the Offer shall be responsible for any tax effects or liabilities resulting from acceptance of this Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Los Verdes, in particular, has a history of technical work, including a Preliminary Economic Assessment (PEA) completed in 2012.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     },
+     {
+      "text": "Upon closing, Mining Americas would become a Control Person of Colibri, holding approximately 35.2% of the Company's outstanding common shares, assuming no intervening share issuances, and would have the right to nominate two members to Colibri's proposed six-member Board of Directors.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     },
+     {
+      "text": "There can be no assurance that the transaction will be completed as proposed or at all.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     },
+     {
+      "text": "The company holds a 100% interest in the EP Gold Project, a majority interest in the Diamante Gold & Silver Project, and retains a 1% net smelter return royalty on the Pilar Gold Project.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "63757ad87657": {
+   "acquirer": {
+    "name": "Space-Eyes also",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Professional Services",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "full ownership of Navy engineering services provider KMS Solutions",
+    "role": "Target / seller",
+    "description": "KMS Solutions, LLC, founded in 2005, is a premier systems engineering services company specializing in Navy in-service and developmental systems, components and payloads.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Professional Services",
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes also has agreed to acquire full ownership of Navy engineering services provider KMS Solutions.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$17.0 million",
+      "quote": "The transaction combines a $17.0 million rollover equity contribution by Novational Holdings with a purchase price of approximately $26.7 million for the remaining membership interests, consisting of $25.0 million in cash (of which $5.0 million is payable through a promissory note) and $1.7 million in Space-Eyes common stock, subject to working capital and other adjustments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$25.0 million",
+      "quote": "The transaction combines a $17.0 million rollover equity contribution by Novational Holdings with a purchase price of approximately $26.7 million for the remaining membership interests, consisting of $25.0 million in cash (of which $5.0 million is payable through a promissory note) and $1.7 million in Space-Eyes common stock, subject to working capital and other adjustments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stock portion",
+      "value": "$1.7 million",
+      "quote": "The transaction combines a $17.0 million rollover equity contribution by Novational Holdings with a purchase price of approximately $26.7 million for the remaining membership interests, consisting of $25.0 million in cash (of which $5.0 million is payable through a promissory note) and $1.7 million in Space-Eyes common stock, subject to working capital and other adjustments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$10.00 per share",
+      "quote": "The bridge notes have a 12-month maturity, do not bear interest and are initially convertible into Space-Eyes common stock at a fixed price of $10.00 per share, subject to adjustment pursuant to the terms of the notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "10.00 shares",
+      "quote": "The bridge notes have a 12-month maturity, do not bear interest and are initially convertible into Space-Eyes common stock at a fixed price of $10.00 per share, subject to adjustment pursuant to the terms of the notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "December 16, 2026",
+      "quote": "The first tranche closed on December 16, 2026, when Space-Eyes issued $2.2 million in principal amount of original issue discount bridge notes, resulting in gross proceeds to Space-Eyes of $1.825 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Merger Financing: At the effective time of the Business Combination, McKinley is expected to issue up to $7.2 million in aggregate principal amount of original issue discount convertible notes to the Purchasers, resulting in gross proceeds to the combined company of $6.5 million, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "We funded the bridge at signing, we have a definitive agreement to bring KMS fully into Space-Eyes, and our leadership team has committed to holding its shares well beyond closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Under the terms of the Securities Purchase Agreement:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "At the time of issuance of the bridge notes, Space-Eyes issued warrants to purchase up to 440,000 shares of its common stock, at an exercise price of $5.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "The notes will be convertible into shares of McKinley common stock at a conversion price based on the lower of $10.00 per share and 95% of the lowest daily volume-weighted average price (VWAP) during the 10 trading days preceding conversion, subject to a $5.00 per-share floor, which may be lowered by McKinley in its sole discretion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "A second tranche of up to approximately $7.2 million is expected to fund at the closing of the business combination, resulting in gross proceeds to the combined company of $6,500,000.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "McKinley will have the option to draw up to an additional $10.0 million after closing of the business combination depending on trading in the combined company's stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Upon completion of the business combination, the combined company is expected to operate as Space-Eyes, Inc. and to trade on Nasdaq under the ticker symbol \"CUAS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "This financing puts capital to work for us today and gives us a structure that grows with the market's reception of the combined company,\" said Capt.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "That is where our attention is: getting to the shareholder vote and delivering for our defense and maritime customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "These notes will bear interest at 7% per annum and will have a 12-month maturity, subject to a potential 90-day extension.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "The amount available under this additional financing will be determined based on the trading performance of McKinley common stock during the measurement period, subject to the terms and conditions of the Securities Purchase Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "The acquisition is expected to close within 75 days and before completion of the business combination, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Space-Eyes and McKinley Acquisition Corporation Secure New Financing of Up to $19.4 Million, Replacing Prior Financing Commitment",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Replacing the prior senior secured structure with this facility gives the combined company more flexibility as we work toward completing the transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Initial Bridge Financing: On December 16, 2026, Space-Eyes completed the initial closing and issued $2.2 million in aggregate principal amount of original issue discount convertible bridge notes, resulting in gross proceeds to Space-Eyes of $1.825 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "At the time of the closing of the notes, the combined company will also issue warrants to purchase up to 722,222 shares of its common stock, at an exercise price of $5.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Potential Additional Financing: Following the completion of the Business Combination and a specified trading measurement period, McKinley may, at its option, issue up to an additional $10 million in aggregate principal amount of original issue discount convertible notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Concurrently with the new financing, Space-Eyes, McKinley and HBC Investment Ltd. terminated the securities purchase agreement announced in August 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "c6d9c66e5fed": {
+   "acquirer": {
+    "name": "on Tuesday said it",
+    "role": "Acquirer / buyer",
+    "description": "According to the official press release, the Aditya Birla Group company said it had acquired 100 per cent of the equity shares and securities of Solenergi Power, which owns the Sprng Energy group of companies, from Shell's wholly-owned subsidiary.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF Erneuerbare Energien Fabrik GmbH",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "on Tuesday said it has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
+     "price": "Figures quoted in the sources: Rs 2,000 cr · ₹17,200 crore · Rs 17,200-cr.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 2,000 cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 17,200-cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "₹17,200 crore",
+      "quote": "ABRen's combined portfolio spans commercial and industrial (C&I) and utility-scale renewable energy projects.Aditya Birla Renewables (ABRen), a subsidiary of Grasim Industries, on Tuesday said it has completed the acquisition of Sprng Energy from Shell Overseas Investment for an enterprise value of about ₹17,200 crore, creating a combined renewable energy portfolio of around 9.3 GWp.",
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition was funded through a combination of debt financing and equity capital from Grasim Industries and funds managed by Global Infrastructure Partners (GIP), a part of BlackRock.",
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction, announced on July 13, 2026, valued Sprng Energy at an enterprise value of ₹17,200 crore, equivalent to approximately $1.8 billion.",
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "98f038ea65ec": {
+   "acquirer": {
+    "name": "Polyrizon",
+    "role": "Acquirer / buyer",
+    "description": "Polyrizon also assumes a $4 million obligation tied to Arrow Aviation's acquisition of 100% of RBK Brands Ltd., whose sole asset at closing is a Hawker 800XP aircraft, settled via a $3.5 million, two-year promissory note at 10% annual interest and $500,000 in pre-funded warrants.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "51% Controlling Stake in Arrow Aviation",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Polyrizon has completed its acquisition of 51% Controlling Stake in Arrow Aviation.",
+     "price": "Figures quoted in the sources: $17.2 Million. Stake covered: Controlling Stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Polyrizon Completes Acquisition of 51% Controlling Stake in Arrow Aviation Valued at Approximately $17.2 Million; Polyrizon Becomes Majority Shareholder",
+    "overview_source": "Yahoo Finance",
+    "stake": "Controlling Stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$17.2 million",
+      "quote": "Raanana, Israel, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Polyrizon Ltd. (Nasdaq: PLRZ) (\"Polyrizon\" or the \"Company\") today announced that it has completed its acquisition of a 51% controlling stake in Arrow Aviation Ltd. (\"Arrow Aviation\"), valued at approximately $17.2 million (approximately NIS 57 million), following the definitive agreement announced on November 24, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$4.00 per share",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "4.00 shares",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Controlling Stake",
+      "quote": "Raanana, Israel, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Polyrizon Ltd. (Nasdaq: PLRZ) (\"Polyrizon\" or the \"Company\") today announced that it has completed its acquisition of a 51% controlling stake in Arrow Aviation Ltd. (\"Arrow Aviation\"), valued at approximately $17.2 million (approximately NIS 57 million), following the definitive agreement announced on November 24, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Additionally, Polyrizon will provide a 24-month, interest-free revolving working capital credit facility of up to $1 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$17.6 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive Adjusted EBITDA of approximately $2.3 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$2.3 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive Adjusted EBITDA of approximately $2.3 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "With the closing, Polyrizon is now the majority shareholder of Arrow Aviation, while existing shareholders retain the remaining 49% stake.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "The agreement also grants Polyrizon a call option and existing shareholders a put option on the remaining 49% stake, exercisable between two and five years after closing, based on a NIS 30 million base value for 100% of Arrow Aviation.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This agreement marks a significant milestone for Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "With the closing, we expect to consolidate Arrow Aviation's results, adding an established operating business with approximately $17.6 million in 2025 revenues and strong growth momentum in 2026,\" said Tomer Izraeli, Chief Executive Officer of Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "Polyrizon is a development stage biotech company specializing in the development of innovative medical device hydrogels delivered in the form of nasal sprays, which form a thin hydrogel-based shield containment barrier in the nasal cavity that can provide a barrier against viruses and allergens from contacting the nasal epithelial tissue.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "For example, the Company is using forward-looking statements when it discusses the expected closing of the transaction and the satisfaction of the closing conditions, the expected benefits of the transaction, the integration and consolidation of Arrow Aviation, Arrow Aviation's future financial performance and growth, and the potential exercise of the call and put options.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The transaction includes a cash investment of approximately $5.4 million (NIS 18 million) in Arrow Aviation for newly issued shares representing 51% of its fully diluted share capital.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "Polyrizon also assumes a $4 million obligation tied to Arrow Aviation's acquisition of 100% of RBK Brands Ltd., whose sole asset at closing is a Hawker 800XP aircraft, settled via a $3.5 million, two-year promissory note at 10% annual interest and $500,000 in pre-funded warrants.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "Arrow Aviation operates a fleet of executive aircraft worldwide, providing VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism, and specialized cargo flights.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425954/0/en/polyrizon-completes-acquisition-of-51-controlling-stake-in-arrow-aviation-valued-at-approximately-17-2-million-polyrizon-becomes-majority-shareholder-t6q0kz"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "c41508f061bb": {
+   "acquirer": {
+    "name": "Civinity",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Professional Services"
+    ]
+   },
+   "target": {
+    "name": "Croatian recruitment company Pinoy 385",
+    "role": "Target / seller",
+    "description": "Pinoy 385 specialises in recruiting workers from the Philippines and providing job placement and temporary staffing services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "Philippines"
+   ],
+   "sectors": [
+    "Professional Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Civinity has agreed to acquire Croatian recruitment company Pinoy 385.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 51% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Civinity acquires 51% stake in major Croatian recruitment company Pinoy 385",
+    "overview_source": "Yahoo Finance",
+    "stake": "51% stake",
+    "numbers": [
+     {
+      "label": "Revenue mentioned",
+      "value": "€180 million",
+      "quote": "Including the results of Pinoy 385 and the recently acquired Estonian company Stell, Civinity would have a pro forma revenue base of around €180 million and EBITDA of around €18 million for 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "€3.3 million",
+      "quote": "The company's earnings before interest, tax, depreciation and amortisation (EBITDA) amounted to €3.3 million, equivalent to nearly 40% of the Civinity Group's total EBITDA for the same year.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "2,496 people",
+      "quote": "In 2025, the company placed 2,496 people in jobs, including more than 500 in temporary roles at client companies.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Civinity, a group specialising in building maintenance, engineering and technology solutions, has acquired a 51% stake in Pinoy 385, taking control of the recruitment group, which operates in Croatia and Slovenia.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Stjepan Jagodin, the founder of Pinoy 385, retained the remaining 49% stake.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Civinity first invested in recruitment in 2023 when it acquired a 51% stake in the Lithuanian company that operates Valandinis, a platform for construction professionals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Civinity took a similar approach earlier this year when it acquired a 51% stake in the Estonian company Stell.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "He will continue to lead the company and, together with Civinity, plans to expand its operations into other European countries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "We also see an opportunity to build a sizeable international recruitment business,\" says Deividas Jacka, Civinity's founder and chair of the board.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "By acquiring Pinoy 385, Civinity has expanded this line of business, which it calls People & Work.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Together, we'll be able to put this experience to use in new markets too,\" says Stjepan Jagodin, founder and chief executive of Pinoy 385.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In December 2025, the group acquired the remaining shares and became the company's sole shareholder.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "According to Croatia's Financial Agency (FINA), revenue at Pinoy 385, the group's principal company, rose by 128.6% to €13.49 million in 2025, while net profit stood at €2.59 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "The company's management team increased its stake from around 9% to 49% and continues to run the company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "In December, AB Civinity completed two additional private bond issues with an aggregate nominal amount of €7.81 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "The Croatian company Pinoy 385 owns 100% of the shares in both Pinoy Staffing in Croatia and Pinoy 386 in Slovenia.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425747/0/en/civinity-acquires-51-stake-in-major-croatian-recruitment-company-pinoy-385-etmn52"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "7a00b1e853b0": {
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Figures quoted in the sources: £29.1 B · $37B · $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "British tobacco firm Imperial Brands PLC (IMBBY.PK, IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£29.1 B",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$37B",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$36.74 billion",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "£38.50",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "£38 per share",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "27%",
+      "quote": "This represents a slightly over 27% premium to Imperial's closing price on November 25, before Altria confirmed its takeover interest.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "British tobacco firm Imperial Brands PLC (IMBBY.PK,IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc. (MO), acting together with Japan Tobacco Inc. (JAPAY.PK,JAPAF.PK,2914.T), as significantly undervaluing the company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "38 shares",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The cash Proposal reflects a further modest increase of 1.3 percent in per share value against the just previous proposal.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "The latest proposal values Imperial Brands at £29.1 billion ($37.2 billion), with the buyers offering £38.50 in cash per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Including permitted dividend payments, shareholders could receive up to £39.77 per share, representing a 31% premium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Meanwhile, Jefferies said Altria could consider divesting its stake in Anheuser-Busch InBev (BUD) to help finance the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "John Rishton, the Chair of Imperial Brands, said, \"We have considered this latest Proposal carefully and constructively, but it does not reflect the value of Imperial Brands or the strength of a strategy that is delivering, and will continue to deliver, returns for our shareholders.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "Stifel previously estimated the acquisition could generate around $200 million in synergies for Altria, while strengthening its international presence and smoke-free product portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Board is considering the latest proposal with its advisers and is clear in its duty of aiming to maximize shareholder value,\" Imperial's statement read.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The new offer represents a premium of 27.1 percent to Imperial Brands' closing share price of £30.30 on November 25, the last business day before the offer period began.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "In the overnight activity on the NYSE, Altria shares were gaining around 0.62 percent, trading at $76.27, after closing Monday's regular trading 0.77 percent lower.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "e46612d30c8a": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "finance fund that will house the bank's",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Japan"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "finance fund that will house the bank's is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The move marks one of the biggest efforts by Japanese banks to tap outside money to meet growing demand for acquisition financing in the country.",
+    "overview_source": "The Japan Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mizuho-to-form-japan-buyout-loan-fund-as-deal-boom-persists"
+     },
+     {
+      "text": "Mizuho Financial Group Inc. is preparing to launch an acquisition finance fund that will house the bank's ¥1 trillion ($6.2 billion) portfolio of leveraged buyout loans, with the aim of expanding the investment pool to several times that size by attracting large Japanese institutions, people familiar with the matter said.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mizuho-to-form-japan-buyout-loan-fund-as-deal-boom-persists"
+     },
+     {
+      "text": "Mizuho Financial Group plans to launch a fund housing its leveraged buyout loan portfolio, with the goal of attracting major Japanese investors and expanding it severalfold. | BLOOMBERG",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/"
+     },
+     {
+      "text": "Mizuho Financial Group is preparing to launch an acquisition finance fund that will house the bank's ¥1 trillion ($6.2 billion) portfolio of leveraged buyout loans, with the aim of expanding the investment pool to several times that size by attracting large Japanese institutions, people familiar with the matter said.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mizuho-to-form-japan-buyout-loan-fund-as-deal-boom-persists"
+     },
+     {
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

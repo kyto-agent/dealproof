@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-23T01:35:17Z",
+ "generated_at": "2026-12-23T08:26:05Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 150,
-  "recent_deals": 129,
-  "archived_deals": 21,
-  "source_links": 379,
-  "outlets": 68,
-  "official_deals": 67,
-  "news_only_deals": 83,
-  "leads_checked": 1036,
-  "relevance_filtered": 215,
-  "queries": 154
+  "deals": 157,
+  "recent_deals": 127,
+  "archived_deals": 30,
+  "source_links": 404,
+  "outlets": 69,
+  "official_deals": 70,
+  "news_only_deals": 87,
+  "leads_checked": 1006,
+  "relevance_filtered": 184,
+  "queries": 146
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 495,
+   "items": 499,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 556,
+   "items": 554,
    "detail": "16/16 feeds"
   },
   {
@@ -37,26 +37,26 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 130,
+   "items": 99,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 215,
-   "detail": "1036 leads fetched, 215 M&A-relevant with allowed sources"
+   "items": 184,
+   "detail": "1006 leads fetched, 184 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 89,
-   "detail": "checked 94 single-source leads"
+   "items": 81,
+   "detail": "checked 86 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 5,
-   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. Growth Partners Brings a Private Equity-Style Operating Model to Marke)"
+   "items": 6,
+   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. Mizuho to Form Japan Buyout Loan Fund as Deal Boom Persists)"
   }
  ],
  "deals": [
@@ -97,7 +97,6 @@
      "published": "2026-12-23T01:15:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AAR",
     "role": "Acquirer / buyer",
@@ -297,6 +296,477 @@
       "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "c1193adc2a74",
+   "title": "Korean Air completes merger with Asiana Airlines",
+   "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+   "primary_source": "UPI",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-23T00:22:00Z",
+   "first_seen": "2026-12-17T01:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Financial News",
+     "domain": "en.fnnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Korean Air Merger to Boost Earnings Next Year, Target Raised to 45,000 Won",
+     "url": "https://en.fnnews.com/news/202612230817355300",
+     "published": "2026-12-23T00:22:00Z"
+    },
+    {
+     "name": "UPI",
+     "domain": "upi.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Korean Air completes merger with Asiana Airlines",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
+     "published": "2026-12-17T01:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Korean Air",
+    "role": "Acquirer / buyer",
+    "description": "Korean Air Lines Co., Ltd. is the flag carrier of South Korea and its largest airline based on fleet size, international destinations, and international flights.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Korean_Air",
+    "country": "South Korea",
+    "sectors": []
+   },
+   "target": {
+    "name": "Asiana Airlines",
+    "role": "Merger partner",
+    "description": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
+    "country": "South Korea",
+    "sectors": []
+   },
+   "countries": [
+    "South Korea",
+    "South Korea"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Korean Air has completed its acquisition of Asiana Airlines.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   }
+  },
+  {
+   "id": "c6d9c66e5fed",
+   "title": "Aditya Birla Renewables completes ₹17,200 crore acquisition of Sprng Energy",
+   "primary_url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
+   "primary_source": "The Economic Times",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T22:09:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 5,
+   "has_sec": true,
+   "figures": [
+    "Rs 2,000 cr",
+    "₹17,200 crore",
+    "Rs 17,200-cr"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Enlight Renewable Energy Ltd. (ENLT) - Form 6-K filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Defence manufacturer Sigma Advanced Systems plans over Rs 2,000 cr QIP in January to fund acquisitions",
+     "url": "https://www.moneycontrol.com/news/business/defence-manufacturer-sigma-advanced-systems-plans-over-rs-2-000-cr-qip-in-january-to-fund-acquisitions-14109924.html",
+     "published": "2026-12-22T22:09:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Renewables completes ₹17,200 crore acquisition of Sprng Energy",
+     "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
+     "published": "2026-12-22T18:14:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
+     "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+     "published": "2026-12-22T14:43:34Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
+     "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
+     "published": "2026-12-22T14:16:19Z"
+    },
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla arm completes Sprng Energy acquisition",
+     "url": "https://www.financialexpress.com/business/industry-aditya-birla-arm-completes-sprng-energy-acquisition-4417216/",
+     "published": "2026-12-22T10:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "on Tuesday said it",
+    "role": "Acquirer / buyer",
+    "description": "According to the official press release, the Aditya Birla Group company said it had acquired 100 per cent of the equity shares and securities of Solenergi Power, which owns the Sprng Energy group of companies, from Shell's wholly-owned subsidiary.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF Erneuerbare Energien Fabrik GmbH",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "on Tuesday said it has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
+     "price": "Figures quoted in the sources: Rs 2,000 cr · ₹17,200 crore · Rs 17,200-cr.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 2,000 cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 17,200-cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "₹17,200 crore",
+      "quote": "ABRen's combined portfolio spans commercial and industrial (C&I) and utility-scale renewable energy projects.Aditya Birla Renewables (ABRen), a subsidiary of Grasim Industries, on Tuesday said it has completed the acquisition of Sprng Energy from Shell Overseas Investment for an enterprise value of about ₹17,200 crore, creating a combined renewable energy portfolio of around 9.3 GWp.",
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition was funded through a combination of debt financing and equity capital from Grasim Industries and funds managed by Global Infrastructure Partners (GIP), a part of BlackRock.",
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction, announced on July 13, 2026, valued Sprng Energy at an enterprise value of ₹17,200 crore, equivalent to approximately $1.8 billion.",
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046"
+     }
+    ]
+   }
+  },
+  {
+   "id": "af090d049b26",
+   "title": "Sembcorp Signs Singapore Gas Supply Deal, Acquires 20% of Aster Power",
+   "primary_url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T19:30:00Z",
+   "first_seen": "2026-12-22T16:01:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Sembcorp Signs Singapore Gas Supply Deal, Acquires 20% of Aster Power",
+     "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html",
+     "published": "2026-12-22T16:01:00Z"
+    },
+    {
+     "name": "OilPrice",
+     "domain": "oilprice.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Sembcorp Signs Singapore Gas Supply Deal, Acquires 20% of Aster Power",
+     "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html",
+     "published": "2026-12-22T19:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Sembcorp",
+    "role": "Acquirer / buyer",
+    "description": "Under a separate commercial arrangement, Sembcorp Cogen will source part of its oil storage needs for its power plants from Aster Ports & Terminal, which operates more than 4.3 million cubic meters of storage capacity in Singapore, alongside marine and terminal facilities.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Aster Power",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sembcorp has agreed to acquire Aster Power.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: minority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sembcorp expands its Singapore energy business with a natural gas supply agreement and a minority stake in Aster Power.",
+    "overview_source": "Yahoo Finance",
+    "stake": "minority stake",
+    "numbers": [
+     {
+      "label": "Footprint mentioned",
+      "value": "11 countries",
+      "quote": "Sembcorp currently has a gross energy portfolio of 35.2 gigawatts across 11 countries, including 21.9 GW of renewable energy capacity, excluding the pending B.Grimm acquisition.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Sembcorp Industries has expanded its presence in Singapore's industrial energy market, signing a natural gas supply agreement with Aster Power and completing the acquisition of a 20% stake in the company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Earlier in December, the company announced plans to acquire a 33% stake in Thailand's B.Grimm Power Holding and B.Grimm LNG Company, a transaction that remains pending.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Shell Agrees to Sell U.S. Solar Stake to Apollo for $1.46 Billion",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Sembcorp said the gas agreement gives it access to one of Singapore's largest industrial energy customers, with Aster's presence on Bukom offering opportunities for further commercial partnerships.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "The transaction comes as Sembcorp expands its regional gas and electricity portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Create a free account to maintain access to faster prices.",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The Singapore-listed energy group announced on December 23 that its wholly owned subsidiary, Sembcorp Fuels (Singapore), will supply natural gas to Aster Power's Singapore operations, while Sembcorp Utilities has completed the equity acquisition.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "Under a separate commercial arrangement, Sembcorp Cogen will source part of its oil storage needs for its power plants from Aster Ports & Terminal, which operates more than 4.3 million cubic meters of storage capacity in Singapore, alongside marine and terminal facilities.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "text": "5 days South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/sembcorp-signs-singapore-gas-supply-033000694.html"
+     },
+     {
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Company-News/Sembcorp-Signs-Singapore-Gas-Supply-Deal-Acquires-20-of-Aster-Power.html"
+     }
+    ]
    }
   },
   {
@@ -484,6 +954,184 @@
    "archived": false
   },
   {
+   "id": "0419215bc397",
+   "title": "Tidewater Midstream Closes Acquisition of Tidewater Renewables",
+   "primary_url": "https://www.marketwatch.com/story/tidewater-midstream-closes-acquisition-of-tidewater-renewables-ed92814d",
+   "primary_source": "MarketWatch",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T16:07:00Z",
+   "first_seen": "2026-12-18T05:15:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 3,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Blackstone Digital Infrastructure Trust Inc. (BXDC) - Form 8-K filing (Item 1.01, 2.01, 2.03, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tidewater Midstream Closes Acquisition of Tidewater Renewables",
+     "url": "https://www.marketwatch.com/story/tidewater-midstream-closes-acquisition-of-tidewater-renewables-ed92814d",
+     "published": "2026-12-18T05:15:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "National Bank Sticks to Their Buy Rating for Tidewater Midstream and Infrastructure (TWM)",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TWMIF/pressreleases/9403924/national-bank-sticks-to-their-buy-rating-for-tidewater-midstream-and-infrastructure-twm/",
+     "published": "2026-12-22T16:07:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tidewater Midstream And Infrastructure Is An Opportunity Post-Merger",
+     "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger",
+     "published": "2026-12-22T09:36:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Tidewater Midstream",
+    "role": "Acquirer / buyer",
+    "description": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Tidewater Renewables",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Tidewater Midstream has completed its acquisition of Tidewater Renewables.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "In connection with the Transaction, Midstream has obtained an increase in its senior secured committed credit facilities provided by a syndicate of Canadian financial institutions to an aggregate of $350 million, comprised of $250 million aggregate revolving credit facilities (reducing to $220 million by March 31, 2027) and a $100 million non-revolving, amortizing term credit facility.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$330 million",
+      "quote": "Tidewater is pleased to announce its 2027 financial guidance for the combined company, with adjusted EBITDA expected to range between $330 million and $360 million, supported by continued improvements in operational performance.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Registered Renewables shareholders who have not already done so should submit their certificate(s) or DRS Advice representing their TWR Shares, along with a completed letter of transmittal, to the depositary, TSX Trust Company, in order to receive their Consideration.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "2026 was a transformational year for Tidewater.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's business objective is to build a diversified midstream and infrastructure company across the North American renewable fuels, petroleum refining, gas processing, and natural gas liquids (\"NGL\") markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's strategy is to profitably grow and create shareholder value by acquiring and building high quality, strategically located infrastructure.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "At the closing of the Transaction, Midstream issued an aggregate of 12,852,158 TWM Shares, with existing Midstream shareholders now holding approximately 64% of the outstanding TWM Shares and former Renewables shareholders holding approximately 36% of the outstanding TWM Shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "The credit facilities will be used to refinance amounts under Midstream's pre-existing credit agreement, to repay subsidiary debt, to pay fees and expenses in connection with the Transaction and for general corporate purposes.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's 2027 capital program is expected to range between $35 million and $45 million, including $16 million to $26 million of annual maintenance capital, with the balance directed toward 2028 turnaround preparation, one-time capital projects and minor expansion initiatives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "For 2027, Tidewater expects HDRD utilization to average approximately 107% of nameplate capacity.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "Tidewater's key assets within the Midstream business are the Brazeau River Complex and Fractionation Facility (\"BRC\"), the Ram River Gas Plant (\"Ram River\") and the two ethane extraction facilities (\"EEPs\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     },
+     {
+      "text": "For 2027, Tidewater expects total capital expenditures of $35 million to $45 million, including $16 million to $26 million of annual maintenance capital.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "3586d4541470",
    "title": "Sysco Completes Acquisition of Jetro Restaurant",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
@@ -520,7 +1168,6 @@
      "published": "2026-12-22T15:32:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Sysco",
     "role": "Acquirer / buyer",
@@ -680,7 +1327,8 @@
       "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "342d39fba666",
@@ -756,7 +1404,6 @@
      "published": "2026-12-22T03:53:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Aditya Birla Group",
     "role": "Acquirer / buyer",
@@ -926,7 +1573,8 @@
       "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "14c19d7d91c2",
@@ -1051,6 +1699,258 @@
    }
   },
   {
+   "id": "63757ad87657",
+   "title": "Space-Eyes also signs definitive agreement to acquire full ownership of Navy engineering services provider KMS Solutions",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T13:01:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Space-Eyes also signs definitive agreement to acquire full ownership of Navy engineering services provider KMS Solutions",
+     "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+     "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html",
+     "published": "2026-12-22T13:01:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes also",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Professional Services",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "full ownership of Navy engineering services provider KMS Solutions",
+    "role": "Target / seller",
+    "description": "KMS Solutions, LLC, founded in 2005, is a premier systems engineering services company specializing in Navy in-service and developmental systems, components and payloads.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Professional Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Professional Services",
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes also has agreed to acquire full ownership of Navy engineering services provider KMS Solutions.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$17.0 million",
+      "quote": "The transaction combines a $17.0 million rollover equity contribution by Novational Holdings with a purchase price of approximately $26.7 million for the remaining membership interests, consisting of $25.0 million in cash (of which $5.0 million is payable through a promissory note) and $1.7 million in Space-Eyes common stock, subject to working capital and other adjustments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$25.0 million",
+      "quote": "The transaction combines a $17.0 million rollover equity contribution by Novational Holdings with a purchase price of approximately $26.7 million for the remaining membership interests, consisting of $25.0 million in cash (of which $5.0 million is payable through a promissory note) and $1.7 million in Space-Eyes common stock, subject to working capital and other adjustments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stock portion",
+      "value": "$1.7 million",
+      "quote": "The transaction combines a $17.0 million rollover equity contribution by Novational Holdings with a purchase price of approximately $26.7 million for the remaining membership interests, consisting of $25.0 million in cash (of which $5.0 million is payable through a promissory note) and $1.7 million in Space-Eyes common stock, subject to working capital and other adjustments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$10.00 per share",
+      "quote": "The bridge notes have a 12-month maturity, do not bear interest and are initially convertible into Space-Eyes common stock at a fixed price of $10.00 per share, subject to adjustment pursuant to the terms of the notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "10.00 shares",
+      "quote": "The bridge notes have a 12-month maturity, do not bear interest and are initially convertible into Space-Eyes common stock at a fixed price of $10.00 per share, subject to adjustment pursuant to the terms of the notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "December 16, 2026",
+      "quote": "The first tranche closed on December 16, 2026, when Space-Eyes issued $2.2 million in principal amount of original issue discount bridge notes, resulting in gross proceeds to Space-Eyes of $1.825 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Merger Financing: At the effective time of the Business Combination, McKinley is expected to issue up to $7.2 million in aggregate principal amount of original issue discount convertible notes to the Purchasers, resulting in gross proceeds to the combined company of $6.5 million, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "We funded the bridge at signing, we have a definitive agreement to bring KMS fully into Space-Eyes, and our leadership team has committed to holding its shares well beyond closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Under the terms of the Securities Purchase Agreement:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "At the time of issuance of the bridge notes, Space-Eyes issued warrants to purchase up to 440,000 shares of its common stock, at an exercise price of $5.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "The notes will be convertible into shares of McKinley common stock at a conversion price based on the lower of $10.00 per share and 95% of the lowest daily volume-weighted average price (VWAP) during the 10 trading days preceding conversion, subject to a $5.00 per-share floor, which may be lowered by McKinley in its sole discretion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "A second tranche of up to approximately $7.2 million is expected to fund at the closing of the business combination, resulting in gross proceeds to the combined company of $6,500,000.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "McKinley will have the option to draw up to an additional $10.0 million after closing of the business combination depending on trading in the combined company's stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Upon completion of the business combination, the combined company is expected to operate as Space-Eyes, Inc. and to trade on Nasdaq under the ticker symbol \"CUAS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "This financing puts capital to work for us today and gives us a structure that grows with the market's reception of the combined company,\" said Capt.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "That is where our attention is: getting to the shareholder vote and delivering for our defense and maritime customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "These notes will bear interest at 7% per annum and will have a 12-month maturity, subject to a potential 90-day extension.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "The amount available under this additional financing will be determined based on the trading performance of McKinley common stock during the measurement period, subject to the terms and conditions of the Securities Purchase Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "The acquisition is expected to close within 75 days and before completion of the business combination, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Space-Eyes and McKinley Acquisition Corporation Secure New Financing of Up to $19.4 Million, Replacing Prior Financing Commitment",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Replacing the prior senior secured structure with this facility gives the combined company more flexibility as we work toward completing the transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Initial Bridge Financing: On December 16, 2026, Space-Eyes completed the initial closing and issued $2.2 million in aggregate principal amount of original issue discount convertible bridge notes, resulting in gross proceeds to Space-Eyes of $1.825 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "At the time of the closing of the notes, the combined company will also issue warrants to purchase up to 722,222 shares of its common stock, at an exercise price of $5.00 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Potential Additional Financing: Following the completion of the Business Combination and a specified trading measurement period, McKinley may, at its option, issue up to an additional $10 million in aggregate principal amount of original issue discount convertible notes.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "text": "Concurrently with the new financing, Space-Eyes, McKinley and HBC Investment Ltd. terminated the securities purchase agreement announced in August 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "3a4d6b684d8d",
    "title": "During this period, we will work together to better understand the capabilities, experience, and expertise across the combined",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm",
@@ -1085,7 +1985,6 @@
      "published": "2026-12-22T13:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Space-Eyes",
     "role": "Acquirer / buyer",
@@ -1252,7 +2151,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d265c66d87ee",
@@ -1462,20 +2362,20 @@
    }
   },
   {
-   "id": "dbeb7c3f8f55",
-   "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-22T10:42:00Z",
-   "first_seen": "2026-12-22T00:00:00Z",
+   "id": "f71a3a98d539",
+   "title": "Knot Offshore Partners Shares Up on Buyout Proposal of $12.50/Unit",
+   "primary_url": "https://www.marketwatch.com/story/knot-offshore-partners-shares-up-on-buyout-proposal-of-12-50-unit-3aea58e0",
+   "primary_source": "MarketWatch",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-22T11:03:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 4,
    "has_sec": true,
    "figures": [
-    "$230 Million"
+    "$12.50"
    ],
    "figure_conflict": false,
    "sources": [
@@ -1484,265 +2384,8 @@
      "domain": "sec.gov",
      "tier": "official",
      "label": "Regulatory filing",
-     "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
-     "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-     "published": "2026-12-22T00:00:00Z"
-    },
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Arcline to Acquire Sifco Industries for $230M",
-     "url": "https://www.marketwatch.com/story/arcline-to-acquire-sifco-industries-for-230m-a52361ef",
-     "published": "2026-12-22T05:37:00Z"
-    },
-    {
-     "name": "Law360",
-     "domain": "law360.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Bass Berry, Benesch Advise On Arcline's $230M SIFCO Buy",
-     "url": "https://www.law360.com/articles/2570347/bass-berry-benesch-advise-on-arcline-s-230m-sifco-buy",
-     "published": "2026-12-22T10:42:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Arcline Investment Management for Approximately",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Sifco",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Arcline Investment Management for Approximately has completed its acquisition of Sifco.",
-     "price": "Figures quoted in the sources: $230 Million.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
-    "overview_source": "RTTNews",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Enterprise value",
-      "value": "$230 million",
-      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$32.34 per share, in cash",
-      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "90%",
-      "quote": "Under the terms of the agreement, SIFCO stockholders will receive $32.34 per share in cash, representing a premium of approximately 90% to SIFCO's 30-day VWAP of $17.02 as of December 18, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "32.34 shares",
-      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "2027",
-      "quote": "The transaction is expected to close by the end of March 2027, subject to the satisfaction of customary closing conditions, including approval by SIFCO stockholders and the receipt of required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "The definitive proxy statement will be sent to the stockholders of the Company seeking their approval of the Transaction and other related matters.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Lincoln International LLC is serving as SIFCO's exclusive financial advisor and Benesch, Friedlander, Coplan & Aronoff LLP (\"Benesch\") is serving as legal advisor.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The definitive agreement follows the comprehensive strategic alternatives review undertaken by SIFCO's Board of Directors.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "The SIFCO Board has unanimously approved the agreement and recommends that SIFCO stockholders vote their shares to approve the transaction and adopt the merger agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "As per the terms of the deal, expected to close by the end of March 2027, SIFCO stockholders will receive $32.34 per share in cash.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "This transaction marks an exciting milestone for SIFCO and is a testament to the dedication of our talented team and the exceptional business we have built together,\" said George Scherff, Chief Executive Officer of SIFCO.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Arcline's long-term investment philosophy, deep understanding of our end markets, and commitment to our growth make them an ideal partner for SIFCO's next chapter.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "With Arcline's support, we look forward to accelerating investment in our people and capabilities to deliver excellence for our customers.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "We are excited to partner with the SIFCO team to address growing customer demand through continued investment in their capacity, technology and talent.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "In consultation with management and its financial and legal advisors, the SIFCO Board considered a range of potential alternatives to ensure the Company is best positioned for continued success and to maximize stockholder value.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "This transaction is not subject to any financing contingency.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "As such, they are \"forward-looking statements\" within the meaning of Section 27A of the Securities Act, and Section 21E of the Exchange Act, and are subject to the safe harbor created thereby under the Private Securities Litigation Reform Act of 1995.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "We have based these forward-looking statements on our current expectations, and these statements are subject to known and unknown risks, uncertainties and assumptions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "SIFCO will further strengthen our growing portfolio of casting and forging businesses, which includes American Casting Company and Thompson Aluminum Company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Silk and certain of his affiliated shareholders, who collectively own 805,969 shares of SIFCO common stock, have entered into a Voting Agreement (\"Voting Agreement\") under which they have agreed to vote their shares in favor of the transaction and against any competing proposal.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "The Voting Agreement will terminate in certain circumstances, including upon termination of the agreement or a change in the SIFCO Board's recommendation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Arcline Investment Management is a private investment firm with over $30 billion in assets under management.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Google To Pay $1 Bln To Settle FTC Children's Privacy Charges; Agrees For AI-free Search",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
-     }
-    ]
-   }
-  },
-  {
-   "id": "0419215bc397",
-   "title": "Tidewater Midstream Closes Acquisition of Tidewater Renewables",
-   "primary_url": "https://www.marketwatch.com/story/tidewater-midstream-closes-acquisition-of-tidewater-renewables-ed92814d",
-   "primary_source": "MarketWatch",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-22T09:36:00Z",
-   "first_seen": "2026-12-18T05:15:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Blackstone Digital Infrastructure Trust Inc. (BXDC) - Form 8-K filing (Item 1.01, 2.01, 2.03, 7.01, 9.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+     "title": "KNOT Offshore Partners LP Receives Buyout Offer",
+     "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
      "published": "2026-12-21T00:00:00Z"
     },
     {
@@ -1750,141 +2393,128 @@
      "domain": "marketwatch.com",
      "tier": "news",
      "label": "News",
-     "title": "Tidewater Midstream Closes Acquisition of Tidewater Renewables",
-     "url": "https://www.marketwatch.com/story/tidewater-midstream-closes-acquisition-of-tidewater-renewables-ed92814d",
-     "published": "2026-12-18T05:15:00Z"
+     "title": "Knot Offshore Partners Shares Up on Buyout Proposal of $12.50/Unit",
+     "url": "https://www.marketwatch.com/story/knot-offshore-partners-shares-up-on-buyout-proposal-of-12-50-unit-3aea58e0",
+     "published": "2026-12-21T05:49:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "published": "2026-12-22T11:03:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offshore Tankers AS for $12.50 Per Unit",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html",
+     "published": "2026-12-21T04:30:00Z"
     },
     {
      "name": "Seeking Alpha",
      "domain": "seekingalpha.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "Tidewater Midstream And Infrastructure Is An Opportunity Post-Merger",
-     "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger",
-     "published": "2026-12-22T09:36:00Z"
+     "title": "KNOT Offshore Partners jumps 18% amid unsolicited cash buyout proposal",
+     "url": "https://seekingalpha.com/news/4685207-knot-offshore-partners-jumps-18-percent-amid-unsolicited-cash-buyout-proposal",
+     "published": "2026-12-21T07:46:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Tidewater Midstream",
+    "name": "Knutsen NYK Offshore Tankers AS for",
     "role": "Acquirer / buyer",
-    "description": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
+    "description": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
     "description_source": "Linked sources",
     "description_url": "",
-    "country": "",
-    "sectors": []
+    "country": "Brazil",
+    "sectors": [
+     "Transport & Logistics"
+    ]
    },
    "target": {
-    "name": "Tidewater Renewables",
+    "name": "KNOT Offshore Partners LP",
     "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": []
+    "description": "Knutsen NYK Offshore Tankers (KNOT) is the second largest shuttle tanker operator in the world. KNOT is a joint venture between Norwegian-based Knutsen OAS Shipping and Japanese-based Nippon Yusen Kabushiki Kaisha (NYK), and was set up in 2010 following NYK's acquisition of 50 pe…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Knutsen_NYK_Offshore_Tankers",
+    "country": "Norway",
+    "sectors": [
+     "Transport & Logistics"
+    ]
    },
    "countries": [
-    "Global / not stated"
+    "Brazil",
+    "Norway"
    ],
    "sectors": [
-    "Other / not stated"
+    "Transport & Logistics"
    ],
    "brief": {
     "plain": {
-     "what": "Tidewater Midstream has completed its acquisition of Tidewater Renewables.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
+     "what": "Knutsen NYK Offshore Tankers AS for has made a takeover offer for KNOT Offshore Partners LP. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $12.50.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
     },
     "overview": "",
     "overview_source": "",
     "stake": "",
     "numbers": [
      {
-      "label": "Financing",
-      "value": "Committed financing",
-      "quote": "In connection with the Transaction, Midstream has obtained an increase in its senior secured committed credit facilities provided by a syndicate of Canadian financial institutions to an aggregate of $350 million, comprised of $250 million aggregate revolving credit facilities (reducing to $220 million by March 31, 2027) and a $100 million non-revolving, amortizing term credit facility.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "label": "Figure quoted in headlines",
+      "value": "$12.50",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
       "computed": false,
       "note": ""
      },
      {
-      "label": "EBITDA mentioned",
-      "value": "$330 million",
-      "quote": "Tidewater is pleased to announce its 2027 financial guidance for the combined company, with adjusted EBITDA expected to range between $330 million and $360 million, supported by continued improvements in operational performance.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html",
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction would also be subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
       "computed": false,
       "note": ""
      }
     ],
-    "terms": [
-     {
-      "text": "Registered Renewables shareholders who have not already done so should submit their certificate(s) or DRS Advice representing their TWR Shares, along with a completed letter of transmittal, to the depositary, TSX Trust Company, in order to receive their Consideration.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     }
-    ],
+    "terms": [],
     "rationale": [
      {
-      "text": "2026 was a transformational year for Tidewater.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "We believe our improved financial position provides greater flexibility to execute on our strategic priorities and marks an important inflection point for Tidewater.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "Tidewater's business objective is to build a diversified midstream and infrastructure company across the North American renewable fuels, petroleum refining, gas processing, and natural gas liquids (\"NGL\") markets.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "Tidewater's strategy is to profitably grow and create shareholder value by acquiring and building high quality, strategically located infrastructure.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+      "text": "Information contained herein contains certain forward-looking statements concerning future events and the Partnership's strategy, operations, performance and financial condition, or assumptions related thereto.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
      }
     ],
-    "next_steps": [],
+    "next_steps": [
+     {
+      "text": "These statements involve known and unknown risks and are based upon a number of assumptions and estimates that are inherently subject to significant uncertainties and contingencies, many of which are beyond the Partnership's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
     "details": [
      {
-      "text": "At the closing of the Transaction, Midstream issued an aggregate of 12,852,158 TWM Shares, with existing Midstream shareholders now holding approximately 64% of the outstanding TWM Shares and former Renewables shareholders holding approximately 36% of the outstanding TWM Shares.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "The credit facilities will be used to refinance amounts under Midstream's pre-existing credit agreement, to repay subsidiary debt, to pay fees and expenses in connection with the Transaction and for general corporate purposes.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "Tidewater's 2027 capital program is expected to range between $35 million and $45 million, including $16 million to $26 million of annual maintenance capital, with the balance directed toward 2028 turnaround preparation, one-time capital projects and minor expansion initiatives.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "For 2027, Tidewater expects HDRD utilization to average approximately 107% of nameplate capacity.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "Tidewater's key assets within the Midstream business are the Brazeau River Complex and Fractionation Facility (\"BRC\"), the Ram River Gas Plant (\"Ram River\") and the two ethane extraction facilities (\"EEPs\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
-     },
-     {
-      "text": "For 2027, Tidewater expects total capital expenditures of $35 million to $45 million, including $16 million to $26 million of annual maintenance capital.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+      "text": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
      }
     ],
     "pages_read": [
      {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     },
+     {
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/tidewater-midstream-tidewater-renewables-announce-123800161.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html"
      }
     ]
    }
@@ -2068,12 +2698,14 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-22T09:20:46Z",
-   "first_seen": "2026-12-22T08:45:00Z",
+   "first_seen": "2026-12-21T09:21:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
    "has_sec": false,
-   "figures": [],
+   "figures": [
+    "$13 billion"
+   ],
    "figure_conflict": false,
    "sources": [
     {
@@ -2086,13 +2718,13 @@
      "published": "2026-12-22T09:20:46Z"
     },
     {
-     "name": "South China Morning Post",
-     "domain": "scmp.com",
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
      "tier": "news",
      "label": "News",
-     "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-     "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-     "published": "2026-12-22T08:45:00Z"
+     "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+     "url": "https://www.charlotteobserver.com/news/business/article318673280.html",
+     "published": "2026-12-21T09:21:00Z"
     }
    ],
    "archived": false,
@@ -2209,10 +2841,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-22T07:40:00Z",
-   "first_seen": "2026-12-21T06:03:00Z",
+   "first_seen": "2026-12-21T03:15:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 5,
    "has_sec": false,
    "figures": [
     "$993 million"
@@ -2245,6 +2877,15 @@
      "title": "Capital One To Acquire Cars.com For $993 Mln In All-Cash Deal",
      "url": "https://www.rttnews.com/3724737/capital-one-to-acquire-cars-com-for-993-mln-in-all-cash-deal.aspx",
      "published": "2026-12-21T06:03:00Z"
+    },
+    {
+     "name": "The Seattle Times",
+     "domain": "seattletimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
+     "url": "https://www.seattletimes.com/business/capital-one-financial-buying-cars-com-in-deal-valued-at-993-million/",
+     "published": "2026-12-21T03:15:00Z"
     },
     {
      "name": "PYMNTS",
@@ -2463,6 +3104,121 @@
       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
+   }
+  },
+  {
+   "id": "5f4f1edd8cf0",
+   "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+   "primary_url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+   "primary_source": "The Wall Street Journal",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T07:31:00Z",
+   "first_seen": "2026-12-20T22:27:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$1.63 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+     "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+     "published": "2026-12-21T04:01:00Z"
+    },
+    {
+     "name": "The Kansas City Star",
+     "domain": "kansascity.com",
+     "tier": "news",
+     "label": "News",
+     "title": "DuPont to buy Nelipak from Kohlberg for $1.63 billion",
+     "url": "https://www.kansascity.com/news/business/article318661053.html",
+     "published": "2026-12-20T22:27:00Z"
+    },
+    {
+     "name": "Chemical Engineering",
+     "domain": "chemengonline.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "DuPont to acquire packaging manufacturer Nelipak",
+     "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/",
+     "published": "2026-12-22T07:31:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "DuPont",
+    "role": "Acquirer / buyer",
+    "description": "DuPont de Nemours, Inc., commonly shortened to DuPont, is a company headquartered and organized in Delaware that produces products for the healthcare, water, construction and industrial markets. It was formed in 1802 by French-American chemist and industrialist Éleuthère Irénée d…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/DuPont",
+    "country": "France",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Packaging Firm Nelipak From Kohlberg",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "France"
+   ],
+   "sectors": [
+    "Healthcare & Pharma",
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "DuPont has agreed to acquire Packaging Firm Nelipak From Kohlberg.",
+     "price": "Figures quoted in the sources: $1.63 Billion · $1.6B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.63 Billion",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.6B",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
    }
   },
   {
@@ -3107,6 +3863,208 @@
    "archived": false
   },
   {
+   "id": "13a54c735c78",
+   "title": "Except as set out above, neither ANI nor any party closely related to ANI has acquired or agreed to acquire any Egetis shares or any financial instruments that give a financial exposure to Egetis' shares outsid",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T06:23:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Except as set out above, neither ANI nor any party closely related to ANI has acquired or agreed to acquire any Egetis shares or any financial instruments that give a financial exposure to Egetis' shares outsid",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Colibri Resource Corporation (TSXV:CBI) Secures Conditional TSXV Acceptance for Mexican Copper-Molybdenum Project Acquisition",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html",
+     "published": "2026-12-22T06:23:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "ANI Pharmaceuticals (ANIP) Secures 92% Shareholder Acceptance For Egetis Acquisition",
+     "url": "https://www.rttnews.com/3724775/ani-pharmaceuticals-anip-secures-92-shareholder-acceptance-for-egetis-acquisition.aspx",
+     "published": "2026-12-21T09:28:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Except as set out above, neither ANI nor any party closely related to ANI has",
+    "role": "Acquirer / buyer",
+    "description": "ANY REPRESENTATION TO THE CONTRARY IS A CRIMINAL OFFENCE IN THE UNITED STATES.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "any Egetis shares or any financial instruments that give a financial exposure to Egetis' s",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Mexico"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Except as set out above, neither ANI nor any party closely related to ANI has has agreed to acquire any Egetis shares or any financial instruments that give a financial exposure to Egetis' s.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 90 percent.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dieppe, New Brunswick - December 22, 2026 - Leads & Copy - Colibri Resource Corporation (TSXV: CBI.V) has received conditional acceptance from the TSX Venture Exchange (TSXV) for its proposed acquisition of the Los Verdes and Potreritos copper-molybdenum projects in Sonora, Mexico. The projects...",
+    "overview_source": "Yahoo Finance",
+    "stake": "90 percent",
+    "numbers": [
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "In exchange, Colibri will issue 20,000,000 of its common shares, with no cash consideration required.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "90 percent",
+      "quote": "At the end of the acceptance period of the Offer on December 18, 2026, a total of 428,169,149 shares in Egetis, corresponding to approximately 92.086 percent of the total number of outstanding shares in Egetis1, the Convertible2 and all 1,090,977 Warrants, had been tendered in the Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Completion is subject to satisfactory due diligence, execution of definitive agreements, required board and shareholder approvals, final TSXV acceptance, and other closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "We look forward to working closely with the Egetis team to successfully bring EMCITATE® to the U.S. market and create value for patients, caregivers, society, and shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "The Offer and the information and documents contained in this press release are not being made by, and have not been approved by, an \"authorised person\" for the purposes of section 21 of the UK Financial Services and Markets Act 2000 (the \"FSMA\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Statements in this press release relating to future status or circumstances, including statements regarding future performance, growth and other trend projections and other benefits of the Offer, are forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "These purchases may occur either in the open market at prevailing prices or in private transactions at negotiated prices, and information about such purchases will be disclosed by means of a press release or other means reasonably calculated to inform U.S. Holders of such information.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "We are pleased that the Offer has received sufficient shareholder acceptances to enable ANI to successfully complete the acquisition of Egetis.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "The Offer described in this press release is being made for the issued and outstanding shares of Egetis, and the Convertible and the Warrants issued by Egetis, a company incorporated under Swedish law, and is subject to Swedish disclosure and procedural requirements, which may be different from those of the United States.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Each shareholder and holder of the Convertible and the Warrants is urged to consult an independent professional adviser regarding the tax consequences of accepting the Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Colibri is also progressing the legal, financial, and regulatory work necessary to meet the conditions for the transaction and secure disinterested shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Shareholders and holder of the Convertible and the Warrants in the United States (the \"U.S. Holders\") are encouraged to consult with their own advisors regarding the Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Neither ANI nor any of its affiliates and their respective directors, officers, employees or agents or any other person acting on their behalf in connection with the Offer shall be responsible for any tax effects or liabilities resulting from acceptance of this Offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "text": "Los Verdes, in particular, has a history of technical work, including a Preliminary Economic Assessment (PEA) completed in 2012.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     },
+     {
+      "text": "Upon closing, Mining Americas would become a Control Person of Colibri, holding approximately 35.2% of the Company's outstanding common shares, assuming no intervening share issuances, and would have the right to nominate two members to Colibri's proposed six-member Board of Directors.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     },
+     {
+      "text": "There can be no assurance that the transaction will be completed as proposed or at all.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     },
+     {
+      "text": "The company holds a 100% interest in the EP Gold Project, a majority interest in the Diamante Gold & Silver Project, and retains a 1% net smelter return royalty on the Pilar Gold Project.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/anip-20261221xexx992.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "c6cac5185b98",
    "title": "Apollo Funds to Acquire Strategic Minority Interest in Silicon Ranch, a Leading US Independent Power Producer",
    "primary_url": "https://finance.yahoo.com/energy/articles/apollo-funds-acquire-strategic-minority-130000043.html",
@@ -3305,6 +4263,461 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "98f038ea65ec",
+   "title": "Polyrizon Completes Acquisition of 51% Controlling Stake in Arrow Aviation Valued at Approximately $17.2 Million; Polyrizon Becomes Majority Shareholder",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T05:47:00Z",
+   "first_seen": "2026-12-22T05:47:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$17.2 Million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Polyrizon Completes Acquisition of 51% Controlling Stake in Arrow Aviation Valued at Approximately $17.2 Million; Polyrizon Becomes Majority Shareholder",
+     "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+     "published": "2026-12-22T05:47:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Polyrizon Completes Acquisition of 51% Controlling Stake in Arrow Aviation Valued at Approximately $17.2 Million; Polyrizon Becomes Majority Shareholder",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425954/0/en/polyrizon-completes-acquisition-of-51-controlling-stake-in-arrow-aviation-valued-at-approximately-17-2-million-polyrizon-becomes-majority-shareholder-t6q0kz",
+     "published": "2026-12-22T05:47:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Polyrizon",
+    "role": "Acquirer / buyer",
+    "description": "Polyrizon also assumes a $4 million obligation tied to Arrow Aviation's acquisition of 100% of RBK Brands Ltd., whose sole asset at closing is a Hawker 800XP aircraft, settled via a $3.5 million, two-year promissory note at 10% annual interest and $500,000 in pre-funded warrants.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "51% Controlling Stake in Arrow Aviation",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Polyrizon has completed its acquisition of 51% Controlling Stake in Arrow Aviation.",
+     "price": "Figures quoted in the sources: $17.2 Million. Stake covered: Controlling Stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Polyrizon Completes Acquisition of 51% Controlling Stake in Arrow Aviation Valued at Approximately $17.2 Million; Polyrizon Becomes Majority Shareholder",
+    "overview_source": "Yahoo Finance",
+    "stake": "Controlling Stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$17.2 million",
+      "quote": "Raanana, Israel, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Polyrizon Ltd. (Nasdaq: PLRZ) (\"Polyrizon\" or the \"Company\") today announced that it has completed its acquisition of a 51% controlling stake in Arrow Aviation Ltd. (\"Arrow Aviation\"), valued at approximately $17.2 million (approximately NIS 57 million), following the definitive agreement announced on November 24, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$4.00 per share",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "4.00 shares",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Controlling Stake",
+      "quote": "Raanana, Israel, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Polyrizon Ltd. (Nasdaq: PLRZ) (\"Polyrizon\" or the \"Company\") today announced that it has completed its acquisition of a 51% controlling stake in Arrow Aviation Ltd. (\"Arrow Aviation\"), valued at approximately $17.2 million (approximately NIS 57 million), following the definitive agreement announced on November 24, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Additionally, Polyrizon will provide a 24-month, interest-free revolving working capital credit facility of up to $1 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$17.6 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive Adjusted EBITDA of approximately $2.3 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$2.3 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive Adjusted EBITDA of approximately $2.3 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "With the closing, Polyrizon is now the majority shareholder of Arrow Aviation, while existing shareholders retain the remaining 49% stake.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "The agreement also grants Polyrizon a call option and existing shareholders a put option on the remaining 49% stake, exercisable between two and five years after closing, based on a NIS 30 million base value for 100% of Arrow Aviation.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This agreement marks a significant milestone for Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "With the closing, we expect to consolidate Arrow Aviation's results, adding an established operating business with approximately $17.6 million in 2025 revenues and strong growth momentum in 2026,\" said Tomer Izraeli, Chief Executive Officer of Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "Polyrizon is a development stage biotech company specializing in the development of innovative medical device hydrogels delivered in the form of nasal sprays, which form a thin hydrogel-based shield containment barrier in the nasal cavity that can provide a barrier against viruses and allergens from contacting the nasal epithelial tissue.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "For example, the Company is using forward-looking statements when it discusses the expected closing of the transaction and the satisfaction of the closing conditions, the expected benefits of the transaction, the integration and consolidation of Arrow Aviation, Arrow Aviation's future financial performance and growth, and the potential exercise of the call and put options.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The transaction includes a cash investment of approximately $5.4 million (NIS 18 million) in Arrow Aviation for newly issued shares representing 51% of its fully diluted share capital.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "Polyrizon also assumes a $4 million obligation tied to Arrow Aviation's acquisition of 100% of RBK Brands Ltd., whose sole asset at closing is a Hawker 800XP aircraft, settled via a $3.5 million, two-year promissory note at 10% annual interest and $500,000 in pre-funded warrants.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "Arrow Aviation operates a fleet of executive aircraft worldwide, providing VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism, and specialized cargo flights.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425954/0/en/polyrizon-completes-acquisition-of-51-controlling-stake-in-arrow-aviation-valued-at-approximately-17-2-million-polyrizon-becomes-majority-shareholder-t6q0kz"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dbeb7c3f8f55",
+   "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T05:37:00Z",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$230 Million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
+     "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+     "published": "2026-12-22T00:00:00Z"
+    },
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Arcline to Acquire Sifco Industries for $230M",
+     "url": "https://www.marketwatch.com/story/arcline-to-acquire-sifco-industries-for-230m-a52361ef",
+     "published": "2026-12-22T05:37:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Arcline Investment Management for Approximately",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Sifco",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Arcline Investment Management for Approximately has completed its acquisition of Sifco.",
+     "price": "Figures quoted in the sources: $230 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$230 million",
+      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$32.34 per share, in cash",
+      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "90%",
+      "quote": "Under the terms of the agreement, SIFCO stockholders will receive $32.34 per share in cash, representing a premium of approximately 90% to SIFCO's 30-day VWAP of $17.02 as of December 18, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "32.34 shares",
+      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The transaction is expected to close by the end of March 2027, subject to the satisfaction of customary closing conditions, including approval by SIFCO stockholders and the receipt of required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "The definitive proxy statement will be sent to the stockholders of the Company seeking their approval of the Transaction and other related matters.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Lincoln International LLC is serving as SIFCO's exclusive financial advisor and Benesch, Friedlander, Coplan & Aronoff LLP (\"Benesch\") is serving as legal advisor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The definitive agreement follows the comprehensive strategic alternatives review undertaken by SIFCO's Board of Directors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "The SIFCO Board has unanimously approved the agreement and recommends that SIFCO stockholders vote their shares to approve the transaction and adopt the merger agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "As per the terms of the deal, expected to close by the end of March 2027, SIFCO stockholders will receive $32.34 per share in cash.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This transaction marks an exciting milestone for SIFCO and is a testament to the dedication of our talented team and the exceptional business we have built together,\" said George Scherff, Chief Executive Officer of SIFCO.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Arcline's long-term investment philosophy, deep understanding of our end markets, and commitment to our growth make them an ideal partner for SIFCO's next chapter.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "With Arcline's support, we look forward to accelerating investment in our people and capabilities to deliver excellence for our customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "We are excited to partner with the SIFCO team to address growing customer demand through continued investment in their capacity, technology and talent.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In consultation with management and its financial and legal advisors, the SIFCO Board considered a range of potential alternatives to ensure the Company is best positioned for continued success and to maximize stockholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "This transaction is not subject to any financing contingency.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "As such, they are \"forward-looking statements\" within the meaning of Section 27A of the Securities Act, and Section 21E of the Exchange Act, and are subject to the safe harbor created thereby under the Private Securities Litigation Reform Act of 1995.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "We have based these forward-looking statements on our current expectations, and these statements are subject to known and unknown risks, uncertainties and assumptions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "SIFCO will further strengthen our growing portfolio of casting and forging businesses, which includes American Casting Company and Thompson Aluminum Company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Silk and certain of his affiliated shareholders, who collectively own 805,969 shares of SIFCO common stock, have entered into a Voting Agreement (\"Voting Agreement\") under which they have agreed to vote their shares in favor of the transaction and against any competing proposal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "The Voting Agreement will terminate in certain circumstances, including upon termination of the agreement or a change in the SIFCO Board's recommendation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Arcline Investment Management is a private investment firm with over $30 billion in assets under management.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Google To Pay $1 Bln To Settle FTC Children's Privacy Charges; Agrees For AI-free Search",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ]
+   }
   },
   {
    "id": "d08396a81fdf",
@@ -3644,7 +5057,6 @@
      "published": "2026-12-22T03:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CIP",
     "role": "Acquirer / buyer",
@@ -3790,17 +5202,18 @@
       "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
-   "primary_source": "The Globe and Mail",
+   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+   "primary_source": "Business Insider",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
-   "first_seen": "2026-12-21T16:00:00Z",
+   "first_seen": "2026-12-22T04:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -3818,13 +5231,13 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
-     "published": "2026-12-21T16:00:00Z"
+     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+     "published": "2026-12-22T04:00:00Z"
     }
    ],
    "archived": false,
@@ -4512,109 +5925,191 @@
    "archived": false
   },
   {
-   "id": "5f4f1edd8cf0",
-   "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
-   "primary_url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-   "primary_source": "The Wall Street Journal",
+   "id": "c41508f061bb",
+   "title": "Civinity acquires 51% stake in major Croatian recruitment company Pinoy 385",
+   "primary_url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
+   "primary_source": "Yahoo Finance",
    "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-21T23:44:00Z",
-   "first_seen": "2026-12-21T04:01:00Z",
+   "kind": "Stake purchase",
+   "date": "2026-12-21T22:55:00Z",
+   "first_seen": "2026-12-21T22:55:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
    "has_sec": false,
-   "figures": [
-    "$1.63 Billion"
-   ],
+   "figures": [],
    "figure_conflict": false,
    "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
-     "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-     "published": "2026-12-21T04:01:00Z"
-    },
     {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "DuPont Strengthens Healthcare Portfolio With Nelipak Acquisition",
-     "url": "https://uk.finance.yahoo.com/news/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
-     "published": "2026-12-21T23:44:00Z"
+     "title": "Civinity acquires 51% stake in major Croatian recruitment company Pinoy 385",
+     "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
+     "published": "2026-12-21T22:55:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Civinity acquires 51% stake in major Croatian recruitment company Pinoy 385",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425747/0/en/civinity-acquires-51-stake-in-major-croatian-recruitment-company-pinoy-385-etmn52",
+     "published": "2026-12-21T22:55:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "DuPont",
+    "name": "Civinity",
     "role": "Acquirer / buyer",
-    "description": "DuPont de Nemours, Inc., commonly shortened to DuPont, is a company headquartered and organized in Delaware that produces products for the healthcare, water, construction and industrial markets. It was formed in 1802 by French-American chemist and industrialist Éleuthère Irénée d…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/DuPont",
-    "country": "France",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Packaging Firm Nelipak From Kohlberg",
-    "role": "Target / seller",
     "description": "",
     "description_source": "",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Healthcare & Pharma",
-     "Industrials & Manufacturing"
+     "Professional Services"
+    ]
+   },
+   "target": {
+    "name": "Croatian recruitment company Pinoy 385",
+    "role": "Target / seller",
+    "description": "Pinoy 385 specialises in recruiting workers from the Philippines and providing job placement and temporary staffing services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Professional Services"
     ]
    },
    "countries": [
-    "France"
+    "Philippines"
    ],
    "sectors": [
-    "Healthcare & Pharma",
-    "Industrials & Manufacturing"
+    "Professional Services"
    ],
    "brief": {
     "plain": {
-     "what": "DuPont has agreed to acquire Packaging Firm Nelipak From Kohlberg.",
-     "price": "Figures quoted in the sources: $1.63 Billion · $1.6B.",
+     "what": "Civinity has agreed to acquire Croatian recruitment company Pinoy 385.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 51% stake.",
      "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
+     "kind_plain": "This is recorded as a stake purchase."
     },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
+    "overview": "Civinity acquires 51% stake in major Croatian recruitment company Pinoy 385",
+    "overview_source": "Yahoo Finance",
+    "stake": "51% stake",
     "numbers": [
      {
-      "label": "Figure quoted in headlines",
-      "value": "$1.63 Billion",
-      "quote": "",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "label": "Revenue mentioned",
+      "value": "€180 million",
+      "quote": "Including the results of Pinoy 385 and the recently acquired Estonian company Stell, Civinity would have a pro forma revenue base of around €180 million and EBITDA of around €18 million for 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Figure quoted in headlines",
-      "value": "$1.6B",
-      "quote": "",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "label": "EBITDA mentioned",
+      "value": "€3.3 million",
+      "quote": "The company's earnings before interest, tax, depreciation and amortisation (EBITDA) amounted to €3.3 million, equivalent to nearly 40% of the Civinity Group's total EBITDA for the same year.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "2,496 people",
+      "quote": "In 2025, the company placed 2,496 people in jobs, including more than 500 in temporary roles at client companies.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html",
       "computed": false,
       "note": ""
      }
     ],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [],
-    "pages_read": []
+    "terms": [
+     {
+      "text": "Civinity, a group specialising in building maintenance, engineering and technology solutions, has acquired a 51% stake in Pinoy 385, taking control of the recruitment group, which operates in Croatia and Slovenia.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Stjepan Jagodin, the founder of Pinoy 385, retained the remaining 49% stake.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Civinity first invested in recruitment in 2023 when it acquired a 51% stake in the Lithuanian company that operates Valandinis, a platform for construction professionals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Civinity took a similar approach earlier this year when it acquired a 51% stake in the Estonian company Stell.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "He will continue to lead the company and, together with Civinity, plans to expand its operations into other European countries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "We also see an opportunity to build a sizeable international recruitment business,\" says Deividas Jacka, Civinity's founder and chair of the board.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "By acquiring Pinoy 385, Civinity has expanded this line of business, which it calls People & Work.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "Together, we'll be able to put this experience to use in new markets too,\" says Stjepan Jagodin, founder and chief executive of Pinoy 385.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In December 2025, the group acquired the remaining shares and became the company's sole shareholder.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "According to Croatia's Financial Agency (FINA), revenue at Pinoy 385, the group's principal company, rose by 128.6% to €13.49 million in 2025, while net profit stood at €2.59 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "The company's management team increased its stake from around 9% to 49% and continues to run the company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "In December, AB Civinity completed two additional private bond issues with an aggregate nominal amount of €7.81 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "text": "The Croatian company Pinoy 385 owns 100% of the shares in both Pinoy Staffing in Croatia and Pinoy 386 in Slovenia.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/civinity-acquires-51-stake-major-065500957.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425747/0/en/civinity-acquires-51-stake-in-major-croatian-recruitment-company-pinoy-385-etmn52"
+     }
+    ]
    }
   },
   {
@@ -4885,7 +6380,6 @@
      "published": "2026-12-21T07:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Altria, Japan Tobacco",
     "role": "Acquirer / buyer",
@@ -4950,6 +6444,252 @@
       "quote": "",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/transactional/altria-japan-tobacco-submit-fourth-sweetened-bid-uks-imperial-brands-2026-12-21/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "£38.50",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "£38 per share",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "27%",
+      "quote": "This represents a slightly over 27% premium to Imperial's closing price on November 25, before Altria confirmed its takeover interest.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "British tobacco firm Imperial Brands PLC (IMBBY.PK,IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc. (MO), acting together with Japan Tobacco Inc. (JAPAY.PK,JAPAF.PK,2914.T), as significantly undervaluing the company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "38 shares",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The cash Proposal reflects a further modest increase of 1.3 percent in per share value against the just previous proposal.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "The latest proposal values Imperial Brands at £29.1 billion ($37.2 billion), with the buyers offering £38.50 in cash per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Including permitted dividend payments, shareholders could receive up to £39.77 per share, representing a 31% premium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Meanwhile, Jefferies said Altria could consider divesting its stake in Anheuser-Busch InBev (BUD) to help finance the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "John Rishton, the Chair of Imperial Brands, said, \"We have considered this latest Proposal carefully and constructively, but it does not reflect the value of Imperial Brands or the strength of a strategy that is delivering, and will continue to deliver, returns for our shareholders.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "Stifel previously estimated the acquisition could generate around $200 million in synergies for Altria, while strengthening its international presence and smoke-free product portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Board is considering the latest proposal with its advisers and is clear in its duty of aiming to maximize shareholder value,\" Imperial's statement read.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The new offer represents a premium of 27.1 percent to Imperial Brands' closing share price of £30.30 on November 25, the last business day before the offer period began.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "In the overnight activity on the NYSE, Altria shares were gaining around 0.62 percent, trading at $76.27, after closing Monday's regular trading 0.77 percent lower.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "7a00b1e853b0",
+   "title": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
+   "primary_url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+   "primary_source": "RTTNews",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-21T21:55:00Z",
+   "first_seen": "2026-12-16T18:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 5,
+   "has_sec": false,
+   "figures": [
+    "£29.1 B",
+    "$37B",
+    "$36.74 billion"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
+     "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+     "published": "2026-12-21T21:55:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands Weighs Fresh $37B Takeover Offer From Altria, Japan Tobacco After Rejecting Three Previous Bids",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+     "published": "2026-12-21T04:58:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+     "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+     "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "name": "CSP Daily News",
+     "domain": "csnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Imperial Tobacco Rejects Revised Takeover Proposal",
+     "url": "https://csnews.com/imperial-tobacco-rejects-revised-takeover-proposal",
+     "published": "2026-12-21T08:54:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Altria, Japan Tobacco submit fourth takeover bid for Imperial Brands; offer rejected (update)",
+     "url": "https://seekingalpha.com/news/4684899-altria-and-japan-tobacco-submit-fourth-takeover-bid-for-imperial-brands-at-3850-per-share",
+     "published": "2026-12-21T07:05:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Figures quoted in the sources: £29.1 B · $37B · $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "British tobacco firm Imperial Brands PLC (IMBBY.PK, IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£29.1 B",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$37B",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$36.74 billion",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
       "computed": false,
       "note": ""
      },
@@ -6585,155 +8325,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "f71a3a98d539",
-   "title": "Knot Offshore Partners Shares Up on Buyout Proposal of $12.50/Unit",
-   "primary_url": "https://www.marketwatch.com/story/knot-offshore-partners-shares-up-on-buyout-proposal-of-12-50-unit-3aea58e0",
-   "primary_source": "MarketWatch",
-   "status": "bid",
-   "kind": "Takeover bid",
-   "date": "2026-12-21T07:46:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 3,
-   "has_sec": true,
-   "figures": [
-    "$12.50"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "KNOT Offshore Partners LP Receives Buyout Offer",
-     "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Knot Offshore Partners Shares Up on Buyout Proposal of $12.50/Unit",
-     "url": "https://www.marketwatch.com/story/knot-offshore-partners-shares-up-on-buyout-proposal-of-12-50-unit-3aea58e0",
-     "published": "2026-12-21T05:49:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offshore Tankers AS for $12.50 Per Unit",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html",
-     "published": "2026-12-21T04:30:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "KNOT Offshore Partners jumps 18% amid unsolicited cash buyout proposal",
-     "url": "https://seekingalpha.com/news/4685207-knot-offshore-partners-jumps-18-percent-amid-unsolicited-cash-buyout-proposal",
-     "published": "2026-12-21T07:46:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Knutsen NYK Offshore Tankers AS for",
-    "role": "Acquirer / buyer",
-    "description": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Brazil",
-    "sectors": [
-     "Transport & Logistics"
-    ]
-   },
-   "target": {
-    "name": "KNOT Offshore Partners LP",
-    "role": "Target / seller",
-    "description": "Knutsen NYK Offshore Tankers (KNOT) is the second largest shuttle tanker operator in the world. KNOT is a joint venture between Norwegian-based Knutsen OAS Shipping and Japanese-based Nippon Yusen Kabushiki Kaisha (NYK), and was set up in 2010 following NYK's acquisition of 50 pe…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Knutsen_NYK_Offshore_Tankers",
-    "country": "Norway",
-    "sectors": [
-     "Transport & Logistics"
-    ]
-   },
-   "countries": [
-    "Brazil",
-    "Norway"
-   ],
-   "sectors": [
-    "Transport & Logistics"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Knutsen NYK Offshore Tankers AS for has made a takeover offer for KNOT Offshore Partners LP. It is a bid, not a finished deal.",
-     "price": "Figures quoted in the sources: $12.50.",
-     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$12.50",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "The transaction would also be subject to customary closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "Information contained herein contains certain forward-looking statements concerning future events and the Partnership's strategy, operations, performance and financial condition, or assumptions related thereto.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "These statements involve known and unknown risks and are based upon a number of assumptions and estimates that are inherently subject to significant uncertainties and contingencies, many of which are beyond the Partnership's control.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html"
-     }
-    ]
-   }
   },
   {
    "id": "1c2338aa894e",
@@ -8532,7 +10123,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "00d7fc0e3999",
@@ -8569,7 +10160,6 @@
      "published": "2026-12-17T03:25:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Bass Pro Shops Parent",
     "role": "Acquirer / buyer",
@@ -8729,7 +10319,8 @@
       "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "46c4a4205030",
@@ -8775,7 +10366,6 @@
      "published": "2026-12-17T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Positive Zero",
     "role": "Acquirer / buyer",
@@ -8862,7 +10452,8 @@
       "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "963649726d82",
@@ -9904,7 +11495,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "35ed682cc305",
@@ -11608,6 +13199,7 @@
      "published": "2026-12-19T03:10:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Intercontinental Exchange",
     "role": "Acquirer / buyer",
@@ -11774,8 +13366,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "8dd1f6c533f5",
@@ -12274,7 +13865,6 @@
      "published": "2026-12-18T09:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Rosemont Pharmaceuticals",
     "role": "Acquirer / buyer",
@@ -12427,7 +14017,8 @@
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "220af83ca352",
@@ -13202,7 +14793,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "a0ef49a6b304",
@@ -13835,7 +15426,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c1eef4fbd216",
@@ -18429,7 +20020,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c0ab7f313900",
@@ -19044,7 +20635,6 @@
      "published": "2026-12-17T14:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "South Bow",
     "role": "Acquirer / buyer",
@@ -19269,7 +20859,8 @@
       "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "c021ffda0109",
@@ -19925,7 +21516,6 @@
      "published": "2026-12-17T12:06:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "First Majestic",
     "role": "Acquirer / buyer",
@@ -20140,7 +21730,8 @@
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/EXK-N/pressreleases/9337241/first-majestic-agrees-to-acquire-endeavour-silver-for-approximately-us2-6-billion/"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "5f9217d051cf",
@@ -21943,7 +23534,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "06accafee10a",
@@ -22735,7 +24326,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "aeaf479f1ce7",
@@ -23217,85 +24808,6 @@
     ]
    },
    "archived": true
-  },
-  {
-   "id": "c1193adc2a74",
-   "title": "Korean Air completes merger with Asiana Airlines",
-   "primary_url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
-   "primary_source": "UPI",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-17T01:59:00Z",
-   "first_seen": "2026-12-16T19:43:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "UPI",
-     "domain": "upi.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Korean Air completes merger with Asiana Airlines",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/korean-air-asiana-airlines-merger-completed/7761797519227/",
-     "published": "2026-12-17T01:59:00Z"
-    },
-    {
-     "name": "bne IntelliNews",
-     "domain": "intellinews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Korean Air completes Asiana merger in South Korea",
-     "url": "https://www.intellinews.com/korean-air-completes-asiana-merger-in-south-korea/",
-     "published": "2026-12-16T19:43:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Korean Air",
-    "role": "Acquirer / buyer",
-    "description": "Korean Air Lines Co., Ltd. is the flag carrier of South Korea and its largest airline based on fleet size, international destinations, and international flights.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Korean_Air",
-    "country": "South Korea",
-    "sectors": []
-   },
-   "target": {
-    "name": "Asiana Airlines",
-    "role": "Merger partner",
-    "description": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
-    "country": "South Korea",
-    "sectors": []
-   },
-   "countries": [
-    "South Korea",
-    "South Korea"
-   ],
-   "sectors": [
-    "Transport & Logistics"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Korean Air has completed its acquisition of Asiana Airlines.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [],
-    "pages_read": []
-   }
   },
   {
    "id": "ef1fd9386ed1",
