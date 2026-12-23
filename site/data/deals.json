@@ -1,65 +1,304 @@
 {
- "generated_at": "2026-12-22T21:15:39Z",
+ "generated_at": "2026-12-23T01:35:17Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 147,
-  "recent_deals": 126,
+  "deals": 150,
+  "recent_deals": 129,
   "archived_deals": 21,
-  "source_links": 372,
+  "source_links": 379,
   "outlets": 68,
-  "official_deals": 66,
-  "news_only_deals": 81,
-  "leads_checked": 1035,
-  "relevance_filtered": 206,
-  "queries": 156
+  "official_deals": 67,
+  "news_only_deals": 83,
+  "leads_checked": 1036,
+  "relevance_filtered": 215,
+  "queries": 154
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 494,
+   "items": 495,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 553,
+   "items": 556,
    "detail": "16/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 587,
+   "items": 563,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 123,
+   "items": 130,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 206,
-   "detail": "1035 leads fetched, 206 M&A-relevant with allowed sources"
+   "items": 215,
+   "detail": "1036 leads fetched, 215 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 91,
-   "detail": "checked 97 single-source leads"
+   "items": 89,
+   "detail": "checked 94 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 3,
-   "detail": "dropped 3 deal(s) missing a named acquirer or target (e.g. Galaxy Digital must pay $100 million to BitGo over failed crypto merge)"
+   "items": 5,
+   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. Growth Partners Brings a Private Equity-Style Operating Model to Marke)"
   }
  ],
  "deals": [
+  {
+   "id": "8d3b81b1cd98",
+   "title": "AAR completes acquisition of controlling interest",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-23T01:15:00Z",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "verification": "Multiple official documents",
+   "official_count": 2,
+   "news_count": 0,
+   "has_sec": true,
+   "figures": [
+    "$1.7B"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "AAR completes acquisition of controlling interest",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+     "published": "2026-12-22T00:00:00Z"
+    },
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Greenberg Traurig Represents MRO Holdings in AAR's $1.7B Controlling Interest Acquisition",
+     "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-mro-holdings-in-aars-1-7b-controlling-interest-acquisition-302974026.html",
+     "published": "2026-12-23T01:15:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AAR",
+    "role": "Acquirer / buyer",
+    "description": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "controlling",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AAR has completed its acquisition of controlling.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the...",
+    "overview_source": "PR Newswire",
+    "stake": "controlling interest",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$4.0 billion",
+      "quote": "AAR previously announced on September 28, 2026 that it had entered into a definitive agreement to acquire a controlling interest in MRO Holdings at an implied enterprise value of $4.0 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$945 million",
+      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$135 per share",
+      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "20%",
+      "quote": "EBITDA margins to 19% to 20% over the next three to four years.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "135 shares",
+      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "controlling interest",
+      "quote": "Wood Dale, Illinois - AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "10,000 team members",
+      "quote": "We are excited to welcome the more than 10,000 team members from MRO Holdings to AAR, and I look forward to all that we can achieve together.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "20 countries",
+      "quote": "AAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AAR has the option to acquire the remaining 35% ownership interest in MRO Holdings, with 5% exercisable at any time and the remaining 30% exercisable in three equal tranches of 10% on the second, third, and fourth anniversaries of the closing of the initial acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction expands and strengthens AAR's leading aviation aftermarket platform and creates significant additional growth opportunities across AAR's core Parts, Repair, and Software activities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "The combination of AAR's Airframe MRO operations and MRO Holdings creates a significant heavy maintenance footprint across the Americas and brings industry leading quality and efficiency to a vital part of the aviation aftermarket.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "This scale, along with planned expansions, allows us to support additional heavy maintenance customers in the Americas but also pursue new customers in Europe, the Middle East, and Asia for service in the Americas.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The forward-looking statements included herein are subject to risks and uncertainties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The cash portion of the transaction was financed with proceeds from AAR's previously announced offerings of $955 million of 7.125% senior notes and $960 million of 7.375% senior notes, approximately $230 million of proceeds from a private investment in public equity (PIPE) offering, and borrowings under AAR's amended revolving credit facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "AAR expects to achieve approximately $75 million of run-rate cost synergies by the end of its fiscal year ending May 31, 2030.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "Headquartered in the Chicago area, AAR supports commercial and government customers through three primary operating segments: Parts Supply; Repair, Engineering, and Software; and Government Solutions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "WOOD DALE, Ill., Dec. 22, 2026 /PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     },
+     {
+      "text": "About AARAAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     },
+     {
+      "text": "AAR signs multi-year radome repair agreement with Airbus Avionics",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     }
+    ]
+   }
+  },
   {
    "id": "bade0ec93a4d",
    "title": "Leonard Blavatnik buys Comcast chief's stake in CNBC owner Versant",
@@ -95,7 +334,6 @@
      "published": "2026-12-21T22:04:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Leonard Blavatnik",
     "role": "Acquirer / buyer",
@@ -240,6 +478,206 @@
      {
       "source": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "3586d4541470",
+   "title": "Sysco Completes Acquisition of Jetro Restaurant",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T15:32:00Z",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$29 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Sysco Completes Acquisition of Jetro Restaurant",
+     "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+     "published": "2026-12-16T00:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Sysco: Why The $29 Billion Jetro Acquisition Won't Fix This Business; Sell",
+     "url": "https://seekingalpha.com/article/4979813-sysco-why-the-29-billion-jetro-acquisition-wont-fix-this-business-sell",
+     "published": "2026-12-22T15:32:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Sysco",
+    "role": "Acquirer / buyer",
+    "description": "Sysco is an American multinational corporation that sells, markets, and distributes food products to restaurants, healthcare and educational facilities, sports stadiums, and other venues that serve food. It also sells foodservice supplies and equipment.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Sysco",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Jetro Restaurant Depot",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sysco has completed its acquisition of Jetro Restaurant Depot.",
+     "price": "Figures quoted in the sources: $29.1B.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$29.1B",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "91.5 shares",
+      "quote": "Under the terms of the merger agreement, holders of Sysco Corporation common stock received one share of Sysco common stock in exchange for each share of Sysco Corporation common stock, and equity holders of Jetro Restaurant Depot received, in the aggregate, $21.6 billion in cash, subject to customary adjustments, and 91.5 million shares of Sysco Holdings common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "December 16, 2026",
+      "quote": "The parties have received the regulatory clearances required to proceed with the transaction, which closed on December 16, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$100 billion",
+      "quote": "Based on Sysco's fiscal 2026 sales and Jetro Restaurant Depot's calendar 2025 revenue, the businesses generated more than $100 billion in combined annual sales.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "10 countries",
+      "quote": "Through its complementary delivery and cash-and-carry businesses, Sysco operates 333 distribution centers in 10 countries and more than 170 Jetro Restaurant Depot warehouse stores across the United States, with approximately 85,000 colleagues.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "These statements include, among other things, statements about our future financial performance and results, business strategy, plans, goals and objectives, and other statements that are not historical facts, including expectations regarding our future growth, including accretion, potential synergies, earnings per share, and the other anticipated benefits of the acquisition of Jetro Restaurant Depot.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Transaction Combines Two Complementary Food-Away-From-Home Industry Leaders to Create Preeminent U.S. Multi-Channel Foodservice Distribution Platform",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "The Combined Company Expands Access to More Affordable Products and Delivers Greater Choice and Convenience for Independent Restaurants and Foodservice Operators and the Consumers They Serve",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "HOUSTON, December 16, 2026 -- Sysco Holdings Corporation (NYSE:SYY) (\"Sysco\" or the \"Company\"), the leading global foodservice distribution company, today announced that it has completed its acquisition of Jetro Restaurant Depot, the nation's premier Cash & Carry food wholesaler.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "The transaction brings Sysco into the $60-$70 billion addressable market1 Cash & Carry channel and adds Jetro Restaurant Depot's network of 172 large-format warehouse stores across 36 states, which serve more than 725,000 independent restaurants and foodservice operators.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Such forward-looking statements reflect the views of management at the time such statements are made and are subject to a number of risks, uncertainties, estimates, and assumptions, including those outside of Sysco's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Hourican continued: \"This transaction is immediately accretive, and we remain confident in delivering approximately $250 million in annualized net cost synergies within three years, primarily through product procurement and inbound supply chain savings.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "Better Together Synergies: Through targeted collaboration and buying better together, the combination is expected to realize approximately $250 million in annualized net cost synergies, primarily through product procurement and inbound supply chain savings, within the first three years following closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "Extends Sysco into the High-Margin, Growing, and Resilient Cash & Carry Segment: By entering the cash and carry channel, Sysco gains access to a growing $60-$70 billion channel.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "As previously announced, Jetro Restaurant Depot will operate as a standalone business segment within Sysco, maintaining its strong operating model.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "Jetro Restaurant Depot will continue to be headquartered in Whitestone, New York, ensuring continuity for employees, customers, and partners.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     },
+     {
+      "text": "After giving effect to the mergers, former Sysco Corporation stockholders hold approximately 84%, and former equity holders of Jetro Restaurant Depot hold approximately 16%, of the outstanding shares of Sysco common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
      }
     ]
    }
@@ -486,6 +924,332 @@
      {
       "source": "Business Standard",
       "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "14c19d7d91c2",
+   "title": "France's Safran to buy US-based Triumph Geared Solutions for $570 million",
+   "primary_url": "https://www.reuters.com/legal/transactional/frances-safran-buy-us-based-triumph-geared-solutions-570-million-2026-12-22/",
+   "primary_source": "Reuters",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T13:43:00Z",
+   "first_seen": "2026-12-21T23:24:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$570 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "France's Safran to buy US-based Triumph Geared Solutions for $570 million",
+     "url": "https://www.reuters.com/legal/transactional/frances-safran-buy-us-based-triumph-geared-solutions-570-million-2026-12-22/",
+     "published": "2026-12-21T23:24:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Safran to acquire Triumph's aerospace gearbox business for $570M, U.S. expansion",
+     "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion",
+     "published": "2026-12-22T13:43:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "France's Safran",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Triumph Geared Solutions",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "France",
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "France's Safran has agreed to acquire Triumph Geared Solutions.",
+     "price": "Figures quoted in the sources: $570 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Safran agrees to buy Triumph Geared Solutions for $570 million; the business is expected to generate more than $230 million in 2026 revenue.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$570 million",
+      "quote": "French aerospace and defense manufacturer Safran (SAFRY)(SAFRF) agreed to acquire Triumph Geared Solutions for $570 million, expanding its U.S. manufacturing presence and strengthening its position in the supply chain for commercial and military aircraft engines.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "French aerospace and defense manufacturer Safran (SAFRY)(SAFRF) agreed to acquire Triumph Geared Solutions for $570 million, expanding its U.S. manufacturing presence and strengthening its position in the supply chain for commercial and military aircraft engines.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     },
+     {
+      "text": "Safran expects the acquisition to increase adjusted earnings per share and free cash flow in the first year.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "How could Triumph Geared Solutions support Safran's engine production and aftermarket growth?",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     },
+     {
+      "text": "How would Triumph Geared Solutions expand Safran's U.S. defense exposure?",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a4d6b684d8d",
+   "title": "During this period, we will work together to better understand the capabilities, experience, and expertise across the combined",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T13:01:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "During this period, we will work together to better understand the capabilities, experience, and expertise across the combined",
+     "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+     "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html",
+     "published": "2026-12-22T13:01:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes has agreed to acquire Agreement.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "We continue to work toward an anticipated closing in the first quarter of 2027, subject to the satisfaction of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "As we move through this process, EQT remains committed to honoring its obligations to Range under the Merger Agreement relating to employee matters, including compensation, benefits and severance arrangements of Range employees, as applicable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "To the extent such person's ownership of EQT's securities has changed since the filing of such proxy statement, such changes have been or will be reflected on Statements of Changes in Beneficial Ownership on Form 4 filed with the SEC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "To the extent such person's ownership of Range's securities has changed since the filing of such proxy statement, such changes have been or will be reflected on Statements of Changes in Beneficial Ownership on Form 4 filed with the SEC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Our goal is to make sure you continue to receive information as it becomes available throughout this process, and we felt this was a good opportunity for you to hear directly from their team about the months ahead.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "When we announced this transaction, we spoke about the tremendous opportunity to bring together two of the highest-quality natural gas asset bases in North America and create America's undisputed natural gas champion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "For more than 20 years, we have watched Range pioneer the development of the Marcellus Shale and establish itself as a world-class operator.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "That is a testament to the talent, innovation and hard work of your team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Although EQT believes its forward-looking statements are based on reasonable expectations and assumptions, statements made regarding future results are not guarantees of future performance and are inherently subject to significant business, economic, competitive, regulatory and other risks and uncertainties, many of which are difficult to predict and beyond EQT's and Range's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The following email was sent to all Range employees on December 21, 2026:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Until closing, EQT and Range must continue to operate as separate and independent companies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "These meetings will be an opportunity for you to hear directly from our leaders, learn more about EQT, our culture and how we operate, ask questions and begin building relationships with your new teammates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "At closing, the substantial majority of Range employees will be onboarded to EQT and are expected to remain employed throughout a comprehensive assessment of the combined organization.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "EQT and Range and their respective directors, executive officers and other members of management and employees may be deemed to be participants in the solicitation of proxies in connection with the proposed transaction contemplated by the joint proxy statement/prospectus.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
      }
     ]
    }
@@ -1162,7 +1926,6 @@
      "published": "2026-12-22T09:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "SAP",
     "role": "Acquirer / buyer",
@@ -1294,7 +2057,8 @@
       "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e420b6352b5a",
@@ -1474,15 +2238,6 @@
      "published": "2026-12-22T07:40:00Z"
     },
     {
-     "name": "Mint",
-     "domain": "livemint.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-     "url": "https://www.livemint.com/companies/capital-one-to-acquire-cars-com-as-americans-borrow-more-and-for-longer-to-buy-vehicles-11797880548639.html",
-     "published": "2026-12-21T19:15:48Z"
-    },
-    {
      "name": "RTTNews",
      "domain": "rttnews.com",
      "tier": "news",
@@ -1490,6 +2245,15 @@
      "title": "Capital One To Acquire Cars.com For $993 Mln In All-Cash Deal",
      "url": "https://www.rttnews.com/3724737/capital-one-to-acquire-cars-com-for-993-mln-in-all-cash-deal.aspx",
      "published": "2026-12-21T06:03:00Z"
+    },
+    {
+     "name": "PYMNTS",
+     "domain": "pymnts.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Capital One Acquires Cars.com in $993 Million Deal",
+     "url": "https://www.pymnts.com/news/acquiring/2026/capital-one-acquires-cars-com-in-993-million-deal/",
+     "published": "2026-12-21T09:53:00Z"
     }
    ],
    "archived": false,
@@ -1736,7 +2500,6 @@
      "published": "2026-12-22T07:31:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "DuPont",
     "role": "Acquirer / buyer",
@@ -1906,7 +2669,8 @@
       "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "0653667bc53d",
@@ -2846,238 +3610,184 @@
    "archived": false
   },
   {
-   "id": "8d3b81b1cd98",
-   "title": "AAR completes acquisition of controlling interest",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "completed",
+   "id": "6c18d49f8c4a",
+   "title": "CIP to acquire 50% of SSE's 1.4GW Berwick Bank B project",
+   "primary_url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-22T05:16:00Z",
-   "first_seen": "2026-12-22T00:00:00Z",
-   "verification": "Multiple official documents",
-   "official_count": 2,
-   "news_count": 0,
-   "has_sec": true,
+   "date": "2026-12-22T04:37:00Z",
+   "first_seen": "2026-12-22T03:40:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
    "figures": [],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "AAR completes acquisition of controlling interest",
-     "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-     "published": "2026-12-22T00:00:00Z"
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CIP to acquire 50% of SSE's 1.4GW Berwick Bank B project",
+     "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html",
+     "published": "2026-12-22T04:37:00Z"
     },
     {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "AAR completes acquisition of controlling interest in MRO Holdings",
-     "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html",
-     "published": "2026-12-22T05:16:00Z"
+     "name": "ESG Today",
+     "domain": "esgtoday.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "CIP Acquires 50% Stake in 1.4 GW Scottish Offshore Wind Project from SSE",
+     "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/",
+     "published": "2026-12-22T03:40:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "AAR",
+    "name": "CIP",
     "role": "Acquirer / buyer",
-    "description": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "controlling",
-    "role": "Target / seller",
     "description": "",
     "description_source": "",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Technology"
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SSE's 1.4GW Berwick Bank B project",
+    "role": "Target / seller",
+    "description": "Berwick Bank B is a 1.4GW offshore wind project planned off Scotland's east coast.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
     ]
    },
    "countries": [
-    "Global / not stated"
+    "United Kingdom"
    ],
    "sectors": [
-    "Technology"
+    "Financial Services"
    ],
    "brief": {
     "plain": {
-     "what": "AAR has completed its acquisition of controlling.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "what": "CIP has agreed to acquire SSE's 1.4GW Berwick Bank B project.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 50% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "/PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the...",
-    "overview_source": "PR Newswire",
-    "stake": "controlling interest",
+    "overview": "SSE will continue to develop, construct and operate the Scottish offshore wind project, with an FID targeted for 2027.",
+    "overview_source": "Yahoo Finance",
+    "stake": "50% stake",
     "numbers": [
      {
-      "label": "Enterprise value",
-      "value": "$4.0 billion",
-      "quote": "AAR previously announced on September 28, 2026 that it had entered into a definitive agreement to acquire a controlling interest in MRO Holdings at an implied enterprise value of $4.0 billion.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Cash portion",
-      "value": "$945 million",
-      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$135 per share",
-      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "20%",
-      "quote": "EBITDA margins to 19% to 20% over the next three to four years.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "135 shares",
-      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
       "label": "Stake acquired",
-      "value": "controlling interest",
-      "quote": "Wood Dale, Illinois - AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "value": "50% stake",
+      "quote": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today an agreement to acquire a 50% stake in a new offshore wind project in Scotland through its sixth flagship renewable energy fund, Copenhagen Infrastructure VI (CI VI).",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction's completion is contingent upon customary approvals and other standard closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Employees mentioned",
-      "value": "10,000 team members",
-      "quote": "We are excited to welcome the more than 10,000 team members from MRO Holdings to AAR, and I look forward to all that we can achieve together.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Footprint mentioned",
-      "value": "20 countries",
-      "quote": "AAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "SSE received financial advisory support from Santander Corporate & Investment Banking, while CMS acted as its legal adviser on the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html",
       "computed": false,
       "note": ""
      }
     ],
     "terms": [
      {
-      "text": "AAR has the option to acquire the remaining 35% ownership interest in MRO Holdings, with 5% exercisable at any time and the remaining 30% exercisable in three equal tranches of 10% on the second, third, and fourth anniversaries of the closing of the initial acquisition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "SSE Renewables has agreed to sell a 50% stake in its 1.4GW Berwick Bank B offshore wind farm project located in the North Sea to Copenhagen Infrastructure Partners (CIP).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
+     },
+     {
+      "text": "Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      }
     ],
     "rationale": [
      {
-      "text": "The transaction expands and strengthens AAR's leading aviation aftermarket platform and creates significant additional growth opportunities across AAR's core Parts, Repair, and Software activities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "This partnership brings together SSE's extensive experience in developing, constructing and operating world-class offshore wind projects with CIP's expertise as a leading global investor and renewable energy infrastructure developer.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
      },
      {
-      "text": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "The transaction follows Berwick Bank B's successful bid in the UK's seventh Contracts for Difference (CfD) allocation round (AR7), a milestone that secured a 20-year revenue contract for the project.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
      },
      {
-      "text": "The combination of AAR's Airframe MRO operations and MRO Holdings creates a significant heavy maintenance footprint across the Americas and brings industry leading quality and efficiency to a vital part of the aviation aftermarket.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "The project has secured development consent for 90 turbine positions and, once operational, is expected to generate enough electricity to power more than two million UK homes annually, equivalent to approximately 2% of Great Britain's annual electricity demand.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      },
      {
-      "text": "This scale, along with planned expansions, allows us to support additional heavy maintenance customers in the Americas but also pursue new customers in Europe, the Middle East, and Asia for service in the Americas.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      }
     ],
     "next_steps": [
      {
-      "text": "The forward-looking statements included herein are subject to risks and uncertainties.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "The transaction is subject to customary approvals and closing conditions, with completion expected in the first quarter of 2027.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      }
     ],
     "details": [
      {
-      "text": "The cash portion of the transaction was financed with proceeds from AAR's previously announced offerings of $955 million of 7.125% senior notes and $960 million of 7.375% senior notes, approximately $230 million of proceeds from a private investment in public equity (PIPE) offering, and borrowings under AAR's amended revolving credit facility.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "SSE Renewables managing director Stephen Wheeler said: \"Berwick Bank B is a hugely important project for the UK's energy future, and this agreement represents another significant step following our success in AR7.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
      },
      {
-      "text": "AAR expects to achieve approximately $75 million of run-rate cost synergies by the end of its fiscal year ending May 31, 2030.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "Under the agreement, the companies will share the project's investment requirements, risks and returns on an equal basis, with SSE continuing to lead its development, construction and operation.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      },
      {
-      "text": "Headquartered in the Chicago area, AAR supports commercial and government customers through three primary operating segments: Parts Supply; Repair, Engineering, and Software; and Government Solutions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "text": "CIP launched CI VI earlier this year, following the final close of its predecessor fund, CIP V in 2025, raised €12 billion in commitments.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      },
      {
-      "text": "WOOD DALE, Ill., Dec. 22, 2026 /PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+      "text": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      },
      {
-      "text": "About AARAAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
-     },
-     {
-      "text": "AAR signs multi-year radome repair agreement with Airbus Avionics",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+      "text": "Eight States Sue Trump Administration Over $1.1 Billion Deal to Scrap NY Offshore Wind Project",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      }
     ],
     "pages_read": [
      {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
      },
      {
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
      }
     ]
    }
@@ -3085,12 +3795,12 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
-   "primary_source": "Business Insider",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+   "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
-   "first_seen": "2026-12-22T04:00:00Z",
+   "first_seen": "2026-12-21T16:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -3108,13 +3818,13 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
-     "published": "2026-12-22T04:00:00Z"
+     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+     "published": "2026-12-21T16:00:00Z"
     }
    ],
    "archived": false,
@@ -3671,7 +4381,6 @@
      "published": "2026-12-21T20:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Guardian Pharmacy Services: Upgrade",
     "role": "Acquirer / buyer",
@@ -3799,6 +4508,113 @@
       "url": "https://seekingalpha.com/article/4979570-guardian-pharmacy-services-upgrade-to-buy-as-future-acquisitions-could-drive-growth"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "5f4f1edd8cf0",
+   "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+   "primary_url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+   "primary_source": "The Wall Street Journal",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T23:44:00Z",
+   "first_seen": "2026-12-21T04:01:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$1.63 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+     "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+     "published": "2026-12-21T04:01:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "DuPont Strengthens Healthcare Portfolio With Nelipak Acquisition",
+     "url": "https://uk.finance.yahoo.com/news/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
+     "published": "2026-12-21T23:44:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "DuPont",
+    "role": "Acquirer / buyer",
+    "description": "DuPont de Nemours, Inc., commonly shortened to DuPont, is a company headquartered and organized in Delaware that produces products for the healthcare, water, construction and industrial markets. It was formed in 1802 by French-American chemist and industrialist Éleuthère Irénée d…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/DuPont",
+    "country": "France",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Packaging Firm Nelipak From Kohlberg",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma",
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "France"
+   ],
+   "sectors": [
+    "Healthcare & Pharma",
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "DuPont has agreed to acquire Packaging Firm Nelipak From Kohlberg.",
+     "price": "Figures quoted in the sources: $1.63 Billion · $1.6B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.63 Billion",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.6B",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
    }
   },
   {
@@ -7719,112 +8535,6 @@
    "archived": false
   },
   {
-   "id": "5f4f1edd8cf0",
-   "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
-   "primary_url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-   "primary_source": "The Wall Street Journal",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-21T04:01:00Z",
-   "first_seen": "2026-12-20T22:27:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$1.63 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
-     "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-     "published": "2026-12-21T04:01:00Z"
-    },
-    {
-     "name": "The Kansas City Star",
-     "domain": "kansascity.com",
-     "tier": "news",
-     "label": "News",
-     "title": "DuPont to buy Nelipak from Kohlberg for $1.63 billion",
-     "url": "https://www.kansascity.com/news/business/article318661053.html",
-     "published": "2026-12-20T22:27:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "DuPont",
-    "role": "Acquirer / buyer",
-    "description": "DuPont de Nemours, Inc., commonly shortened to DuPont, is a company headquartered and organized in Delaware that produces products for the healthcare, water, construction and industrial markets. It was formed in 1802 by French-American chemist and industrialist Éleuthère Irénée d…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/DuPont",
-    "country": "France",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Packaging Firm Nelipak From Kohlberg",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma",
-     "Industrials & Manufacturing"
-    ]
-   },
-   "countries": [
-    "France"
-   ],
-   "sectors": [
-    "Healthcare & Pharma",
-    "Industrials & Manufacturing"
-   ],
-   "brief": {
-    "plain": {
-     "what": "DuPont has agreed to acquire Packaging Firm Nelipak From Kohlberg.",
-     "price": "Figures quoted in the sources: $1.63 Billion · $1.6B.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1.63 Billion",
-      "quote": "",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1.6B",
-      "quote": "",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [],
-    "pages_read": []
-   },
-   "archived": false
-  },
-  {
    "id": "00d7fc0e3999",
    "title": "Second Time's The Charm With Sportsman's Warehouse - Merger Arbitrage Mondays",
    "primary_url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6374609-second-time-s-the-charm-with-sportsman-s-warehouse-merger-arbitrage-mondays",
@@ -7859,6 +8569,7 @@
      "published": "2026-12-17T03:25:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Bass Pro Shops Parent",
     "role": "Acquirer / buyer",
@@ -8018,8 +8729,7 @@
       "url": "https://www.pymnts.com/cpi-posts/bass-pro-shops-parent-to-acquire-sportsmans-warehouse/"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "46c4a4205030",
@@ -8191,7 +8901,6 @@
      "published": "2026-12-18T05:59:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Serapha Bio",
     "role": "Acquirer / buyer",
@@ -8292,7 +9001,8 @@
       "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "78d2b66277f6",
@@ -8463,6 +9173,164 @@
    "archived": false
   },
   {
+   "id": "0df1a2d1a9cf",
+   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+   "primary_source": "BioSpace",
+   "status": "approved",
+   "kind": "Takeover bid",
+   "date": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-18T04:07:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
+     "published": "2026-12-18T05:30:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
+     "published": "2026-12-18T04:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ambros Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Werewolf Therapeutics",
+    "role": "Target / seller",
+    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "December 28, 2026",
+      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     },
+     {
+      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "bacf23587222",
    "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
    "primary_url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
@@ -8506,7 +9374,6 @@
      "published": "2026-12-19T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Werewolf Therapeutics",
     "role": "Acquirer / buyer",
@@ -8627,7 +9494,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "af0fe9d16b70",
@@ -11369,11 +12237,11 @@
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
-   "date": "2026-12-18T18:27:00Z",
+   "date": "2026-12-18T18:16:00Z",
    "first_seen": "2026-12-17T06:08:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -11385,7 +12253,7 @@
      "label": "News",
      "title": "Rosemont Pharmaceuticals Completes Acquisition of Aytu BioPharma",
      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
-     "published": "2026-12-18T18:27:00Z"
+     "published": "2026-12-18T18:16:00Z"
     },
     {
      "name": "Yahoo Finance",
@@ -11395,6 +12263,15 @@
      "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
      "url": "https://finance.yahoo.com/healthcare/articles/rosemont-pharmaceuticals-completes-acquisition-aytu-140800484.html",
      "published": "2026-12-17T06:08:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+     "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+     "published": "2026-12-18T09:07:00Z"
     }
    ],
    "archived": false,
@@ -13753,7 +14630,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "5f2102e78ad0",
@@ -14907,164 +15784,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "0df1a2d1a9cf",
-   "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-   "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-   "primary_source": "BioSpace",
-   "status": "approved",
-   "kind": "Takeover bid",
-   "date": "2026-12-18T05:30:00Z",
-   "first_seen": "2026-12-14T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm",
-     "published": "2026-12-14T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
-     "published": "2026-12-18T05:30:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
-     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
-     "published": "2026-12-18T04:07:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Ambros Therapeutics",
-    "role": "Acquirer / buyer",
-    "description": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Werewolf Therapeutics",
-    "role": "Target / seller",
-    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ambros Therapeutics's proposed deal with Werewolf Therapeutics has cleared an approval step, but has not closed in these sources.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "December 28, 2026",
-      "quote": "The merger is expected to close on or about December 28, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the merger agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.0001 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "We are grateful to our stockholders for their support of the proposed merger with Ambros, which marks an important milestone toward completing the transaction,\" said Daniel J.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     },
-     {
-      "text": "We believe the combination with Ambros, together with the concurrent private placement, provides Werewolf stockholders with the opportunity to participate in the future of the combined company, while the contingent value rights preserve the opportunity for our stockholders to share in potential value from our legacy INDUKINE programs.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
-     }
-    ]
-   },
-   "archived": true
   },
   {
    "id": "f40e7bdbccc0",
@@ -23869,205 +24588,6 @@
     ]
    },
    "archived": true
-  },
-  {
-   "id": "3586d4541470",
-   "title": "Sysco Completes Acquisition of Jetro Restaurant",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-16T15:03:00Z",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$29.1B"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Sysco Completes Acquisition of Jetro Restaurant",
-     "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
-     "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "FTC Votes Against Challenging Sysco's $29.1B Acquisition of Jetro",
-     "url": "https://www.marketwatch.com/story/ftc-votes-against-challenging-sysco-s-29-1b-acquisition-of-jetro-20e857b4",
-     "published": "2026-12-16T15:03:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Sysco",
-    "role": "Acquirer / buyer",
-    "description": "Sysco is an American multinational corporation that sells, markets, and distributes food products to restaurants, healthcare and educational facilities, sports stadiums, and other venues that serve food. It also sells foodservice supplies and equipment.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Sysco",
-    "country": "United States",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "target": {
-    "name": "Jetro Restaurant Depot",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Consumer & Retail"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Sysco has completed its acquisition of Jetro Restaurant Depot.",
-     "price": "Figures quoted in the sources: $29.1B.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$29.1B",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "91.5 shares",
-      "quote": "Under the terms of the merger agreement, holders of Sysco Corporation common stock received one share of Sysco common stock in exchange for each share of Sysco Corporation common stock, and equity holders of Jetro Restaurant Depot received, in the aggregate, $21.6 billion in cash, subject to customary adjustments, and 91.5 million shares of Sysco Holdings common stock.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Completion",
-      "value": "December 16, 2026",
-      "quote": "The parties have received the regulatory clearances required to proceed with the transaction, which closed on December 16, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "$100 billion",
-      "quote": "Based on Sysco's fiscal 2026 sales and Jetro Restaurant Depot's calendar 2025 revenue, the businesses generated more than $100 billion in combined annual sales.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Footprint mentioned",
-      "value": "10 countries",
-      "quote": "Through its complementary delivery and cash-and-carry businesses, Sysco operates 333 distribution centers in 10 countries and more than 170 Jetro Restaurant Depot warehouse stores across the United States, with approximately 85,000 colleagues.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "These statements include, among other things, statements about our future financial performance and results, business strategy, plans, goals and objectives, and other statements that are not historical facts, including expectations regarding our future growth, including accretion, potential synergies, earnings per share, and the other anticipated benefits of the acquisition of Jetro Restaurant Depot.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Transaction Combines Two Complementary Food-Away-From-Home Industry Leaders to Create Preeminent U.S. Multi-Channel Foodservice Distribution Platform",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "The Combined Company Expands Access to More Affordable Products and Delivers Greater Choice and Convenience for Independent Restaurants and Foodservice Operators and the Consumers They Serve",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "HOUSTON, December 16, 2026 -- Sysco Holdings Corporation (NYSE:SYY) (\"Sysco\" or the \"Company\"), the leading global foodservice distribution company, today announced that it has completed its acquisition of Jetro Restaurant Depot, the nation's premier Cash & Carry food wholesaler.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "The transaction brings Sysco into the $60-$70 billion addressable market1 Cash & Carry channel and adds Jetro Restaurant Depot's network of 172 large-format warehouse stores across 36 states, which serve more than 725,000 independent restaurants and foodservice operators.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Such forward-looking statements reflect the views of management at the time such statements are made and are subject to a number of risks, uncertainties, estimates, and assumptions, including those outside of Sysco's control.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Hourican continued: \"This transaction is immediately accretive, and we remain confident in delivering approximately $250 million in annualized net cost synergies within three years, primarily through product procurement and inbound supply chain savings.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "Better Together Synergies: Through targeted collaboration and buying better together, the combination is expected to realize approximately $250 million in annualized net cost synergies, primarily through product procurement and inbound supply chain savings, within the first three years following closing.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "Extends Sysco into the High-Margin, Growing, and Resilient Cash & Carry Segment: By entering the cash and carry channel, Sysco gains access to a growing $60-$70 billion channel.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "As previously announced, Jetro Restaurant Depot will operate as a standalone business segment within Sysco, maintaining its strong operating model.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "Jetro Restaurant Depot will continue to be headquartered in Whitestone, New York, ensuring continuity for employees, customers, and partners.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     },
-     {
-      "text": "After giving effect to the mergers, former Sysco Corporation stockholders hold approximately 84%, and former equity holders of Jetro Restaurant Depot hold approximately 16%, of the outstanding shares of Sysco common stock.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_ex99-1.htm"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "c5fb4331bb35",

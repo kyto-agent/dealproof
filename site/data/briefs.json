@@ -22004,6 +22004,627 @@
     ]
    },
    "_v": 13
+  },
+  "ea56c2216a97": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Mexico"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Growth Partners Brings a Private Equity-Style Operating Model to Marketing After Three-Way Merger",
+     "price": "Figures quoted in the sources: $94.4M.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$94.4M",
+      "quote": "",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/growth-partners-brings-private-equity-165200741.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "15 team members",
+      "quote": "Since then, the company has grown to more than 15 team members, added equity partnerships as a way for clients to work with it, and announced a new studio on Southlake Town Square opening in March 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/growth-partners-brings-private-equity-165200741.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The company's team includes an in-house camera crew and creative director in Dallas-Fort Worth, along with an overseas team of marketers, ads managers, AI engineers and video editors.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/growth-partners-brings-private-equity-165200741.html"
+     },
+     {
+      "text": "The new second-floor studio on Southlake Town Square will include a production space for shoots, interviews and podcasts, strategy rooms for client planning sessions, and workspace for the company's editors, designers and systems builders.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/growth-partners-brings-private-equity-165200741.html"
+     },
+     {
+      "text": "Formed from the merger of a marketing agency, a high-end video production company and an AI automations company, it provides ads, content, video, brand, websites, systems, AI, recruiting and staffing services, and offers equity partnerships to select companies by application.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/growth-partners-brings-private-equity-165200741.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/growth-partners-brings-private-equity-165200741.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "6c18d49f8c4a": {
+   "acquirer": {
+    "name": "CIP",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SSE's 1.4GW Berwick Bank B project",
+    "role": "Target / seller",
+    "description": "Berwick Bank B is a 1.4GW offshore wind project planned off Scotland's east coast.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United Kingdom",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CIP has agreed to acquire SSE's 1.4GW Berwick Bank B project.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 50% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SSE will continue to develop, construct and operate the Scottish offshore wind project, with an FID targeted for 2027.",
+    "overview_source": "Yahoo Finance",
+    "stake": "50% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "50% stake",
+      "quote": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today an agreement to acquire a 50% stake in a new offshore wind project in Scotland through its sixth flagship renewable energy fund, Copenhagen Infrastructure VI (CI VI).",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction's completion is contingent upon customary approvals and other standard closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "SSE received financial advisory support from Santander Corporate & Investment Banking, while CMS acted as its legal adviser on the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "SSE Renewables has agreed to sell a 50% stake in its 1.4GW Berwick Bank B offshore wind farm project located in the North Sea to Copenhagen Infrastructure Partners (CIP).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
+     },
+     {
+      "text": "Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This partnership brings together SSE's extensive experience in developing, constructing and operating world-class offshore wind projects with CIP's expertise as a leading global investor and renewable energy infrastructure developer.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
+     },
+     {
+      "text": "The transaction follows Berwick Bank B's successful bid in the UK's seventh Contracts for Difference (CfD) allocation round (AR7), a milestone that secured a 20-year revenue contract for the project.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
+     },
+     {
+      "text": "The project has secured development consent for 90 turbine positions and, once operational, is expected to generate enough electricity to power more than two million UK homes annually, equivalent to approximately 2% of Great Britain's annual electricity demand.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     },
+     {
+      "text": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The transaction is subject to customary approvals and closing conditions, with completion expected in the first quarter of 2027.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     }
+    ],
+    "details": [
+     {
+      "text": "SSE Renewables managing director Stephen Wheeler said: \"Berwick Bank B is a hugely important project for the UK's energy future, and this agreement represents another significant step following our success in AR7.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
+     },
+     {
+      "text": "Under the agreement, the companies will share the project's investment requirements, risks and returns on an equal basis, with SSE continuing to lead its development, construction and operation.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     },
+     {
+      "text": "CIP launched CI VI earlier this year, following the final close of its predecessor fund, CIP V in 2025, raised €12 billion in commitments.",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     },
+     {
+      "text": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     },
+     {
+      "text": "Eight States Sue Trump Administration Over $1.1 Billion Deal to Scrap NY Offshore Wind Project",
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html"
+     },
+     {
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "14c19d7d91c2": {
+   "acquirer": {
+    "name": "France's Safran",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Triumph Geared Solutions",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "France",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "France",
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "France's Safran has agreed to acquire Triumph Geared Solutions.",
+     "price": "Figures quoted in the sources: $570 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Safran agrees to buy Triumph Geared Solutions for $570 million; the business is expected to generate more than $230 million in 2026 revenue.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$570 million",
+      "quote": "French aerospace and defense manufacturer Safran (SAFRY)(SAFRF) agreed to acquire Triumph Geared Solutions for $570 million, expanding its U.S. manufacturing presence and strengthening its position in the supply chain for commercial and military aircraft engines.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "French aerospace and defense manufacturer Safran (SAFRY)(SAFRF) agreed to acquire Triumph Geared Solutions for $570 million, expanding its U.S. manufacturing presence and strengthening its position in the supply chain for commercial and military aircraft engines.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     },
+     {
+      "text": "Safran expects the acquisition to increase adjusted earnings per share and free cash flow in the first year.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "How could Triumph Geared Solutions support Safran's engine production and aftermarket growth?",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     },
+     {
+      "text": "How would Triumph Geared Solutions expand Safran's U.S. defense exposure?",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "ca2302610681": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Corporation Announce Entering into an Agreement and",
+    "role": "Target / seller",
+    "description": "The Agreement provides for a Company Net Value of $500 million.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Corporation Announce Entering into an Agreement and is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Womble Bond Dickinson (US) LLP serves as legal advisor to FMAC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Additional information regarding the Proposed Transaction and pro forma ownership will be included in the registration statement and other transaction-related materials to be filed in connection with the Proposed Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Lumina, through its wholly owned subsidiaries, specializes in generative artificial intelligence (\"AI\") for visual content creation and provides an all-in-one AI-powered video and image creation platform for content creators, film production teams, brands, and enterprises worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The Company provides an all-in-one AI-powered video and image creation platform for customers such as content creators, film production teams, brands, and enterprises worldwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "By integrating multiple generative AI models, Lumina's platform facilitates various stages of visual content creation, offering capabilities such as storyboarding, video generation, cinematic camera movements, character consistency, visual effects, and AI-powered editing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "It supports a wide range of applications across filmmaking, commercial advertising, e-commerce marketing, and social media content production.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Pursuant to the Agreement, FMAC will merge with and into the Purchaser, its wholly-owned subsidiary, with the Purchaser surviving the merger and becoming the publicly listed company, and immediately thereafter Merger Sub will merge with and into Lumina, with Lumina surviving the merger as a wholly-owned subsidiary of the Purchaser, in each case subject to the terms and conditions of the Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Lumina AI Group Inc. and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The Agreement provides for a Company Net Value of $500 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The number of Closing Payment Shares to be issued to the Company's shareholders will be equal to the Company Net Value divided by $10.00.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "The description of the Proposed Transaction contained herein is only a summary and is qualified in its entirety by reference to the Agreement relating to the Proposed Transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "A more detailed description of the Proposed Transaction and a copy of the Agreement will be included in a Current Report on Form 8-K to be filed by FMAC with the SEC and will be available on the SEC's website at www.sec.gov.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     },
+     {
+      "text": "FMAC, Lumina and their respective directors, executive officers, other members of management, and employees, under SEC rules, may be deemed to be participants in the solicitation of proxies from FMAC's shareholders in connection with the proposed business combination.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/ex99-1.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "3a4d6b684d8d": {
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes has agreed to acquire Agreement.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "We continue to work toward an anticipated closing in the first quarter of 2027, subject to the satisfaction of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "As we move through this process, EQT remains committed to honoring its obligations to Range under the Merger Agreement relating to employee matters, including compensation, benefits and severance arrangements of Range employees, as applicable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "To the extent such person's ownership of EQT's securities has changed since the filing of such proxy statement, such changes have been or will be reflected on Statements of Changes in Beneficial Ownership on Form 4 filed with the SEC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "To the extent such person's ownership of Range's securities has changed since the filing of such proxy statement, such changes have been or will be reflected on Statements of Changes in Beneficial Ownership on Form 4 filed with the SEC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Our goal is to make sure you continue to receive information as it becomes available throughout this process, and we felt this was a good opportunity for you to hear directly from their team about the months ahead.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "When we announced this transaction, we spoke about the tremendous opportunity to bring together two of the highest-quality natural gas asset bases in North America and create America's undisputed natural gas champion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "For more than 20 years, we have watched Range pioneer the development of the Marcellus Shale and establish itself as a world-class operator.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "That is a testament to the talent, innovation and hard work of your team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Although EQT believes its forward-looking statements are based on reasonable expectations and assumptions, statements made regarding future results are not guarantees of future performance and are inherently subject to significant business, economic, competitive, regulatory and other risks and uncertainties, many of which are difficult to predict and beyond EQT's and Range's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The following email was sent to all Range employees on December 21, 2026:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Until closing, EQT and Range must continue to operate as separate and independent companies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "These meetings will be an opportunity for you to hear directly from our leaders, learn more about EQT, our culture and how we operate, ask questions and begin building relationships with your new teammates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "At closing, the substantial majority of Range employees will be onboarded to EQT and are expected to remain employed throughout a comprehensive assessment of the combined organization.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "EQT and Range and their respective directors, executive officers and other members of management and employees may be deemed to be participants in the solicitation of proxies in connection with the proposed transaction contemplated by the joint proxy statement/prospectus.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312526505256/d204001d425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
