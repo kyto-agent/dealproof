@@ -1,80 +1,751 @@
 {
- "generated_at": "2026-12-23T08:26:05Z",
+ "generated_at": "2026-12-23T15:56:26Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 157,
-  "recent_deals": 127,
-  "archived_deals": 30,
-  "source_links": 404,
-  "outlets": 69,
-  "official_deals": 70,
-  "news_only_deals": 87,
-  "leads_checked": 1006,
-  "relevance_filtered": 184,
-  "queries": 146
+  "deals": 161,
+  "recent_deals": 128,
+  "archived_deals": 33,
+  "source_links": 422,
+  "outlets": 72,
+  "official_deals": 71,
+  "news_only_deals": 90,
+  "leads_checked": 998,
+  "relevance_filtered": 197,
+  "queries": 172
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 499,
+   "items": 496,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 554,
+   "items": 553,
    "detail": "16/16 feeds"
+  },
+  {
+   "source": "SEC EDGAR query: \"agreement and plan of merger\"",
+   "ok": false,
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22agreement+and+plan+of+merger%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-16&enddt=2026"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 563,
-   "detail": "7/7 queries over 7d"
+   "items": 472,
+   "detail": "6/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 99,
+   "items": 102,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 184,
-   "detail": "1006 leads fetched, 184 M&A-relevant with allowed sources"
+   "items": 197,
+   "detail": "998 leads fetched, 197 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 81,
-   "detail": "checked 86 single-source leads"
+   "items": 107,
+   "detail": "checked 110 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 6,
-   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. Mizuho to Form Japan Buyout Loan Fund as Deal Boom Persists)"
+   "items": 4,
+   "detail": "dropped 4 deal(s) missing a named acquirer or target (e.g. Hyundai Motor India CFO Wangdo Hur resigns, Ilsun Yoon to take over)"
   }
  ],
  "deals": [
   {
-   "id": "8d3b81b1cd98",
-   "title": "AAR completes acquisition of controlling interest",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-   "primary_source": "SEC EDGAR",
+   "id": "7a00b1e853b0",
+   "title": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
+   "primary_url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+   "primary_source": "RTTNews",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-23T15:38:23Z",
+   "first_seen": "2026-12-16T18:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 8,
+   "has_sec": false,
+   "figures": [
+    "$38.6 Billion",
+    "£29.1 B",
+    "$37B",
+    "$36.74 billion"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "domain": "theguardian.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands receives 'best and final' takeover offer, as Santa rally drives FTSE 100 higher - business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+     "published": "2026-12-23T15:38:23Z"
+    },
+    {
+     "name": "Financial Times",
+     "domain": "ft.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+     "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+     "published": "2026-12-23T13:37:25Z"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
+     "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942",
+     "published": "2026-12-23T06:30:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
+     "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+     "published": "2026-12-21T21:55:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands Weighs Fresh $37B Takeover Offer From Altria, Japan Tobacco After Rejecting Three Previous Bids",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+     "published": "2026-12-21T04:58:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+     "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
+     "published": "2026-12-16T18:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Figures quoted in the sources: £29.1 B · $37B · $36.74 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "British tobacco firm Imperial Brands PLC (IMBBY.PK, IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£29.1 B",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$37B",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$36.74 billion",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "£38.50",
+      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "£38 per share",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "27%",
+      "quote": "This represents a slightly over 27% premium to Imperial's closing price on November 25, before Altria confirmed its takeover interest.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "British tobacco firm Imperial Brands PLC (IMBBY.PK,IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc. (MO), acting together with Japan Tobacco Inc. (JAPAY.PK,JAPAF.PK,2914.T), as significantly undervaluing the company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "38 shares",
+      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The cash Proposal reflects a further modest increase of 1.3 percent in per share value against the just previous proposal.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "The latest proposal values Imperial Brands at £29.1 billion ($37.2 billion), with the buyers offering £38.50 in cash per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Including permitted dividend payments, shareholders could receive up to £39.77 per share, representing a 31% premium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     },
+     {
+      "text": "Meanwhile, Jefferies said Altria could consider divesting its stake in Anheuser-Busch InBev (BUD) to help finance the transaction.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "John Rishton, the Chair of Imperial Brands, said, \"We have considered this latest Proposal carefully and constructively, but it does not reflect the value of Imperial Brands or the strength of a strategy that is delivering, and will continue to deliver, returns for our shareholders.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "Stifel previously estimated the acquisition could generate around $200 million in synergies for Altria, while strengthening its international presence and smoke-free product portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Board is considering the latest proposal with its advisers and is clear in its duty of aiming to maximize shareholder value,\" Imperial's statement read.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The new offer represents a premium of 27.1 percent to Imperial Brands' closing share price of £30.30 on November 25, the last business day before the offer period began.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "text": "In the overnight activity on the NYSE, Altria shares were gaining around 0.62 percent, trading at $76.27, after closing Monday's regular trading 0.77 percent lower.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "74bd4f26e4f5",
+   "title": "Edelweiss Fund buys Bengaluru office asset for ₹700 crore",
+   "primary_url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece",
+   "primary_source": "The Hindu BusinessLine",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T09:59:13Z",
+   "first_seen": "2026-12-22T20:56:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "₹700 crore",
+    "Rs 700 cr"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Fund buys Bengaluru office asset for ₹700 crore",
+     "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece",
+     "published": "2026-12-23T09:59:13Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Alternatives buys Bengaluru office asset for nearly ₹700 crore",
+     "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html",
+     "published": "2026-12-23T02:12:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Alternatives buys Bengaluru office asset from Hillhouse for Rs 700 cr",
+     "url": "https://www.moneycontrol.com/news/business/edelweiss-alternatives-buys-bengaluru-office-asset-from-hillhouse-for-rs-700-cr-14110042.html",
+     "published": "2026-12-22T23:07:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Alternatives' fund acquires Tablespace Towers in Bengaluru for ₹700 crore",
+     "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870",
+     "published": "2026-12-22T20:56:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Edelweiss Fund",
+    "role": "Acquirer / buyer",
+    "description": "It is the fund's eighth acquisition and fourth in Bengaluru, taking its commercial real estate portfolio to about 6.5 million sq ft.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "Bengaluru office asset",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Real Estate & Construction"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Edelweiss Fund has agreed to acquire Bengaluru office asset.",
+     "price": "Figures quoted in the sources: ₹700 crore · Rs 700 cr.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Edelweiss Alternatives buys Bengaluru's Tablespace Towers for about ₹700 crore, adding a Grade A+ office asset with long-term lease income.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 700 cr",
+      "quote": "",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "₹700 crore",
+      "quote": "Edelweiss Alternatives' flagship commercial real estate fund, Rental Yield Plus (RYP), has acquired Tablespace Towers, an office asset in Bengaluru, from Hillhouse Investments at an enterprise value of nearly ₹700 crore, the company said in a statement on Wednesday.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Bengaluru remains a key market because of strong occupier demand, he said.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "text": "Chief Executive Officer Amit Agarwal said the company remains focused on building a quality portfolio in established commercial markets.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "text": "Share Markets News IPO Dashboard Gold rate today Silver rate today Fuel prices Diesel price today Petrol price today Nifty 50 BSE Sensex Top Gainers Today Top Losers Today Stock Market Today Gold & Silver News Commodities News Personal Finance News Results Calendar 52 Week High 52 Week Low What are Mutual Funds",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "text": "The acquisition of Tablespace Towers from Hillhouse Investments marks the Rental Yield Plus fund's eighth acquisition overall and expands its commercial real estate portfolio to 6.5 million sq ft",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "It is the fund's eighth acquisition and fourth in Bengaluru, taking its commercial real estate portfolio to about 6.5 million sq ft.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "text": "Latest Business News Budget 2026 Day trading guide Mutual Funds Specials Portfolio Company Index Webinar",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "text": "India court sets aside order for Franklin Templeton to refund ₹500 crore to investors",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "text": "The acquisition takes the fund's commercial real estate portfolio to approximately 6.5 million sq ft, the statement said.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html"
+     },
+     {
+      "text": "Earlier this month, Business Standard reported that managed office space company Table Space was preparing for its initial public offering (IPO) after receiving approval from the Securities and Exchange Board of India (Sebi), although the public issue is likely to be deferred to 2027.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html"
+     },
+     {
+      "text": "Mt K Kapital, Marubeni launch $450 million fund for residential real estate",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "58d8db7f7aa1",
+   "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
+   "primary_url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+   "primary_source": "The Economic Times",
    "status": "completed",
    "kind": "Acquisition",
-   "date": "2026-12-23T01:15:00Z",
-   "first_seen": "2026-12-22T00:00:00Z",
-   "verification": "Multiple official documents",
-   "official_count": 2,
-   "news_count": 0,
+   "date": "2026-12-23T07:04:00Z",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 4,
    "has_sec": true,
    "figures": [
-    "$1.7B"
+    "₹17,200 crore",
+    "Rs 17,200-cr"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Enlight Renewable Energy Ltd. (ENLT) - Form 6-K filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+     "published": "2026-12-17T00:00:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
+     "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+     "published": "2026-12-23T07:04:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
+     "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+     "published": "2026-12-22T14:43:34Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
+     "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
+     "published": "2026-12-22T14:16:19Z"
+    },
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla arm completes Sprng Energy acquisition",
+     "url": "https://www.financialexpress.com/business/industry-aditya-birla-arm-completes-sprng-energy-acquisition-4417216/",
+     "published": "2026-12-22T10:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Aditya Birla Group",
+    "role": "Acquirer / buyer",
+    "description": "Aryaman Vikram Birla said, \"This acquisition is a significant step forward in our ambition to build one of India's leading renewable energy platforms.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF Erneuerbare Energien Fabrik GmbH",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aditya Birla Group has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
+     "price": "Figures quoted in the sources: ₹17,200 crore · Rs 17,200-cr.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Aditya Birla Group has closed its ₹17,200 crore purchase of Sprng Energy from Shell plc. The combined ABRen and Sprng Energy platform now stands at about 9.3 GWp, with leadership pointing to a larger renewable ambition.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 17,200-cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "₹17,200 crore",
+      "quote": "Aditya Birla Group has completed its ₹17,200 crore acquisition of Sprng Energy, a deal worth about $1.8 billion, according to Indian Chemical News.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition was funded through a mix of debt financing and equity capital from Grasim Industries Limited and funds managed by Global Infrastructure Partners, part of BlackRock.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction structure and ownership transfer",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     },
+     {
+      "text": "The deal transfers 100 per cent ownership of Solenergi Power, the holding entity for Sprng Energy, from Shell Overseas Investment B.V. after clearance from the Competition Commission of India in October.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d265c66d87ee",
+   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T04:18:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 3,
+   "has_sec": true,
+   "figures": [
+    "$6.75 Billion"
    ],
    "figure_conflict": false,
    "sources": [
@@ -83,221 +754,329 @@
      "domain": "sec.gov",
      "tier": "official",
      "label": "Regulatory filing",
-     "title": "AAR completes acquisition of controlling interest",
-     "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-     "published": "2026-12-22T00:00:00Z"
+     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+     "published": "2026-12-21T00:00:00Z"
     },
     {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Greenberg Traurig Represents MRO Holdings in AAR's $1.7B Controlling Interest Acquisition",
-     "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-mro-holdings-in-aars-1-7b-controlling-interest-acquisition-302974026.html",
-     "published": "2026-12-23T01:15:00Z"
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
+     "published": "2026-12-21T05:05:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trane Targets $6.75 Billion Acquisition For Data Center Cooling",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trane-targets-6-75-billion-121852594.html",
+     "published": "2026-12-23T04:18:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
-    "name": "AAR",
+    "name": "Trane Technologies",
     "role": "Acquirer / buyer",
-    "description": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
     "sectors": [
+     "Industrials & Manufacturing",
      "Technology"
     ]
    },
    "target": {
-    "name": "controlling",
+    "name": "Baltimore Aircoil Company",
     "role": "Target / seller",
     "description": "",
     "description_source": "",
     "description_url": "",
     "country": "",
     "sectors": [
+     "Industrials & Manufacturing",
      "Technology"
     ]
    },
    "countries": [
-    "Global / not stated"
+    "United States",
+    "Ireland"
    ],
    "sectors": [
+    "Industrials & Manufacturing",
     "Technology"
    ],
    "brief": {
     "plain": {
-     "what": "AAR has completed its acquisition of controlling.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "/PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the...",
-    "overview_source": "PR Newswire",
-    "stake": "controlling interest",
+    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
     "numbers": [
      {
-      "label": "Enterprise value",
-      "value": "$4.0 billion",
-      "quote": "AAR previously announced on September 28, 2026 that it had entered into a definitive agreement to acquire a controlling interest in MRO Holdings at an implied enterprise value of $4.0 billion.",
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Cash portion",
-      "value": "$945 million",
-      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$135 per share",
-      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "20%",
-      "quote": "EBITDA margins to 19% to 20% over the next three to four years.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "135 shares",
-      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Stake acquired",
-      "value": "controlling interest",
-      "quote": "Wood Dale, Illinois - AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      },
      {
       "label": "Financing",
       "value": "Financing details in quote",
-      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      },
      {
       "label": "Employees mentioned",
-      "value": "10,000 team members",
-      "quote": "We are excited to welcome the more than 10,000 team members from MRO Holdings to AAR, and I look forward to all that we can achieve together.",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Footprint mentioned",
-      "value": "20 countries",
-      "quote": "AAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      }
     ],
     "terms": [
      {
-      "text": "AAR has the option to acquire the remaining 35% ownership interest in MRO Holdings, with 5% exercisable at any time and the remaining 30% exercisable in three equal tranches of 10% on the second, third, and fourth anniversaries of the closing of the initial acquisition.",
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "rationale": [
      {
-      "text": "The transaction expands and strengthens AAR's leading aviation aftermarket platform and creates significant additional growth opportunities across AAR's core Parts, Repair, and Software activities.",
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "The combination of AAR's Airframe MRO operations and MRO Holdings creates a significant heavy maintenance footprint across the Americas and brings industry leading quality and efficiency to a vital part of the aviation aftermarket.",
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "This scale, along with planned expansions, allows us to support additional heavy maintenance customers in the Americas but also pursue new customers in Europe, the Middle East, and Asia for service in the Americas.",
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "next_steps": [
      {
-      "text": "The forward-looking statements included herein are subject to risks and uncertainties.",
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "details": [
      {
-      "text": "The cash portion of the transaction was financed with proceeds from AAR's previously announced offerings of $955 million of 7.125% senior notes and $960 million of 7.375% senior notes, approximately $230 million of proceeds from a private investment in public equity (PIPE) offering, and borrowings under AAR's amended revolving credit facility.",
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "AAR expects to achieve approximately $75 million of run-rate cost synergies by the end of its fiscal year ending May 31, 2030.",
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "Headquartered in the Chicago area, AAR supports commercial and government customers through three primary operating segments: Parts Supply; Repair, Engineering, and Software; and Government Solutions.",
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "WOOD DALE, Ill., Dec. 22, 2026 /PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
-     },
-     {
-      "text": "About AARAAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
-     },
-     {
-      "text": "AAR signs multi-year radome repair agreement with Airbus Avionics",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "pages_read": [
      {
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
-     },
-     {
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ]
+   }
+  },
+  {
+   "id": "bd325b3e60e0",
+   "title": "US FTC Suspends Waiting Period To Facilitate MiMedx's (MDXG) Acquisition Of Sanara (SMTI)",
+   "primary_url": "https://www.rttnews.com/3725174/us-ftc-suspends-waiting-period-to-facilitate-mimedx-s-mdxg-acquisition-of-sanara-smti.aspx",
+   "primary_source": "RTTNews",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T00:36:00Z",
+   "first_seen": "2026-12-22T19:17:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "US FTC Suspends Waiting Period To Facilitate MiMedx's (MDXG) Acquisition Of Sanara (SMTI)",
+     "url": "https://www.rttnews.com/3725174/us-ftc-suspends-waiting-period-to-facilitate-mimedx-s-mdxg-acquisition-of-sanara-smti.aspx",
+     "published": "2026-12-23T00:36:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX's Proposed Acquisition of Sanara MedTech",
+     "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech",
+     "published": "2026-12-22T19:17:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "MIMEDX",
+    "role": "Acquirer / buyer",
+    "description": "With more than a decade and a half of helping clinicians manage chronic and other hard-to-heal wounds, MIMEDX provides a leading portfolio of products for applications in the wound care, burn, and surgical sectors of healthcare. The Company's vision is to be the leading global provider of healing solutions through relentless innovation to restore quality of life. For additional information, please visit www.mimedx.com.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
    },
-   "archived": false
+   "target": {
+    "name": "Sanara MedTech",
+    "role": "Target / seller",
+    "description": "Sanara MedTech Inc. is a medical technology company focused on developing and commercializing transformative technologies to improve clinical outcomes and reduce healthcare expenditures in the surgical sector.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "MIMEDX has agreed to acquire Sanara MedTech.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Biomedical company MiMedx Group Inc. (MDXG) and medical technology firm Sanara MedTech Inc. (SMTI), announced on Tuesday that the U.S. Federal Trade Commission (FTC) has suspended the waiting period in connection with MiMedx's proposed acquisition of Sanara.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$350 million",
+      "quote": "On July 29, 2026, MiMedx reported entering a definitive merger agreement to acquire Sanara at a total enterprise value of approximately $350 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725174/us-ftc-suspends-waiting-period-to-facilitate-mimedx-s-mdxg-acquisition-of-sanara-smti.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We are currently working expeditiously to finalize the transaction, which we expect to close in the next few business days.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "We believe the combination of MIMEDX and Sanara will be highly beneficial for the patients we serve and will create many attractive new avenues of growth for us,\" stated Joseph H.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech"
+     },
+     {
+      "text": "With more than a decade and a half of helping clinicians manage chronic and other hard-to-heal wounds, MIMEDX provides a leading portfolio of products for applications in the wound care, burn, and surgical sectors of healthcare.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech"
+     },
+     {
+      "text": "The Company's vision is to be the leading global provider of healing solutions through relentless innovation to restore quality of life.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech"
+     },
+     {
+      "text": "About Sanara MedTech Inc.Sanara MedTech Inc. is a medical technology company focused on developing and commercializing transformative technologies to improve clinical outcomes and reduce healthcare expenditures in the surgical sector.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725174/us-ftc-suspends-waiting-period-to-facilitate-mimedx-s-mdxg-acquisition-of-sanara-smti.aspx"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech"
+     }
+    ]
+   }
   },
   {
    "id": "c1193adc2a74",
@@ -334,7 +1113,6 @@
      "published": "2026-12-17T01:59:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Korean Air",
     "role": "Acquirer / buyer",
@@ -376,7 +1154,8 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   }
+   },
+   "archived": false
   },
   {
    "id": "c6d9c66e5fed",
@@ -453,7 +1232,6 @@
      "published": "2026-12-22T10:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "on Tuesday said it",
     "role": "Acquirer / buyer",
@@ -618,7 +1396,8 @@
       "url": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "af090d049b26",
@@ -2155,213 +2934,6 @@
    "archived": false
   },
   {
-   "id": "d265c66d87ee",
-   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-22T11:04:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [
-    "$6.75 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-     "published": "2026-12-21T05:05:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
-     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
-     "published": "2026-12-22T11:04:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Trane Technologies",
-    "role": "Acquirer / buyer",
-    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "Baltimore Aircoil Company",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "countries": [
-    "United States",
-    "Ireland"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing",
-    "Technology"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
-     "price": "Figures quoted in the sources: $6.75 Billion.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-    "overview_source": "SEC EDGAR",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Purchase price",
-      "value": "$6.75 billion",
-      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "second quarter of 2027",
-      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "3,500 employees",
-      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ]
-   }
-  },
-  {
    "id": "f71a3a98d539",
    "title": "Knot Offshore Partners Shares Up on Buyout Proposal of $12.50/Unit",
    "primary_url": "https://www.marketwatch.com/story/knot-offshore-partners-shares-up-on-buyout-proposal-of-12-50-unit-3aea58e0",
@@ -2727,7 +3299,6 @@
      "published": "2026-12-21T09:21:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "ByteDance, Tencent, Alibaba among firms",
     "role": "Acquirer / buyer",
@@ -2831,6 +3402,288 @@
       "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "4fbec4c643e6",
+   "title": "Capital One to Acquire Cars.com Advances a More Connected Automotive Retail Experience for Dealers and Consumers",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T07:40:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 5,
+   "has_sec": true,
+   "figures": [
+    "$993 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Capital One to Acquire Cars.com Advances a More Connected Automotive Retail Experience for Dealers and Consumers",
+     "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "published": "2026-12-21T21:05:55Z"
+    },
+    {
+     "name": "Associated Press",
+     "domain": "apnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
+     "url": "https://apnews.com/article/capital-one-carscom-hartmann-1356d6a6bd8be5f0aa8f5f86f906f919",
+     "published": "2026-12-21T14:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search",
+     "url": "https://finance.yahoo.com/small-business/articles/capital-one-agrees-buy-cars-154000820.html",
+     "published": "2026-12-22T07:40:00Z"
+    },
+    {
+     "name": "Miami Herald",
+     "domain": "miamiherald.com",
+     "tier": "news",
+     "label": "News",
+     "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
+     "url": "https://www.miamiherald.com/news/business/article318662483.html",
+     "published": "2026-12-21T07:47:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One To Acquire Cars.com For $993 Mln In All-Cash Deal",
+     "url": "https://www.rttnews.com/3724737/capital-one-to-acquire-cars-com-for-993-mln-in-all-cash-deal.aspx",
+     "published": "2026-12-21T06:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Capital One",
+    "role": "Acquirer / buyer",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "country": "United States",
+    "sectors": [
+     "Consumer & Retail",
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "Cars.com Advances a More Connected Automotive Retail Experience for Dealers and Consumers",
+    "role": "Target / seller",
+    "description": "Cars.com is a leading marketplace for automotive sales, trusted by more than 24 million people each month to buy and sell cars with confidence.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail",
+     "Automotive"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Consumer & Retail",
+    "Automotive"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Capital One has agreed to acquire Cars.com Advances a More Connected Automotive Retail Experience for Dealers and Consumers.",
+     "price": "Figures quoted in the sources: $993 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Equity value",
+      "value": "$993 million",
+      "quote": "Capital One Financial Corporation (NYSE: COF) and Cars.com Inc. (NYSE: CARS) today entered into a definitive agreement under which Capital One will acquire Cars.com in an all-cash transaction for $17.00 per share or a total equity value of approximately $993 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$17.00 per share",
+      "quote": "Capital One Financial Corporation (NYSE: COF) and Cars.com Inc. (NYSE: CARS) today entered into a definitive agreement under which Capital One will acquire Cars.com in an all-cash transaction for $17.00 per share or a total equity value of approximately $993 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One Financial Corporation (NYSE: COF) and Cars.com Inc. (NYSE: CARS) today entered into a definitive agreement under which Capital One will acquire Cars.com in an all-cash transaction for $17.00 per share or a total equity value of approximately $993 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "17.00 shares",
+      "quote": "Capital One Financial Corporation (NYSE: COF) and Cars.com Inc. (NYSE: CARS) today entered into a definitive agreement under which Capital One will acquire Cars.com in an all-cash transaction for $17.00 per share or a total equity value of approximately $993 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "Closing is expected in the first quarter of 2027, subject to customary closing conditions, including the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act and receipt of required approval under the Competition Act (Canada), and the tender of shares representing a majority of Cars.com's outstanding shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as financial advisor and Wachtell, Lipton, Rosen & Katz served as legal advisor to Capital One.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Under the terms of the definitive agreement, a Capital One subsidiary will commence an all-cash tender offer for all outstanding shares of Cars.com at $17.00 per share, followed promptly by a second-step merger to acquire any untendered shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "Cars.com's Board of Directors has unanimously approved the definitive agreement and has recommended that its shareholders tender their shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "In connection with the proposed acquisition (the \"Transaction\") of Cars.com Inc. (\"Cars.com\") by Capital One Financial Corporation (\"Capital One\"), Monaco Merger Sub, Inc. (\"Purchaser\") will commence a tender offer for all of the outstanding shares of Cars.com.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "The tender offer has not yet commenced.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Cars.com is a leading marketplace for automotive sales, trusted by more than 24 million people each month to buy and sell cars with confidence.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "Serving nearly 20,000 dealer customers, Cars.com pairs the scale of its marketplace with interconnected technology, data, and media to help dealers and OEMs sell more cars.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "Beyond connecting shoppers with vehicle listings, Cars.com powers dealership websites and digital marketing, helps dealers source and value inventory through wholesale listings and trade-in technology, and connects OEMs with in-market shoppers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "With Auto Navigator, customers can know exactly what their loan terms will be on the exact car they want to buy - in milliseconds.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "It is also not a substitute for the tender offer materials that Purchaser will file with the U.S. Securities and Exchange Commission (the \"SEC\") upon commencement of the tender offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "At the time that the tender offer is commenced, Purchaser will file tender offer materials on Schedule TO with the SEC, and Cars.com will file a Solicitation/Recommendation Statement on Schedule 14D-9 with the SEC with respect to the tender offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "All forward-looking statements are subject to risks, uncertainties and other factors that may cause the actual results, performance or achievements of Capital One or Cars.com to differ materially from any results expressed or implied by such forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "At the closing of the acquisition, Cars.com will continue to operate its consumer marketplace and dealer technology suite alongside Capital One Auto, with Hartmann continuing to lead the Cars.com business, reporting to Sanjiv Yajnik, who leads Capital One Auto.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "Capital One Financial Corporation (NYSE: COF) is a leading technology-based financial services company with $480.7 billion in deposits and $672.9 billion in total assets as of September 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "Headquartered in McLean, Virginia, the company operates as a premier global payments provider and diversified financial institution, delivering a broad suite of products and consumer lifestyle and shopping experiences through its Credit Card, Consumer Banking including its Global Payment Network, and Commercial Banking lines of business.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     },
+     {
+      "text": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio, which includes Auto Navigator, a platform that serves customers looking to buy cars and helps with loan estimates, and Dealer Navigator, a financing tool for car dealerships.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ]
    }
   },
   {
@@ -2897,7 +3750,6 @@
      "published": "2026-12-21T09:53:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Capital One",
     "role": "Acquirer / buyer",
@@ -3104,7 +3956,8 @@
       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "5f4f1edd8cf0",
@@ -3152,7 +4005,6 @@
      "published": "2026-12-22T07:31:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "DuPont",
     "role": "Acquirer / buyer",
@@ -3219,7 +4071,8 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   }
+   },
+   "archived": false
   },
   {
    "id": "7e0811934c6a",
@@ -3906,7 +4759,6 @@
      "published": "2026-12-21T09:28:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Except as set out above, neither ANI nor any party closely related to ANI has",
     "role": "Acquirer / buyer",
@@ -4062,7 +4914,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/colibri-corporation-tsxv-cbi-secures-142349891.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "c6cac5185b98",
@@ -4301,7 +5154,6 @@
      "published": "2026-12-22T05:47:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Polyrizon",
     "role": "Acquirer / buyer",
@@ -4467,7 +5319,8 @@
       "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425954/0/en/polyrizon-completes-acquisition-of-51-controlling-stake-in-arrow-aviation-valued-at-approximately-17-2-million-polyrizon-becomes-majority-shareholder-t6q0kz"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "dbeb7c3f8f55",
@@ -4506,7 +5359,6 @@
      "published": "2026-12-22T05:37:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Arcline Investment Management for Approximately",
     "role": "Acquirer / buyer",
@@ -4717,7 +5569,8 @@
       "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d08396a81fdf",
@@ -5023,6 +5876,243 @@
    "archived": false
   },
   {
+   "id": "8d3b81b1cd98",
+   "title": "AAR completes acquisition of controlling interest",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T05:16:00Z",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "verification": "Multiple official documents",
+   "official_count": 2,
+   "news_count": 0,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "AAR completes acquisition of controlling interest",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+     "published": "2026-12-22T00:00:00Z"
+    },
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "AAR completes acquisition of controlling interest in MRO Holdings",
+     "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html",
+     "published": "2026-12-22T05:16:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AAR",
+    "role": "Acquirer / buyer",
+    "description": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "controlling",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AAR has completed its acquisition of controlling.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the...",
+    "overview_source": "PR Newswire",
+    "stake": "controlling interest",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$4.0 billion",
+      "quote": "AAR previously announced on September 28, 2026 that it had entered into a definitive agreement to acquire a controlling interest in MRO Holdings at an implied enterprise value of $4.0 billion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$945 million",
+      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$135 per share",
+      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "20%",
+      "quote": "EBITDA margins to 19% to 20% over the next three to four years.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "135 shares",
+      "quote": "The remainder of the consideration consisted of approximately $780 million of AAR equity, valued at $135 per share, issued to existing holders of MRO Holdings equity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "controlling interest",
+      "quote": "Wood Dale, Illinois - AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "AAR acquired a 65% equity interest for consideration of approximately $1.7 billion, which was funded with approximately $945 million in cash, subject to customary post-closing adjustments, and $780 million of AAR equity issued to the group of selling shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "10,000 team members",
+      "quote": "We are excited to welcome the more than 10,000 team members from MRO Holdings to AAR, and I look forward to all that we can achieve together.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "20 countries",
+      "quote": "AAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "AAR has the option to acquire the remaining 35% ownership interest in MRO Holdings, with 5% exercisable at any time and the remaining 30% exercisable in three equal tranches of 10% on the second, third, and fourth anniversaries of the closing of the initial acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction expands and strengthens AAR's leading aviation aftermarket platform and creates significant additional growth opportunities across AAR's core Parts, Repair, and Software activities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "The completion of this transaction is an important step in building AAR's integrated Parts, Repair, and Software aviation aftermarket platform,\" said John M.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "The combination of AAR's Airframe MRO operations and MRO Holdings creates a significant heavy maintenance footprint across the Americas and brings industry leading quality and efficiency to a vital part of the aviation aftermarket.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "This scale, along with planned expansions, allows us to support additional heavy maintenance customers in the Americas but also pursue new customers in Europe, the Middle East, and Asia for service in the Americas.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The forward-looking statements included herein are subject to risks and uncertainties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The cash portion of the transaction was financed with proceeds from AAR's previously announced offerings of $955 million of 7.125% senior notes and $960 million of 7.375% senior notes, approximately $230 million of proceeds from a private investment in public equity (PIPE) offering, and borrowings under AAR's amended revolving credit facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "AAR expects to achieve approximately $75 million of run-rate cost synergies by the end of its fiscal year ending May 31, 2030.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "Headquartered in the Chicago area, AAR supports commercial and government customers through three primary operating segments: Parts Supply; Repair, Engineering, and Software; and Government Solutions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "text": "WOOD DALE, Ill., Dec. 22, 2026 /PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     },
+     {
+      "text": "About AARAAR is a leading global aerospace and defense aftermarket solutions company with operations in over 20 countries.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     },
+     {
+      "text": "AAR signs multi-year radome repair agreement with Airbus Avionics",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+     },
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "6c18d49f8c4a",
    "title": "CIP to acquire 50% of SSE's 1.4GW Berwick Bank B project",
    "primary_url": "https://finance.yahoo.com/energy/articles/cip-acquire-50-sse-1-123744861.html",
@@ -5208,8 +6298,8 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
-   "primary_source": "Business Insider",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+   "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
@@ -5231,12 +6321,12 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
@@ -5959,7 +7049,6 @@
      "published": "2026-12-21T22:55:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Civinity",
     "role": "Acquirer / buyer",
@@ -6110,7 +7199,8 @@
       "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425747/0/en/civinity-acquires-51-stake-in-major-croatian-recruitment-company-pinoy-385-etmn52"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "9bc09f5d83ff",
@@ -6560,251 +7650,6 @@
    "archived": false
   },
   {
-   "id": "7a00b1e853b0",
-   "title": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
-   "primary_url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
-   "primary_source": "RTTNews",
-   "status": "rejected",
-   "kind": "Takeover bid",
-   "date": "2026-12-21T21:55:00Z",
-   "first_seen": "2026-12-16T18:59:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 5,
-   "has_sec": false,
-   "figures": [
-    "£29.1 B",
-    "$37B",
-    "$36.74 billion"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
-     "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
-     "published": "2026-12-21T21:55:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands Weighs Fresh $37B Takeover Offer From Altria, Japan Tobacco After Rejecting Three Previous Bids",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
-     "published": "2026-12-21T04:58:00Z"
-    },
-    {
-     "name": "The Charlotte Observer",
-     "domain": "charlotteobserver.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
-     "url": "https://www.charlotteobserver.com/news/business/article318599418.html",
-     "published": "2026-12-16T18:59:00Z"
-    },
-    {
-     "name": "CSP Daily News",
-     "domain": "csnews.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Imperial Tobacco Rejects Revised Takeover Proposal",
-     "url": "https://csnews.com/imperial-tobacco-rejects-revised-takeover-proposal",
-     "published": "2026-12-21T08:54:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Altria, Japan Tobacco submit fourth takeover bid for Imperial Brands; offer rejected (update)",
-     "url": "https://seekingalpha.com/news/4684899-altria-and-japan-tobacco-submit-fourth-takeover-bid-for-imperial-brands-at-3850-per-share",
-     "published": "2026-12-21T07:05:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Altria, Japan Tobacco",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Japan",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "target": {
-    "name": "Imperial Brands",
-    "role": "Target / seller",
-    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
-    "country": "United Kingdom",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "countries": [
-    "Japan",
-    "United Kingdom"
-   ],
-   "sectors": [
-    "Consumer & Retail"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
-     "price": "Figures quoted in the sources: £29.1 B · $37B · $36.74 billion.",
-     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
-     "kind_plain": "This is recorded as a takeover bid."
-    },
-    "overview": "British tobacco firm Imperial Brands PLC (IMBBY.PK, IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc.",
-    "overview_source": "RTTNews",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "£29.1 B",
-      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$37B",
-      "quote": "",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$36.74 billion",
-      "quote": "",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Deal value",
-      "value": "£38.50",
-      "quote": "The latest unsolicited, non-binding and conditional offer is for £38.50 in cash for each Imperial Brands share, valuing Imperial Brands' entire share capital at around £29.1 billion.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "£38 per share",
-      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "27%",
-      "quote": "This represents a slightly over 27% premium to Imperial's closing price on November 25, before Altria confirmed its takeover interest.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "British tobacco firm Imperial Brands PLC (IMBBY.PK,IMB.L) announced Monday that it has rejected a newly revised all-cash takeover proposal from U.S. tobacco major Altria Group, Inc. (MO), acting together with Japan Tobacco Inc. (JAPAY.PK,JAPAF.PK,2914.T), as significantly undervaluing the company.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "38 shares",
-      "quote": "The revised proposal follows three earlier bids submitted on December 12, 15 and 16, offering £36.40, £37.40 and £38 per share, respectively.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The cash Proposal reflects a further modest increase of 1.3 percent in per share value against the just previous proposal.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
-     },
-     {
-      "text": "The latest proposal values Imperial Brands at £29.1 billion ($37.2 billion), with the buyers offering £38.50 in cash per share.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
-     },
-     {
-      "text": "Including permitted dividend payments, shareholders could receive up to £39.77 per share, representing a 31% premium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
-     },
-     {
-      "text": "Meanwhile, Jefferies said Altria could consider divesting its stake in Anheuser-Busch InBev (BUD) to help finance the transaction.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "John Rishton, the Chair of Imperial Brands, said, \"We have considered this latest Proposal carefully and constructively, but it does not reflect the value of Imperial Brands or the strength of a strategy that is delivering, and will continue to deliver, returns for our shareholders.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
-     },
-     {
-      "text": "Stifel previously estimated the acquisition could generate around $200 million in synergies for Altria, while strengthening its international presence and smoke-free product portfolio.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The Board is considering the latest proposal with its advisers and is clear in its duty of aiming to maximize shareholder value,\" Imperial's statement read.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "The new offer represents a premium of 27.1 percent to Imperial Brands' closing share price of £30.30 on November 25, the last business day before the offer period began.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
-     },
-     {
-      "text": "In the overnight activity on the NYSE, Altria shares were gaining around 0.62 percent, trading at $76.27, after closing Monday's regular trading 0.77 percent lower.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "cdb868e5cfad",
    "title": "NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio",
    "primary_url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html",
@@ -7094,7 +7939,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "d3e1022e6852",
@@ -8527,7 +9372,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "67f13da2ad8c",
@@ -8916,6 +9761,178 @@
    "archived": false
   },
   {
+   "id": "0cced740f466",
+   "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
+   "primary_url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T06:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$6,750,000,000",
+    "$186 million"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Under the terms of the Purchase Agreement, the aggregate estimated consideration payable by the Purchaser at Closing is based on an enterprise base purchase price of $6,750,000,000 subject to customary adjustme",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/tt-20261219.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
+     "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+     "published": "2026-12-21T06:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Kioxia",
+    "role": "Acquirer / buyer",
+    "description": "What didn't go with it is the Philippine SSD work, which stayed with Toshiba under TIP, and that part has continued to build SSDs for Kioxia as a contract manufacturer ever since.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Philippines"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kioxia has agreed to acquire Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea.",
+     "price": "Figures quoted in the sources: $186 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$186 million",
+      "quote": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The deal is expected to close in November 2027, Kioxia said in its release.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "TOKYO -- Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen ($186 million) or more, bringing previously outsourced production in-house as it strengthens its supply capacity to meet growing AI-driven demand.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The reason is pretty good - SSDs and storage made up almost two-thirds of Kioxia's revenue in the July - September quarter, with data center and enterprise customers in the mid-60% range of that segment.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "From Toshiba's side, the sale will help it focus on areas with high growth potential, namely its nearline hard drives, a business it's actively building up.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Kioxia has not given a figure for added output, only saying that this move will \"strengthen its supply capabilities.\" Assembly is important, but it doesn't involve making more flash, so this alone will not specifically ease supply or prices for PC or consumer SSD buyers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "SK Hynix to become Kioxia's top shareholder with bond conversion",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "details": [
+     {
+      "text": "TIP already assembles Kioxia's data center and enterprise SSDs under contract, but Kioxia seeks its own base for these drives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Kioxia's own annual report lists outsourced SSD assembly as a risk, pointing to a 2022 Shanghai lockdown that temporarily closed facilities assembling its memory products.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "The line is part of a Philippine hard drive expansion that will reportedly cost about 60 billion yen ($380 million).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Japanese memory maker to bring production in-house through $186m deal",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     },
+     {
+      "text": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ]
+   }
+  },
+  {
    "id": "1c1c70ebcd6d",
    "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
@@ -9128,178 +10145,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "0cced740f466",
-   "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
-   "primary_url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-   "primary_source": "Yahoo Finance",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-21T06:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$6,750,000,000",
-    "$186 million"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Under the terms of the Purchase Agreement, the aggregate estimated consideration payable by the Purchaser at Closing is based on an enterprise base purchase price of $6,750,000,000 subject to customary adjustme",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/tt-20261219.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
-     "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-     "published": "2026-12-21T06:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Kioxia",
-    "role": "Acquirer / buyer",
-    "description": "What didn't go with it is the Philippine SSD work, which stayed with Toshiba under TIP, and that part has continued to build SSDs for Kioxia as a contract manufacturer ever since.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Philippines",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "target": {
-    "name": "Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Philippines",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "countries": [
-    "Philippines"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Kioxia has agreed to acquire Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea.",
-     "price": "Figures quoted in the sources: $186 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$186 million",
-      "quote": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "2027",
-      "quote": "The deal is expected to close in November 2027, Kioxia said in its release.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "TOKYO -- Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen ($186 million) or more, bringing previously outsourced production in-house as it strengthens its supply capacity to meet growing AI-driven demand.",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The reason is pretty good - SSDs and storage made up almost two-thirds of Kioxia's revenue in the July - September quarter, with data center and enterprise customers in the mid-60% range of that segment.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "From Toshiba's side, the sale will help it focus on areas with high growth potential, namely its nearline hard drives, a business it's actively building up.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Kioxia has not given a figure for added output, only saying that this move will \"strengthen its supply capabilities.\" Assembly is important, but it doesn't involve making more flash, so this alone will not specifically ease supply or prices for PC or consumer SSD buyers.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "SK Hynix to become Kioxia's top shareholder with bond conversion",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ],
-    "details": [
-     {
-      "text": "TIP already assembles Kioxia's data center and enterprise SSDs under contract, but Kioxia seeks its own base for these drives.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Kioxia's own annual report lists outsourced SSD assembly as a risk, pointing to a 2022 Shanghai lockdown that temporarily closed facilities assembling its memory products.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "The line is part of a Philippine hard drive expansion that will reportedly cost about 60 billion yen ($380 million).",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Japanese memory maker to bring production in-house through $186m deal",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     },
-     {
-      "text": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "e71c0f14e867",
@@ -10366,6 +11211,7 @@
      "published": "2026-12-17T16:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Positive Zero",
     "role": "Acquirer / buyer",
@@ -10452,8 +11298,7 @@
       "url": "https://www.meed.com/positive-zero-acquires-majority-stake-in-oman-solar-plant"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "963649726d82",
@@ -10596,174 +11441,6 @@
    "archived": false
   },
   {
-   "id": "78d2b66277f6",
-   "title": "Werewolf (HOWL) Sets 1-For-16 Reverse Stock Split Ahead Of Proposed Ambros Merger",
-   "primary_url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx",
-   "primary_source": "RTTNews",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-21T00:00:00Z",
-   "first_seen": "2026-12-18T05:30:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 3,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 425 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Werewolf (HOWL) Sets 1-For-16 Reverse Stock Split Ahead Of Proposed Ambros Merger",
-     "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx",
-     "published": "2026-12-18T07:15:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
-     "published": "2026-12-18T05:30:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
-     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-announces-1-for-16-reverse-stock-split-in-connection-with-proposed-merger-with-ambros-therapeutics",
-     "published": "2026-12-19T16:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Werewolf Therapeutics",
-    "role": "Acquirer / buyer",
-    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Ambros Therapeutics",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Werewolf Therapeutics and Ambros Therapeutics have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Werewolf Therapeutics (HOWL) board approved a 1-for-16 reverse stock split effective December 28, 2026, in connection with its proposed merger with Ambros Therapeutics.",
-    "overview_source": "RTTNews",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "The Ambros merger is expected to close around December 28, subject to satisfaction or waiver of remaining closing conditions.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.0001 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "Werewolf signed the merger agreement with Ambros Therapeutics on August 21, 2026.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Related Reading: Werewolf Therapeutics And Ambros Therapeutics Announce Merger; Secure $150M Financing",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
-     },
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "0df1a2d1a9cf",
    "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
    "primary_url": "https://www.biospace.com/press-releases/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics",
@@ -10807,7 +11484,6 @@
      "published": "2026-12-18T04:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ambros Therapeutics",
     "role": "Acquirer / buyer",
@@ -10919,7 +11595,8 @@
       "url": "https://finance.yahoo.com/healthcare/articles/werewolf-therapeutics-stockholders-approve-proposals-210100483.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "bacf23587222",
@@ -12493,6 +13170,165 @@
    "archived": false
   },
   {
+   "id": "78d2b66277f6",
+   "title": "Werewolf (HOWL) Sets 1-For-16 Reverse Stock Split Ahead Of Proposed Ambros Merger",
+   "primary_url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx",
+   "primary_source": "RTTNews",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-19T16:00:00Z",
+   "first_seen": "2026-12-18T05:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Werewolf (HOWL) Sets 1-For-16 Reverse Stock Split Ahead Of Proposed Ambros Merger",
+     "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx",
+     "published": "2026-12-18T07:15:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/werewolf-therapeutics-announces-1-16-133000935.html",
+     "published": "2026-12-18T05:30:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+     "url": "https://www.biospace.com/press-releases/werewolf-therapeutics-announces-1-for-16-reverse-stock-split-in-connection-with-proposed-merger-with-ambros-therapeutics",
+     "published": "2026-12-19T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Werewolf Therapeutics",
+    "role": "Acquirer / buyer",
+    "description": "On December 14, 2026, the Board determined that the Record Date for the Pre-Closing Distribution will be December 24, 2026 (prior to giving effect to the Werewolf Reverse Stock Split), which is the last business day prior to the anticipated Effective Time, and that the distribution date is expected to occur on December 31, 2026, which is the third business day after the anticipated Effective Time.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Ambros Therapeutics",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Werewolf Therapeutics and Ambros Therapeutics have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Werewolf Therapeutics (HOWL) board approved a 1-for-16 reverse stock split effective December 28, 2026, in connection with its proposed merger with Ambros Therapeutics.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The Ambros merger is expected to close around December 28, subject to satisfaction or waiver of remaining closing conditions.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.0001 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "As previously disclosed, on August 21, 2026, Werewolf Therapeutics, Inc., a Delaware corporation (\"Werewolf\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") by and among Ambros Therapeutics, Inc., a Delaware corporation (\"Ambros\"), Werewolf, and Wave Atlantis Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Werewolf.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined in this Current Report on Form 8-K shall have the meanings ascribed to them in the Merger Agreement, which was filed as Exhibit 2.1 to Werewolf's Current Report on Form 8-K dated August 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "Werewolf signed the merger agreement with Ambros Therapeutics on August 21, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment of the Pre-Closing Distribution will be conditioned upon the occurrence of the Effective Time, which is subject to the approval of Werewolf's stockholders at the special meeting of stockholders and the satisfaction or waiver of the other conditions to the closing of the Merger.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "text": "These and other forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions that could cause actual results to differ materially from those expressed in any forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Related Reading: Werewolf Therapeutics And Ambros Therapeutics Announce Merger; Secure $150M Financing",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/d183689d425.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724457/werewolf-howl-sets-1-for-16-reverse-stock-split-ahead-of-proposed-ambros-merger.aspx"
+     }
+    ]
+   }
+  },
+  {
    "id": "3bfc33d8982b",
    "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
    "primary_url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
@@ -13199,7 +14035,6 @@
      "published": "2026-12-19T03:10:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Intercontinental Exchange",
     "role": "Acquirer / buyer",
@@ -13366,7 +14201,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8dd1f6c533f5",
@@ -13824,7 +14660,7 @@
   {
    "id": "ba938d6e89e1",
    "title": "Rosemont Pharmaceuticals Completes Acquisition of Aytu BioPharma",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/AYTU/pressreleases/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -13843,7 +14679,7 @@
      "tier": "news",
      "label": "News",
      "title": "Rosemont Pharmaceuticals Completes Acquisition of Aytu BioPharma",
-     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/AYTU/pressreleases/9359216/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma/",
      "published": "2026-12-18T18:16:00Z"
     },
     {
@@ -13865,6 +14701,7 @@
      "published": "2026-12-18T09:07:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Rosemont Pharmaceuticals",
     "role": "Acquirer / buyer",
@@ -14017,8 +14854,7 @@
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "220af83ca352",
@@ -20635,6 +21471,7 @@
      "published": "2026-12-17T14:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "South Bow",
     "role": "Acquirer / buyer",
@@ -20859,8 +21696,7 @@
       "url": "https://www.thestar.com/globenewswire/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_3e3a5c7f-71d3-55d9-b0f8-6f27b573a5bc.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "c021ffda0109",
@@ -24125,7 +24961,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "4e2d9d6ed9f6",
