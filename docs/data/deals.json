@@ -1,81 +1,71 @@
 {
- "generated_at": "2026-12-23T21:09:57Z",
+ "generated_at": "2026-12-24T01:42:32Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 169,
-  "recent_deals": 132,
-  "archived_deals": 37,
-  "source_links": 440,
-  "outlets": 72,
-  "official_deals": 72,
-  "news_only_deals": 97,
-  "leads_checked": 943,
-  "relevance_filtered": 134,
-  "queries": 143
+  "deals": 177,
+  "recent_deals": 135,
+  "archived_deals": 42,
+  "source_links": 464,
+  "outlets": 74,
+  "official_deals": 73,
+  "news_only_deals": 104,
+  "leads_checked": 997,
+  "relevance_filtered": 171,
+  "queries": 149
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 496,
+   "items": 495,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 551,
+   "items": 553,
    "detail": "16/16 feeds"
   },
   {
    "source": "SEC EDGAR query: \"definitive agreement\" \"acquire\"",
    "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22definitive+agreement%22+%22acquire%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-16&endd"
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22definitive+agreement%22+%22acquire%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&endd"
   },
   {
    "source": "SEC EDGAR query: \"to acquire\"",
    "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+acquire%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-16&enddt=2026-12-23: HTTP Error"
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+acquire%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&enddt=2026-12-24: HTTP Error"
   },
   {
-   "source": "SEC EDGAR query: \"merger agreement\"",
+   "source": "SEC EDGAR query: \"completed the acquisition\"",
    "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22merger+agreement%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-16&enddt=2026-12-23: HTTP"
-  },
-  {
-   "source": "SEC EDGAR query: \"to buy\" \"definitive agreement\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+buy%22+%22definitive+agreement%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-16&enddt"
-  },
-  {
-   "source": "SEC EDGAR query: \"asset purchase agreement\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22asset+purchase+agreement%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-16&enddt=2026-12-"
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22completed+the+acquisition%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&enddt=2026-12"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 145,
-   "detail": "2/7 queries over 7d"
+   "items": 336,
+   "detail": "4/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 54,
+   "items": 94,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 134,
-   "detail": "943 leads fetched, 134 M&A-relevant with allowed sources"
+   "items": 171,
+   "detail": "997 leads fetched, 171 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 78,
-   "detail": "checked 80 single-source leads"
+   "items": 84,
+   "detail": "checked 87 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -257,6 +247,935 @@
    }
   },
   {
+   "id": "621bb7657aad",
+   "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T16:00:00Z",
+   "first_seen": "2026-12-23T12:14:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
+     "published": "2026-12-23T16:00:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group",
+     "url": "https://www.charlotteobserver.com/news/business/article318711524.html",
+     "published": "2026-12-23T12:14:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "EssilorLuxottica",
+    "role": "Acquirer / buyer",
+    "description": "EssilorLuxottica SA is a Franco-Italian vertically integrated multinational holding company registered in Charenton-Le-Pont and headquartered both in Paris and Milan. It designs, produces and markets ophthalmic lenses, equipment and instruments, prescription glasses and sunglasse…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/EssilorLuxottica",
+    "country": "Italy",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "New Look Vision Group in North America",
+    "role": "Target / seller",
+    "description": "The company operates nearly 500 stores under well-known banners including New Look Eyewear, The Vision Clinic, Vogue Optical, Edward Beiner, Greiche & Scaff, Morgenthal Frederics, IRIS The Visual Group and Robert Marc NYC.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Canada"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "EssilorLuxottica has agreed to acquire New Look Vision Group in North America.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "second half of 2027",
+      "quote": "The transaction is expected to close during the second half of 2027, subject to customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€380 million",
+      "quote": "New Look Vision Group reported consolidated revenue of approximately €380 million in 2025, and its consolidation is expected to have an impact on EssilorLuxottica's financial results once the transaction is completed.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Paris, France and Montreal, Canada (24 December 2026) - EssilorLuxottica today announced that it has signed an agreement to acquire New Look Vision Group, a premier provider of vision care products and services in Canada and a luxury optical retailer with stores in North America.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition builds on EssilorLuxottica's long-standing presence in the region and reinforces its commitment to advancing vision care, raising industry standards and enhancing the premium consumer experience.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     },
+     {
+      "text": "Together, we will build on that legacy by combining trusted local relationships with our global scale, expertise in early diagnostics, clinical AI systems and wearables to bring a high-quality vision care experience to more people while continuing the development of a modern optical retail business model,\" commented Francesco Milleri, Chairman and CEO at EssilorLuxottica.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     },
+     {
+      "text": "Seeing how far New Look Vision Group has come, growing from its Montreal roots into a leading retail business across Canada and the United States, has been deeply gratifying.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     },
+     {
+      "text": "Joining EssilorLuxottica marks a compelling new chapter for our business and our colleagues, combining our established North American presence with the scale and capabilities of a global leader.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "EssilorLuxottica signs an agreement to acquireNew Look Vision Group in North America",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     },
+     {
+      "text": "The company operates nearly 500 stores under well-known banners including New Look Eyewear, The Vision Clinic, Vogue Optical, Edward Beiner, Greiche & Scaff, Morgenthal Frederics, IRIS The Visual Group and Robert Marc NYC.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f7256db8fa83",
+   "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T15:55:00Z",
+   "first_seen": "2026-12-23T09:36:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$700M",
+    "$250B",
+    "$1.9B"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html",
+     "published": "2026-12-23T15:55:00Z"
+    },
+    {
+     "name": "The Financial News",
+     "domain": "en.fnnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SpaceX Purchases Could Equal a Third of Nvidia's Revenue Next Year... Musk and Jensen Huang Grow Closer",
+     "url": "https://en.fnnews.com/news/202612240732003291",
+     "published": "2026-12-23T09:36:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "SpaceX",
+    "role": "Acquirer / buyer",
+    "description": "The dual catch is a key step toward full reusability, which SpaceX argues is essential for lowering the cost of access to space and scaling its satellite constellation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Could Equal a Third of Nvidia's Revenue Next Year... Musk and Jensen Huang Grow Closer",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense",
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense",
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "SpaceX has agreed to acquire Could Equal a Third of Nvidia's Revenue Next Year... Musk and Jensen Huang Grow Closer.",
+     "price": "Figures quoted in the sources: $700M · $250B · $1.9B.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "On September 29, SpaceX CEO Elon Musk (left) shakes hands with Nvidia CEO Jensen Huang in Washington, D.C., United States. Reuters-Yonhap News Agency [Financial News] SpaceX, a U.S. space company expanding into artificial intelligence, is expected t",
+    "overview_source": "The Financial News",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$700M",
+      "quote": "SpaceX(SPCX) short sellers lost about $700 million through 3 p.m.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$250B",
+      "quote": "Separately, The New York Times reported on Wednesday, citing a source, that SpaceX is set to spend about $250 billion on Nvidia chips next year.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1.9B",
+      "quote": "",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$700 billion",
+      "quote": "The U.S. daily The New York Times (NYT) reported on the 23rd (local time), citing people familiar with the matter, that SpaceX's purchases would amount to one-third of Nvidia's projected revenue next year ($700 billion, about 937 trillion won).",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612240732003291",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The reported spending plan arrives as SpaceX expands its AI computing capacity.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "text": "Yorkville Ives analyst Dan Ives, meanwhile, raised his price target on SpaceX to $250 from $225 while keeping an 'Outperform' rating after market close on Tuesday, citing progress on rocket reusability and rising demand for the company's AI computing services.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "text": "Another source said SpaceX had already become Nvidia's largest customer.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612240732003291"
+     },
+     {
+      "text": "SpaceX then began expanding in earnest into AI, including plans to build data centers in space.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612240732003291"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Separately, The New York Times reported on Wednesday, citing a source, that SpaceX is set to spend about $250 billion on Nvidia chips next year.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "text": "Yorkville Ives analyst Dan Ives, meanwhile, raised his price target on SpaceX to $250 from $225, terming the company \"landlord of the AI buildout.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "text": "SpaceX(SPCX) short sellers lost about $700 million through 3 p.m.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "text": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, following SpaceX's first recovery of both stages of its Starship vehicle back at the launch pad in Texas on Tuesday afternoon and a report earlier today that the company plans to spend about $250 billion on Nvidia chips next year.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "text": "SpaceX also has plans to launch satellites that will operate as data centers in space, removing space and energy constraints.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "text": "SpaceX shares closed up 3.0% at $154.9 in New York trading on the 23rd, their highest closing price in about two months, since Oct. 21.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612240732003291"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shorts-lose-700m-dual-235538568.html"
+     },
+     {
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612240732003291"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ff677e0b8205",
+   "title": "Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million",
+   "primary_url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+   "primary_source": "Calcalist",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T15:15:00Z",
+   "first_seen": "2026-12-23T07:40:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "$550 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Calcalist",
+     "domain": "calcalistech.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million",
+     "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+     "published": "2026-12-23T08:31:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
+     "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html",
+     "published": "2026-12-23T07:40:00Z"
+    },
+    {
+     "name": "The Information",
+     "domain": "theinformation.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+     "url": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
+     "published": "2026-12-23T15:15:00Z"
+    },
+    {
+     "name": "TechCrunch",
+     "domain": "techcrunch.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "published": "2026-12-23T10:12:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Palo Alto",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "two-year-old Israeli AI cyber startup Terra",
+    "role": "Target / seller",
+    "description": "When fighting AI adversaries, the best defense is a relentless offense,\" Terra CEO Shahar Peled said.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Palo Alto has agreed to acquire two-year-old Israeli AI cyber startup Terra.",
+     "price": "Figures quoted in the sources: $550 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$550 million",
+      "quote": "Palo Alto Networks has confirmed its agreement to acquire Israeli cybersecurity startup Terra Security, in a transaction valued at approximately $550 million, according to information obtained by Calcalist.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "66%",
+      "quote": "In comparison, the First Trust NASDAQ Cybersecurity ETF (CIBR), which holds the stock, has risen more than 66% over the same period.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All stock",
+      "quote": "In November, CrowdStrike (CRWD) agreed to acquire Zscaler (ZS) in an all-stock transaction valued at about $43.9 billion, combining CrowdStrike's endpoint-security platform with Zscaler's network and zero-trust capabilities.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "third quarter of 2027",
+      "quote": "The transaction is expected to close in the company's fiscal third quarter of 2027, subject to customary closing conditions.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction is expected to close in Palo Alto Networks' fiscal third quarter of 2027, subject to customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$9.7 billion",
+      "quote": "Palo Alto's fiscal first-quarter (Q1) 2027 Next-Generation Security annual recurring revenue rose 66% year over year to $9.7 billion, while total revenue increased 39% to $3.4 billion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "The announcement follows a November 22 report by Calcalist that Palo Alto was negotiating to acquire Terra in a transaction that could exceed $500 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Palo Alto in talks to acquire Israeli AI cyber startup Terra in deal that could exceed $500 million",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Palo Alto Networks (PANW) said Wednesday it intends to acquire Terra Security, a cybersecurity company that uses AI agents to test systems for exploitable weaknesses.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Israeli health innovators can move beyond New York and Boston - and why they should",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Founded in 2024 by CEO Shahar Peled and CTO Gal Malachi, Terra has developed a platform that uses artificial intelligence agents to simulate cyberattacks and continuously test organizations' defenses, identifying vulnerabilities that attackers could actually exploit.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Palo Alto said Terra's platform combines continuous penetration testing, exposure validation and red teaming.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Following the completion of the acquisition, Terra will be integrated into Palo Alto's Cortex autonomous security operations platform.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The deal is expected to close in Palo Alto's fiscal third quarter of 2027, and financial terms were not disclosed.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The acquisition will bring Terra's technology into Palo Alto's cybersecurity portfolio as the company moves to address the growing use of AI by both attackers and defenders.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "AI startup Terra Security raises $30M Series A for continuous penetration testing",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "Terra Security raises $8 million in Seed to expand its AI-driven penetration testing platform",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "It secured an $8 million Seed round in April 2025, followed by a $30 million Series A in September of that year, led by Felicis.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "The company operates in Israel and the United States.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "text": "The acquisition adds another Israeli company to Palo Alto's expanding cybersecurity portfolio and continues a buying spree focused increasingly on the security challenges created by AI.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9c08e86dcf8e",
+   "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
+   "primary_url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+   "primary_source": "The Hindu BusinessLine",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-23T14:12:00Z",
+   "first_seen": "2026-12-22T10:07:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "Rs 17,200-cr",
+    "₹17,200 crore"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "India's financial services sector set for fresh wave of mergers, acquisitions in 2027: Report",
+     "url": "https://bfsi.economictimes.indiatimes.com/articles/indias-financial-services-sector-set-for-fresh-wave-of-mergers-acquisitions-in-2027-report/136975739",
+     "published": "2026-12-23T14:12:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
+     "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+     "published": "2026-12-22T14:43:34Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
+     "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
+     "published": "2026-12-22T14:16:19Z"
+    },
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla arm completes Sprng Energy acquisition",
+     "url": "https://www.financialexpress.com/business/industry-aditya-birla-arm-completes-sprng-energy-acquisition-4417216/",
+     "published": "2026-12-22T10:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Kumar Mangalam Birla. The group",
+    "role": "Acquirer / buyer",
+    "description": "Aditya Birla Renewables Limited (ABRen), a subsidiary of Grasim Industries, has acquired 100 per cent of the equity shares and securities of Solenergi Power Pvt Ltd, which owns the Sprng Energy group of companies, from Shell Overseas Investment BV, a wholly owned subsidiary of Shell plc, the two firms said in separate statements.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "from Shell",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kumar Mangalam Birla. The group has completed its acquisition of from Shell.",
+     "price": "Figures quoted in the sources: Rs 17,200-cr · ₹17,200 crore.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal marks a significant expansion of the Aditya Birla Group's renewable energy business, bringing together ABRen's established commercial and industrial (C&I) franchise with Sprng Energy's utility-scale solar and wind portfolio. The combined platform has approximately 9.3 GWp of renewable energy capacity and a diversified presence across both segments.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 17,200-cr",
+      "quote": "Aditya Birla Group completes Rs 17,200-crore Sprng Energy acquisition from Shell - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹17,200 crore",
+      "quote": "",
+      "source": "The Economic Times",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/indias-financial-services-sector-set-for-fresh-wave-of-mergers-acquisitions-in-2027-report/136975739",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "Rs 17,200 crore",
+      "quote": "The transaction, announced on July 13, 2026, valued Sprng Energy at an enterprise value of Rs 17,200 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition was funded through a combination of debt financing and equity capital from Grasim Industries and funds managed by Global Infrastructure Partners (GIP), the infrastructure investment arm of BlackRock, the Indian conglomerate said.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Shell separately confirmed that it received USD 1.6 billion in cash proceeds upon completion, reflecting adjustments between the effective date and closing, including items such as net debt and capital expenditure, and excluding deferred consideration.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "Among the major transactions highlighted by the report were Japan's MUFG investment of approximately Rs 39,618 crore for a 20 per cent stake in Shriram Finance and Emirates NBD's acquisition of a 60 per cent stake in RBL Bank, involving a primary capital infusion of approximately Rs 26,000 crore.",
+      "source": "The Economic Times",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/indias-financial-services-sector-set-for-fresh-wave-of-mergers-acquisitions-in-2027-report/136975739"
+     },
+     {
+      "text": "Bank of America's agreement to acquire up to 49.9 per cent in Jio Credit and Fairfax's selection as the strategic buyer for a 60.72 per cent stake in IDBI Bank further reflected growing international interest in India's financial services industry.",
+      "source": "The Economic Times",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/indias-financial-services-sector-set-for-fresh-wave-of-mergers-acquisitions-in-2027-report/136975739"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Aditya Birla Group has completed its Rs 17,200-crore acquisition of renewable energy company Sprng Energy from Shell, creating a combined 9.3 GWp clean energy platform and setting an ambitious target of expanding its portfolio beyond 20 GWp in the coming years.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "The deal marks a significant expansion of the Aditya Birla Group's renewable energy business, bringing together ABRen's established commercial and industrial (C&I) franchise with Sprng Energy's utility-scale solar and wind portfolio.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "Kumar Mangalam Birla, Chairman of the Aditya Birla Group, described the acquisition as an important milestone in the conglomerate's renewable energy ambitions, saying it would strengthen its contribution to India's energy transition.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "At the Aditya Birla Group, we have always believed in building businesses that are aligned with India's long-term growth priorities and create enduring value across generations.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The group has completed its Rs 17,200-crore acquisition of Sprng Energy from Shell. | Photo Credit: KUNAL PATIL",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "Aditya Birla Renewables Limited (ABRen), a subsidiary of Grasim Industries, has acquired 100 per cent of the equity shares and securities of Solenergi Power Pvt Ltd, which owns the Sprng Energy group of companies, from Shell Overseas Investment BV, a wholly owned subsidiary of Shell plc, the two firms said in separate statements.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "Aryaman Vikram Birla, Director of the Aditya Birla Group and Aditya Birla Renewables, said the combination of Sprng Energy's utility-scale portfolio and ABRen's C&I business had created a platform with diversified assets, contracted revenues and established counterparties.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "For Shell, the transaction marks the completion of its previously announced divestment of Sprng Energy as part of its strategy to streamline its power portfolio and concentrate investment in areas where it believes it can generate the greatest value.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "The divestment is part of Shell's broader effort to optimise its power portfolio.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "text": "It also operates mobility and lubricants businesses and has expanded its lubricants portfolio through the acquisition of Raj Petro Specialities.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/indias-financial-services-sector-set-for-fresh-wave-of-mergers-acquisitions-in-2027-report/136975739"
+     }
+    ]
+   }
+  },
+  {
+   "id": "20a22c159ebc",
+   "title": "Avante Corp. completes acquisition of remaining 45% of North Star Support Group (NSSG)",
+   "primary_url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html",
+   "primary_source": "Toronto Star",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-23T14:01:00Z",
+   "first_seen": "2026-12-23T14:01:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Avante Corp. completes acquisition of remaining 45% of North Star Support Group (NSSG)",
+     "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html",
+     "published": "2026-12-23T14:01:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Avante Corp. completes acquisition of remaining 45% of North Star Support Group (NSSG)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/avante-corp-completes-acquisition-remaining-220100029.html",
+     "published": "2026-12-23T14:01:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Avante Corp",
+    "role": "Acquirer / buyer",
+    "description": "Avante Corp. (TSXV: XX) is a Toronto-based provider of high-end security services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": []
+   },
+   "target": {
+    "name": "remaining 45% of North Star Support Group (NSSG)",
+    "role": "Target / seller",
+    "description": "Following completion of the Acquisition, the Company owns, indirectly, 100% of NSSG.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Avante Corp has completed its acquisition of remaining 45% of North Star Support Group (NSSG).",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: remaining 45% interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Toronto, Ontario, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Avante Corp. (TSXV: XX) (OTC: ALXXF) (\"Avante\" or the \"Company\") announced today that, further to its press release dated December 15, 2026,",
+    "overview_source": "Toronto Star",
+    "stake": "remaining 45% interest",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "remaining 45% interest",
+      "quote": "Toronto, Ontario, Dec. 23, 2026 (GLOBE NEWSWIRE) - Avante Corp. (TSXV: XX) (OTC: ALXXF) (\"Avante\" or the \"Company\") announced today that, further to its press release dated December 15, 2026, the TSX Venture Exchange (the \"TSXV\") has conditionally accepted the Company's previously announced acquisition of the remaining 45% interest in North Star Support Group S.R.L.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "With an experienced team and a proven track record of solid growth, we are taking steps to establish a broad portfolio of security businesses to provide our customers and shareholders with exceptional returns.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     },
+     {
+      "text": "From strategic advisory to implementation solutions for multinational companies operating in challenging security environments and complex political jurisdictions, NSSG offers a wide range of integrated corporate security solutions, with a strong focus on technological advancements and integration with existing corporate security platforms.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Final acceptance of the Acquisition by the TSXV remains subject to the Company satisfying customary post-closing filing requirements of the TSXV.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "In connection with the closing, the Company and Alexandra-Diana Grigore entered into the previously announced voting and share sale agreement.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     },
+     {
+      "text": "Following completion of the Acquisition, the Company owns, indirectly, 100% of NSSG.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     },
+     {
+      "text": "NSSG is a distinguished risk management provider headquartered in Bucharest Romania, with offices in New York, Cairo, and Kyiv, representations in Saudi Arabia, Italy, Israel and the United Kingdom, and with a worldwide clientele.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     },
+     {
+      "text": "100% Canadian Owned. © Copyright Toronto Star Newspapers Limited 1996 - 2026 The Toronto Star and thestar.com, each property of Toronto Star Newspapers Limited, 8 Spadina Avenue, 10th Floor, Toronto, ON M5V 0S8",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg/article_0b995e67-e247-5fa1-b3a6-da0f75a9613c.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/avante-corp-completes-acquisition-remaining-220100029.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "7a00b1e853b0",
    "title": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
    "primary_url": "https://www.rttnews.com/3724846/imperial-brands-rejects-around-29-1-bln-all-cash-revised-takeover-offer-from-altria-japan-tobacco.aspx",
@@ -332,7 +1251,6 @@
      "published": "2026-12-21T07:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Altria, Japan Tobacco",
     "role": "Acquirer / buyer",
@@ -509,6 +1427,544 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-weighs-fresh-37b-125848266.html"
      }
     ]
+   },
+   "archived": true
+  },
+  {
+   "id": "64336060ea19",
+   "title": "Altria, Japan Tobacco submit fourth takeover bid for Imperial Brands; offer rejected (update)",
+   "primary_url": "https://seekingalpha.com/news/4684899-altria-and-japan-tobacco-submit-fourth-takeover-bid-for-imperial-brands-at-3850-per-share",
+   "primary_source": "Seeking Alpha",
+   "status": "rejected",
+   "kind": "Takeover bid",
+   "date": "2026-12-23T13:37:25Z",
+   "first_seen": "2026-12-17T08:23:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 5,
+   "has_sec": false,
+   "figures": [
+    "$38.6 Billion",
+    "£30bn"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Financial Times",
+     "domain": "ft.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+     "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+     "published": "2026-12-23T13:37:25Z"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
+     "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942",
+     "published": "2026-12-23T06:30:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tobacco rivals make 'final' £30bn takeover bid for Imperial Brands",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html",
+     "published": "2026-12-23T09:18:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Altria, Japan Tobacco submit fourth takeover bid for Imperial Brands; offer rejected (update)",
+     "url": "https://seekingalpha.com/news/4684899-altria-and-japan-tobacco-submit-fourth-takeover-bid-for-imperial-brands-at-3850-per-share",
+     "published": "2026-12-21T07:05:00Z"
+    },
+    {
+     "name": "CSP Daily News",
+     "domain": "csnews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Imperial Tobacco Rebuffs Three Takeover Bids From Altria & Japan Tobacco",
+     "url": "https://csnews.com/imperial-tobacco-rebuffs-three-takeover-bids-altria-japan-tobacco",
+     "published": "2026-12-17T08:23:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Altria, Japan Tobacco",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Imperial Brands",
+    "role": "Target / seller",
+    "description": "Imperial Brands plc., still commonly known by its former name Imperial Tobacco, is a British multinational tobacco company headquartered in Bristol, England. It is the world's largest producer of fine-cut tobacco and tobacco papers.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Imperial_Brands",
+    "country": "United Kingdom",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Imperial Brands has rejected a takeover approach from Altria, Japan Tobacco.",
+     "price": "Figures quoted in the sources: $38.6 Billion · £30bn.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "The tobacco giants vying to snap up rival cigarette firm Imperial Brands have a launched a \"final\" takeover proposal for the Gauloises and Davidoff maker. On Wednesday, Altria - the US maker of Marlboro cigarettes - and Benson & Hedges firm Japan Tobacco said they will offer £40 ($51) per share for the company.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$38.6 Billion",
+      "quote": "",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£30bn",
+      "quote": "The latest move will value Bristol-based Imperial at around £30 billion ($38.24 billion) and would constitute one of the largest takeovers of a British firm in recent years if it were accepted.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On Wednesday, Altria - the US maker of Marlboro cigarettes - and Benson & Hedges firm Japan Tobacco said they will offer £40 ($51) per share for the company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Imperial is among major tobacco firms to have shifted investment to new categories, such as vaping, in a bid to offset weakness in the cigarette market amid pressure from regulation and shifting health trends.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "FILE PHOTO - Packs of cigarettes - including Camel from British American Tobacco (BAT), West and Gauloises from Imperial Brands, and Marlboro from Philip Morris - lie on the counter of the Tabak Hoffmann tobacco shop as a store employee stands in the background.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     },
+     {
+      "text": "The latest move will value Bristol-based Imperial at around £30 billion ($38.24 billion) and would constitute one of the largest takeovers of a British firm in recent years if it were accepted.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     },
+     {
+      "text": "Bosses at Imperial most recently rebuffed the fourth approach, worth around £29 billion, on Monday.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     },
+     {
+      "text": "Takehiko Tsutsui, chief executive of Japan Tobacco, said: \"We believe today's best and final proposal delivers substantial and certain value for Imperial Brands shareholders while remaining disciplined in our commitments to our own investors.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     },
+     {
+      "text": "Imperial Brands also owns cigarette brands including JPS, L&B and Rizla, as well as smoking alternatives such as oral nicotine and its Blu e-cigarette brand.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684899-altria-and-japan-tobacco-submit-fourth-takeover-bid-for-imperial-brands-at-3850-per-share"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d50596b7c5c5",
+   "title": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
+   "primary_url": "https://www.thestar.com/business/cohere-completes-merger-with-germany-s-aleph-alpha-to-grow-sovereign-ai-capacity/article_2cb04167-583d-5fed-8c39-ec7935079646.html",
+   "primary_source": "Toronto Star",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-23T12:55:00Z",
+   "first_seen": "2026-12-23T12:07:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
+     "url": "https://www.thestar.com/business/cohere-completes-merger-with-germany-s-aleph-alpha-to-grow-sovereign-ai-capacity/article_2cb04167-583d-5fed-8c39-ec7935079646.html",
+     "published": "2026-12-23T12:55:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cohere completes merger with Germany's Aleph Alpha, establishing foothold in Europe",
+     "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/",
+     "published": "2026-12-23T12:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cohere",
+    "role": "Acquirer / buyer",
+    "description": "Cohere Inc. is a Canadian multinational technology company focused on artificial intelligence.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Cohere",
+    "country": "Canada",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Aleph Alpha",
+    "role": "Merger partner",
+    "description": "Aleph Alpha GmbH is a German artificial intelligence (AI) startup developing large language models (LLMs). It emphasizes transparency of the sources used to generate the results.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Aleph_Alpha",
+    "country": "Germany",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "Germany"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cohere has completed its acquisition of Aleph Alpha.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Canadian artificial intelligence company Cohere says it has completed its merger with Germany's Aleph Alpha after receiving the required regulatory approvals.",
+    "overview_source": "Toronto Star",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "The Canadian government is investing up to $1.6-billion for an equity stake.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     },
+     {
+      "text": "The provision means that \"among other things, material changes to the organizational or ownership structure, as well as any transfer of intellectual property, require the consent of the [German] government.\" Cohere has also committed to keep jobs, research and development in Germany.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The combined company will retain the Cohere name and be led by Aidan Gomez, the Canadian company's co-founder and chief executive, shown in Toronto earlier this year.Sammy Kogan/The Globe and Mail",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     },
+     {
+      "text": "Canadian artificial-intelligence company Cohere Inc. has completed its merger with German counterpart Aleph Alpha GmbH, a key step in its strategy to build a cross-Atlantic purveyor of sovereign AI tools for businesses and governments.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     },
+     {
+      "text": "German retail giant Schwarz Group, previously Aleph Alpha's major backer, is leading the Series E round.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     },
+     {
+      "text": "The Cohere-Aleph Alpha deal is designed to better position the combined organization to compete against the likes of Anthropic, PBC and OpenAI for the business of large companies and governments, particularly in markets outside the United States.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Canadian artificial intelligence company Cohere says it has completed its merger with Germany's Aleph Alpha after receiving the required regulatory approvals.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/cohere-completes-merger-with-germany-s-aleph-alpha-to-grow-sovereign-ai-capacity/article_2cb04167-583d-5fed-8c39-ec7935079646.html"
+     },
+     {
+      "text": "The Toronto-based startup announced Wednesday that it had received regulatory approval to close the deal.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     },
+     {
+      "text": "Cohere is in the process of raising a planned $7-billion financing - the largest-ever by a Canadian startup - that would value it at $35.7-billion.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     },
+     {
+      "text": "To secure the federal investment, the company agreed to double its work force, to spend $1.7-billion on the build-out of computing power in Canada by 2030 and to remain headquartered in the country.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/cohere-completes-merger-with-germany-s-aleph-alpha-to-grow-sovereign-ai-capacity/article_2cb04167-583d-5fed-8c39-ec7935079646.html"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-23T12:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+     "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html",
+     "published": "2026-12-22T13:01:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "WakeMed-Atrium deal pushes North Carolina to weigh broader oversight of hospital mergers",
+     "url": "https://www.bizjournals.com/triad/news/2026/12/23/wakemed-atrium-merger-hospital-oversight-nc.html",
+     "published": "2026-12-23T12:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
    }
   },
   {
@@ -555,7 +2011,6 @@
      "published": "2026-12-23T12:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Space-Eyes",
     "role": "Acquirer / buyer",
@@ -744,7 +2199,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b2615c6471bb",
@@ -783,7 +2239,6 @@
      "published": "2026-12-23T08:31:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Palo Alto",
     "role": "Acquirer / buyer",
@@ -939,7 +2394,8 @@
       "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "cfd1dae15ea9",
@@ -1327,7 +2783,6 @@
      "published": "2026-12-23T10:22:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CCI",
     "role": "Acquirer / buyer",
@@ -1510,7 +2965,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/standard-communities-surpasses-8-billion-182200653.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "74bd4f26e4f5",
@@ -1751,7 +3207,6 @@
      "published": "2026-12-22T10:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Aditya Birla Group",
     "role": "Acquirer / buyer",
@@ -1912,7 +3367,8 @@
       "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d265c66d87ee",
@@ -4297,7 +5753,6 @@
      "published": "2026-12-22T11:04:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Trane Technologies",
     "role": "Acquirer / buyer",
@@ -4374,7 +5829,8 @@
       "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "f71a3a98d539",
@@ -7741,7 +9197,7 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -7769,7 +9225,7 @@
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
@@ -9090,7 +10546,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "cdb868e5cfad",
@@ -9749,7 +11205,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8bc9dc9525a5",
@@ -14094,7 +15550,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c73e5e4991d2",
@@ -24518,7 +25974,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "92438687a1a5",
