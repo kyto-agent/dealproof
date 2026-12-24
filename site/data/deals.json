@@ -1,72 +1,62 @@
 {
- "generated_at": "2026-12-24T15:51:42Z",
+ "generated_at": "2026-12-24T21:05:15Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 188,
-  "recent_deals": 111,
-  "archived_deals": 77,
-  "source_links": 487,
-  "outlets": 74,
-  "official_deals": 77,
-  "news_only_deals": 111,
+  "deals": 195,
+  "recent_deals": 116,
+  "archived_deals": 79,
+  "source_links": 503,
+  "outlets": 75,
+  "official_deals": 78,
+  "news_only_deals": 117,
   "leads_checked": 1015,
-  "relevance_filtered": 208,
-  "queries": 168
+  "relevance_filtered": 205,
+  "queries": 181
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 498,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 547,
+   "items": 549,
    "detail": "16/16 feeds"
-  },
-  {
-   "source": "SEC EDGAR query: \"to buy\" \"definitive agreement\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+buy%22+%22definitive+agreement%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&enddt"
-  },
-  {
-   "source": "SEC EDGAR query: \"asset purchase agreement\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22asset+purchase+agreement%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&enddt=2026-12-"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 439,
-   "detail": "5/7 queries over 7d"
+   "items": 575,
+   "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 115,
+   "items": 117,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 208,
-   "detail": "1015 leads fetched, 208 M&A-relevant with allowed sources"
+   "items": 205,
+   "detail": "1015 leads fetched, 205 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 103,
-   "detail": "checked 107 single-source leads"
+   "items": 116,
+   "detail": "checked 120 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 9,
-   "detail": "dropped 9 deal(s) missing a named acquirer or target (e.g. Imperial Brands board 'minded' to back £30bn takeover bid)"
+   "items": 7,
+   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
   }
  ],
  "deals": [
@@ -105,7 +95,6 @@
      "published": "2026-12-24T07:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Arcline-Backed Continental Aerospace Technologies",
     "role": "Acquirer / buyer",
@@ -200,6 +189,149 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "32818a0f3875",
+   "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+   "primary_url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-24T10:10:00Z",
+   "first_seen": "2026-12-24T10:05:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+     "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+     "published": "2026-12-24T10:05:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace",
+     "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html",
+     "published": "2026-12-24T10:10:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Centerspace",
+    "role": "Acquirer / buyer",
+    "description": "About CenterspaceCenterspace is an owner and operator of apartment communities committed to providing great homes by focusing on integrity and serving others.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction",
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Independence Realty Trust",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction",
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Real Estate & Construction",
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Centerspace has completed its acquisition of Independence Realty Trust.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "/PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc....",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$0.77 per share",
+      "quote": "Centerspace's (NYSE: CSR) Board of Trustees has declared a regular quarterly distribution of $0.77 per share/unit, payable December 30, 2026, to...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "0.004 shares",
+      "quote": "On December 24, 2026, as contemplated by the merger agreement entered into in connection with the Merger, the Centerspace Board of Trustees declared a special, prorated cash dividend of $0.004 per common share/unit (the \"Pro Rata Dividend\") for the period from and including January 1, 2027 through January 4, 2027, payable on January 6, 2027 to holders of record at the close of business on January 4, 2027.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "January 4, 2027",
+      "quote": "MINNEAPOLIS, Dec. 24, 2026 /PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "PHILADELPHIA, December 24, 2026--(BUSINESS WIRE)--Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\"), a multifamily real estate investment trust (\"REIT\"), today announced that the previously announced merger (\"Merger\") with Centerspace (NYSE: CSR) is expected to close on or about January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 1970, as of November 30, 2026, Centerspace owned 47 apartment communities consisting of 10,456 homes located in Colorado, Minnesota, Montana, Nebraska, North Dakota, and Utah.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html"
+     },
+     {
+      "text": "IRT's main investment objective is to provide attractive risk-adjusted returns to shareholders through diligent portfolio management, strong operational performance, and a consistent return on capital through distributions and capital appreciation.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html"
      }
     ]
    }
@@ -375,6 +507,445 @@
    }
   },
   {
+   "id": "6538fa8a1f3e",
+   "title": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group",
+   "primary_url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/",
+   "primary_source": "The Globe and Mail",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-24T08:05:00Z",
+   "first_seen": "2026-12-23T23:27:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group",
+     "url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/",
+     "published": "2026-12-24T08:05:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+     "published": "2026-12-23T23:27:00Z"
+    },
+    {
+     "name": "WWD",
+     "domain": "wwd.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
+     "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/",
+     "published": "2026-12-24T02:06:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ray-Ban maker EssilorLuxottica",
+    "role": "Acquirer / buyer",
+    "description": "Franco-Italian eyewear maker EssilorLuxottica said on Thursday it had agreed to buy Canadian optical retailer New Look Vision Group, which operates nearly 500 stores across North America.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Italy",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "New Look Vision Group",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Canada"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ray-Ban maker EssilorLuxottica has agreed to acquire New Look Vision Group.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal is expected to close in the second half of 2027",
+    "overview_source": "The Globe and Mail",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "second half of 2027",
+      "quote": "Ray-Ban maker EssilorLuxottica did not disclose the financial terms of the deal, which is expected to close in the second half of 2027.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€380 million",
+      "quote": "New Look Vision Group, which operates brands including New Look Eyewear, Vogue Optical, IRIS The Visual Group and Edward Beiner, reported consolidated revenue of about €380 million (US$405.57 million) for 2025, EssilorLuxottica said.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On the shareholder side, Delfin is the main shareholder with a 32.4 per cent stake, while the remaining capital is held mainly by institutional investors and the market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Chinese car maker Geely says it has green light to enter Canadian market",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/"
+     },
+     {
+      "text": "The eyewear giant EssilorLuxottica is strengthening its presence in North America with the acquisition of New Look Vision Group, one of the main Canadian players in eye care and eyewear retailing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The transaction expands EssilorLuxottica's distribution network in a strategic market and strengthens its model of vertical integration, which includes the production of lenses and frames, brand development and direct sales to consumers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Completion of the transaction is expected in the second half of 2027, subject to customary market conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Franco-Italian eyewear maker EssilorLuxottica said on Thursday it had agreed to buy Canadian optical retailer New Look Vision Group, which operates nearly 500 stores across North America.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/"
+     },
+     {
+      "text": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The deal, announced on 24 December, concerns a company that operates almost 500 outlets across Canada and the United States, under banners ranging from traditional opticians to the luxury segment.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The story of EssilorLuxottica is that of the merger of two major European groups: the French Essilor, specialised in the production of ophthalmic lenses, and the Italian Luxottica, founded in 1961 in Agordo, in the province of Belluno, by Leonardo Del Vecchio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Over the years, the latter has become one of the world's largest manufacturers of frames and sunglasses, building a brand portfolio that includes Ray-Ban and Oakley and signing licensing agreements with leading fashion houses.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The merger was completed on 1 October 2018 with the creation of EssilorLuxottica, a company under French law based in Charenton-le-Pont, in the Paris metropolitan area, and listed on the Paris stock exchange.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a2ca0559b7a",
+   "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+   "primary_url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-24T06:02:00Z",
+   "first_seen": "2026-12-24T04:30:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$11.00",
+    "$1 billion"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+     "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+     "published": "2026-12-24T04:30:00Z"
+    },
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+     "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
+     "published": "2026-12-24T06:02:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit",
+     "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
+     "published": "2026-12-24T05:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ares for",
+    "role": "Acquirer / buyer",
+    "description": "Transaction provides the Ares fund majority ownership interest in an approximately 10-gigawatt net portfolio of renewable generation and battery storage projects across the U.S.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "XPLR Infrastructure",
+    "role": "Target / seller",
+    "description": "XIFR) is a limited partnership that has an ownership interest in a clean energy infrastructure portfolio with long-term, stable cash flows. XPLR Infrastructure is focused on delivering long-term value to its common unitholders through disciplined capital allocation of the cash flows generated by its assets and is positioning itself to benefit from the expected growth in the U.S. power sector. Headquartered in Juno Beach, Florida, XPLR Infrastructure's portfolio of contracted clean energy assets is diversified across generation technologies, including wind, solar and battery storage projects in the U.S. For more i…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ares for has completed its acquisition of XPLR Infrastructure.",
+     "price": "Figures quoted in the sources: $11.00 · $1 billion.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "All-cash transaction accelerates XPLR Infrastructure's capital structure simplification and provides immediate and compelling value to its limited partnership...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1 billion",
+      "quote": "",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$11.00",
+      "quote": "The all-cash consideration of $11.00 per publicly held common unit represents a premium of approximately 100% to XPLR Infrastructure's closing common unit price of $5.51 on Dec. 23, 2026, the last full trading day prior to announcement, and approximately 79% to XPLR Infrastructure's 30-day volume-weighted average trading price.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "100%",
+      "quote": "All-cash consideration represents a premium of approximately 100% to XPLR Infrastructure's closing unit price of $5.51 on Dec. 23, 2026, and approximately 79% to its 30-day volume-weighted average trading price.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "All-cash transaction accelerates XPLR Infrastructure's capital structure simplification and provides immediate and compelling value to its limited partnership unitholders",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close in the second quarter of 2027, subject to approval by a majority of the outstanding common units held by unaffiliated unitholders, voting as a separate class, and a majority of the special voting units and affiliated common units, voting together.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The transaction is also subject to the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act, approval by the Federal Energy Regulatory Commission under Section 203 of the Federal Power Act, approval by the New York Public Service Commission and other customary closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "AdvisorsEvercore is acting as the independent financial advisor to the XPLR Infrastructure board conflicts committee, and Richards, Layton & Finger, P.A. is serving as independent counsel to the XPLR Infrastructure board conflicts committee.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Go-shop",
+      "value": "Included",
+      "quote": "The Merger Agreement includes a go-shop period during which XPLR Infrastructure, under the direction of the conflicts committee, will actively solicit alternative acquisition proposals from third parties for a period of 45 days post-signing.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Transaction provides the Ares fund majority ownership interest in an approximately 10-gigawatt net portfolio of renewable generation and battery storage projects across the U.S.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "Upon closing of the transaction, the Ares fund is expected to hold approximately 70% of the ownership interests in XPLR Infrastructure Operating Partners, LP (\"XPLR OpCo\"), and an indirect subsidiary of NextEra Energy, Inc. (NYSE: NEE) (\"NextEra Energy\") will retain the remaining approximately 30%.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "XPLR Infrastructure, through its ownership in XPLR OpCo, has a partial ownership interest in a leading approximately 10-gigawatt (\"GW\") net portfolio of nearly 100 contracted U.S. renewable energy assets diversified across wind, solar and battery storage projects.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "NextEra Energy Resources, LLC and its affiliates act as the manager and operator of the portfolio and, under the terms of the Merger Agreement, will continue to do so following the closing of the transaction.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In connection with the transaction, an Ares fund to inject an additional approximately $1.5 billion of equity and XPLR Infrastructure Operating Partners, LP to raise approximately $1.9 billion of new secured debt to further simplify and strengthen the business' capital structure.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "These assets generate long-term, stable cash flows and are strategically located in eight markets across 28 states.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "The transaction is expected to accelerate XPLR Infrastructure's objectives to simplify its capital structure and unlocks value for XPLR Infrastructure's unitholders in the form of cash consideration that represents a significant premium to the trading price of XPLR Infrastructure's common units.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "Steve Porto, co-head of Ares Infrastructure Equity: \"We are excited to enter into this agreement with XPLR Infrastructure, representing a significant milestone for Ares' leading global Infrastructure platform.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "FinancingThe transaction is not subject to a financing condition.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "These forward-looking statements are based on XPLR's and Ares' current expectations, estimates and projections of XPLR and Ares about the expected date of closing of the proposed transaction and the potential benefits thereof, its business and industry, management's beliefs and certain assumptions made by XPLR and Ares, all of which are subject to change.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "Important Additional Information and Where to Find ItIn connection with the proposed transaction, XPLR intends to file with the SEC a proxy statement on Schedule 14A (the \"Proxy Statement\"), the definitive version of which will be sent or provided to XPLR's unitholders in connection with a special meeting of XPLR's unitholders for purposes of obtaining unitholder approval of the proposed transaction.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Upon closing, expected in the second quarter of 2027, the Ares fund's membership interest in XPLR Infrastructure Operating Partners, LP is expected to be approximately 70%, with a subsidiary of NextEra Energy holding the remaining approximately 30%.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "In addition to the cash consideration paid to XPLR Infrastructure's public unitholders, the Ares fund will make an approximately $1.5 billion equity investment in XPLR OpCo.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "In connection with the execution of the Merger Agreement, Ares delivered an equity commitment letter and a limited guarantee in favor of XPLR Infrastructure and entered into executed debt commitment letters with its lenders.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "NextEra Energy Equity Partners, LP (\"NEE Equity\"), an indirect subsidiary of NextEra Energy that holds 100% of the special voting units of XPLR Infrastructure, has entered into a voting and support agreement pursuant to which NEE Equity has agreed to vote its units in favor of the transaction.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "Moelis also advised XPLR OpCo on the negotiated buyout of the existing convertible equity portfolio financings.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     },
+     {
+      "text": "About XPLR Infrastructure, LPXPLR Infrastructure, LP (NYSE: XIFR) is a limited partnership that has an ownership interest in a clean energy infrastructure portfolio with long-term, stable cash flows.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "2e06c6e611dc",
    "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
    "primary_url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
@@ -422,7 +993,6 @@
      "published": "2026-12-24T05:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -615,7 +1185,8 @@
       "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "6f5fcefe489e",
@@ -782,35 +1353,35 @@
   {
    "id": "65301f586095",
    "title": "Dynamite Blockchain Completes AI Data Center Acquisition",
-   "primary_url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html",
-   "primary_source": "Yahoo Finance",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/markets-news/ACCESS/9424582/dynamite-blockchain-completes-ai-data-center-acquisition/",
+   "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-24T02:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
+   "first_seen": "2026-12-24T02:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
    "figures": [],
    "figure_conflict": false,
    "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
     {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
+     "title": "Dynamite Blockchain Corp. Acquires 10% Stake in SUBT3RRA AI Data Centers Inc. (CSE:KAS)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+     "published": "2026-12-24T02:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
      "title": "Dynamite Blockchain Completes AI Data Center Acquisition",
-     "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html",
+     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/ACCESS/9424582/dynamite-blockchain-completes-ai-data-center-acquisition/",
      "published": "2026-12-24T02:00:00Z"
     }
    ],
@@ -1090,7 +1661,6 @@
      "published": "2026-12-23T12:14:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -1238,6 +1808,172 @@
      {
       "source": "RTTNews",
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "d56dcc08161b",
+   "title": "Samvardhana Motherson's subsidiary acquires 50.1% stake in Rotary Connectors for ₹500.4 crore",
+   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/samvardhana-mothersons-subsidiary-acquires-50-1-stake-in-rotary-connectors-for-500-4-crore/137008304",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-24T00:10:00Z",
+   "first_seen": "2026-12-20T20:37:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "₹500.4 crore"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Samvardhana Motherson's subsidiary acquires 50.1% stake in Rotary Connectors for ₹500.4 crore",
+     "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/samvardhana-mothersons-subsidiary-acquires-50-1-stake-in-rotary-connectors-for-500-4-crore/137008304",
+     "published": "2026-12-24T00:10:00Z"
+    },
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Samvardhana Motherson's twin buys could power growth beyond auto components",
+     "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html",
+     "published": "2026-12-20T20:37:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Samvardhana Motherson's subsidiary",
+    "role": "Acquirer / buyer",
+    "description": "However, IMI provides a platform for Samvardhana's entry into India's EMS market.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Rotary Connectors",
+    "role": "Target / seller",
+    "description": "RCPL manufactures military-grade circular connectors and interconnection solutions for applications across the aerospace, defence, industrial and data communication sectors.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Samvardhana Motherson's subsidiary has agreed to acquire Rotary Connectors.",
+     "price": "Figures quoted in the sources: ₹500.4 crore. Stake covered: 50.1% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "RCPL manufactures military-grade circular connectors and interconnection solutions for applications across the aerospace, defence, industrial and data communication sectors.",
+    "overview_source": "The Economic Times",
+    "stake": "50.1% stake",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "₹500.4 crore",
+      "quote": "The transaction, announced in September 2026 at an enterprise value of ₹500.4 crore, was completed following the fulfilment of conditions precedent.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/samvardhana-mothersons-subsidiary-acquires-50-1-stake-in-rotary-connectors-for-500-4-crore/137008304",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "₹9.99 billion",
+      "quote": "",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/samvardhana-mothersons-subsidiary-acquires-50-1-stake-in-rotary-connectors-for-500-4-crore/137008304",
+      "computed": true,
+      "note": "DealProof calculation: ₹500.4 crore quoted for a 50.1% stake, divided by 50.1% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "IMI will be acquired in full and delisted from the stock exchange, while Akebono will remain listed, with Samvardhana acquiring a 77.8% stake.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition is part of Motherson's plan to expand its aerospace and defence business, particularly its electrical wiring interconnection systems (EWIS) capabilities.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/samvardhana-mothersons-subsidiary-acquires-50-1-stake-in-rotary-connectors-for-500-4-crore/137008304"
+     },
+     {
+      "text": "The IMI and Akebono acquisitions could broaden the company's product portfolio, add new growth engines and address its dependence on a few key segments.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     },
+     {
+      "text": "However, IMI provides a platform for Samvardhana's entry into India's EMS market.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     },
+     {
+      "text": "Akebono will expand Samvardhana's product portfolio to include braking systems for automobiles, railways and industrial machinery.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Its product portfolio includes connectors conforming to MIL-DTL-38999 and MIL-DTL-26482 specifications, among other interconnection products.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/samvardhana-mothersons-subsidiary-acquires-50-1-stake-in-rotary-connectors-for-500-4-crore/137008304"
+     },
+     {
+      "text": "Samvardhana Motherson's planned acquisitions of Philippines-based IMI and Japan's Akebono bring electronics manufacturing and braking systems into its portfolio.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     },
+     {
+      "text": "The acquisition costs are estimated at ₹2,700 crore and ₹2,300 crore, respectively, based on their total equity values.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     },
+     {
+      "text": "Some of IMI's products, including advanced driver assistance systems (ADAS) comprising cameras and sensors, as well as LED lighting for automobiles, overlap with Samvardhana's portfolio.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     },
+     {
+      "text": "Samvardhana's November corporate presentation shows that it booked 57% of its business from markets such as Europe and North America.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/samvardhana-mothersons-subsidiary-acquires-50-1-stake-in-rotary-connectors-for-500-4-crore/137008304"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
      }
     ]
    }
@@ -1971,10 +2707,10 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-23T21:04:00Z",
-   "first_seen": "2026-12-22T14:16:19Z",
+   "first_seen": "2026-12-22T14:43:34Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "₹17,200 crore",
@@ -1999,15 +2735,6 @@
      "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
      "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
      "published": "2026-12-22T14:43:34Z"
-    },
-    {
-     "name": "Business Standard",
-     "domain": "business-standard.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
-     "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
-     "published": "2026-12-22T14:16:19Z"
     }
    ],
    "archived": false,
@@ -2208,7 +2935,6 @@
      "published": "2026-12-23T20:44:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Boroo",
     "role": "Acquirer / buyer",
@@ -2360,7 +3086,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d96b33b911ad",
@@ -3362,6 +4089,7 @@
      "published": "2026-12-23T14:01:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Avante Corp",
     "role": "Acquirer / buyer",
@@ -3459,8 +4187,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/avante-corp-completes-acquisition-remaining-220100029.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "7a00b1e853b0",
@@ -5439,6 +6166,487 @@
    "archived": false
   },
   {
+   "id": "cedb85272a09",
+   "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
+   "primary_url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T09:47:00Z",
+   "first_seen": "2026-12-22T12:01:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
+     "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html",
+     "published": "2026-12-22T12:01:00Z"
+    },
+    {
+     "name": "Law360",
+     "domain": "law360.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "A&O Shearman-Led SAP To Buy Latham-Guided Pigment",
+     "url": "https://www.law360.com/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment",
+     "published": "2026-12-23T09:47:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "A&O Shearman-Led SAP",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Germany",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Latham-Guided Pigment",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Germany",
+    "France"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "A&O Shearman-Led SAP has agreed to acquire Latham-Guided Pigment.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "German software giant SAP has said it is in talks to buy French planning and performance management software company Pigment as it seeks to strengthen its position in the rapidly growing market for AI-powered business software.",
+    "overview_source": "Law360",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "ERP giant SAP announced Tuesday it plans to acquire business planning startup Pigment, a deal set to close in the first half of 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The planned acquisition aims to bridge the gap between planning and execution, the company said, building on the collection of tools in its autonomous enterprise platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html"
+     },
+     {
+      "text": "With Pigment, we are leapfrogging traditional enterprise planning and accelerating toward a new era of AI-driven decision-making,\" SAP CEO Christian Klein said in a press release.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html"
+     },
+     {
+      "text": "Two months later, it acquired data lakehouse platform Dremio and tabular foundation model provider Prior Labs, to address AI data challenges and combine SAP and non-SAP data to more efficiently run AI workloads.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html"
+     },
+     {
+      "text": "SAP plans to integrate its existing planning solutions with Pigment's, and the proposed acquisition is designed to connect finance, supply chain, HR, spending and sales for enterprises on an AI native platform, SAP said in Tuesday's announcement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html"
+     },
+     {
+      "source": "Law360",
+      "url": "https://www.law360.com/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3cfc1fb72592",
+   "title": "Nextech3D.ai completes acquisition of ARway",
+   "primary_url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-23T06:06:00Z",
+   "first_seen": "2026-12-22T16:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Nextech3D.ai completes acquisition of ARway",
+     "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html",
+     "published": "2026-12-23T06:06:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Nextech3D.ai Completes ARway Acquisition, Advancing Its AI-First Event Technology Strategy",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/",
+     "published": "2026-12-22T16:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Nextech3D.ai",
+    "role": "Acquirer / buyer",
+    "description": "Nextech3D.ai is an AI-first enterprise technology company focused on modernizing the global events industry through artificial intelligence, intelligent automation and scalable software solutions. Through its portfolio of event technology platforms, including Map D, Eventdex and KraftyLab, Nextech provides solutions designed to automate event operations, streamline workflows, enhance customer engagement and support revenue generation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "ARway",
+    "role": "Target / seller",
+    "description": "Completing the ARway acquisition is an important step in simplifying our corporate structure and bringing our technology assets together under Nextech3D.ai.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Nextech3D.ai has completed its acquisition of ARway.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Nextech3D.AI (CSE:NTAR, OTCQX:NEXCF) has completed its acquisition of ARway Corporation (ARway.ai (CSE:ARWY, OTCQB:ARWYF)) (ARway.ai (CSE:ARWY, OTCQB:ARWYF)), bringing the company's business and technology assets under one corporate structure. The transaction, first announced in July 2026,...",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Exchange ratio",
+      "value": "0.5141388221 shares",
+      "quote": "ARway shareholders received 0.5141388221 Nextech shares for each ARway share held.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "As previously announced in Nextech's press release dated July 27, 2026, Nextech and ARway entered into a definitive agreement dated July 24, 2026 (the \"Definitive Agreement\"), setting forth the terms and conditions of the Transaction.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/"
+     },
+     {
+      "text": "Pursuant to the Definitive Agreement, Nextech acquired all outstanding common shares of ARway (the \"ARway Shares\") through a three-cornered amalgamation, whereby ARway amalgamated with a wholly owned subsidiary of Nextech.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/"
+     },
+     {
+      "text": "Under the terms of the Transaction, ARway shareholders received common shares of Nextech (the \"Nextech Shares\") on a pro rata basis at an exchange ratio of 0.5141388221 Nextech Shares for each ARway Share.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction, first announced in July 2026, is part of Nextech's strategy to consolidate complementary technologies, simplify operations and focus resources on commercial growth.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html"
+     },
+     {
+      "text": "Nextech's technology portfolio includes Map D, Eventdex and KraftyLab, with the company targeting opportunities to automate workflows, improve productivity and develop additional software revenue streams across the events industry.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html"
+     },
+     {
+      "text": "The company is also working towards cash-flow positivity, with a longer-term objective of building a sustainable enterprise software business supported by recurring revenue opportunities.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html"
+     },
+     {
+      "text": "Nextech said consolidating ARway's assets is expected to improve organizational focus and allow it to direct more resources towards software commercialization and customer growth.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Nextech believes the transaction supports its objectives of expanding AI-powered software monetization, improving operating efficiency and building long-term shareholder value.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/"
+     },
+     {
+      "text": "The ARway Shares are expected to be delisted from the Canadian Securities Exchange (CSE) effective on a date to be confirmed, subject to applicable exchange requirements.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/"
+     }
+    ],
+    "details": [
+     {
+      "text": "Nextech3D.AI (CSE:NTAR, OTCQX:NEXCF) has completed its acquisition of ARway Corporation (ARway.ai (CSE:ARWY, OTCQB:ARWYF)) (ARway.ai (CSE:ARWY, OTCQB:ARWYF)), bringing the company's business and technology assets under one corporate structure.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nextech3d-ai-completes-acquisition-arway-140600356.html"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d265c66d87ee",
+   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T04:18:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$6.75 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trane Targets $6.75 Billion Acquisition For Data Center Cooling",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT-N/pressreleases/9410101/trane-targets-6-75-billion-acquisition-for-data-center-cooling/",
+     "published": "2026-12-23T04:18:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Trane Technologies",
+    "role": "Acquirer / buyer",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Baltimore Aircoil Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Ireland"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ]
+   }
+  },
+  {
    "id": "bd325b3e60e0",
    "title": "US FTC Suspends Waiting Period To Facilitate MiMedx's (MDXG) Acquisition Of Sanara (SMTI)",
    "primary_url": "https://www.rttnews.com/3725174/us-ftc-suspends-waiting-period-to-facilitate-mimedx-s-mdxg-acquisition-of-sanara-smti.aspx",
@@ -7113,6 +8321,202 @@
    "archived": false
   },
   {
+   "id": "0684ca02b0e4",
+   "title": "Northmark Metals Closes Acquisition of Four Saskatchewan Properties Totalling Approximately 23,208 Hectares",
+   "primary_url": "https://www.thestar.com/globenewswire/northmark-metals-closes-acquisition-of-four-saskatchewan-properties-totalling-approximately-23-208-hectares/article_5f720171-89f2-51b3-9d23-ad093a2e026c.html",
+   "primary_source": "Toronto Star",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T13:30:00Z",
+   "first_seen": "2026-12-22T13:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Northmark Metals Closes Acquisition of Four Saskatchewan Properties Totalling Approximately 23,208 Hectares",
+     "url": "https://www.thestar.com/globenewswire/northmark-metals-closes-acquisition-of-four-saskatchewan-properties-totalling-approximately-23-208-hectares/article_5f720171-89f2-51b3-9d23-ad093a2e026c.html",
+     "published": "2026-12-22T13:30:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Northmark Metals Corp. (TSXV: NMRK) Closes Saskatchewan Mineral Claim Acquisition and Engages Digital Marketing Firm",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html",
+     "published": "2026-12-22T13:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Northmark Metals",
+    "role": "Acquirer / buyer",
+    "description": "Connect 4 operates at arm's length from Northmark, and its principals hold no direct or indirect interest in the Company.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Four Saskatchewan Properties Totalling Approximately 23",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Northmark Metals has completed its acquisition of Four Saskatchewan Properties Totalling Approximately 23.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Vancouver, British Columbia, December 22, 2026 - Leads & Copy - Northmark Metals Corp. (\"Northmark\" or the \"Company\") has finalized the acquisition of a 100% stake in 39 mineral claims spanning approximately 23,208 hectares in Saskatchewan. These claims encompass the Twigge Lake, Saskoba Lake...",
+    "overview_source": "Yahoo Finance",
+    "stake": "100% stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "C$25,000",
+      "quote": "Under the terms, Northmark acquired full ownership of the Properties by paying C$25,000 in cash and issuing 1,000,000 common shares, valued at C$0.07 per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "C$0.07 per share",
+      "quote": "Under the terms, Northmark acquired full ownership of the Properties by paying C$25,000 in cash and issuing 1,000,000 common shares, valued at C$0.07 per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "Under the terms, Northmark acquired full ownership of the Properties by paying C$25,000 in cash and issuing 1,000,000 common shares, valued at C$0.07 per share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "100% stake",
+      "quote": "Vancouver, British Columbia, December 22, 2026 - Leads & Copy - Northmark Metals Corp. (\"Northmark\" or the \"Company\") has finalized the acquisition of a 100% stake in 39 mineral claims spanning approximately 23,208 hectares in Saskatchewan.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "December 21, 2026",
+      "quote": "These claims encompass the Twigge Lake, Saskoba Lake, Curved Lake, and McKenzie Bay properties, collectively known as the \"Properties.\" The transaction received acceptance from the TSX Venture Exchange and officially closed on December 21, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "This acquisition significantly expands Northmark's project footprint in Saskatchewan to approximately 60,428 hectares across 98 mineral claims, including the existing 59 claims of the Knife Lake Copper Project.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "In a separate development, Northmark has entered into a digital marketing services agreement with Connect 4 Marketing Ltd. (\"Connect 4\"), effective December 22, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "Connect 4, a digital marketing firm based in Brossard, Québec, will provide social media engagement and account growth services for Northmark's X and LinkedIn platforms.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "Northmark's objective is to enhance shareholder value through strategic project acquisitions, advancement, and new discoveries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These shares are subject to a four-month-and-one-day statutory hold period, expiring April 22, 2027, in line with securities laws and Exchange policies.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "No finder's fees were paid, and the Properties are not subject to any royalties or future payments or work commitments under the agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The acquisition was executed under a mineral property acquisition agreement signed on November 23, 2026, with two unrelated vendors.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "The agreement spans four months, beginning January 4, 2027, with Northmark paying Connect 4 US$1,200 plus applicable taxes per month, totaling US$4,800 plus taxes.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "Connect 4 operates at arm's length from Northmark, and its principals hold no direct or indirect interest in the Company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "It holds an option for a 100% interest in the Knife Lake Copper Project, comprising 59 mineral claims totaling approximately 37,220 hectares in east-central Saskatchewan.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     },
+     {
+      "text": "The combined Saskatchewan portfolio now covers approximately 60,428 hectares across 98 claims.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/northmark-metals-closes-acquisition-of-four-saskatchewan-properties-totalling-approximately-23-208-hectares/article_5f720171-89f2-51b3-9d23-ad093a2e026c.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "63757ad87657",
    "title": "Space-Eyes also signs definitive agreement to acquire full ownership of Navy engineering services provider KMS Solutions",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
@@ -7569,211 +8973,250 @@
    "archived": false
   },
   {
-   "id": "d265c66d87ee",
-   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-   "primary_source": "SEC EDGAR",
+   "id": "ff6666d17c5c",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "primary_source": "CNBC",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-22T11:04:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
+   "date": "2026-12-22T12:07:00Z",
+   "first_seen": "2026-12-21T21:05:55Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
    "news_count": 2,
-   "has_sec": true,
+   "has_sec": false,
    "figures": [
-    "$6.75 Billion"
+    "$993 million"
    ],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
+     "name": "CNBC",
+     "domain": "cnbc.com",
      "tier": "news",
      "label": "News",
-     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-     "published": "2026-12-21T05:05:00Z"
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "published": "2026-12-21T21:05:55Z"
     },
     {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
-     "label": "Trade press",
-     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
-     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
-     "published": "2026-12-22T11:04:00Z"
+     "label": "News",
+     "title": "Cars.com Agrees to $993 Million Acquisition by Capital One",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CARS/pressreleases/9400740/carscom-agrees-to-993-million-acquisition-by-capital-one/",
+     "published": "2026-12-22T12:07:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
-    "name": "Trane Technologies",
+    "name": "Capital One",
     "role": "Acquirer / buyer",
-    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
     "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
     "country": "United States",
     "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
+     "Financial Services"
     ]
    },
    "target": {
-    "name": "Baltimore Aircoil Company",
+    "name": "Cars.com",
     "role": "Target / seller",
-    "description": "",
-    "description_source": "",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
+     "Financial Services"
     ]
    },
    "countries": [
-    "United States",
-    "Ireland"
+    "United States"
    ],
    "sectors": [
-    "Industrials & Manufacturing",
-    "Technology"
+    "Financial Services"
    ],
    "brief": {
     "plain": {
-     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
-     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "what": "Capital One has agreed to acquire Cars.com.",
+     "price": "Figures quoted in the sources: $993 million.",
      "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-    "overview_source": "SEC EDGAR",
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
     "stake": "",
     "numbers": [
      {
-      "label": "Purchase price",
-      "value": "$6.75 billion",
-      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "label": "Figure quoted in headlines",
+      "value": "$993 million",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.01 per share",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "964 shares",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
       "computed": false,
       "note": ""
      },
      {
       "label": "Expected close",
-      "value": "second quarter of 2027",
-      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
       "computed": false,
       "note": ""
      },
      {
       "label": "Advisers",
       "value": "Named in source quote",
-      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "3,500 employees",
-      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
       "computed": false,
       "note": ""
      }
     ],
     "terms": [
      {
-      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "text": "Common Stock, $0.01 par value per share",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
-      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "text": "Entry Into a Material Definitive Agreement.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ],
     "rationale": [
      {
-      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
-      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
-      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
-      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ],
     "next_steps": [
      {
-      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      }
     ],
     "details": [
      {
-      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
-      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
-      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
-      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      }
     ],
     "pages_read": [
      {
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "7345b39fd647",
@@ -8045,6 +9488,256 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dbeb7c3f8f55",
+   "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T10:42:00Z",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$230 Million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
+     "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+     "published": "2026-12-22T00:00:00Z"
+    },
+    {
+     "name": "Law360",
+     "domain": "law360.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Bass Berry, Benesch Advise On Arcline's $230M SIFCO Buy",
+     "url": "https://www.law360.com/articles/2570347/bass-berry-benesch-advise-on-arcline-s-230m-sifco-buy",
+     "published": "2026-12-22T10:42:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Arcline Investment Management for Approximately",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Sifco",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Arcline Investment Management for Approximately has completed its acquisition of Sifco.",
+     "price": "Figures quoted in the sources: $230 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$230 million",
+      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$32.34 per share, in cash",
+      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "90%",
+      "quote": "Under the terms of the agreement, SIFCO stockholders will receive $32.34 per share in cash, representing a premium of approximately 90% to SIFCO's 30-day VWAP of $17.02 as of December 18, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "32.34 shares",
+      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The transaction is expected to close by the end of March 2027, subject to the satisfaction of customary closing conditions, including approval by SIFCO stockholders and the receipt of required regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "The definitive proxy statement will be sent to the stockholders of the Company seeking their approval of the Transaction and other related matters.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Lincoln International LLC is serving as SIFCO's exclusive financial advisor and Benesch, Friedlander, Coplan & Aronoff LLP (\"Benesch\") is serving as legal advisor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The definitive agreement follows the comprehensive strategic alternatives review undertaken by SIFCO's Board of Directors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "The SIFCO Board has unanimously approved the agreement and recommends that SIFCO stockholders vote their shares to approve the transaction and adopt the merger agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "As per the terms of the deal, expected to close by the end of March 2027, SIFCO stockholders will receive $32.34 per share in cash.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This transaction marks an exciting milestone for SIFCO and is a testament to the dedication of our talented team and the exceptional business we have built together,\" said George Scherff, Chief Executive Officer of SIFCO.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Arcline's long-term investment philosophy, deep understanding of our end markets, and commitment to our growth make them an ideal partner for SIFCO's next chapter.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "With Arcline's support, we look forward to accelerating investment in our people and capabilities to deliver excellence for our customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "We are excited to partner with the SIFCO team to address growing customer demand through continued investment in their capacity, technology and talent.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "In consultation with management and its financial and legal advisors, the SIFCO Board considered a range of potential alternatives to ensure the Company is best positioned for continued success and to maximize stockholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "This transaction is not subject to any financing contingency.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "As such, they are \"forward-looking statements\" within the meaning of Section 27A of the Securities Act, and Section 21E of the Exchange Act, and are subject to the safe harbor created thereby under the Private Securities Litigation Reform Act of 1995.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "We have based these forward-looking statements on our current expectations, and these statements are subject to known and unknown risks, uncertainties and assumptions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "SIFCO will further strengthen our growing portfolio of casting and forging businesses, which includes American Casting Company and Thompson Aluminum Company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Silk and certain of his affiliated shareholders, who collectively own 805,969 shares of SIFCO common stock, have entered into a Voting Agreement (\"Voting Agreement\") under which they have agreed to vote their shares in favor of the transaction and against any competing proposal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "The Voting Agreement will terminate in certain circumstances, including upon termination of the agreement or a change in the SIFCO Board's recommendation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Arcline Investment Management is a private investment firm with over $30 billion in assets under management.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "text": "Google To Pay $1 Bln To Settle FTC Children's Privacy Charges; Agrees For AI-free Search",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
      }
     ]
    }
@@ -8762,12 +10455,12 @@
   {
    "id": "7e0811934c6a",
    "title": "DuPont Strengthens Healthcare Portfolio With Nelipak Acquisition",
-   "primary_url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
+   "primary_url": "https://uk.finance.yahoo.com/news/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
    "primary_source": "Yahoo Finance",
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-22T07:31:00Z",
-   "first_seen": "2026-12-22T04:44:00Z",
+   "first_seen": "2026-12-21T23:44:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -8781,8 +10474,8 @@
      "tier": "news",
      "label": "News",
      "title": "DuPont Strengthens Healthcare Portfolio With Nelipak Acquisition",
-     "url": "https://finance.yahoo.com/healthcare/articles/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
-     "published": "2026-12-22T04:44:00Z"
+     "url": "https://uk.finance.yahoo.com/news/dupont-strengthens-healthcare-portfolio-nelipak-124400335.html",
+     "published": "2026-12-21T23:44:00Z"
     },
     {
      "name": "Chemical Engineering",
@@ -8794,6 +10487,7 @@
      "published": "2026-12-22T07:31:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "DuPont",
     "role": "Acquirer / buyer",
@@ -8963,8 +10657,7 @@
       "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "0653667bc53d",
@@ -10008,256 +11701,6 @@
    "archived": false
   },
   {
-   "id": "dbeb7c3f8f55",
-   "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-22T05:37:00Z",
-   "first_seen": "2026-12-22T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$230 Million"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
-     "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-     "published": "2026-12-22T00:00:00Z"
-    },
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Arcline to Acquire Sifco Industries for $230M",
-     "url": "https://www.marketwatch.com/story/arcline-to-acquire-sifco-industries-for-230m-a52361ef",
-     "published": "2026-12-22T05:37:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Arcline Investment Management for Approximately",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Sifco",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Arcline Investment Management for Approximately has completed its acquisition of Sifco.",
-     "price": "Figures quoted in the sources: $230 Million.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
-    "overview_source": "RTTNews",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Enterprise value",
-      "value": "$230 million",
-      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$32.34 per share, in cash",
-      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Premium",
-      "value": "90%",
-      "quote": "Under the terms of the agreement, SIFCO stockholders will receive $32.34 per share in cash, representing a premium of approximately 90% to SIFCO's 30-day VWAP of $17.02 as of December 18, 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Tuesday, SIFCO Industries, Inc. (SIF) announced an agreement to be acquired by private investment firm Arcline Investment Management in an all-cash transaction with an enterprise value of approximately $230 million.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "32.34 shares",
-      "quote": "~ SIFCO Stockholders to Receive $32.34 Per Share in Cash ~",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "2027",
-      "quote": "The transaction is expected to close by the end of March 2027, subject to the satisfaction of customary closing conditions, including approval by SIFCO stockholders and the receipt of required regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "The definitive proxy statement will be sent to the stockholders of the Company seeking their approval of the Transaction and other related matters.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Lincoln International LLC is serving as SIFCO's exclusive financial advisor and Benesch, Friedlander, Coplan & Aronoff LLP (\"Benesch\") is serving as legal advisor.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The definitive agreement follows the comprehensive strategic alternatives review undertaken by SIFCO's Board of Directors.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "The SIFCO Board has unanimously approved the agreement and recommends that SIFCO stockholders vote their shares to approve the transaction and adopt the merger agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "As per the terms of the deal, expected to close by the end of March 2027, SIFCO stockholders will receive $32.34 per share in cash.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "This transaction marks an exciting milestone for SIFCO and is a testament to the dedication of our talented team and the exceptional business we have built together,\" said George Scherff, Chief Executive Officer of SIFCO.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Arcline's long-term investment philosophy, deep understanding of our end markets, and commitment to our growth make them an ideal partner for SIFCO's next chapter.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "With Arcline's support, we look forward to accelerating investment in our people and capabilities to deliver excellence for our customers.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "We are excited to partner with the SIFCO team to address growing customer demand through continued investment in their capacity, technology and talent.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "In consultation with management and its financial and legal advisors, the SIFCO Board considered a range of potential alternatives to ensure the Company is best positioned for continued success and to maximize stockholder value.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "This transaction is not subject to any financing contingency.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "As such, they are \"forward-looking statements\" within the meaning of Section 27A of the Securities Act, and Section 21E of the Exchange Act, and are subject to the safe harbor created thereby under the Private Securities Litigation Reform Act of 1995.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "We have based these forward-looking statements on our current expectations, and these statements are subject to known and unknown risks, uncertainties and assumptions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "SIFCO will further strengthen our growing portfolio of casting and forging businesses, which includes American Casting Company and Thompson Aluminum Company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Silk and certain of his affiliated shareholders, who collectively own 805,969 shares of SIFCO common stock, have entered into a Voting Agreement (\"Voting Agreement\") under which they have agreed to vote their shares in favor of the transaction and against any competing proposal.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "The Voting Agreement will terminate in certain circumstances, including upon termination of the agreement or a change in the SIFCO Board's recommendation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Arcline Investment Management is a private investment firm with over $30 billion in assets under management.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "text": "Google To Pay $1 Bln To Settle FTC Children's Privacy Charges; Agrees For AI-free Search",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/ex991jointpressrelease.htm"
-     },
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "d08396a81fdf",
    "title": "Bridge Green Upcycle acquires Ampersand Power Systems to advance energy storage with low-cost, domestically repurposed batteries",
    "primary_url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html",
@@ -10595,7 +12038,6 @@
      "published": "2026-12-22T05:16:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AAR",
     "role": "Acquirer / buyer",
@@ -10795,7 +12237,8 @@
       "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "6c18d49f8c4a",
@@ -10983,7 +12426,7 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -11011,10 +12454,11 @@
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Inventus",
     "role": "Acquirer / buyer",
@@ -11141,8 +12585,7 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "e7df75698ac9",
@@ -12333,252 +13776,6 @@
     ]
    },
    "archived": true
-  },
-  {
-   "id": "ff6666d17c5c",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "primary_source": "CNBC",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-21T21:05:55Z",
-   "first_seen": "2026-12-21T14:00:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$993 million"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to buy Cars.com for about $993 million",
-     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-     "published": "2026-12-21T21:05:55Z"
-    },
-    {
-     "name": "Associated Press",
-     "domain": "apnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-     "url": "https://apnews.com/article/capital-one-carscom-hartmann-1356d6a6bd8be5f0aa8f5f86f906f919",
-     "published": "2026-12-21T14:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Capital One",
-    "role": "Acquirer / buyer",
-    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
-    "country": "United States",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Cars.com",
-    "role": "Target / seller",
-    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Capital One has agreed to acquire Cars.com.",
-     "price": "Figures quoted in the sources: $993 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "overview_source": "CNBC",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$993 million",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$0.01 per share",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "964 shares",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The deal is expected to close in the first quarter of 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.01 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Entry Into a Material Definitive Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ]
-   }
   },
   {
    "id": "cdb868e5cfad",
@@ -14702,7 +15899,7 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -14715,6 +15912,15 @@
      "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
      "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/VOXR/pressreleases/9379397/vox-royalty-to-acquire-cash-flowing-australian-royalty-eighth-transaction-announced-in-2026/",
+     "published": "2026-12-21T06:00:00Z"
     },
     {
      "name": "Yahoo Finance",
@@ -16268,6 +17474,7 @@
      "published": "2026-12-17T16:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Serapha Bio",
     "role": "Acquirer / buyer",
@@ -16368,8 +17575,7 @@
       "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "0df1a2d1a9cf",
@@ -16731,7 +17937,6 @@
      "published": "2026-12-20T03:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Perion",
     "role": "Acquirer / buyer",
@@ -16880,7 +18085,8 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/perion-announces-next-steps-merger-110000783.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "aeb2ecdbe5c8",
@@ -19506,7 +20712,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "4097787b6daa",
@@ -25121,7 +26327,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8e5ed6d98df0",
