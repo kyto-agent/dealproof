@@ -27714,6 +27714,1279 @@
     ]
    },
    "_v": 13
+  },
+  "8fd42229bafe": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: SEBI plans automatic trading curbs for employees ahead of mergers, fundraises and probes",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/sebi-plans-automatic-trading-curbs-for-employees-ahead-of-mergers-fundraises-and-probes-20060518.htm"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-trading-restrictions-ahead-of-mergers-acquisitions-fundraising/article71853024.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "220101b26014": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "United Kingdom",
+    "Japan"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Imperial Brands board 'minded' to back £30bn takeover bid",
+     "price": "Figures quoted in the sources: £30bn · $38.5 billion.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Imperial Brands: Tobacco firm to leave UK stock market after £30bn takeover offer - BBC News",
+    "overview_source": "BBC News",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£30bn",
+      "quote": "",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$38.5 billion",
+      "quote": "",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "£40 per share",
+      "quote": "The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "40 shares",
+      "quote": "The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+     },
+     {
+      "text": "The merger is aimed at creating a bigger company that is better able to compete as smoking rates fall in many countries and tobacco firms focus on alternatives like vapes and nicotine pouches.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b"
+     },
+     {
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "583f57cc4920": {
+   "acquirer": {
+    "name": "Chalet Hotels",
+    "role": "Acquirer / buyer",
+    "description": "The company currently operates 11 hotels and resorts (3,389 keys) across brands such as JW Marriott, The Westin, Marriott and Novotel.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "Six Senses Vana in Dehradun",
+    "role": "Target / seller",
+    "description": "Six Senses Vana offers programmes drawing on Ayurveda, Tibetan medicine, yoga and natural therapies, alongside guided nutrition, wellness consultations and daily treatments.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Chalet Hotels has agreed to acquire Six Senses Vana in Dehradun.",
+     "price": "Figures quoted in the sources: ₹479 crore · ₹1,779 crore. Stake covered: 70% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The proposed acquisition of the 86-key wellness retreat in Dehradun marks Chalet Hotels' entry into ultra-luxury wellness hospitality and its first association with InterContinental Hotels Group",
+    "overview_source": "Business Standard",
+    "stake": "70% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹479 crore",
+      "quote": "",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹1,779 crore",
+      "quote": "Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "11 hotels",
+      "quote": "The company currently operates 11 hotels and resorts (3,389 keys) across brands such as JW Marriott, The Westin, Marriott and Novotel.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Chalet Hotels Limited, part of K Raheja Corp, on Thursday announced the execution of binding agreements to acquire Six Senses Vana, an 86-key ultra-luxury wellness retreat in Dehradun, for Rs 479 crore, marking its entry into the specialised wellness hospitality segment.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html"
+     },
+     {
+      "text": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html"
+     },
+     {
+      "text": "Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     },
+     {
+      "text": "Reliance Industries, led by Mukesh Ambani, has acquired a 50.94 per cent stake in Network18 Media & Investments for ₹1,779.31 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "He added that the acquisition of the established Vana brand would provide opportunities to build on its existing brand equity and unlock long-term value.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html"
+     },
+     {
+      "text": "The transaction is part of Chalet Hotels' strategy to expand its presence in the luxury and upper-upscale hospitality segments through assets with strong market positioning and long-term growth potential.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html"
+     },
+     {
+      "text": "The six promoter entities that offloaded their holdings were Adventure Marketing Pvt Ltd, Colorful Media Pvt Ltd, RB Media Holdings Pvt Ltd, RRB Mediasoft Pvt Ltd, RB Mediasoft Pvt Ltd, and Watermark Infratech Pvt Ltd.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Operational since 2014 and part of the Six Senses portfolio since January 2023, the property is spread across 18.1 acres in the foothills of the Himalayas and has 86 keys.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html"
+     },
+     {
+      "text": "The transaction involved the transfer of 78.55 crore shares at ₹22.65 apiece, with Network18 shares closing higher on Wednesday",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "2e06c6e611dc": {
+   "acquirer": {
+    "name": "Ares",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "XPLR Infrastructure's public units",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ares has agreed to acquire XPLR Infrastructure's public units.",
+     "price": "Figures quoted in the sources: $300,000, · $1 billion · $11.00.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Ares Management (ARES) on Thursday announced an acquisition of the clean energy infrastructure company XPLR Infrastructure (XIFR).",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$300,000,",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11.00",
+      "quote": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "10,000 shares of DTST common stock issuable within 30 days after the 90-day anniversary of closing, without a performance condition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Closing conditions may not be satisfied or waived, the APA may be terminated, and actual contingent payments may be lower than the stated maximum or may not be earned.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$200,000",
+      "quote": "Up to $1 million in cash and 250,000 shares of DTST common stock based on twelve-month revenue and net income benchmarks, plus up to $200,000 in cash and 75,000 additional shares for performance above the specified targets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "On December 17, 2026, Infinite Group, Inc. (\"IG\") and its wholly owned subsidiary, Nodeware, Inc. (together with IG, the \"Sellers\"), entered into an Asset Purchase Agreement (the \"APA\") with Data Storage Corporation (\"DTST\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Under the APA, DTST or a wholly owned subsidiary will acquire substantially all of the assets of the Sellers' Nodeware vulnerability-management and related cybersecurity services business (the \"Business\") and assume certain specified liabilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The consideration under the APA includes:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "DTST also committed $1 million in working and growth capital for the Business following closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consideration is subject to the applicable thresholds, conditions, adjustments, setoff rights and share issuance limits in the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The Sellers are also subject to five-year post-closing noncompetition and nonsolicitation covenants.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Subject to the terms of the APA, DTST or IG may terminate the APA if closing has not occurred on or before February 15, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Approval by IG's stockholders is not a condition to closing under the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Up to $1 million in cash based on six-month sales and net income benchmarks, with a potential twelve-month true-up.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The maximum stated consideration is $2.2 million in cash, inclusive of the closing credit and before any cash paid in lieu of shares, and 335,000 shares of DTST common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Asset Purchase Agreement dated December 17, 2026 among Data Storage Corporation, Infinite Group, Inc. and Nodeware, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Regulation S-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "6f5fcefe489e": {
+   "acquirer": {
+    "name": "Alpha Modus Plans",
+    "role": "Acquirer / buyer",
+    "description": "Alpha Modus Holdings, Inc. (NASDAQ: AMOD) is a vertical AI company focused on real-time, in-store shopper engagement and attribution.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Majority Equity Stake In CycleX",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Alpha Modus Plans has agreed to acquire Majority Equity Stake In CycleX.",
+     "price": "Figures quoted in the sources: $20 M. Stake covered: Majority Equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Thursday, Alpha Modus Holdings, Inc. (AMOD) announced its plans to acquire 51 percent controlling equity stake in CycleX, a Real-World Asset issuance and trading infrastructure provider, for a purchase price of $20 million.",
+    "overview_source": "RTTNews",
+    "stake": "Majority Equity",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$20 million",
+      "quote": "Thursday, Alpha Modus Holdings, Inc. (AMOD) announced its plans to acquire 51 percent controlling equity stake in CycleX, a Real-World Asset issuance and trading infrastructure provider, for a purchase price of $20 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The proposed transaction is subject to customary closing conditions, including internal approvals by both parties, applicable regulatory filings and equity transfer procedures.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Following the acquisition, CycleX will become a consolidated subsidiary of Alpha Modus, whereas existing shareholders will retain a minority equity stake and continue to participate in the platform's day-to-day operations and institutional business development.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx"
+     },
+     {
+      "text": "Existing shareholders will retain a 49% equity stake and continue to participate in the platform's day-to-day operations and institutional business development.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     },
+     {
+      "text": "Strategic Rationale: Aligning a U.S. Public Company Capital Platform with Multi-Jurisdictional RWA InfrastructureThe proposed controlling stake acquisition is designed to combine the corporate governance and disclosure framework of a publicly listed company with CycleX's tokenization architecture, cross-border compliance credentials and global liquidity network:",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Meanwhile, specific payment schedule, milestone conditions and closing timeline will be set forth in separate written agreements.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx"
+     },
+     {
+      "text": "The transaction will be funded primarily through Alpha Modus' own funds; The specific payment schedule, milestone conditions and closing timeline will be set forth in separate written agreements.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     },
+     {
+      "text": "Market Validation: CycleX reports cumulative transaction volume of US$230 million and platform assets under management (AUM) of US$800 million.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     },
+     {
+      "text": "Wenlong Tong, Chief Executive Officer of Alpha Modus, commented: \"This proposed acquisition of CycleX marks a major milestone for our RWA strategy.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "A spokesperson for CycleX commented: \"We are excited to enter this partnership with Alpha Modus and welcome them as our controlling shareholder.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     },
+     {
+      "text": "The founding shareholder team will continue working alongside Alpha Modus to upgrade our product suite, expand institutional partnerships and roll out RWA offerings across global markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The deal will be funded mainly through the company's own funds.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "9c962c56e904": {
+   "acquirer": {
+    "name": "Cipher Pharma (CPH.TO)",
+    "role": "Acquirer / buyer",
+    "description": "Cipher Pharmaceuticals (TSX: CPH) (OTCQX: CPHRF) is a specialty pharmaceutical company with a robust and diversified portfolio of commercial and early to late-stage products. Cipher acquires products that fulfill unmet medical needs, manages the required clinical development and regulatory approval process, and currently markets those products directly or indirectly in Canada, the U.S., and South America. Mintz LLP acted as advisors to Cipher. For more information, visit www.cipherpharma.com This news release includes",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Rights To Acne Drug Azelex From Almirall",
+    "role": "Target / seller",
+    "description": "Azelex is a topical medication for mild-to-moderate inflammatory acne.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cipher Pharma (CPH.TO) has agreed to acquire Rights To Acne Drug Azelex From Almirall.",
+     "price": "Figures quoted in the sources: $30 Million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$30 Million",
+      "quote": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Under the transaction terms, Cipher paid $30 million in cash plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and $15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "MISSISSAUGA, ON, Dec. 23, 2026 /CNW/ -- Cipher Pharmaceuticals Inc. (TSX: CPH) (OTCQX: CPHRF) (\"Cipher\" or the \"Company\") announces the signing of a definitive asset purchase agreement with Almirall, LLC (\"Almirall\") and the closing of the acquisition of the product rights for Azelex® (azelaic acid cream) (\"Azelex®\") in the United States (\"U.S.\"), for US$30.0 million plus the cost of saleable inventory.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Cipher plans to integrate Azelex into its U.S. operations based out of Carmel, Indiana, and will utilise its commercial infrastructure to continue the marketing and distribution of Azelex.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Our acquisition of Azelex is a natural fit with our dermatology-focused strategy and more specifically builds upon our acne-focused portfolio \" said Craig Mull, Interim CEO of Cipher.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher plans to integrate Azelex® into its U.S. operations based out of Carmel, Indiana, and will utilize its established commercial infrastructure to continue the marketing and distribution of Azelex®.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     },
+     {
+      "text": "Cipher acquires products that fulfill unmet medical needs, manages the required clinical development and regulatory approval process, and currently markets those products directly or indirectly in Canada, the U.S., and South America.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "CPH.TO has traded between C$12.76 and C$20.56 over the past 52 weeks.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher (CPH.TO) Wins Health Canada Approval For Natroba In Head Lice, Scabies",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher paid US$30.0 million in cash, plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and US$15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     },
+     {
+      "text": "Cipher Pharmaceuticals (TSX: CPH) (OTCQX: CPHRF) is a specialty pharmaceutical company with a robust and diversified portfolio of commercial and early to late-stage products.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "65301f586095": {
+   "acquirer": {
+    "name": "Dynamite Blockchain",
+    "role": "Acquirer / buyer",
+    "description": "We believe that AI and blockchain represent two complementary areas of technological development, and our investment in SUBT3RRA provides our shareholders with early-stage exposure to AI infrastructure while we continue to execute on our core strategy,\" stated Akshay Sood, Chief Executive Officer of Dynamite.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Center",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Dynamite Blockchain has completed its acquisition of Center.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 10% equity.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "10% equity",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "C$0.05 per share",
+      "quote": "Pursuant to the Agreement, Dynamite acquired all of the issued and outstanding shares of SUBT3RRA AI - International Data-Center Holdings Corp., which holds 10% of SUBT3RRA's issued and outstanding common shares, in exchange for 140,000,000 common shares of Dynamite (the \"Consideration Shares\"), issued at a deemed price of C$0.05 per share, for aggregate deemed consideration of C$7,000,000.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "Pursuant to the Agreement, Dynamite acquired all of the issued and outstanding shares of SUBT3RRA AI - International Data-Center Holdings Corp., which holds 10% of SUBT3RRA's issued and outstanding common shares, in exchange for 140,000,000 common shares of Dynamite (the \"Consideration Shares\"), issued at a deemed price of C$0.05 per share, for aggregate deemed consideration of C$7,000,000.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "10% equity",
+      "quote": "VANCOUVER, BC / ACCESS Newswire / December 24, 2026 / Dynamite Blockchain Corp. (the \"Company\" or \"Dynamite\") (CSE:KAS)(OTC PINK:CRYBF)(FRA:EVB) is pleased to announce that, effective December 23, 2026, it has completed its previously announced acquisition (the \"Acquisition\") of a 10% equity interest in SUBT3RRA AI Data Centers Inc. (\"SUBT3RRA\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$67.5 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": true,
+      "note": "DealProof calculation: $6.75 billion quoted for a 10% stake, divided by 10% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The Acquisition was carried out pursuant to the terms of a definitive arm's length share purchase agreement dated December 14, 2026 (the \"Agreement\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     },
+     {
+      "text": "All Consideration Shares were issued at closing, of which 14,000,000 were delivered to the vendors and the remaining 126,000,000 are held in escrow by the Company pursuant to a pooling agreement entered into between Dynamite and the vendors, to be released only upon the achievement of defined performance milestones within 36 months following closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Dynamite continues to execute its Blockchain Ecosystem Strategy, which is designed to build long-term shareholder value through three core divisions: Holdings, Products and Services.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     },
+     {
+      "text": "The Agreement also provides Dynamite with a pro rata participation right in future SUBT3RRA equity financings, subject to the terms of the Agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     },
+     {
+      "text": "By structuring the Acquisition so that 90% of the Consideration Shares are subject to performance-based release conditions, we have aligned the release of consideration with SUBT3RRA's progress in executing on its development objectives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The Acquisition represents a strategic expansion of the Company's Holdings Division, adding early-stage exposure to AI infrastructure alongside its existing portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     },
+     {
+      "text": "Through its 10% equity interest in SUBT3RRA, Dynamite has secured a minority position in the proposed AI infrastructure platform, with the potential to benefit from SUBT3RRA's development and growth without assuming responsibility for the development, construction or operation of its data centres.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d3defacb7852": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Deadline Into 2027",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Deadline Into 2027 is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $112 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Kustom Entertainment extends its $112 million TFL acquisition deadline to January 22 as SEC filings detail ongoing financing efforts.",
+    "overview_source": "TicketNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$112 million",
+      "quote": "Kustom Entertainment's proposed $112 million acquisition of ticketing technology and distribution company TFL remains pending after the parties agreed to a second extension of the purchase agreement, giving the TicketSmarter owner until January 22, 2027, to complete the transaction before either eligible party can exercise its contractual termination right.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stock portion",
+      "value": "$22.4 million",
+      "quote": "The acquisition agreement calls for $89.6 million in cash and $22.4 million in stock consideration, including $11.2 million in shares contingent upon meeting post-closing financial performance targets.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Stock",
+      "quote": "The acquisition agreement calls for $89.6 million in cash and $22.4 million in stock consideration, including $11.2 million in shares contingent upon meeting post-closing financial performance targets.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "Separately, Kustom disclosed on December 18 that it had received $900,000 through a related-party financing arrangement with Raider Resources LLC, a company indirectly owned by Kustom Chief Financial Officer Thomas Heckman.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "With the agreement now extended into January, Kustom has additional time to pursue that strategy, though sufficient financing and the satisfaction of other outstanding closing conditions remain necessary to complete the transaction.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Kustom Entertainment's proposed $112 million acquisition of ticketing technology and distribution company TFL remains pending after the parties agreed to a second extension of the purchase agreement, giving the TicketSmarter owner until January 22, 2027, to complete the transaction before either eligible party can exercise its contractual termination right.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition would substantially expand Kustom's presence across the ticketing industry, furthering its previously outlined strategy of integrating primary ticketing, resale, wholesale distribution and live-event production.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Kustom has also agreed to repay up to $35 million of TFL's outstanding indebtedness at closing.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/"
+     },
+     {
+      "text": "Kustom specifically identified the need for greater flexibility in arranging acquisition-related financing as the reason for entering into the agreement.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/"
+     },
+     {
+      "text": "The promissory note carries a face value of $1 million, an annual interest rate of 10% and a maturity date of December 15, 2027.",
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "TicketNews",
+      "url": "https://www.ticketnews.com/2026/12/kustom-entertainment-tfl-acquisition-deadline-extension/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "3fec3c5ab030": {
+   "acquirer": {
+    "name": "Arcline-Backed Continental Aerospace Technologies",
+    "role": "Acquirer / buyer",
+    "description": "About Continental Aerospace TechnologiesFounded in 1905 and headquartered in Mobile, Alabama, Continental Aerospace Technologies is a global leader in general aviation piston engines.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "AeroTec Engines Ltd",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Arcline-Backed Continental Aerospace Technologies has agreed to acquire AeroTec Engines Ltd.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Continental Aerospace Technologies (\"Continental\") today announced the acquisition of AeroTec Engines Ltd. (\"AeroTec\" or the \"Company\"). Continental was acquired by Arcline Investment Management (\"Arcline\") earlier this year, returning the Mobile, Alabama-based engine manufacturer to American ownership.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "Continental was acquired by Arcline Investment Management (\"Arcline\") earlier this year, returning the Mobile, Alabama-based engine manufacturer to American ownership.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Founded in 1996 and located in Beaver Bank, Nova Scotia, AeroTec is one of North America's premier piston engine overhaul shops serving the general aviation market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     },
+     {
+      "text": "AeroTec's established reputation and global reach reflect its longstanding commitment to safety, precision and exceptional customer service.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     },
+     {
+      "text": "Keith Chatten, CEO of Continental, said, \"With AeroTec, we extend our growing aftermarket service network coverage into Canada and the Northeastern United States, bringing world-class overhaul capability closer to piston aircraft owners and operators across the region.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     },
+     {
+      "text": "Jason Crowell, owner of AeroTec Engines, said, \"Since founding AeroTec Engines in 1996, I have had the privilege of building the company into an internationally recognized aircraft engine overhaul business serving customers around the world.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Jason, Joy, Phil and their team have built a business known for quality and dependability, values Continental shares, and we look forward to investing in their outstanding people and facility as part of the Continental family.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     },
+     {
+      "text": "About Continental Aerospace TechnologiesFounded in 1905 and headquartered in Mobile, Alabama, Continental Aerospace Technologies is a global leader in general aviation piston engines.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     },
+     {
+      "text": "About Arcline Investment ManagementArcline Investment Management is a private investment firm with over $30 billion in assets under management.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arcline-backed-continental-aerospace-technologies-153000161.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "e84f0b057dac": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Targets",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Targets is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/seven-i-scoping-out-multiple-us-acquisition-targets-ceo-says"
+     },
+     {
+      "text": "Seven & i Holdings Co. is in talks with several potential acquisition targets in the US as the Japanese convenience-store operator looks to expand its North American footprint, Chief Executive Officer Stephen Dacus said.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/seven-i-scoping-out-multiple-us-acquisition-targets-ceo-says"
+     },
+     {
+      "text": "Seven & I Holdings is in talks with several potential acquisition targets in the U.S. as the Japanese convenience-store operator looks to expand its North American footprint, CEO Stephen Dacus said.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/24/companies/seven-i-ceo-us-acquisition/"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/seven-i-scoping-out-multiple-us-acquisition-targets-ceo-says"
+     },
+     {
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/24/companies/seven-i-ceo-us-acquisition/"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
