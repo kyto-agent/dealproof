@@ -26886,6 +26886,834 @@
     ]
    },
    "_v": 13
+  },
+  "75fe77647635": {
+   "acquirer": {
+    "name": "EssilorLuxottica",
+    "role": "Acquirer / buyer",
+    "description": "EssilorLuxottica said the transaction builds on its existing presence in North America and its established commercial relationship with New Look Vision Group, to which it already supplies products.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Italy",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "New Look Vision Group",
+    "role": "Target / seller",
+    "description": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Netherlands",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Netherlands"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "EssilorLuxottica has agreed to acquire New Look Vision Group.",
+     "price": "Figures quoted in the sources: €380 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 storesView on euronews",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "€380 million",
+      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "2018",
+      "quote": "The merger was completed on 1 October 2018 with the creation of EssilorLuxottica, a company under French law based in Charenton-le-Pont, in the Paris metropolitan area, and listed on the Paris stock exchange.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction is expected to close in the second half of 2027, subject to customary closing conditions.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€380 million",
+      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On the shareholder side, Delfin is the main shareholder with a 32.4 per cent stake, while the remaining capital is held mainly by institutional investors and the market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Eyewear maker EssilorLuxottica Société anonyme (ESLOY.PK,EL.PA,ESL.DE) announced on Thursday that it has signed an agreement to acquire New Look Vision Group, a Canadian vision care provider and optical retailer operating nearly 500 stores across North America.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The eyewear giant EssilorLuxottica is strengthening its presence in North America with the acquisition of New Look Vision Group, one of the main Canadian players in eye care and eyewear retailing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The transaction expands EssilorLuxottica's distribution network in a strategic market and strengthens its model of vertical integration, which includes the production of lenses and frames, brand development and direct sales to consumers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Completion of the transaction is expected in the second half of 2027, subject to customary market conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The Canadian acquisition is therefore part of a strategy aimed at strengthening control over the entire eyewear supply chain, from design to production, from vision technologies through to retail sales.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The deal, announced on 24 December, concerns a company that operates almost 500 outlets across Canada and the United States, under banners ranging from traditional opticians to the luxury segment.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The story of EssilorLuxottica is that of the merger of two major European groups: the French Essilor, specialised in the production of ophthalmic lenses, and the Italian Luxottica, founded in 1961 in Agordo, in the province of Belluno, by Leonardo Del Vecchio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "New Look Vision Group operates under several brands, including New Look Eyewear, Vogue Optical, IRIS The Visual Group, Greiche & Scaff and Robert Marc NYC.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     },
+     {
+      "text": "Shares of EssilorLuxottica closed Wednesday's trading 0.47% higher at 158.75 euros on XETRA.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d3340963fbe5": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "China"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Imperial Tobacco Rebuffs Three Takeover Bids From Altria & Japan Tobacco",
+     "price": "Figures quoted in the sources: £30bn · $38 b · $38.6 Billion · £30.2 bn.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "Santa rally drives London stock market towards record high; Imperial Brands 'minded to recommend' £30bn takeover offer - business live | Business | The Guardian Skip to main contentSkip to navigation",
+    "overview_source": "The Guardian",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "£30bn",
+      "quote": "",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$38 b",
+      "quote": "",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$38.6 Billion",
+      "quote": "",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "£40 per share, in cash",
+      "quote": "Imperial ​Brands, whose ‌brands include Davidoff cigarettes and Blu vapes, said it ​had considered the latest bid - worth £40 per share in cash ‌and £1.70 per share in potential dividends - with its advisers and engaged with shareholders.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "40 shares",
+      "quote": "Imperial ​Brands, whose ‌brands include Davidoff cigarettes and Blu vapes, said it ​had considered the latest bid - worth £40 per share in cash ‌and £1.70 per share in potential dividends - with its advisers and engaged with shareholders.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The FTSE 100 share index has gained 33 points, or 0.3%, to 10,940 - on track for a two-week closing high, and heading towards its record high of 11,025 points set earlier this month.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+     },
+     {
+      "text": "Shares in Imperial Brands have jumped 5% at the start of trading, to £38.37 each, as traders react to the news that the company would be 'minded to recommend' an offer at £40 each.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "41de5c870881": {
+   "acquirer": {
+    "name": "Edelweiss Rental Yield Plus Fund",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Bengaluru office asset",
+    "role": "Target / seller",
+    "description": "Located off ITPL Main Road in Whitefield, Tablespace Towers is a Grade A+ commercial office asset spanning approximately 5.53 lakh sq ft of gross leasable area (GLA).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Edelweiss Rental Yield Plus Fund has agreed to acquire Bengaluru office asset.",
+     "price": "Figures quoted in the sources: ₹700 crore · Rs 700 cr.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Edelweiss Alternatives' Rental Yield Plus acquired Bengaluru's Tablespace Towers for ₹700 crore, expanding its commercial real estate portfolio.",
+    "overview_source": "CNBC-TV18",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 700 cr",
+      "quote": "",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "₹700 crore",
+      "quote": "Edelweiss Alternatives' commercial real estate fund, Rental Yield Plus (RYP), has acquired Tablespace Towers, a Grade A+ office property in Bengaluru, from Hillhouse Investments at an enterprise value of around ₹700 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Edelweiss Alternatives' Rental Yield Plus Fund has acquired Tablespace Towers, a commercial office asset spread across 5.53 lakh sq ft in Bengaluru's Whitefield, from Hillhouse Investments at an enterprise value of approximately ₹700 crore.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "Representative AI imageNEW DELHI: Edelweiss Alternatives' flagship commercial real estate fund, Rental Yield Plus (RYP), has acquired Tablespace Towers in Bengaluru from Hillhouse Investments at an enterprise value of approximately ₹700 crore.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "The transaction translates into an enterprise value of approximately ₹12,658 per sq ft of gross leasable area.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Edelweiss Alternatives' Rental Yield Plus acquired Bengaluru's Tablespace Towers for ₹700 crore, expanding its commercial real estate portfolio.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "The transaction was executed by Alta Capital, the operating partner for Hillhouse's real asset strategy in India, according to a company statement dated December 23.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Located off ITPL Main Road in Whitefield, one of Bengaluru's established commercial office markets, Tablespace Towers has a gross leasable area of approximately 5.53 lakh square feet.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Edelweiss Alternatives' commercial real estate strategy",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The acquisition takes RYP's commercial real estate portfolio to around 65 lakh square feet.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "EAAA India Alternatives, which operates Edelweiss Alternatives, reported fee-paying assets under management (FPAUM) of ₹49,164 crore as of September 30, 2026.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Its commercial real estate, infrastructure yield and special situations strategies together accounted for 85% of its FPAUM.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "ALSO READ | HDFC AMC's maiden private credit fund raises over ₹1,800 crore, exceeds target by 20%",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "HDFC AMC's maiden private credit fund raises over ₹1,800 crore, exceeds target by 20%",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Healthcare PE fund records first exit at nearly 4x multiple, targets $250 million for new fund",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "3ed242c766b0": {
+   "acquirer": {
+    "name": "Cipher Pharmaceuticals",
+    "role": "Acquirer / buyer",
+    "description": "Cipher Pharmaceuticals (TSX: CPH) (OTCQX: CPHRF) is a specialty pharmaceutical company with a robust and diversified portfolio of commercial and early to late-stage products. Cipher acquires products that fulfill unmet medical needs, manages the required clinical development and regulatory approval process, and currently markets those products directly or indirectly in Canada, the U.S., and South America. Mintz LLP acted as advisors to Cipher. For more information, visit www.cipherpharma.com This news release includes",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Rights to Acne-Treatment Product",
+    "role": "Target / seller",
+    "description": "Azelex is a topical medication for mild-to-moderate inflammatory acne.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cipher Pharmaceuticals has agreed to acquire Rights to Acne-Treatment Product.",
+     "price": "Figures quoted in the sources: $30M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$30M",
+      "quote": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Under the transaction terms, Cipher paid $30 million in cash plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and $15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "MISSISSAUGA, ON, Dec. 23, 2026 /CNW/ -- Cipher Pharmaceuticals Inc. (TSX: CPH) (OTCQX: CPHRF) (\"Cipher\" or the \"Company\") announces the signing of a definitive asset purchase agreement with Almirall, LLC (\"Almirall\") and the closing of the acquisition of the product rights for Azelex® (azelaic acid cream) (\"Azelex®\") in the United States (\"U.S.\"), for US$30.0 million plus the cost of saleable inventory.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Cipher plans to integrate Azelex into its U.S. operations based out of Carmel, Indiana, and will utilise its commercial infrastructure to continue the marketing and distribution of Azelex.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Our acquisition of Azelex is a natural fit with our dermatology-focused strategy and more specifically builds upon our acne-focused portfolio \" said Craig Mull, Interim CEO of Cipher.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher plans to integrate Azelex® into its U.S. operations based out of Carmel, Indiana, and will utilize its established commercial infrastructure to continue the marketing and distribution of Azelex®.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     },
+     {
+      "text": "Cipher acquires products that fulfill unmet medical needs, manages the required clinical development and regulatory approval process, and currently markets those products directly or indirectly in Canada, the U.S., and South America.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Cipher (CPH.TO) Wins Health Canada Approval For Natroba In Head Lice, Scabies",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher paid US$30.0 million in cash, plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and US$15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     },
+     {
+      "text": "Cipher Pharmaceuticals (TSX: CPH) (OTCQX: CPHRF) is a specialty pharmaceutical company with a robust and diversified portfolio of commercial and early to late-stage products.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "1aa559c2e468": {
+   "acquirer": {
+    "name": "Chalet Hotels",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "Six Senses Vana",
+    "role": "Target / seller",
+    "description": "Operational since 2014 and part of the Six Senses portfolio since January 2023, Six Senses Vana is an established 86-key ultra-luxury wellness retreat spread across 18.1 acres in the foothills of the Himalayas.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Chalet Hotels has agreed to acquire Six Senses Vana.",
+     "price": "Figures quoted in the sources: Rs 479 crore · ₹1,779 crore. Stake covered: 50.94% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "RIL acquires 50.94% stake in Network18 from six promoters for ₹1,779 crore, restructuring promoter shareholding and boosting Network18 shares.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "50.94% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 479 crore",
+      "quote": "Chalet Hotels Acquisition Of Six Senses Vana: Chalet Hotels to Acquire Six Senses Vana in Dehradun for Rs 479 Crore, ETHospitalityWorld",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹1,779 crore",
+      "quote": "Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Chalet Hotels Acquisition Of Six Senses Vana: Chalet Hotels to Acquire Six Senses Vana in Dehradun for Rs 479 Crore, ETHospitalityWorld",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     },
+     {
+      "text": "Reliance Industries, led by Mukesh Ambani, has acquired a 50.94 per cent stake in Network18 Media & Investments for ₹1,779.31 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     },
+     {
+      "text": "Reliance Industries Ltd (RIL) on Wednesday acquired a 50.94 per cent stake in Network18 Media & Investments from six other promoter entities for Rs 1,779 crore, completing a restructuring of promoter shareholding.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction aligns with Chalet's strategy of expanding its presence in the luxury and upper-upscale hospitality segments through assets with strong market positioning and long-term growth potential.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "Our first association with IHG through the Six Senses brand also marks an important milestone for Chalet.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "As we continue to expand our portfolio across business and leisure destinations, acquisitions such as Vana allow us to deepen our presence in the luxury segment while adding new dimensions to our growth journey.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "The acquisition of the established Vana brand also presents opportunities to build upon its strong brand equity and unlock long-term value.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Chalet Hotels Limited (Chalet), part of K Raheja Corp, announced the execution of binding documents for the acquisition of Six Senses Vana, Dehradun, for Rs 479 crore, subject to agreed adjustments and the fulfilment of conditions precedent.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     }
+    ],
+    "details": [
+     {
+      "text": "Six Senses Vana brings an established ultra-luxury, programme-led wellness offering to Chalet's leisure portfolio, through its expert-led programmes, highly personalised service and strong sense of place, said a release.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "Operational since 2014 and part of the Six Senses portfolio since January 2023, Six Senses Vana is an established 86-key ultra-luxury wellness retreat spread across 18.1 acres in the foothills of the Himalayas.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "The transaction involved the transfer of 78.55 crore shares at ₹22.65 apiece, with Network18 shares closing higher on Wednesday",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "017be4e204a5": {
+   "acquirer": {
+    "name": "Boroo",
+    "role": "Acquirer / buyer",
+    "description": "Closing is not the finish line for Boroo; it is the start of our work.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Victoria Gold Corp",
+    "role": "Target / seller",
+    "description": "Victoria's principal asset is the Eagle Gold Mine (the \"Eagle Gold Mine\"), located in the traditional territory of the First Nation of Na-Cho Nyäk Dun (\"FNNND\") in Yukon, Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Boroo has completed its acquisition of Victoria Gold Corp.",
+     "price": "Figures quoted in the sources: $140 million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Up to $140 million in consideration for the purchase of Victoria;",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$140 million",
+      "quote": "Up to $140 million in consideration for the purchase of Victoria;",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "ATB Cormark Capital Markets and PWDR Capital Advisors are acting as financial advisors to Boroo, Davies Ward Phillips & Vineberg LLP is acting as Canadian legal counsel, and Davidson & Company LLP is serving as tax advisor to Boroo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Completion of the acquisition begins Boroo's ownership and stewardship of the Eagle Gold Mine",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Under the RVO, all of Victoria's existing equity was redeemed for no consideration and Victoria issued new shares to Gatsuurt.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "As of the closing of the Transaction, Victoria emerged from the receivership proceedings under Boroo's ownership.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Boroo's Chief Executive Officer Mr. Dulguun Erdenebaatar said, \"Today Boroo takes ownership of the Eagle Gold Mine and with it the responsibility to remediate the site and bring the mine back into production safely and responsibly.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Over time, the portfolio offers significant growth opportunities that can build on the presence Boroo is establishing in the territory.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Dublin Gulch offers a potential avenue to new Canadian tungsten supply and Boroo intends to explore this opportunity further.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Since 2018, Boroo has completed four strategic acquisitions and transformed into a mid-tier global mining company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "These statements reflect Boroo's current expectations and are subject to risks, uncertainties and changing circumstances, including the outcome of negotiations and ratification processes, regulatory approvals and permitting, technical and environmental conditions, and market conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Pursuant to the subscription agreement with PricewaterhouseCoopers Inc., as the Court-appointed receiver and manager of Victoria (the \"Receiver\"), approved by an order of the Ontario Superior Court of Justice (Commercial List), Boroo's wholly-owned subsidiary, Gatsuurt Mining Inc. (\"Gatsuurt\"), is now the sole shareholder of Victoria.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Boroo reaffirms its expectation to commit over $1.5 billion to the Eagle Gold Mine and the Yukon, including approximately $800 million between 2027 and 2029",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Boroo and the First Nation of Na-Cho Nyäk Dun have signed a term sheet for a future Comprehensive Cooperation and Benefits Agreement under which Boroo has agreed not to commence commercial production at the mine without the consent of FNNND Citizens",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Ltd. (\"Boroo\" or the \"Company\") is pleased to announce that it has completed its previously announced acquisition of Victoria Gold Corp. (\"Victoria\") (the \"Transaction\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "The Transaction was implemented by way of an Approval and Reverse Vesting Order (the \"RVO\") granted by the Ontario Superior Court of Justice (Commercial List) on December 2, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "The Framework Agreement (\"Framework Agreement\") dated October 20, 2026, as amended on November 27, 2026, between the Government of Yukon, Boroo, Gatsuurt and Victoria is now in effect.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Pursuant to the Framework Agreement, Boroo and Victoria have provided the requisite security to the Government of Yukon to secure Victoria's obligations under its existing permits and licences.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Newswire Canada",
+      "url": "https://www.newswire.ca/news-releases/boroo-closes-acquisition-of-victoria-gold-corp--883638878.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

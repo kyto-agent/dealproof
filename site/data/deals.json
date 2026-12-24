@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-24T01:42:32Z",
+ "generated_at": "2026-12-24T08:24:55Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 177,
-  "recent_deals": 135,
-  "archived_deals": 42,
-  "source_links": 464,
-  "outlets": 74,
-  "official_deals": 73,
-  "news_only_deals": 104,
-  "leads_checked": 997,
-  "relevance_filtered": 171,
-  "queries": 149
+  "deals": 182,
+  "recent_deals": 125,
+  "archived_deals": 57,
+  "source_links": 474,
+  "outlets": 73,
+  "official_deals": 74,
+  "news_only_deals": 108,
+  "leads_checked": 1011,
+  "relevance_filtered": 204,
+  "queries": 169
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 495,
+   "items": 498,
    "detail": "42/42 queries"
   },
   {
@@ -29,219 +29,1183 @@
    "detail": "16/16 feeds"
   },
   {
-   "source": "SEC EDGAR query: \"definitive agreement\" \"acquire\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22definitive+agreement%22+%22acquire%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&endd"
-  },
-  {
-   "source": "SEC EDGAR query: \"to acquire\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+acquire%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&enddt=2026-12-24: HTTP Error"
-  },
-  {
-   "source": "SEC EDGAR query: \"completed the acquisition\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22completed+the+acquisition%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-17&enddt=2026-12"
-  },
-  {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 336,
-   "detail": "4/7 queries over 7d"
+   "items": 575,
+   "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 94,
+   "items": 116,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 171,
-   "detail": "997 leads fetched, 171 M&A-relevant with allowed sources"
+   "items": 204,
+   "detail": "1011 leads fetched, 204 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 84,
-   "detail": "checked 87 single-source leads"
+   "items": 104,
+   "detail": "checked 107 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 5,
-   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. Hyundai Motor India CFO Wangdo Hur resigns, Ilsun Yoon to take over)"
+   "items": 6,
+   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. Imperial Tobacco Rebuffs Three Takeover Bids From Altria & Japan Tobac)"
   }
  ],
  "deals": [
   {
-   "id": "d96b33b911ad",
-   "title": "L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for ₹661.5 crore",
-   "primary_url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
-   "primary_source": "Mint",
+   "id": "75fe77647635",
+   "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+   "primary_source": "Yahoo Finance",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-23T16:18:57Z",
-   "first_seen": "2026-12-22T19:07:00Z",
+   "date": "2026-12-23T23:27:00Z",
+   "first_seen": "2026-12-23T12:14:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
-   "figures": [
-    "₹661.5 crore",
-    "Rs 662 Crore"
-   ],
-   "figure_conflict": true,
+   "figures": [],
+   "figure_conflict": false,
    "sources": [
     {
-     "name": "Mint",
-     "domain": "livemint.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for ₹661.5 crore",
-     "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
-     "published": "2026-12-23T16:18:57Z"
+     "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+     "published": "2026-12-23T23:27:00Z"
     },
     {
-     "name": "NDTV Profit",
-     "domain": "ndtvprofit.com",
+     "name": "RTTNews",
+     "domain": "rttnews.com",
      "tier": "news",
      "label": "News",
-     "title": "L&T Buyout Of Mitsubishi Power JVs Gets Macquarie's Thumbs-Up, Rs 662 Crore Deal May Unlock Faster Capacity Expansion",
-     "url": "https://www.ndtvprofit.com/markets/l-t-buyout-of-mitsubishi-power-jvs-gets-macquaries-thumbs-up-rs-662-crore-deal-may-unlock-faster-capacity-expansion-12501918",
-     "published": "2026-12-22T19:07:00Z"
+     "title": "EssilorLuxottica Agrees To Acquire North American Optical Retailer New Look Vision Group",
+     "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
+     "published": "2026-12-23T22:43:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group",
+     "url": "https://www.charlotteobserver.com/news/business/article318711524.html",
+     "published": "2026-12-23T12:14:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "L&T",
+    "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
+    "description": "EssilorLuxottica said the transaction builds on its existing presence in North America and its established commercial relationship with New Look Vision Group, to which it already supplies products.",
+    "description_source": "Linked sources",
     "description_url": "",
-    "country": "",
+    "country": "Italy",
     "sectors": [
-     "Industrials & Manufacturing"
+     "Consumer & Retail"
     ]
    },
    "target": {
-    "name": "Mitsubishi's 49% stakes in two power equipment joint ventures",
+    "name": "New Look Vision Group",
     "role": "Target / seller",
-    "description": "L&T-MHI Power Boilers designs, manufactures, erects and commissions supercritical and ultra-supercritical boilers used in power generation projects.",
+    "description": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
     "description_source": "Linked sources",
     "description_url": "",
-    "country": "",
+    "country": "Netherlands",
     "sectors": [
-     "Industrials & Manufacturing"
+     "Consumer & Retail"
     ]
    },
    "countries": [
-    "Global / not stated"
+    "Italy",
+    "Netherlands"
    ],
    "sectors": [
-    "Industrials & Manufacturing"
+    "Consumer & Retail"
    ],
    "brief": {
     "plain": {
-     "what": "L&T has agreed to acquire Mitsubishi's 49% stakes in two power equipment joint ventures.",
-     "price": "Figures quoted in the sources: ₹661.5 crore · Rs 662 Crore. Stake covered: 49% stake.",
+     "what": "EssilorLuxottica has agreed to acquire New Look Vision Group.",
+     "price": "Figures quoted in the sources: €380 million.",
      "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses. The deals are expected to close by March 2027.",
-    "overview_source": "Mint",
-    "stake": "49% stake",
+    "overview": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 storesView on euronews",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
     "numbers": [
      {
       "label": "Figure quoted in headlines",
-      "value": "₹661.5 crore",
-      "quote": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "value": "€380 million",
+      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Figure quoted in headlines",
-      "value": "Rs 662 Crore",
-      "quote": "",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "label": "Completion",
+      "value": "2018",
+      "quote": "The merger was completed on 1 October 2018 with the creation of EssilorLuxottica, a company under French law based in Charenton-le-Pont, in the Paris metropolitan area, and listed on the Paris stock exchange.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Expected close",
-      "value": "March 31, 2027",
-      "quote": "The acquisitions are expected to be completed by March 31, 2027, subject to customary closing conditions.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction is expected to close in the second half of 2027, subject to customary closing conditions.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€380 million",
+      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
       "computed": false,
       "note": ""
      }
     ],
     "terms": [
      {
-      "text": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "On the shareholder side, Delfin is the main shareholder with a 32.4 per cent stake, while the remaining capital is held mainly by institutional investors and the market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
      },
      {
-      "text": "Larsen & Toubro (L&T) will acquire Mitsubishi Heavy Industries' and Mitsubishi Electric Corporation's remaining stakes in two power equipment joint ventures for ₹661.50 crore, taking its ownership in both companies to 100%.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
-     },
-     {
-      "text": "The engineering major signed share purchase agreements on December 22 to acquire the 49% stakes held by its Japanese partners in L&T-MHI Power Boilers Private Limited (LMB) and L&T-MHI Power Turbine Generators Private Limited (LMTG), according to a regulatory filing.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
-     },
-     {
-      "text": "L&T will pay ₹561.55 crore to Mitsubishi Heavy Industries for its 49% stake in L&T-MHI Power Boilers.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "Eyewear maker EssilorLuxottica Société anonyme (ESLOY.PK,EL.PA,ESL.DE) announced on Thursday that it has signed an agreement to acquire New Look Vision Group, a Canadian vision care provider and optical retailer operating nearly 500 stores across North America.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ],
     "rationale": [
      {
-      "text": "The acquisition of the turbine and generator business is also expected to provide greater operational and strategic flexibility.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "The eyewear giant EssilorLuxottica is strengthening its presence in North America with the acquisition of New Look Vision Group, one of the main Canadian players in eye care and eyewear retailing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
      },
      {
-      "text": "The transactions will strengthen L&T's domestic manufacturing capabilities in power generation equipment, in line with the government's Atmanirbhar Bharat objectives.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "The transaction expands EssilorLuxottica's distribution network in a strategic market and strengthens its model of vertical integration, which includes the production of lenses and frames, brand development and direct sales to consumers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Completion of the transaction is expected in the second half of 2027, subject to customary market conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The Canadian acquisition is therefore part of a strategy aimed at strengthening control over the entire eyewear supply chain, from design to production, from vision technologies through to retail sales.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
      }
     ],
     "next_steps": [],
     "details": [
      {
-      "text": "In L&T-MHI Power Turbine Generators, L&T will acquire Mitsubishi Heavy Industries' stake for ₹79.55 crore and Mitsubishi Electric Corporation's stake for ₹20.40 crore.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "The deal, announced on 24 December, concerns a company that operates almost 500 outlets across Canada and the United States, under banners ranging from traditional opticians to the luxury segment.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
      },
      {
-      "text": "Both companies were incorporated in 2006 and operate in India's power equipment sector.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "The story of EssilorLuxottica is that of the merger of two major European groups: the French Essilor, specialised in the production of ophthalmic lenses, and the Italian Luxottica, founded in 1961 in Agordo, in the province of Belluno, by Leonardo Del Vecchio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
      },
      {
-      "text": "Together, the two businesses reported a turnover of ₹1,960.40 crore in FY26, compared with ₹1,212 crore in FY25.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
      },
      {
-      "text": "In FY26, L&T-MHI Power Boilers reported intra-group sales of ₹1,082.56 crore, while L&T-MHI Power Turbine Generators reported ₹415.70 crore in such sales.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "text": "New Look Vision Group operates under several brands, including New Look Eyewear, Vogue Optical, IRIS The Visual Group, Greiche & Scaff and Robert Marc NYC.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     },
+     {
+      "text": "Shares of EssilorLuxottica closed Wednesday's trading 0.47% higher at 158.75 euros on XETRA.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ],
     "pages_read": [
      {
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1aa559c2e468",
+   "title": "Chalet Hotels announces its acquisition of Six Senses Vana for Rs 479 crore",
+   "primary_url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T22:00:00Z",
+   "first_seen": "2026-12-23T15:45:33Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "Rs 479 crore",
+    "₹1,779 crore"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Chalet Hotels announces its acquisition of Six Senses Vana for Rs 479 crore",
+     "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977",
+     "published": "2026-12-23T22:00:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "RIL acquires 50.94% stake in Network18 from six promoter entities for ₹1,779 crore",
+     "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece",
+     "published": "2026-12-23T15:45:33Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Chalet Hotels",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "target": {
+    "name": "Six Senses Vana",
+    "role": "Target / seller",
+    "description": "Operational since 2014 and part of the Six Senses portfolio since January 2023, Six Senses Vana is an established 86-key ultra-luxury wellness retreat spread across 18.1 acres in the foothills of the Himalayas.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Hospitality & Leisure"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Hospitality & Leisure"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Chalet Hotels has agreed to acquire Six Senses Vana.",
+     "price": "Figures quoted in the sources: Rs 479 crore · ₹1,779 crore. Stake covered: 50.94% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "RIL acquires 50.94% stake in Network18 from six promoters for ₹1,779 crore, restructuring promoter shareholding and boosting Network18 shares.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "50.94% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 479 crore",
+      "quote": "Chalet Hotels Acquisition Of Six Senses Vana: Chalet Hotels to Acquire Six Senses Vana in Dehradun for Rs 479 Crore, ETHospitalityWorld",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹1,779 crore",
+      "quote": "Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Chalet Hotels Acquisition Of Six Senses Vana: Chalet Hotels to Acquire Six Senses Vana in Dehradun for Rs 479 Crore, ETHospitalityWorld",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     },
+     {
+      "text": "Reliance Industries, led by Mukesh Ambani, has acquired a 50.94 per cent stake in Network18 Media & Investments for ₹1,779.31 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     },
+     {
+      "text": "Reliance Industries Ltd (RIL) on Wednesday acquired a 50.94 per cent stake in Network18 Media & Investments from six other promoter entities for Rs 1,779 crore, completing a restructuring of promoter shareholding.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction aligns with Chalet's strategy of expanding its presence in the luxury and upper-upscale hospitality segments through assets with strong market positioning and long-term growth potential.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "Our first association with IHG through the Six Senses brand also marks an important milestone for Chalet.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "As we continue to expand our portfolio across business and leisure destinations, acquisitions such as Vana allow us to deepen our presence in the luxury segment while adding new dimensions to our growth journey.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "The acquisition of the established Vana brand also presents opportunities to build upon its strong brand equity and unlock long-term value.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Chalet Hotels Limited (Chalet), part of K Raheja Corp, announced the execution of binding documents for the acquisition of Six Senses Vana, Dehradun, for Rs 479 crore, subject to agreed adjustments and the fulfilment of conditions precedent.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     }
+    ],
+    "details": [
+     {
+      "text": "Six Senses Vana brings an established ultra-luxury, programme-led wellness offering to Chalet's leisure portfolio, through its expert-led programmes, highly personalised service and strong sense of place, said a release.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "Operational since 2014 and part of the Six Senses portfolio since January 2023, Six Senses Vana is an established 86-key ultra-luxury wellness retreat spread across 18.1 acres in the foothills of the Himalayas.",
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "text": "The transaction involved the transfer of 78.55 crore shares at ₹22.65 apiece, with Network18 shares closing higher on Wednesday",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
+     }
+    ]
+   }
+  },
+  {
+   "id": "41de5c870881",
+   "title": "Edelweiss Rental Yield Plus Fund buys Bengaluru office asset for ₹700 crore",
+   "primary_url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm",
+   "primary_source": "CNBC-TV18",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T21:43:00Z",
+   "first_seen": "2026-12-22T23:07:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 5,
+   "has_sec": false,
+   "figures": [
+    "₹700 crore",
+    "Rs 700 cr"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Rental Yield Plus Fund buys Bengaluru office asset for ₹700 crore",
+     "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm",
+     "published": "2026-12-23T21:43:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Alternatives' fund acquires Tablespace Towers in Bengaluru for ₹700 crore",
+     "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870",
+     "published": "2026-12-23T10:26:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Fund buys Bengaluru office asset for ₹700 crore",
+     "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece",
+     "published": "2026-12-23T09:59:13Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Alternatives buys Bengaluru office asset for nearly ₹700 crore",
+     "url": "https://www.business-standard.com/industry/news/edelweiss-alternatives-rental-yield-plus-tablespace-towers-bengaluru-acquisition-126122300722_1.html",
+     "published": "2026-12-23T02:12:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Edelweiss Alternatives buys Bengaluru office asset from Hillhouse for Rs 700 cr",
+     "url": "https://www.moneycontrol.com/news/business/edelweiss-alternatives-buys-bengaluru-office-asset-from-hillhouse-for-rs-700-cr-14110042.html",
+     "published": "2026-12-22T23:07:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Edelweiss Rental Yield Plus Fund",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Bengaluru office asset",
+    "role": "Target / seller",
+    "description": "Located off ITPL Main Road in Whitefield, Tablespace Towers is a Grade A+ commercial office asset spanning approximately 5.53 lakh sq ft of gross leasable area (GLA).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Edelweiss Rental Yield Plus Fund has agreed to acquire Bengaluru office asset.",
+     "price": "Figures quoted in the sources: ₹700 crore · Rs 700 cr.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Edelweiss Alternatives' Rental Yield Plus acquired Bengaluru's Tablespace Towers for ₹700 crore, expanding its commercial real estate portfolio.",
+    "overview_source": "CNBC-TV18",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 700 cr",
+      "quote": "",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "₹700 crore",
+      "quote": "Edelweiss Alternatives' commercial real estate fund, Rental Yield Plus (RYP), has acquired Tablespace Towers, a Grade A+ office property in Bengaluru, from Hillhouse Investments at an enterprise value of around ₹700 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Edelweiss Alternatives' Rental Yield Plus Fund has acquired Tablespace Towers, a commercial office asset spread across 5.53 lakh sq ft in Bengaluru's Whitefield, from Hillhouse Investments at an enterprise value of approximately ₹700 crore.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "Representative AI imageNEW DELHI: Edelweiss Alternatives' flagship commercial real estate fund, Rental Yield Plus (RYP), has acquired Tablespace Towers in Bengaluru from Hillhouse Investments at an enterprise value of approximately ₹700 crore.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     },
+     {
+      "text": "The transaction translates into an enterprise value of approximately ₹12,658 per sq ft of gross leasable area.",
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Edelweiss Alternatives' Rental Yield Plus acquired Bengaluru's Tablespace Towers for ₹700 crore, expanding its commercial real estate portfolio.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "The transaction was executed by Alta Capital, the operating partner for Hillhouse's real asset strategy in India, according to a company statement dated December 23.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Located off ITPL Main Road in Whitefield, one of Bengaluru's established commercial office markets, Tablespace Towers has a gross leasable area of approximately 5.53 lakh square feet.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Edelweiss Alternatives' commercial real estate strategy",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The acquisition takes RYP's commercial real estate portfolio to around 65 lakh square feet.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "EAAA India Alternatives, which operates Edelweiss Alternatives, reported fee-paying assets under management (FPAUM) of ₹49,164 crore as of September 30, 2026.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Its commercial real estate, infrastructure yield and special situations strategies together accounted for 85% of its FPAUM.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "ALSO READ | HDFC AMC's maiden private credit fund raises over ₹1,800 crore, exceeds target by 20%",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "HDFC AMC's maiden private credit fund raises over ₹1,800 crore, exceeds target by 20%",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "text": "Healthcare PE fund records first exit at nearly 4x multiple, targets $250 million for new fund",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/alternative-investment-fund/edelweiss-alternatives-acquires-bengaluru-office-asset-for-around-rs-700-crore-20060104.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3ed242c766b0",
+   "title": "Cipher Pharmaceuticals Buys Rights to Acne-Treatment Product for $30M",
+   "primary_url": "https://www.marketwatch.com/story/cipher-pharmaceuticals-buys-rights-to-acne-treatment-product-for-30m-1d3dfcfd",
+   "primary_source": "MarketWatch",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T21:05:00Z",
+   "first_seen": "2026-12-22T16:01:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$30M"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cipher Pharmaceuticals Buys Rights to Acne-Treatment Product for $30M",
+     "url": "https://www.marketwatch.com/story/cipher-pharmaceuticals-buys-rights-to-acne-treatment-product-for-30m-1d3dfcfd",
+     "published": "2026-12-23T13:28:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cipher Pharma (CPH.TO) Acquires U.S. Rights To Acne Drug Azelex From Almirall For $30 Million",
+     "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+     "published": "2026-12-23T21:05:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Cipher Pharmaceuticals Acquires Azelex®",
+     "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex",
+     "published": "2026-12-22T16:01:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cipher Pharmaceuticals",
+    "role": "Acquirer / buyer",
+    "description": "Cipher Pharmaceuticals (TSX: CPH) (OTCQX: CPHRF) is a specialty pharmaceutical company with a robust and diversified portfolio of commercial and early to late-stage products. Cipher acquires products that fulfill unmet medical needs, manages the required clinical development and regulatory approval process, and currently markets those products directly or indirectly in Canada, the U.S., and South America. Mintz LLP acted as advisors to Cipher. For more information, visit www.cipherpharma.com This news release includes",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Rights to Acne-Treatment Product",
+    "role": "Target / seller",
+    "description": "Azelex is a topical medication for mild-to-moderate inflammatory acne.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cipher Pharmaceuticals has agreed to acquire Rights to Acne-Treatment Product.",
+     "price": "Figures quoted in the sources: $30M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$30M",
+      "quote": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Under the transaction terms, Cipher paid $30 million in cash plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and $15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "MISSISSAUGA, ON, Dec. 23, 2026 /CNW/ -- Cipher Pharmaceuticals Inc. (TSX: CPH) (OTCQX: CPHRF) (\"Cipher\" or the \"Company\") announces the signing of a definitive asset purchase agreement with Almirall, LLC (\"Almirall\") and the closing of the acquisition of the product rights for Azelex® (azelaic acid cream) (\"Azelex®\") in the United States (\"U.S.\"), for US$30.0 million plus the cost of saleable inventory.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Cipher plans to integrate Azelex into its U.S. operations based out of Carmel, Indiana, and will utilise its commercial infrastructure to continue the marketing and distribution of Azelex.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Our acquisition of Azelex is a natural fit with our dermatology-focused strategy and more specifically builds upon our acne-focused portfolio \" said Craig Mull, Interim CEO of Cipher.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher plans to integrate Azelex® into its U.S. operations based out of Carmel, Indiana, and will utilize its established commercial infrastructure to continue the marketing and distribution of Azelex®.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     },
+     {
+      "text": "Cipher acquires products that fulfill unmet medical needs, manages the required clinical development and regulatory approval process, and currently markets those products directly or indirectly in Canada, the U.S., and South America.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Cipher (CPH.TO) Wins Health Canada Approval For Natroba In Head Lice, Scabies",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher paid US$30.0 million in cash, plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and US$15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     },
+     {
+      "text": "Cipher Pharmaceuticals (TSX: CPH) (OTCQX: CPHRF) is a specialty pharmaceutical company with a robust and diversified portfolio of commercial and early to late-stage products.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
+     }
+    ]
+   }
+  },
+  {
+   "id": "58d8db7f7aa1",
+   "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
+   "primary_url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+   "primary_source": "The Economic Times",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-23T21:04:00Z",
+   "first_seen": "2026-12-22T14:16:19Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "₹17,200 crore",
+    "Rs 17,200-cr"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
+     "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+     "published": "2026-12-23T21:04:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
+     "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+     "published": "2026-12-22T14:43:34Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
+     "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
+     "published": "2026-12-22T14:16:19Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Aditya Birla Group",
+    "role": "Acquirer / buyer",
+    "description": "Aryaman Vikram Birla said, \"This acquisition is a significant step forward in our ambition to build one of India's leading renewable energy platforms.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF Erneuerbare Energien Fabrik GmbH",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aditya Birla Group has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
+     "price": "Figures quoted in the sources: ₹17,200 crore · Rs 17,200-cr.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Aditya Birla Group has closed its ₹17,200 crore purchase of Sprng Energy from Shell plc. The combined ABRen and Sprng Energy platform now stands at about 9.3 GWp, with leadership pointing to a larger renewable ambition.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 17,200-cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "₹17,200 crore",
+      "quote": "Aditya Birla Group has completed its ₹17,200 crore acquisition of Sprng Energy, a deal worth about $1.8 billion, according to Indian Chemical News.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition was funded through a mix of debt financing and equity capital from Grasim Industries Limited and funds managed by Global Infrastructure Partners, part of BlackRock.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction structure and ownership transfer",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     },
+     {
+      "text": "The deal transfers 100 per cent ownership of Solenergi Power, the holding entity for Sprng Energy, from Shell Overseas Investment B.V. after clearance from the Competition Commission of India in October.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     }
+    ]
+   }
+  },
+  {
+   "id": "017be4e204a5",
+   "title": "Boroo Closes Acquisition of Victoria Gold Corp.",
+   "primary_url": "https://www.newswire.ca/news-releases/boroo-closes-acquisition-of-victoria-gold-corp--883638878.html",
+   "primary_source": "Newswire Canada",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-23T16:00:00Z",
+   "first_seen": "2026-12-22T20:44:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Newswire Canada",
+     "domain": "newswire.ca",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Boroo Closes Acquisition of Victoria Gold Corp.",
+     "url": "https://www.newswire.ca/news-releases/boroo-closes-acquisition-of-victoria-gold-corp--883638878.html",
+     "published": "2026-12-22T20:44:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Boroo Closes Acquisition of Victoria Gold Corp.",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Boroo",
+    "role": "Acquirer / buyer",
+    "description": "Closing is not the finish line for Boroo; it is the start of our work.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "Victoria Gold Corp",
+    "role": "Target / seller",
+    "description": "Victoria's principal asset is the Eagle Gold Mine (the \"Eagle Gold Mine\"), located in the traditional territory of the First Nation of Na-Cho Nyäk Dun (\"FNNND\") in Yukon, Canada.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Boroo has completed its acquisition of Victoria Gold Corp.",
+     "price": "Figures quoted in the sources: $140 million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Up to $140 million in consideration for the purchase of Victoria;",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$140 million",
+      "quote": "Up to $140 million in consideration for the purchase of Victoria;",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "ATB Cormark Capital Markets and PWDR Capital Advisors are acting as financial advisors to Boroo, Davies Ward Phillips & Vineberg LLP is acting as Canadian legal counsel, and Davidson & Company LLP is serving as tax advisor to Boroo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Completion of the acquisition begins Boroo's ownership and stewardship of the Eagle Gold Mine",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Under the RVO, all of Victoria's existing equity was redeemed for no consideration and Victoria issued new shares to Gatsuurt.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "As of the closing of the Transaction, Victoria emerged from the receivership proceedings under Boroo's ownership.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Boroo's Chief Executive Officer Mr. Dulguun Erdenebaatar said, \"Today Boroo takes ownership of the Eagle Gold Mine and with it the responsibility to remediate the site and bring the mine back into production safely and responsibly.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Over time, the portfolio offers significant growth opportunities that can build on the presence Boroo is establishing in the territory.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Dublin Gulch offers a potential avenue to new Canadian tungsten supply and Boroo intends to explore this opportunity further.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Since 2018, Boroo has completed four strategic acquisitions and transformed into a mid-tier global mining company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "These statements reflect Boroo's current expectations and are subject to risks, uncertainties and changing circumstances, including the outcome of negotiations and ratification processes, regulatory approvals and permitting, technical and environmental conditions, and market conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Pursuant to the subscription agreement with PricewaterhouseCoopers Inc., as the Court-appointed receiver and manager of Victoria (the \"Receiver\"), approved by an order of the Ontario Superior Court of Justice (Commercial List), Boroo's wholly-owned subsidiary, Gatsuurt Mining Inc. (\"Gatsuurt\"), is now the sole shareholder of Victoria.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Boroo reaffirms its expectation to commit over $1.5 billion to the Eagle Gold Mine and the Yukon, including approximately $800 million between 2027 and 2029",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Boroo and the First Nation of Na-Cho Nyäk Dun have signed a term sheet for a future Comprehensive Cooperation and Benefits Agreement under which Boroo has agreed not to commence commercial production at the mine without the consent of FNNND Citizens",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Ltd. (\"Boroo\" or the \"Company\") is pleased to announce that it has completed its previously announced acquisition of Victoria Gold Corp. (\"Victoria\") (the \"Transaction\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "The Transaction was implemented by way of an Approval and Reverse Vesting Order (the \"RVO\") granted by the Ontario Superior Court of Justice (Commercial List) on December 2, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "The Framework Agreement (\"Framework Agreement\") dated October 20, 2026, as amended on November 27, 2026, between the Government of Yukon, Boroo, Gatsuurt and Victoria is now in effect.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     },
+     {
+      "text": "Pursuant to the Framework Agreement, Boroo and Victoria have provided the requisite security to the Government of Yukon to secure Victoria's obligations under its existing permits and licences.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Newswire Canada",
+      "url": "https://www.newswire.ca/news-releases/boroo-closes-acquisition-of-victoria-gold-corp--883638878.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
      }
     ]
    }
@@ -281,7 +1245,6 @@
      "published": "2026-12-23T12:14:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -389,7 +1352,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "f7256db8fa83",
@@ -430,7 +1394,6 @@
      "published": "2026-12-23T09:36:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "SpaceX",
     "role": "Acquirer / buyer",
@@ -575,7 +1538,8 @@
       "url": "https://en.fnnews.com/news/202612240732003291"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "ff677e0b8205",
@@ -632,7 +1596,6 @@
      "published": "2026-12-23T10:12:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Palo Alto",
     "role": "Acquirer / buyer",
@@ -821,7 +1784,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "9c08e86dcf8e",
@@ -879,7 +1843,6 @@
      "published": "2026-12-22T10:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Kumar Mangalam Birla. The group",
     "role": "Acquirer / buyer",
@@ -1038,7 +2001,8 @@
       "url": "https://bfsi.economictimes.indiatimes.com/articles/indias-financial-services-sector-set-for-fresh-wave-of-mergers-acquisitions-in-2027-report/136975739"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "20a22c159ebc",
@@ -1075,7 +2039,6 @@
      "published": "2026-12-23T14:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Avante Corp",
     "role": "Acquirer / buyer",
@@ -1173,7 +2136,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/avante-corp-completes-acquisition-remaining-220100029.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "7a00b1e853b0",
@@ -1495,7 +2459,6 @@
      "published": "2026-12-17T08:23:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Altria, Japan Tobacco",
     "role": "Acquirer / buyer",
@@ -1607,7 +2570,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d50596b7c5c5",
@@ -1644,7 +2608,6 @@
      "published": "2026-12-23T12:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cohere",
     "role": "Acquirer / buyer",
@@ -1752,7 +2715,8 @@
       "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "fd808b341345",
@@ -1798,7 +2762,6 @@
      "published": "2026-12-23T12:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Space-Eyes",
     "role": "Acquirer / buyer",
@@ -1965,7 +2928,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b070cdaf12da",
@@ -2200,7 +3164,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "b2615c6471bb",
@@ -2453,7 +3417,6 @@
      "published": "2026-12-22T23:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Edelweiss Alternatives' fund",
     "role": "Acquirer / buyer",
@@ -2589,7 +3552,8 @@
       "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "95d844be7ff5",
@@ -2629,7 +3593,6 @@
      "published": "2026-12-23T08:37:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Horizon Industrial Parks",
     "role": "Acquirer / buyer",
@@ -2743,7 +3706,8 @@
       "url": "https://www.financialexpress.com/business/news/blackstone-backed-horizon-to-buy-hiranandanis-20-stake-for-rs-353-cr/4417939/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "86b61a2766f8",
@@ -2783,6 +3747,7 @@
      "published": "2026-12-23T10:22:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "CCI",
     "role": "Acquirer / buyer",
@@ -2965,8 +3930,7 @@
       "url": "https://finance.yahoo.com/real-estate/articles/standard-communities-surpasses-8-billion-182200653.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "74bd4f26e4f5",
@@ -3152,439 +4116,175 @@
    "archived": false
   },
   {
-   "id": "58d8db7f7aa1",
-   "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
-   "primary_url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-   "primary_source": "The Economic Times",
-   "status": "completed",
+   "id": "d96b33b911ad",
+   "title": "L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for ₹661.5 crore",
+   "primary_url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+   "primary_source": "Mint",
+   "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-23T07:04:00Z",
-   "first_seen": "2026-12-22T10:07:00Z",
+   "date": "2026-12-23T08:18:00Z",
+   "first_seen": "2026-12-22T19:07:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
-    "₹17,200 crore",
-    "Rs 17,200-cr"
+    "₹661.5 crore",
+    "Rs 662 Crore"
    ],
    "figure_conflict": true,
    "sources": [
     {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
+     "name": "Mint",
+     "domain": "livemint.com",
      "tier": "news",
      "label": "News",
-     "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
-     "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-     "published": "2026-12-23T07:04:00Z"
+     "title": "L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for ₹661.5 crore",
+     "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+     "published": "2026-12-23T08:18:00Z"
     },
     {
-     "name": "The Hindu BusinessLine",
-     "domain": "thehindubusinessline.com",
+     "name": "NDTV Profit",
+     "domain": "ndtvprofit.com",
      "tier": "news",
      "label": "News",
-     "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
-     "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
-     "published": "2026-12-22T14:43:34Z"
-    },
-    {
-     "name": "Business Standard",
-     "domain": "business-standard.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
-     "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
-     "published": "2026-12-22T14:16:19Z"
-    },
-    {
-     "name": "Financial Express",
-     "domain": "financialexpress.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Aditya Birla arm completes Sprng Energy acquisition",
-     "url": "https://www.financialexpress.com/business/industry-aditya-birla-arm-completes-sprng-energy-acquisition-4417216/",
-     "published": "2026-12-22T10:07:00Z"
+     "title": "L&T Buyout Of Mitsubishi Power JVs Gets Macquarie's Thumbs-Up, Rs 662 Crore Deal May Unlock Faster Capacity Expansion",
+     "url": "https://www.ndtvprofit.com/markets/l-t-buyout-of-mitsubishi-power-jvs-gets-macquaries-thumbs-up-rs-662-crore-deal-may-unlock-faster-capacity-expansion-12501918",
+     "published": "2026-12-22T19:07:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
-    "name": "Aditya Birla Group",
+    "name": "L&T",
     "role": "Acquirer / buyer",
-    "description": "Aryaman Vikram Birla said, \"This acquisition is a significant step forward in our ambition to build one of India's leading renewable energy platforms.",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Mitsubishi's 49% stakes in two power equipment joint ventures",
+    "role": "Target / seller",
+    "description": "L&T-MHI Power Boilers designs, manufactures, erects and commissions supercritical and ultra-supercritical boilers used in power generation projects.",
     "description_source": "Linked sources",
     "description_url": "",
-    "country": "India",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "EEF Erneuerbare Energien Fabrik GmbH",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
     "country": "",
     "sectors": [
-     "Energy & Utilities"
+     "Industrials & Manufacturing"
     ]
    },
    "countries": [
-    "India"
+    "Global / not stated"
    ],
    "sectors": [
-    "Energy & Utilities"
+    "Industrials & Manufacturing"
    ],
    "brief": {
     "plain": {
-     "what": "Aditya Birla Group has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
-     "price": "Figures quoted in the sources: ₹17,200 crore · Rs 17,200-cr.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Aditya Birla Group has closed its ₹17,200 crore purchase of Sprng Energy from Shell plc. The combined ABRen and Sprng Energy platform now stands at about 9.3 GWp, with leadership pointing to a larger renewable ambition.",
-    "overview_source": "The Economic Times",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "Rs 17,200-cr",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Deal value",
-      "value": "₹17,200 crore",
-      "quote": "Aditya Birla Group has completed its ₹17,200 crore acquisition of Sprng Energy, a deal worth about $1.8 billion, according to Indian Chemical News.",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The acquisition was funded through a mix of debt financing and equity capital from Grasim Industries Limited and funds managed by Global Infrastructure Partners, part of BlackRock.",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The transaction structure and ownership transfer",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
-     },
-     {
-      "text": "The deal transfers 100 per cent ownership of Solenergi Power, the holding entity for Sprng Energy, from Shell Overseas Investment B.V. after clearance from the Competition Commission of India in October.",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
-   "id": "d265c66d87ee",
-   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-23T04:18:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 3,
-   "has_sec": true,
-   "figures": [
-    "$6.75 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-     "published": "2026-12-21T05:05:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Targets $6.75 Billion Acquisition For Data Center Cooling",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/trane-targets-6-75-billion-121852594.html",
-     "published": "2026-12-23T04:18:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
-     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
-     "published": "2026-12-22T11:04:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Trane Technologies",
-    "role": "Acquirer / buyer",
-    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "Baltimore Aircoil Company",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "countries": [
-    "United States",
-    "Ireland"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing",
-    "Technology"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
-     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "what": "L&T has agreed to acquire Mitsubishi's 49% stakes in two power equipment joint ventures.",
+     "price": "Figures quoted in the sources: ₹661.5 crore · Rs 662 Crore. Stake covered: 49% stake.",
      "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-    "overview_source": "SEC EDGAR",
-    "stake": "",
+    "overview": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses. The deals are expected to close by March 2027.",
+    "overview_source": "Mint",
+    "stake": "49% stake",
     "numbers": [
      {
-      "label": "Purchase price",
-      "value": "$6.75 billion",
-      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "label": "Figure quoted in headlines",
+      "value": "₹661.5 crore",
+      "quote": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 662 Crore",
+      "quote": "",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
       "computed": false,
       "note": ""
      },
      {
       "label": "Expected close",
-      "value": "second quarter of 2027",
-      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "3,500 employees",
-      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "value": "March 31, 2027",
+      "quote": "The acquisitions are expected to be completed by March 31, 2027, subject to customary closing conditions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
       "computed": false,
       "note": ""
      }
     ],
     "terms": [
      {
-      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for ₹661.50 crore, taking full ownership of its boiler and turbine-generator businesses.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      },
      {
-      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Larsen & Toubro (L&T) will acquire Mitsubishi Heavy Industries' and Mitsubishi Electric Corporation's remaining stakes in two power equipment joint ventures for ₹661.50 crore, taking its ownership in both companies to 100%.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "The engineering major signed share purchase agreements on December 22 to acquire the 49% stakes held by its Japanese partners in L&T-MHI Power Boilers Private Limited (LMB) and L&T-MHI Power Turbine Generators Private Limited (LMTG), according to a regulatory filing.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
+     },
+     {
+      "text": "L&T will pay ₹561.55 crore to Mitsubishi Heavy Industries for its 49% stake in L&T-MHI Power Boilers.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      }
     ],
     "rationale": [
      {
-      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "The acquisition of the turbine and generator business is also expected to provide greater operational and strategic flexibility.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      },
      {
-      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "The transactions will strengthen L&T's domestic manufacturing capabilities in power generation equipment, in line with the government's Atmanirbhar Bharat objectives.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      }
     ],
-    "next_steps": [
-     {
-      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
+    "next_steps": [],
     "details": [
      {
-      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "In L&T-MHI Power Turbine Generators, L&T will acquire Mitsubishi Heavy Industries' stake for ₹79.55 crore and Mitsubishi Electric Corporation's stake for ₹20.40 crore.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      },
      {
-      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Both companies were incorporated in 2006 and operate in India's power equipment sector.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      },
      {
-      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Together, the two businesses reported a turnover of ₹1,960.40 crore in FY26, compared with ₹1,212 crore in FY25.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      },
      {
-      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "In FY26, L&T-MHI Power Boilers reported intra-group sales of ₹1,082.56 crore, while L&T-MHI Power Turbine Generators reported ₹415.70 crore in such sales.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      }
     ],
     "pages_read": [
      {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "bd325b3e60e0",
@@ -3621,6 +4321,7 @@
      "published": "2026-12-22T19:17:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "MIMEDX",
     "role": "Acquirer / buyer",
@@ -3714,8 +4415,7 @@
       "url": "https://www.biospace.com/press-releases/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedxs-proposed-acquisition-of-sanara-medtech"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "c1193adc2a74",
@@ -3794,7 +4494,7 @@
     "details": [],
     "pages_read": []
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c6d9c66e5fed",
@@ -4036,7 +4736,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "af090d049b26",
@@ -4584,7 +5284,6 @@
      "published": "2026-12-22T09:36:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "National Bank Sticks to Their",
     "role": "Acquirer / buyer",
@@ -4691,7 +5390,8 @@
       "url": "https://seekingalpha.com/article/4979743-tidewater-midstream-and-infrastructure-is-an-opportunity-post-merger"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3586d4541470",
@@ -5136,7 +5836,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "14c19d7d91c2",
@@ -5175,6 +5875,7 @@
      "published": "2026-12-22T13:43:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "France's Safran",
     "role": "Acquirer / buyer",
@@ -5257,8 +5958,7 @@
       "url": "https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "63757ad87657",
@@ -5510,7 +6210,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3a4d6b684d8d",
@@ -5717,6 +6417,213 @@
    "archived": false
   },
   {
+   "id": "d265c66d87ee",
+   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T11:04:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$6.75 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
+     "published": "2026-12-21T05:05:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Trane Technologies",
+    "role": "Acquirer / buyer",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Baltimore Aircoil Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Ireland"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ]
+   }
+  },
+  {
    "id": "7345b39fd647",
    "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
    "primary_url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
@@ -5874,7 +6781,7 @@
      "tier": "news",
      "label": "News",
      "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP-N/pressreleases/9400041/knot-offshore-partners-receives-12-50-per-unit-buyout-proposal-from-knutsen-nyk/",
      "published": "2026-12-22T11:03:00Z"
     },
     {
@@ -5896,6 +6803,7 @@
      "published": "2026-12-21T07:46:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Knutsen NYK Offshore Tankers AS for",
     "role": "Acquirer / buyer",
@@ -5987,12 +6895,11 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "0147ae482baa",
-   "title": "SAP agrees to buy Pigment for €3 billion",
+   "title": "SAP agrees to buy Pigment for $3 billion",
    "primary_url": "https://finance.yahoo.com/technology/ai/articles/sap-agrees-buy-pigment-3-163227948.html",
    "primary_source": "Yahoo Finance",
    "status": "announced",
@@ -6004,7 +6911,7 @@
    "news_count": 2,
    "has_sec": false,
    "figures": [
-    "€3 billion"
+    "$3 billion"
    ],
    "figure_conflict": false,
    "sources": [
@@ -6013,7 +6920,7 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "SAP agrees to buy Pigment for €3 billion",
+     "title": "SAP agrees to buy Pigment for $3 billion",
      "url": "https://finance.yahoo.com/technology/ai/articles/sap-agrees-buy-pigment-3-163227948.html",
      "published": "2026-12-22T08:33:00Z"
     },
@@ -6027,6 +6934,7 @@
      "published": "2026-12-22T09:29:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "SAP",
     "role": "Acquirer / buyer",
@@ -6158,8 +7066,7 @@
       "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "e420b6352b5a",
@@ -6576,279 +7483,6 @@
      {
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
-     },
-     {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
-   "id": "ff6666d17c5c",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "primary_source": "CNBC",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-22T07:40:00Z",
-   "first_seen": "2026-12-21T03:15:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 5,
-   "has_sec": false,
-   "figures": [
-    "$993 million"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to buy Cars.com for about $993 million",
-     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-     "published": "2026-12-21T06:43:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search",
-     "url": "https://finance.yahoo.com/small-business/articles/capital-one-agrees-buy-cars-154000820.html",
-     "published": "2026-12-22T07:40:00Z"
-    },
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One To Acquire Cars.com For $993 Mln In All-Cash Deal",
-     "url": "https://www.rttnews.com/3724737/capital-one-to-acquire-cars-com-for-993-mln-in-all-cash-deal.aspx",
-     "published": "2026-12-21T06:03:00Z"
-    },
-    {
-     "name": "The Seattle Times",
-     "domain": "seattletimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-     "url": "https://www.seattletimes.com/business/capital-one-financial-buying-cars-com-in-deal-valued-at-993-million/",
-     "published": "2026-12-21T03:15:00Z"
-    },
-    {
-     "name": "PYMNTS",
-     "domain": "pymnts.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Capital One Acquires Cars.com in $993 Million Deal",
-     "url": "https://www.pymnts.com/news/acquiring/2026/capital-one-acquires-cars-com-in-993-million-deal/",
-     "published": "2026-12-21T09:53:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Capital One",
-    "role": "Acquirer / buyer",
-    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
-    "country": "United States",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Cars.com",
-    "role": "Target / seller",
-    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Capital One has agreed to acquire Cars.com.",
-     "price": "Figures quoted in the sources: $993 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "overview_source": "CNBC",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$993 million",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$0.01 per share",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "964 shares",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The deal is expected to close in the first quarter of 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.01 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Entry Into a Material Definitive Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
      },
      {
       "source": "CNBC",
@@ -8783,9 +9417,9 @@
    "kind": "Acquisition",
    "date": "2026-12-22T05:16:00Z",
    "first_seen": "2026-12-22T00:00:00Z",
-   "verification": "Multiple official documents",
-   "official_count": 2,
-   "news_count": 0,
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -8800,15 +9434,16 @@
      "published": "2026-12-22T00:00:00Z"
     },
     {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
+     "name": "Barron's",
+     "domain": "barrons.com",
+     "tier": "news",
+     "label": "News",
      "title": "AAR completes acquisition of controlling interest in MRO Holdings",
-     "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html",
+     "url": "https://www.barrons.com/press-release/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-f6c1e368",
      "published": "2026-12-22T05:16:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "AAR",
     "role": "Acquirer / buyer",
@@ -9008,8 +9643,7 @@
       "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "6c18d49f8c4a",
@@ -9229,7 +9863,6 @@
      "published": "2026-12-22T04:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Inventus",
     "role": "Acquirer / buyer",
@@ -9356,7 +9989,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e7df75698ac9",
@@ -10549,6 +11183,252 @@
    "archived": true
   },
   {
+   "id": "ff6666d17c5c",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "primary_source": "CNBC",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T21:05:55Z",
+   "first_seen": "2026-12-21T14:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$993 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "published": "2026-12-21T21:05:55Z"
+    },
+    {
+     "name": "Associated Press",
+     "domain": "apnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
+     "url": "https://apnews.com/article/capital-one-carscom-hartmann-1356d6a6bd8be5f0aa8f5f86f906f919",
+     "published": "2026-12-21T14:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Capital One",
+    "role": "Acquirer / buyer",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cars.com",
+    "role": "Target / seller",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Capital One has agreed to acquire Cars.com.",
+     "price": "Figures quoted in the sources: $993 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$993 million",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.01 per share",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "964 shares",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Entry Into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "cdb868e5cfad",
    "title": "NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio",
    "primary_url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html",
@@ -11352,7 +12232,6 @@
      "published": "2026-12-21T13:10:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Advantage Services Group",
     "role": "Acquirer / buyer",
@@ -11438,7 +12317,8 @@
       "url": "https://finance.yahoo.com/small-business/articles/advantage-services-group-expands-mid-211000848.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "be7e1d65dc2d",
@@ -12660,178 +13540,6 @@
    "archived": false
   },
   {
-   "id": "0cced740f466",
-   "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
-   "primary_url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-   "primary_source": "Yahoo Finance",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-21T06:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$6,750,000,000",
-    "$186 million"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Under the terms of the Purchase Agreement, the aggregate estimated consideration payable by the Purchaser at Closing is based on an enterprise base purchase price of $6,750,000,000 subject to customary adjustme",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/tt-20261219.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
-     "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-     "published": "2026-12-21T06:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Kioxia",
-    "role": "Acquirer / buyer",
-    "description": "What didn't go with it is the Philippine SSD work, which stayed with Toshiba under TIP, and that part has continued to build SSDs for Kioxia as a contract manufacturer ever since.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Philippines",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "target": {
-    "name": "Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Philippines",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "countries": [
-    "Philippines"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Kioxia has agreed to acquire Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea.",
-     "price": "Figures quoted in the sources: $186 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$186 million",
-      "quote": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "2027",
-      "quote": "The deal is expected to close in November 2027, Kioxia said in its release.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "TOKYO -- Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen ($186 million) or more, bringing previously outsourced production in-house as it strengthens its supply capacity to meet growing AI-driven demand.",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The reason is pretty good - SSDs and storage made up almost two-thirds of Kioxia's revenue in the July - September quarter, with data center and enterprise customers in the mid-60% range of that segment.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "From Toshiba's side, the sale will help it focus on areas with high growth potential, namely its nearline hard drives, a business it's actively building up.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Kioxia has not given a figure for added output, only saying that this move will \"strengthen its supply capabilities.\" Assembly is important, but it doesn't involve making more flash, so this alone will not specifically ease supply or prices for PC or consumer SSD buyers.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "SK Hynix to become Kioxia's top shareholder with bond conversion",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ],
-    "details": [
-     {
-      "text": "TIP already assembles Kioxia's data center and enterprise SSDs under contract, but Kioxia seeks its own base for these drives.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Kioxia's own annual report lists outsourced SSD assembly as a risk, pointing to a 2022 Shanghai lockdown that temporarily closed facilities assembling its memory products.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "The line is part of a Philippine hard drive expansion that will reportedly cost about 60 billion yen ($380 million).",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "text": "Japanese memory maker to bring production in-house through $186m deal",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     },
-     {
-      "text": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
-     },
-     {
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "1c1c70ebcd6d",
    "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
@@ -12866,6 +13574,7 @@
      "published": "2026-12-21T06:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Vox Royalty",
     "role": "Acquirer / buyer",
@@ -13040,6 +13749,177 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "0cced740f466",
+   "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
+   "primary_url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T06:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$6,750,000,000",
+    "$186 million"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Under the terms of the Purchase Agreement, the aggregate estimated consideration payable by the Purchaser at Closing is based on an enterprise base purchase price of $6,750,000,000 subject to customary adjustme",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/tt-20261219.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - deal alone won't ease PC SSD supply or prices",
+     "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+     "published": "2026-12-21T06:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "Kioxia",
+    "role": "Acquirer / buyer",
+    "description": "What didn't go with it is the Philippine SSD work, which stayed with Toshiba under TIP, and that part has continued to build SSDs for Kioxia as a contract manufacturer ever since.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Philippines",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Philippines"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Kioxia has agreed to acquire Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+ - dea.",
+     "price": "Figures quoted in the sources: $186 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$186 million",
+      "quote": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The deal is expected to close in November 2027, Kioxia said in its release.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "TOKYO -- Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen ($186 million) or more, bringing previously outsourced production in-house as it strengthens its supply capacity to meet growing AI-driven demand.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The reason is pretty good - SSDs and storage made up almost two-thirds of Kioxia's revenue in the July - September quarter, with data center and enterprise customers in the mid-60% range of that segment.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "From Toshiba's side, the sale will help it focus on areas with high growth potential, namely its nearline hard drives, a business it's actively building up.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Kioxia has not given a figure for added output, only saying that this move will \"strengthen its supply capabilities.\" Assembly is important, but it doesn't involve making more flash, so this alone will not specifically ease supply or prices for PC or consumer SSD buyers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "SK Hynix to become Kioxia's top shareholder with bond conversion",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "details": [
+     {
+      "text": "TIP already assembles Kioxia's data center and enterprise SSDs under contract, but Kioxia seeks its own base for these drives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Kioxia's own annual report lists outsourced SSD assembly as a risk, pointing to a 2022 Shanghai lockdown that temporarily closed facilities assembling its memory products.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "The line is part of a Philippine hard drive expansion that will reportedly cost about 60 billion yen ($380 million).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "text": "Japanese memory maker to bring production in-house through $186m deal",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     },
+     {
+      "text": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/kioxia-buy-toshibas-philippine-enterprise-140000858.html"
+     },
+     {
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
      }
     ]
    },
@@ -14197,7 +15077,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "963649726d82",
@@ -14207,13 +15087,13 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-21T00:27:00Z",
-   "first_seen": "2026-12-18T05:59:00Z",
+   "first_seen": "2026-12-17T16:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
    "has_sec": false,
    "figures": [
-    "$230M"
+    "$230 Million"
    ],
    "figure_conflict": false,
    "sources": [
@@ -14227,15 +15107,16 @@
      "published": "2026-12-21T00:27:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
-     "title": "Serapha Bio Completes Closing of Merger with Boundless Bio and Previously Announced $230M Private Financings",
-     "url": "https://finance.yahoo.com/healthcare/articles/serapha-bio-completes-closing-merger-140000591.html",
-     "published": "2026-12-18T05:59:00Z"
+     "title": "Serapha Bio Begins Trading Following Merger and $230 Million Financing",
+     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9420648/serapha-bio-begins-trading-following-merger-and-230-million-financing/",
+     "published": "2026-12-17T16:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Serapha Bio",
     "role": "Acquirer / buyer",
@@ -14336,8 +15217,7 @@
       "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "0df1a2d1a9cf",
@@ -15435,7 +16315,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "ec2b98cf224d",
@@ -22256,7 +23136,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "cd766f96028c",
@@ -22509,7 +23389,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "f34b6a9b10a7",
@@ -22894,7 +23774,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "b001f65bb1d5",
@@ -23599,7 +24479,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "217d951f895f",
@@ -24595,7 +25475,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c021ffda0109",
@@ -25636,7 +26516,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "d1c0ff4e15b0",
@@ -27051,7 +27931,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "ed10a2582211",
@@ -29010,7 +29890,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "1a49ae843ad2",
