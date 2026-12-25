@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-25T16:18:43Z",
+ "generated_at": "2026-12-25T21:27:32Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 199,
+  "deals": 200,
   "recent_deals": 87,
-  "archived_deals": 112,
-  "source_links": 508,
+  "archived_deals": 113,
+  "source_links": 509,
   "outlets": 75,
   "official_deals": 79,
-  "news_only_deals": 120,
-  "leads_checked": 983,
-  "relevance_filtered": 207,
-  "queries": 169
+  "news_only_deals": 121,
+  "leads_checked": 928,
+  "relevance_filtered": 183,
+  "queries": 157
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 488,
+   "items": 424,
    "detail": "42/42 queries"
   },
   {
@@ -29,28 +29,33 @@
    "detail": "16/16 feeds"
   },
   {
+   "source": "SEC EDGAR query: \"completed the acquisition\"",
+   "ok": false,
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22completed+the+acquisition%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-18&enddt=2026-12"
+  },
+  {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 538,
-   "detail": "7/7 queries over 7d"
+   "items": 507,
+   "detail": "6/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 111,
+   "items": 102,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 207,
-   "detail": "983 leads fetched, 207 M&A-relevant with allowed sources"
+   "items": 183,
+   "detail": "928 leads fetched, 183 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 104,
-   "detail": "checked 106 single-source leads"
+   "items": 92,
+   "detail": "checked 94 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -95,7 +100,6 @@
      "published": "2026-12-24T10:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Centerspace",
     "role": "Acquirer / buyer",
@@ -200,7 +204,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3fec3c5ab030",
@@ -339,7 +344,7 @@
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -360,7 +365,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -541,7 +546,6 @@
      "published": "2026-12-24T10:31:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Eos SENOLYTIX",
     "role": "Acquirer / buyer",
@@ -639,6 +643,161 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "2be1f152e815",
+   "title": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition",
+   "primary_url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition",
+   "primary_source": "Seeking Alpha",
+   "status": "approved",
+   "kind": "Acquisition",
+   "date": "2026-12-24T10:02:00Z",
+   "first_seen": "2026-12-23T14:29:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Organigram Gets the Green Light to Buy Aurora Cannabis",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html",
+     "published": "2026-12-24T10:02:00Z"
+    },
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Shareholders vote to approve Organigram's deal to buy Aurora Cannabis",
+     "url": "https://www.thestar.com/business/shareholders-vote-to-approve-organigram-s-deal-to-buy-aurora-cannabis/article_d7750262-ca1b-51fd-99a6-715276b69b88.html",
+     "published": "2026-12-23T14:29:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition",
+     "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition",
+     "published": "2026-12-24T09:09:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Organigram Gets the Green Light",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Aurora Cannabis",
+    "role": "Target / seller",
+    "description": "Aurora Cannabis Inc. is a Canadian licensed cannabis producer, headquartered in Edmonton.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Aurora_Cannabis",
+    "country": "Canada",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Organigram Gets the Green Light's proposed deal with Aurora Cannabis has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Aurora Cannabis and Organigram shareholders approve the acquisition, with over 94% and 95% support, respectively; closing is expected in January.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The deal may offer a premium, strategic fit, greater scale, and synergies; cited risks include dilution, financing, regulatory approvals, competition, and closing conditions.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Aurora shares rose more than 8% after shareholders approved the acquisition, alongside a broader-market gain.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "text": "Organigram bought Germany's Sanity Group in April, and Aurora brings the EU-GMP-certified supply to feed the Old Continent's expanding medical cannabis markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "How did shareholder approval of Organigram's Aurora acquisition affect Aurora Cannabis shares?",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "text": "Organigram has won shareholder approval to buy Aurora Cannabis, pulling ahead of Curaleaf's hostile bid.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Aurora Cannabis (ACB) shares rose more than 8% on Thursday after shareholders of the medical-cannabis company and Organigram approved Organigram's acquisition of Aurora on December 23.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "text": "Aurora shareholders approved the deal Wednesday with 94.4% of votes cast, well above the two-thirds it needed.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     },
+     {
+      "text": "Organigram's shareholders signed off too, with 95.5% in favor.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     },
+     {
+      "text": "Organigram jumped about 17% to $0.60 by early Thursday afternoon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     },
+     {
+      "text": "Anyone who doesn't choose gets C$3.75 in cash plus 3.0431 Organigram shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
      }
     ]
    }
@@ -2079,7 +2238,6 @@
      "published": "2026-12-23T22:02:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -2272,7 +2430,8 @@
       "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "1aa559c2e468",
@@ -2516,7 +2675,6 @@
      "published": "2026-12-22T23:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Edelweiss Rental Yield Plus Fund",
     "role": "Acquirer / buyer",
@@ -2657,7 +2815,8 @@
       "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3ed242c766b0",
@@ -2866,7 +3025,6 @@
      "published": "2026-12-23T17:32:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cipher Pharma (CPH.TO)",
     "role": "Acquirer / buyer",
@@ -2993,7 +3151,8 @@
       "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "58d8db7f7aa1",
@@ -9842,7 +10001,7 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 4,
+   "news_count": 3,
    "has_sec": true,
    "figures": [
     "$12.50"
@@ -9875,15 +10034,6 @@
      "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP-N/pressreleases/9400041/knot-offshore-partners-receives-12-50-per-unit-buyout-proposal-from-knutsen-nyk/",
      "published": "2026-12-22T11:03:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offshore Tankers AS for $12.50 Per Unit",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html",
-     "published": "2026-12-21T04:30:00Z"
     },
     {
      "name": "Seeking Alpha",
@@ -10276,6 +10426,7 @@
      "published": "2026-12-22T09:29:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "SAP",
     "role": "Acquirer / buyer",
@@ -10407,8 +10558,7 @@
       "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "e420b6352b5a",
@@ -12754,14 +12904,12 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T05:16:00Z",
-   "first_seen": "2026-12-21T16:00:00Z",
+   "first_seen": "2026-12-22T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
-   "figures": [
-    "$1.7B"
-   ],
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
@@ -12781,15 +12929,6 @@
      "title": "AAR completes acquisition of controlling interest in MRO Holdings",
      "url": "https://www.barrons.com/press-release/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-f6c1e368",
      "published": "2026-12-22T05:16:00Z"
-    },
-    {
-     "name": "Financial Times",
-     "domain": "ft.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Greenberg Traurig Represents MRO Holdings in AAR's $1.7B Controlling Interest Acquisition",
-     "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612222015PR_NEWS_USPRX____NY25912-1",
-     "published": "2026-12-21T16:00:00Z"
     }
    ],
    "archived": false,
@@ -15335,7 +15474,6 @@
      "published": "2026-12-21T13:10:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Advantage Services Group",
     "role": "Acquirer / buyer",
@@ -15421,7 +15559,8 @@
       "url": "https://finance.yahoo.com/small-business/articles/advantage-services-group-expands-mid-211000848.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "be7e1d65dc2d",
@@ -16672,8 +16811,8 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Vox Royalty Corp. Acquires Additional Royalty on Wonmunna Iron Ore Mine (NASDAQ:VOXR)",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-corp-acquires-additional-140015940.html",
+     "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html",
      "published": "2026-12-21T06:00:00Z"
     }
    ],
@@ -22795,7 +22934,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "bebe26d70b23",

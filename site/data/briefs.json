@@ -31031,6 +31031,117 @@
     ]
    },
    "_v": 13
+  },
+  "2be1f152e815": {
+   "acquirer": {
+    "name": "Organigram Gets the Green Light",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Aurora Cannabis",
+    "role": "Target / seller",
+    "description": "Aurora Cannabis Inc. is a Canadian licensed cannabis producer, headquartered in Edmonton.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Aurora_Cannabis",
+    "country": "Canada",
+    "sectors": []
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Organigram Gets the Green Light's proposed deal with Aurora Cannabis has cleared an approval step, but has not closed in these sources.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Aurora Cannabis and Organigram shareholders approve the acquisition, with over 94% and 95% support, respectively; closing is expected in January.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The deal may offer a premium, strategic fit, greater scale, and synergies; cited risks include dilution, financing, regulatory approvals, competition, and closing conditions.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Aurora shares rose more than 8% after shareholders approved the acquisition, alongside a broader-market gain.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "text": "Organigram bought Germany's Sanity Group in April, and Aurora brings the EU-GMP-certified supply to feed the Old Continent's expanding medical cannabis markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "How did shareholder approval of Organigram's Aurora acquisition affect Aurora Cannabis shares?",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "text": "Organigram has won shareholder approval to buy Aurora Cannabis, pulling ahead of Curaleaf's hostile bid.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Aurora Cannabis (ACB) shares rose more than 8% on Thursday after shareholders of the medical-cannabis company and Organigram approved Organigram's acquisition of Aurora on December 23.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "text": "Aurora shareholders approved the deal Wednesday with 94.4% of votes cast, well above the two-thirds it needed.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     },
+     {
+      "text": "Organigram's shareholders signed off too, with 95.5% in favor.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     },
+     {
+      "text": "Organigram jumped about 17% to $0.60 by early Thursday afternoon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     },
+     {
+      "text": "Anyone who doesn't choose gets C$3.75 in cash plus 3.0431 Organigram shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
