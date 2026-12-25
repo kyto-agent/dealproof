@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-25T01:35:03Z",
+ "generated_at": "2026-12-25T08:40:38Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
   "deals": 197,
-  "recent_deals": 117,
-  "archived_deals": 80,
-  "source_links": 503,
+  "recent_deals": 108,
+  "archived_deals": 89,
+  "source_links": 504,
   "outlets": 75,
   "official_deals": 78,
   "news_only_deals": 119,
-  "leads_checked": 1017,
-  "relevance_filtered": 225,
-  "queries": 174
+  "leads_checked": 988,
+  "relevance_filtered": 205,
+  "queries": 170
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 496,
+   "items": 495,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 547,
+   "items": 543,
    "detail": "16/16 feeds"
   },
   {
@@ -37,20 +37,20 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 130,
+   "items": 111,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 225,
-   "detail": "1017 leads fetched, 225 M&A-relevant with allowed sources"
+   "items": 205,
+   "detail": "988 leads fetched, 205 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 109,
-   "detail": "checked 112 single-source leads"
+   "items": 105,
+   "detail": "checked 107 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -1348,219 +1348,6 @@
    }
   },
   {
-   "id": "fd808b341345",
-   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-24T06:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
-     "url": "https://finance.yahoo.com/healthcare/articles/tiziana-life-sciences-announces-acquisition-140000730.html",
-     "published": "2026-12-24T06:00:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
-     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
-     "published": "2026-12-23T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Space-Eyes",
-    "role": "Acquirer / buyer",
-    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Agreement",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Space-Eyes and Agreement have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "6f5fcefe489e",
    "title": "Alpha Modus Plans To Acquire Majority Equity Stake In CycleX For $20 Mln, Stock Up In Pre-Market",
    "primary_url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx",
@@ -1721,6 +1508,202 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "75fe77647635",
+   "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+   "primary_url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+   "primary_source": "Euronews",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-24T02:06:00Z",
+   "first_seen": "2026-12-23T22:43:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Euronews",
+     "domain": "euronews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+     "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+     "published": "2026-12-24T00:28:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica Agrees To Acquire North American Optical Retailer New Look Vision Group",
+     "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
+     "published": "2026-12-23T22:43:00Z"
+    },
+    {
+     "name": "WWD",
+     "domain": "wwd.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
+     "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/",
+     "published": "2026-12-24T02:06:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "EssilorLuxottica",
+    "role": "Acquirer / buyer",
+    "description": "EssilorLuxottica said the transaction builds on its existing presence in North America and its established commercial relationship with New Look Vision Group, to which it already supplies products.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Italy",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "New Look Vision Group",
+    "role": "Target / seller",
+    "description": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Netherlands",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Netherlands"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "EssilorLuxottica has agreed to acquire New Look Vision Group.",
+     "price": "Figures quoted in the sources: €380 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 storesView on euronews",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "€380 million",
+      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "2018",
+      "quote": "The merger was completed on 1 October 2018 with the creation of EssilorLuxottica, a company under French law based in Charenton-le-Pont, in the Paris metropolitan area, and listed on the Paris stock exchange.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction is expected to close in the second half of 2027, subject to customary closing conditions.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€380 million",
+      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On the shareholder side, Delfin is the main shareholder with a 32.4 per cent stake, while the remaining capital is held mainly by institutional investors and the market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Eyewear maker EssilorLuxottica Société anonyme (ESLOY.PK,EL.PA,ESL.DE) announced on Thursday that it has signed an agreement to acquire New Look Vision Group, a Canadian vision care provider and optical retailer operating nearly 500 stores across North America.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The eyewear giant EssilorLuxottica is strengthening its presence in North America with the acquisition of New Look Vision Group, one of the main Canadian players in eye care and eyewear retailing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The transaction expands EssilorLuxottica's distribution network in a strategic market and strengthens its model of vertical integration, which includes the production of lenses and frames, brand development and direct sales to consumers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Completion of the transaction is expected in the second half of 2027, subject to customary market conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The Canadian acquisition is therefore part of a strategy aimed at strengthening control over the entire eyewear supply chain, from design to production, from vision technologies through to retail sales.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The deal, announced on 24 December, concerns a company that operates almost 500 outlets across Canada and the United States, under banners ranging from traditional opticians to the luxury segment.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "The story of EssilorLuxottica is that of the merger of two major European groups: the French Essilor, specialised in the production of ophthalmic lenses, and the Italian Luxottica, founded in 1961 in Agordo, in the province of Belluno, by Leonardo Del Vecchio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "text": "New Look Vision Group operates under several brands, including New Look Eyewear, Vogue Optical, IRIS The Visual Group, Greiche & Scaff and Robert Marc NYC.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     },
+     {
+      "text": "Shares of EssilorLuxottica closed Wednesday's trading 0.47% higher at 158.75 euros on XETRA.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ]
+   }
   },
   {
    "id": "65301f586095",
@@ -1988,193 +1971,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "75fe77647635",
-   "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
-   "primary_url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
-   "primary_source": "Euronews",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-24T00:28:00Z",
-   "first_seen": "2026-12-23T22:43:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Euronews",
-     "domain": "euronews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
-     "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
-     "published": "2026-12-24T00:28:00Z"
-    },
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "EssilorLuxottica Agrees To Acquire North American Optical Retailer New Look Vision Group",
-     "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
-     "published": "2026-12-23T22:43:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "EssilorLuxottica",
-    "role": "Acquirer / buyer",
-    "description": "EssilorLuxottica said the transaction builds on its existing presence in North America and its established commercial relationship with New Look Vision Group, to which it already supplies products.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Italy",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "target": {
-    "name": "New Look Vision Group",
-    "role": "Target / seller",
-    "description": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "Netherlands",
-    "sectors": [
-     "Consumer & Retail"
-    ]
-   },
-   "countries": [
-    "Italy",
-    "Netherlands"
-   ],
-   "sectors": [
-    "Consumer & Retail"
-   ],
-   "brief": {
-    "plain": {
-     "what": "EssilorLuxottica has agreed to acquire New Look Vision Group.",
-     "price": "Figures quoted in the sources: €380 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 storesView on euronews",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "€380 million",
-      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Completion",
-      "value": "2018",
-      "quote": "The merger was completed on 1 October 2018 with the creation of EssilorLuxottica, a company under French law based in Charenton-le-Pont, in the Paris metropolitan area, and listed on the Paris stock exchange.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "The transaction is expected to close in the second half of 2027, subject to customary closing conditions.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "€380 million",
-      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "On the shareholder side, Delfin is the main shareholder with a 32.4 per cent stake, while the remaining capital is held mainly by institutional investors and the market.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "text": "Eyewear maker EssilorLuxottica Société anonyme (ESLOY.PK,EL.PA,ESL.DE) announced on Thursday that it has signed an agreement to acquire New Look Vision Group, a Canadian vision care provider and optical retailer operating nearly 500 stores across North America.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The eyewear giant EssilorLuxottica is strengthening its presence in North America with the acquisition of New Look Vision Group, one of the main Canadian players in eye care and eyewear retailing.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "text": "The transaction expands EssilorLuxottica's distribution network in a strategic market and strengthens its model of vertical integration, which includes the production of lenses and frames, brand development and direct sales to consumers.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "text": "Completion of the transaction is expected in the second half of 2027, subject to customary market conditions.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "text": "The Canadian acquisition is therefore part of a strategy aimed at strengthening control over the entire eyewear supply chain, from design to production, from vision technologies through to retail sales.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "The deal, announced on 24 December, concerns a company that operates almost 500 outlets across Canada and the United States, under banners ranging from traditional opticians to the luxury segment.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "text": "The story of EssilorLuxottica is that of the merger of two major European groups: the French Essilor, specialised in the production of ophthalmic lenses, and the Italian Luxottica, founded in 1961 in Agordo, in the province of Belluno, by Leonardo Del Vecchio.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "text": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "text": "New Look Vision Group operates under several brands, including New Look Eyewear, Vogue Optical, IRIS The Visual Group, Greiche & Scaff and Robert Marc NYC.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
-     },
-     {
-      "text": "Shares of EssilorLuxottica closed Wednesday's trading 0.47% higher at 158.75 euros on XETRA.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
-     },
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
-     }
-    ]
-   }
   },
   {
    "id": "d56dcc08161b",
@@ -3622,6 +3418,210 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-23T16:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
   },
   {
    "id": "621bb7657aad",
@@ -5947,7 +5947,6 @@
      "published": "2026-12-23T10:22:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CCI",
     "role": "Acquirer / buyer",
@@ -6130,7 +6129,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/standard-communities-surpasses-8-billion-182200653.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "74bd4f26e4f5",
@@ -9519,7 +9519,7 @@
      "tier": "news",
      "label": "News",
      "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP-N/pressreleases/9400041/knot-offshore-partners-receives-12-50-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
      "published": "2026-12-22T11:03:00Z"
     },
     {
@@ -12400,10 +12400,10 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T05:16:00Z",
-   "first_seen": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-21T21:16:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -12425,6 +12425,15 @@
      "title": "AAR completes acquisition of controlling interest in MRO Holdings",
      "url": "https://www.barrons.com/press-release/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-f6c1e368",
      "published": "2026-12-22T05:16:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AAR completes acquisition of controlling interest in MRO Holdings",
+     "url": "https://uk.finance.yahoo.com/news/aar-completes-acquisition-controlling-interest-131600817.html",
+     "published": "2026-12-21T21:16:00Z"
     }
    ],
    "archived": false,
@@ -12815,8 +12824,8 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
-   "primary_source": "The Globe and Mail",
+   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+   "primary_source": "Business Insider",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
@@ -12838,12 +12847,12 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
@@ -19684,7 +19693,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "78d2b66277f6",
@@ -20719,7 +20728,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8dd1f6c533f5",
@@ -21514,7 +21523,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3348f5fcd694",
@@ -22271,7 +22280,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "fa0869284363",
@@ -22909,7 +22918,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "11b3be65a7b4",
@@ -25186,7 +25195,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "361728652369",
@@ -26348,7 +26357,7 @@
     "details": [],
     "pages_read": []
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3ccd238040f8",
@@ -26878,7 +26887,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "5d2ae5a1d30d",
