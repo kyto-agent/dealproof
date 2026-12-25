@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-25T08:40:38Z",
+ "generated_at": "2026-12-25T16:18:43Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 197,
-  "recent_deals": 108,
-  "archived_deals": 89,
-  "source_links": 504,
+  "deals": 199,
+  "recent_deals": 87,
+  "archived_deals": 112,
+  "source_links": 508,
   "outlets": 75,
-  "official_deals": 78,
-  "news_only_deals": 119,
-  "leads_checked": 988,
-  "relevance_filtered": 205,
-  "queries": 170
+  "official_deals": 79,
+  "news_only_deals": 120,
+  "leads_checked": 983,
+  "relevance_filtered": 207,
+  "queries": 169
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 495,
+   "items": 488,
    "detail": "42/42 queries"
   },
   {
@@ -43,20 +43,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 205,
-   "detail": "988 leads fetched, 205 M&A-relevant with allowed sources"
+   "items": 207,
+   "detail": "983 leads fetched, 207 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 105,
-   "detail": "checked 107 single-source leads"
+   "items": 104,
+   "detail": "checked 106 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 6,
-   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
+   "items": 8,
+   "detail": "dropped 8 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
   }
  ],
  "deals": [
@@ -68,7 +68,7 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-24T18:05:00Z",
-   "first_seen": "2026-12-24T10:10:00Z",
+   "first_seen": "2026-12-24T10:05:00Z",
    "verification": "Company release + news",
    "official_count": 1,
    "news_count": 1,
@@ -90,9 +90,9 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace",
-     "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html",
-     "published": "2026-12-24T10:10:00Z"
+     "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+     "url": "https://finance.yahoo.com/real-estate/articles/centerspace-announces-anticipated-closing-date-180500064.html",
+     "published": "2026-12-24T10:05:00Z"
     }
    ],
    "archived": false,
@@ -339,7 +339,7 @@
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -360,7 +360,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -502,6 +502,143 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6bc561e59dc",
+   "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+   "primary_source": "Business Insider",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-24T10:31:00Z",
+   "first_seen": "2026-12-24T10:31:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+     "published": "2026-12-24T10:31:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+     "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html",
+     "published": "2026-12-24T10:31:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Eos SENOLYTIX",
+    "role": "Acquirer / buyer",
+    "description": "Eos SENOLYTIX, based in Houston, Texas, is a longevity biotechnology company developing novel gerotherapeutics that target the fundamental mechanisms of aging.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Pulmatrix and Receives Nasdaq Initial Listing Approval",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Eos SENOLYTIX has completed its acquisition of Pulmatrix and Receives Nasdaq Initial Listing Approval.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "As a closing condition of the merger, the Company had previously raised $18 million in financing, with an additional $1 million invested by certain Eos investors directly into Pulmatrix to facilitate the closing of the merger.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Palladium Capital Group, LLC acted as the financial advisor for the merger and the placement agent for the concurrent financing.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The combined company will operate under the name Eos SENOLYTIX, Inc. (the \"Combined Company\"), and its common stock will begin trading on Nasdaq on December 28, 2026.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "In connection with the reverse stock split and closing the merger, on Monday, December 28, 2026, the Combined Company's shares of common stock will trade on Nasdaq under the new ticker symbol \"MTXL\" and the new CUSIP number 74584P509.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "The Combined Company's cash and cash equivalents balance at closing, including the funds from the private placement financing, is anticipated to provide runway through key milestones for Eos' lead product candidate, PTC-2105, as it advances toward the clinic.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "Following the completion of the merger (inclusive of the reverse stock split), the Combined Company will have approximately 5.4 million shares outstanding (excluding options, warrants, and RSUs).",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Eos expects to begin first-in-human single and multiple ascending dose (SAD/MAD) studies of PTC-2105 in Australia in late 2027, followed by a Phase 1b/2a study in participants aged 60 or older with sarcopenia in late 2028, subject to Investigational New Drug (IND) application submission and allowance.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
      }
     ]
    }
@@ -1114,238 +1251,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "2e06c6e611dc",
-   "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-   "primary_url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
-   "primary_source": "Reuters",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-24T06:02:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$1 billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Blackstone Digital Infrastructure Trust Inc. (BXDC) - Form 8-K filing (Item 1.01, 2.01, 2.03, 7.01, 9.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Reuters",
-     "domain": "reuters.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-     "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
-     "published": "2026-12-24T06:02:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Ares",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "XPLR Infrastructure's public units",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ares has agreed to acquire XPLR Infrastructure's public units.",
-     "price": "Figures quoted in the sources: $300,000, · $1 billion · $11.00.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Ares Management (ARES) on Thursday announced an acquisition of the clean energy infrastructure company XPLR Infrastructure (XIFR).",
-    "overview_source": "Seeking Alpha",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$300,000,",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1 billion",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$11.00",
-      "quote": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "000 shares",
-      "quote": "10,000 shares of DTST common stock issuable within 30 days after the 90-day anniversary of closing, without a performance condition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Closing conditions may not be satisfied or waived, the APA may be terminated, and actual contingent payments may be lower than the stated maximum or may not be earned.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "$200,000",
-      "quote": "Up to $1 million in cash and 250,000 shares of DTST common stock based on twelve-month revenue and net income benchmarks, plus up to $200,000 in cash and 75,000 additional shares for performance above the specified targets.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Entry into a Material Definitive Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "On December 17, 2026, Infinite Group, Inc. (\"IG\") and its wholly owned subsidiary, Nodeware, Inc. (together with IG, the \"Sellers\"), entered into an Asset Purchase Agreement (the \"APA\") with Data Storage Corporation (\"DTST\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Under the APA, DTST or a wholly owned subsidiary will acquire substantially all of the assets of the Sellers' Nodeware vulnerability-management and related cybersecurity services business (the \"Business\") and assume certain specified liabilities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "The consideration under the APA includes:",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "DTST also committed $1 million in working and growth capital for the Business following closing.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The consideration is subject to the applicable thresholds, conditions, adjustments, setoff rights and share issuance limits in the APA.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "The Sellers are also subject to five-year post-closing noncompetition and nonsolicitation covenants.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Subject to the terms of the APA, DTST or IG may terminate the APA if closing has not occurred on or before February 15, 2027.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Approval by IG's stockholders is not a condition to closing under the APA.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Up to $1 million in cash based on six-month sales and net income benchmarks, with a potential twelve-month true-up.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "The maximum stated consideration is $2.2 million in cash, inclusive of the closing credit and before any cash paid in lieu of shares, and 335,000 shares of DTST common stock.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Asset Purchase Agreement dated December 17, 2026 among Data Storage Corporation, Infinite Group, Inc. and Nodeware, Inc.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Regulation S-K.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
-     }
-    ]
-   }
   },
   {
    "id": "6f5fcefe489e",
@@ -2136,6 +2041,238 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "2e06c6e611dc",
+   "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+   "primary_url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
+   "primary_source": "Reuters",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T22:02:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$1 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Blackstone Digital Infrastructure Trust Inc. (BXDC) - Form 8-K filing (Item 1.01, 2.01, 2.03, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+     "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
+     "published": "2026-12-23T22:02:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ares",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "XPLR Infrastructure's public units",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ares has agreed to acquire XPLR Infrastructure's public units.",
+     "price": "Figures quoted in the sources: $300,000, · $1 billion · $11.00.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Ares Management (ARES) on Thursday announced an acquisition of the clean energy infrastructure company XPLR Infrastructure (XIFR).",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$300,000,",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11.00",
+      "quote": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "10,000 shares of DTST common stock issuable within 30 days after the 90-day anniversary of closing, without a performance condition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Closing conditions may not be satisfied or waived, the APA may be terminated, and actual contingent payments may be lower than the stated maximum or may not be earned.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$200,000",
+      "quote": "Up to $1 million in cash and 250,000 shares of DTST common stock based on twelve-month revenue and net income benchmarks, plus up to $200,000 in cash and 75,000 additional shares for performance above the specified targets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "On December 17, 2026, Infinite Group, Inc. (\"IG\") and its wholly owned subsidiary, Nodeware, Inc. (together with IG, the \"Sellers\"), entered into an Asset Purchase Agreement (the \"APA\") with Data Storage Corporation (\"DTST\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Under the APA, DTST or a wholly owned subsidiary will acquire substantially all of the assets of the Sellers' Nodeware vulnerability-management and related cybersecurity services business (the \"Business\") and assume certain specified liabilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The consideration under the APA includes:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "DTST also committed $1 million in working and growth capital for the Business following closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consideration is subject to the applicable thresholds, conditions, adjustments, setoff rights and share issuance limits in the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The Sellers are also subject to five-year post-closing noncompetition and nonsolicitation covenants.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Subject to the terms of the APA, DTST or IG may terminate the APA if closing has not occurred on or before February 15, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Approval by IG's stockholders is not a condition to closing under the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Up to $1 million in cash based on six-month sales and net income benchmarks, with a potential twelve-month true-up.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The maximum stated consideration is $2.2 million in cash, inclusive of the closing credit and before any cash paid in lieu of shares, and 335,000 shares of DTST common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Asset Purchase Agreement dated December 17, 2026 among Data Storage Corporation, Infinite Group, Inc. and Nodeware, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Regulation S-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
+     }
+    ]
+   }
   },
   {
    "id": "1aa559c2e468",
@@ -6590,6 +6727,430 @@
    "archived": false
   },
   {
+   "id": "519e4edc4f45",
+   "title": "Earn unlimited cash back on all your purchases with the Bank of America® Unlimited Cash Rewards credit card",
+   "primary_url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/",
+   "primary_source": "CNBC",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T05:30:00Z",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$300,000,"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "A cash closing credit of up to $300,000, subject to adjustment, which is credited against the first contingent cash payment and is not additional purchase consideration.",
+     "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+     "published": "2026-12-23T00:00:00Z"
+    },
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Earn unlimited cash back on all your purchases with the Bank of America® Unlimited Cash Rewards credit card",
+     "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/",
+     "published": "2026-12-23T05:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Earn unlimited cash back on all your",
+    "role": "Acquirer / buyer",
+    "description": "Bluevine offers fast funding options for your small business",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "with the Bank of America® Unlimited Cash Rewards credit card",
+    "role": "Target / seller",
+    "description": "The APA provides for specific Seller indemnification for unpaid pre-closing payroll taxes and benefit contributions, which are excluded liabilities, and contractual setoff rights with respect to those claims.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Earn unlimited cash back on all your has agreed to acquire with the Bank of America® Unlimited Cash Rewards credit card.",
+     "price": "Figures quoted in the sources: $300,000,.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The Bank of America® Unlimited Cash Rewards card offers unlimited, flat-rate cash back and boosted rewards for members.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$300,000,",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "10,000 shares of DTST common stock issuable within 30 days after the 90-day anniversary of closing, without a performance condition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Closing conditions may not be satisfied or waived, the APA may be terminated, and actual contingent payments may be lower than the stated maximum or may not be earned.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$200,000",
+      "quote": "Up to $1 million in cash and 250,000 shares of DTST common stock based on twelve-month revenue and net income benchmarks, plus up to $200,000 in cash and 75,000 additional shares for performance above the specified targets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "On December 17, 2026, Infinite Group, Inc. (\"IG\") and its wholly owned subsidiary, Nodeware, Inc. (together with IG, the \"Sellers\"), entered into an Asset Purchase Agreement (the \"APA\") with Data Storage Corporation (\"DTST\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Under the APA, DTST or a wholly owned subsidiary will acquire substantially all of the assets of the Sellers' Nodeware vulnerability-management and related cybersecurity services business (the \"Business\") and assume certain specified liabilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The consideration under the APA includes:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "DTST also committed $1 million in working and growth capital for the Business following closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Bank of America or Merrill customers who qualify for the higher BoA Rewards tiers earn more perks on top of what the card offers.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consideration is subject to the applicable thresholds, conditions, adjustments, setoff rights and share issuance limits in the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The Sellers are also subject to five-year post-closing noncompetition and nonsolicitation covenants.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Subject to the terms of the APA, DTST or IG may terminate the APA if closing has not occurred on or before February 15, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Approval by IG's stockholders is not a condition to closing under the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Up to $1 million in cash based on six-month sales and net income benchmarks, with a potential twelve-month true-up.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The maximum stated consideration is $2.2 million in cash, inclusive of the closing credit and before any cash paid in lieu of shares, and 335,000 shares of DTST common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Asset Purchase Agreement dated December 17, 2026 among Data Storage Corporation, Infinite Group, Inc. and Nodeware, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Regulation S-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Get Prequalified up to $200,000 in business financing",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d265c66d87ee",
+   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T03:35:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Wells Fargo Sticks to Its Buy Rating for Trane Technologies (TT)",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT/pressreleases/9409353/wells-fargo-sticks-to-its-buy-rating-for-trane-technologies-tt/",
+     "published": "2026-12-23T03:35:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Trane Technologies",
+    "role": "Acquirer / buyer",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Baltimore Aircoil Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Ireland"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ]
+   }
+  },
+  {
    "id": "6567e81684aa",
    "title": "Polyrizon (PLRZ) Completes Acquisition Of 51% Stake In Arrow Aviation Valued At $17.2 Mln",
    "primary_url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
@@ -6626,7 +7187,6 @@
      "published": "2026-12-22T05:47:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Polyrizon",
     "role": "Acquirer / buyer",
@@ -6826,7 +7386,8 @@
       "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "bd325b3e60e0",
@@ -7789,7 +8350,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8bbe9f8911cd",
@@ -9155,213 +9716,6 @@
    "archived": false
   },
   {
-   "id": "d265c66d87ee",
-   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-22T11:51:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [
-    "$6.75 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT/pressreleases/9400527/trane-technologies-to-acquire-baltimore-aircoil-for-675-billion/",
-     "published": "2026-12-22T11:51:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
-     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
-     "published": "2026-12-22T11:04:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Trane Technologies",
-    "role": "Acquirer / buyer",
-    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "Baltimore Aircoil Company",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "countries": [
-    "United States",
-    "Ireland"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing",
-    "Technology"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
-     "price": "Figures quoted in the sources: $6.75 Billion.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-    "overview_source": "SEC EDGAR",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Purchase price",
-      "value": "$6.75 billion",
-      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "second quarter of 2027",
-      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "3,500 employees",
-      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ]
-   }
-  },
-  {
    "id": "7345b39fd647",
    "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
    "primary_url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
@@ -9519,7 +9873,7 @@
      "tier": "news",
      "label": "News",
      "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP-N/pressreleases/9400041/knot-offshore-partners-receives-12-50-per-unit-buyout-proposal-from-knutsen-nyk/",
      "published": "2026-12-22T11:03:00Z"
     },
     {
@@ -12400,12 +12754,14 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T05:16:00Z",
-   "first_seen": "2026-12-21T21:16:00Z",
+   "first_seen": "2026-12-21T16:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
    "news_count": 2,
    "has_sec": true,
-   "figures": [],
+   "figures": [
+    "$1.7B"
+   ],
    "figure_conflict": false,
    "sources": [
     {
@@ -12427,13 +12783,13 @@
      "published": "2026-12-22T05:16:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "Financial Times",
+     "domain": "ft.com",
      "tier": "news",
      "label": "News",
-     "title": "AAR completes acquisition of controlling interest in MRO Holdings",
-     "url": "https://uk.finance.yahoo.com/news/aar-completes-acquisition-controlling-interest-131600817.html",
-     "published": "2026-12-21T21:16:00Z"
+     "title": "Greenberg Traurig Represents MRO Holdings in AAR's $1.7B Controlling Interest Acquisition",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612222015PR_NEWS_USPRX____NY25912-1",
+     "published": "2026-12-21T16:00:00Z"
     }
    ],
    "archived": false,
@@ -12824,8 +13180,8 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
-   "primary_source": "Business Insider",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+   "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
@@ -12847,12 +13203,12 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
@@ -14979,6 +15335,7 @@
      "published": "2026-12-21T13:10:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Advantage Services Group",
     "role": "Acquirer / buyer",
@@ -15064,8 +15421,7 @@
       "url": "https://finance.yahoo.com/small-business/articles/advantage-services-group-expands-mid-211000848.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "be7e1d65dc2d",
@@ -18122,7 +18478,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "bacf23587222",
@@ -18289,7 +18645,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "af0fe9d16b70",
@@ -19545,7 +19901,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "fb7124f435cd",
@@ -19852,7 +20208,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3bfc33d8982b",
@@ -20898,7 +21254,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "ab950ab04857",
@@ -21181,7 +21537,7 @@
     "details": [],
     "pages_read": []
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "ba938d6e89e1",
@@ -21218,7 +21574,6 @@
      "published": "2026-12-18T09:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Rosemont Pharmaceuticals",
     "role": "Acquirer / buyer",
@@ -21371,7 +21726,8 @@
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "220af83ca352",
@@ -21721,7 +22077,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c9f3b4191d44",
@@ -21900,7 +22256,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "896b8e695a6b",
@@ -22614,7 +22970,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "865237d54e1b",
@@ -23103,7 +23459,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "97ff40a3014c",
@@ -23263,7 +23619,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "b5d38121e86c",
@@ -23401,7 +23757,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "140e24de3ce8",
@@ -23728,7 +24084,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "714957257328",
@@ -23890,7 +24246,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c5087a6e24a5",
@@ -24082,7 +24438,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "bb4bb4e888eb",
@@ -24266,7 +24622,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "56797446f2de",
@@ -24435,7 +24791,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "467a5c600b63",
@@ -24727,7 +25083,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "f40e7bdbccc0",
@@ -24882,7 +25238,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "863162150f4f",
@@ -25001,7 +25357,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "4744aeec7b44",
@@ -26277,7 +26633,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "d8fc296fe3c7",

@@ -30661,6 +30661,376 @@
     ]
    },
    "_v": 13
+  },
+  "b6bc561e59dc": {
+   "acquirer": {
+    "name": "Eos SENOLYTIX",
+    "role": "Acquirer / buyer",
+    "description": "Eos SENOLYTIX, based in Houston, Texas, is a longevity biotechnology company developing novel gerotherapeutics that target the fundamental mechanisms of aging.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Pulmatrix and Receives Nasdaq Initial Listing Approval",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Eos SENOLYTIX has completed its acquisition of Pulmatrix and Receives Nasdaq Initial Listing Approval.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "As a closing condition of the merger, the Company had previously raised $18 million in financing, with an additional $1 million invested by certain Eos investors directly into Pulmatrix to facilitate the closing of the merger.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Palladium Capital Group, LLC acted as the financial advisor for the merger and the placement agent for the concurrent financing.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The combined company will operate under the name Eos SENOLYTIX, Inc. (the \"Combined Company\"), and its common stock will begin trading on Nasdaq on December 28, 2026.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "In connection with the reverse stock split and closing the merger, on Monday, December 28, 2026, the Combined Company's shares of common stock will trade on Nasdaq under the new ticker symbol \"MTXL\" and the new CUSIP number 74584P509.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "The Combined Company's cash and cash equivalents balance at closing, including the funds from the private placement financing, is anticipated to provide runway through key milestones for Eos' lead product candidate, PTC-2105, as it advances toward the clinic.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "Following the completion of the merger (inclusive of the reverse stock split), the Combined Company will have approximately 5.4 million shares outstanding (excluding options, warrants, and RSUs).",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Eos expects to begin first-in-human single and multiple ascending dose (SAD/MAD) studies of PTC-2105 in Australia in late 2027, followed by a Phase 1b/2a study in participants aged 60 or older with sarcopenia in late 2028, subject to Investigational New Drug (IND) application submission and allowance.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "519e4edc4f45": {
+   "acquirer": {
+    "name": "Earn unlimited cash back on all your",
+    "role": "Acquirer / buyer",
+    "description": "Bluevine offers fast funding options for your small business",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "with the Bank of America® Unlimited Cash Rewards credit card",
+    "role": "Target / seller",
+    "description": "The APA provides for specific Seller indemnification for unpaid pre-closing payroll taxes and benefit contributions, which are excluded liabilities, and contractual setoff rights with respect to those claims.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Earn unlimited cash back on all your has agreed to acquire with the Bank of America® Unlimited Cash Rewards credit card.",
+     "price": "Figures quoted in the sources: $300,000,.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The Bank of America® Unlimited Cash Rewards card offers unlimited, flat-rate cash back and boosted rewards for members.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$300,000,",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "10,000 shares of DTST common stock issuable within 30 days after the 90-day anniversary of closing, without a performance condition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Closing conditions may not be satisfied or waived, the APA may be terminated, and actual contingent payments may be lower than the stated maximum or may not be earned.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$200,000",
+      "quote": "Up to $1 million in cash and 250,000 shares of DTST common stock based on twelve-month revenue and net income benchmarks, plus up to $200,000 in cash and 75,000 additional shares for performance above the specified targets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "On December 17, 2026, Infinite Group, Inc. (\"IG\") and its wholly owned subsidiary, Nodeware, Inc. (together with IG, the \"Sellers\"), entered into an Asset Purchase Agreement (the \"APA\") with Data Storage Corporation (\"DTST\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Under the APA, DTST or a wholly owned subsidiary will acquire substantially all of the assets of the Sellers' Nodeware vulnerability-management and related cybersecurity services business (the \"Business\") and assume certain specified liabilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The consideration under the APA includes:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "DTST also committed $1 million in working and growth capital for the Business following closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Bank of America or Merrill customers who qualify for the higher BoA Rewards tiers earn more perks on top of what the card offers.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consideration is subject to the applicable thresholds, conditions, adjustments, setoff rights and share issuance limits in the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The Sellers are also subject to five-year post-closing noncompetition and nonsolicitation covenants.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Subject to the terms of the APA, DTST or IG may terminate the APA if closing has not occurred on or before February 15, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Approval by IG's stockholders is not a condition to closing under the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Up to $1 million in cash based on six-month sales and net income benchmarks, with a potential twelve-month true-up.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The maximum stated consideration is $2.2 million in cash, inclusive of the closing credit and before any cash paid in lieu of shares, and 335,000 shares of DTST common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Asset Purchase Agreement dated December 17, 2026 among Data Storage Corporation, Infinite Group, Inc. and Nodeware, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Regulation S-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Get Prequalified up to $200,000 in business financing",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "bd15b04d68d0": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "of 100",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "of 100 is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CAM advises SKF Engineering and Lubrication India on its acquisition of 100% stake in Luberr Private Limited from its promoter shareholders.",
+    "overview_source": "The Economic Times",
+    "stake": "100% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "100% stake",
+      "quote": "CAM advises SKF Engineering and Lubrication India on its acquisition of 100% stake in Luberr Private Limited from its promoter shareholders.",
+      "source": "The Economic Times",
+      "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/cam-advises-skf-engineering-and-lubrication-india-on-acquisition-of-100-stake-in-luberr/136969098",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition enhances NEC India's ability to deliver SAP solutions and services to both new and existing customers across the UK, the US, Europe and India.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/touchstone-partners-advises-nec-india-on-acquisition-of-a5e-consulting"
+     },
+     {
+      "text": "The acquisition strengthens NEC India's SAP services portfolio and enhances its ability to deliver SAP solutions and services to both new and existing customers across the UK, the US, Europe and India.",
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/touchstone-partners-advises-nec-india-on-acquisition-of-a5e-consulting"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Cyril Amarchand Mangaldas (CAM) advised SKF Engineering and Lubrication India Private Limited on its acquisition of 100% of the share capital of Luberr Private Limited from its promoter shareholders.",
+      "source": "The Economic Times",
+      "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/cam-advises-skf-engineering-and-lubrication-india-on-acquisition-of-100-stake-in-luberr/136969098"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/cam-advises-skf-engineering-and-lubrication-india-on-acquisition-of-100-stake-in-luberr/136969098"
+     },
+     {
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/touchstone-partners-advises-nec-india-on-acquisition-of-a5e-consulting"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
