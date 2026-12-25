@@ -30324,6 +30324,343 @@
     ]
    },
    "_v": 13
+  },
+  "6567e81684aa": {
+   "acquirer": {
+    "name": "Polyrizon",
+    "role": "Acquirer / buyer",
+    "description": "Polyrizon will also assume a $4 million obligation related to Arrow Aviation's acquisition of RBK Brands Ltd., whose sole asset is a Hawker 800XP aircraft.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "Arrow Aviation",
+    "role": "Target / seller",
+    "description": "Arrow Aviation operates a fleet of executive aircraft, providing VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism, and specialised cargo flights.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Polyrizon has completed its acquisition of Arrow Aviation.",
+     "price": "Figures quoted in the sources: $17.2 M. Stake covered: 51% Stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.",
+    "overview_source": "RTTNews",
+    "stake": "51% Stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$17.2 million",
+      "quote": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.2 million, following the definitive agreement announced on November 24, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$4.00 per share",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "4.00 shares",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "51% Stake",
+      "quote": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.2 million, following the definitive agreement announced on November 24, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Polyrizon will provide Arrow Aviation with a 24-month, interest-free revolving working capital credit facility of up to $1 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$17.6 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive adjusted EBITDA of approximately $2.3 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$2.3 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive adjusted EBITDA of approximately $2.3 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$33.73 million",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": true,
+      "note": "DealProof calculation: $17.2 million quoted for a 51% stake, divided by 51% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Polyrizon has a call option, while existing shareholders have a put option, covering the remaining 49% stake.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "With the closing, Polyrizon is now the majority shareholder of Arrow Aviation, while existing shareholders retain the remaining 49% stake.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon Signs Deal To Acquire Majority Stake In Private Aviation Company",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon To Acquire 51% Stake In Arrow Aviation For Approx. $17.2 Mln",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This agreement marks a significant milestone for Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "With the closing, we expect to consolidate Arrow Aviation's results, adding an established operating business with approximately $17.6 million in 2025 revenues and strong growth momentum in 2026,\" said Tomer Izraeli, Chief Executive Officer of Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "Polyrizon is a development stage biotech company specializing in the development of innovative medical device hydrogels delivered in the form of nasal sprays, which form a thin hydrogel-based shield containment barrier in the nasal cavity that can provide a barrier against viruses and allergens from contacting the nasal epithelial tissue.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     },
+     {
+      "text": "For example, the Company is using forward-looking statements when it discusses the expected closing of the transaction and the satisfaction of the closing conditions, the expected benefits of the transaction, the integration and consolidation of Arrow Aviation, Arrow Aviation's future financial performance and growth, and the potential exercise of the call and put options.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Arrow Aviation operates a fleet of executive aircraft, providing VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism, and specialised cargo flights.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "The transaction includes a cash investment of approximately $5.4 million (NIS 18 million) in Arrow Aviation for newly issued shares representing 51% of its fully diluted share capital.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon will also assume a $4 million obligation related to Arrow Aviation's acquisition of RBK Brands Ltd., whose sole asset is a Hawker 800XP aircraft.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon will settle the obligation through a $3.5 million, two-year promissory note bearing 10% annual interest and $500,000 in pre-funded warrants.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "In October 2026, the company announced it had completed patient enrollment in its U.S. multicenter clinical study evaluating NASARIX, an investigational nasal hydrogel product candidate designed to protect against airborne allergens.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Raanana, Israel, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Polyrizon Ltd. (Nasdaq: PLRZ) (\"Polyrizon\" or the \"Company\") today announced that it has completed its acquisition of a 51% controlling stake in Arrow Aviation Ltd. (\"Arrow Aviation\"), valued at approximately $17.2 million (approximately NIS 57 million), following the definitive agreement announced on November 24, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d58eb4a9d2d0": {
+   "acquirer": {
+    "name": "pleased to announce that it",
+    "role": "Acquirer / buyer",
+    "description": "The most recent analyst rating on SSRM is a Buy with a price target of $25.00, from Lawson Winder of Bank of America Securities on Dec. 20, 2026, before this announcement.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "for C",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "pleased to announce that it has completed its acquisition of for C.",
+     "price": "Figures quoted in the sources: C$6.75.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The most recent analyst rating on SSRM is a Buy with a price target of $25.00, from Lawson Winder of Bank of America Securities on Dec. 20, 2026, before this announcement. The last close in TipRanks data is $23.96 as of Dec. 22, 2026. See all analyst forecasts for SSRM on the Stock Forecast page.",
+    "overview_source": "The Globe and Mail",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "C$6.75",
+      "quote": "The company completed its acquisition of all issued and outstanding Roxmore Resources shares, with securityholders receiving C$6.75 in cash and SpinCo shares per Roxmore share.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Under the terms of the Transaction, Roxmore securityholders received C$6.75 per Roxmore share (each, a \"Roxmore Share\") in cash consideration, together with common shares of RoxCore Resources Inc. (\"SpinCo\"), a new exploration company that will hold interests in Roxmore's Rattlesnake Hills Project, Shabu River Project, and Newton Property.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Upon the completion of the Transaction, the Purchaser acquired ownership of an aggregate of 85,920,907 Roxmore Shares, representing 100% of the issued and outstanding Roxmore Shares, in consideration for C$6.75 in cash and 0.33 of a SpinCo Share per Roxmore Share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Overall score reflects strong fundamentals and outlook signals - especially the very strong balance sheet, improved TTM profitability, and positive earnings-call messaging around free cash flow and long-life U.S. growth - offset by a clearly weak technical trend (price well below key moving averages with bearish momentum) and persistent cost inflation that pushed AISC above guidance.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "text": "The Transaction adds a multi-million-ounce heap leachable resource to SSR Mining's development pipeline and further bolsters the Company's U.S. platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "Developing Converse as a contiguous asset to Marigold is expected to create opportunities for an expanded production profile in Nevada and deliver life-of-mine synergies compared to the development of the Project on a stand-alone basis.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "Further information and a copy of each early warning report may be obtained by contacting: Alex Hunchak, Vice President, Investor Relations & Capital Markets of SSR Mining, by email at invest@ssrmining.com or by telephone at +1 (888) 338-0046.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The company completed its acquisition of all issued and outstanding Roxmore Resources shares, with securityholders receiving C$6.75 in cash and SpinCo shares per Roxmore share.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "text": "Roxmore became a wholly owned subsidiary of SSR Mining, while SpinCo received Roxmore's Rattlesnake Hills, Shabu River and Newton interests and is owned 85.01% by former Roxmore securityholders and 14.99% by an SSR Mining subsidiary.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "text": "The most recent analyst rating on SSRM is a Buy with a price target of $25.00, from Lawson Winder of Bank of America Securities on Dec. 20, 2026, before this announcement.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "text": "DENVER, December 23, 2026--(BUSINESS WIRE)--SSR Mining Inc. (Nasdaq/TSX: SSRM) (\"SSR Mining\" or the \"Company\") is pleased to announce that it has completed the previously announced acquisition of all of the issued and outstanding shares of Roxmore Resources Inc. (TSX:RM) (\"Roxmore\") by 1611454 B.C.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "SpinCo will be owned 85.01% by former Roxmore securityholders and 14.99% by a wholly owned subsidiary of SSR Mining.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "SSR Mining expects to invest approximately $40 to $60 million in exploration, resource development and technical study expenses at Converse in 2027 as the Company advances the Project towards construction which is anticipated in the early 2030s.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

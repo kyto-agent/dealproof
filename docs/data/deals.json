@@ -1,65 +1,207 @@
 {
- "generated_at": "2026-12-24T21:05:15Z",
+ "generated_at": "2026-12-25T01:35:03Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 195,
-  "recent_deals": 116,
-  "archived_deals": 79,
+  "deals": 197,
+  "recent_deals": 117,
+  "archived_deals": 80,
   "source_links": 503,
   "outlets": 75,
   "official_deals": 78,
-  "news_only_deals": 117,
-  "leads_checked": 1015,
-  "relevance_filtered": 205,
-  "queries": 181
+  "news_only_deals": 119,
+  "leads_checked": 1017,
+  "relevance_filtered": 225,
+  "queries": 174
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 498,
+   "items": 496,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 549,
+   "items": 547,
    "detail": "16/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 575,
+   "items": 538,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 117,
+   "items": 130,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 205,
-   "detail": "1015 leads fetched, 205 M&A-relevant with allowed sources"
+   "items": 225,
+   "detail": "1017 leads fetched, 225 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 116,
-   "detail": "checked 120 single-source leads"
+   "items": 109,
+   "detail": "checked 112 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 7,
-   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
+   "items": 6,
+   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
   }
  ],
  "deals": [
+  {
+   "id": "32818a0f3875",
+   "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+   "primary_url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-24T18:05:00Z",
+   "first_seen": "2026-12-24T10:10:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+     "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+     "published": "2026-12-24T18:05:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace",
+     "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html",
+     "published": "2026-12-24T10:10:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Centerspace",
+    "role": "Acquirer / buyer",
+    "description": "About CenterspaceCenterspace is an owner and operator of apartment communities committed to providing great homes by focusing on integrity and serving others.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction",
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Independence Realty Trust",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction",
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Real Estate & Construction",
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Centerspace has completed its acquisition of Independence Realty Trust.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "/PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc....",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$0.77 per share",
+      "quote": "Centerspace's (NYSE: CSR) Board of Trustees has declared a regular quarterly distribution of $0.77 per share/unit, payable December 30, 2026, to...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "0.004 shares",
+      "quote": "On December 24, 2026, as contemplated by the merger agreement entered into in connection with the Merger, the Centerspace Board of Trustees declared a special, prorated cash dividend of $0.004 per common share/unit (the \"Pro Rata Dividend\") for the period from and including January 1, 2027 through January 4, 2027, payable on January 6, 2027 to holders of record at the close of business on January 4, 2027.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "January 4, 2027",
+      "quote": "MINNEAPOLIS, Dec. 24, 2026 /PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "PHILADELPHIA, December 24, 2026--(BUSINESS WIRE)--Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\"), a multifamily real estate investment trust (\"REIT\"), today announced that the previously announced merger (\"Merger\") with Centerspace (NYSE: CSR) is expected to close on or about January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 1970, as of November 30, 2026, Centerspace owned 47 apartment communities consisting of 10,456 homes located in Colorado, Minnesota, Montana, Nebraska, North Dakota, and Utah.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html"
+     },
+     {
+      "text": "IRT's main investment objective is to provide attractive risk-adjusted returns to shareholders through diligent portfolio management, strong operational performance, and a consistent return on capital through distributions and capital appreciation.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html"
+     }
+    ]
+   }
+  },
   {
    "id": "3fec3c5ab030",
    "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd.",
@@ -195,143 +337,171 @@
    "archived": false
   },
   {
-   "id": "32818a0f3875",
-   "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-   "primary_url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
-   "primary_source": "PR Newswire",
+   "id": "d58eb4a9d2d0",
+   "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+   "primary_source": "The Globe and Mail",
    "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-24T10:10:00Z",
-   "first_seen": "2026-12-24T10:05:00Z",
-   "verification": "Company release + news",
-   "official_count": 1,
-   "news_count": 1,
+   "kind": "Acquisition",
+   "date": "2026-12-24T11:35:00Z",
+   "first_seen": "2026-12-23T06:30:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
    "has_sec": false,
-   "figures": [],
+   "figures": [
+    "C$6.75"
+   ],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-     "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
-     "published": "2026-12-24T10:05:00Z"
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+     "published": "2026-12-24T11:35:00Z"
     },
     {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace",
-     "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html",
-     "published": "2026-12-24T10:10:00Z"
+     "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
+     "published": "2026-12-23T06:30:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Centerspace",
+    "name": "pleased to announce that it",
     "role": "Acquirer / buyer",
-    "description": "About CenterspaceCenterspace is an owner and operator of apartment communities committed to providing great homes by focusing on integrity and serving others.",
+    "description": "The most recent analyst rating on SSRM is a Buy with a price target of $25.00, from Lawson Winder of Bank of America Securities on Dec. 20, 2026, before this announcement.",
     "description_source": "Linked sources",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Real Estate & Construction",
-     "Aerospace & Defense"
+     "Materials & Mining"
     ]
    },
    "target": {
-    "name": "Independence Realty Trust",
-    "role": "Merger partner",
+    "name": "for C",
+    "role": "Target / seller",
     "description": "",
     "description_source": "",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Real Estate & Construction",
-     "Aerospace & Defense"
+     "Materials & Mining"
     ]
    },
    "countries": [
     "Global / not stated"
    ],
    "sectors": [
-    "Real Estate & Construction",
-    "Aerospace & Defense"
+    "Materials & Mining"
    ],
    "brief": {
     "plain": {
-     "what": "Centerspace has completed its acquisition of Independence Realty Trust.",
-     "price": "The verified sources do not quote a deal price yet.",
+     "what": "pleased to announce that it has completed its acquisition of for C.",
+     "price": "Figures quoted in the sources: C$6.75.",
      "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
+     "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "/PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc....",
-    "overview_source": "PR Newswire",
+    "overview": "The most recent analyst rating on SSRM is a Buy with a price target of $25.00, from Lawson Winder of Bank of America Securities on Dec. 20, 2026, before this announcement. The last close in TipRanks data is $23.96 as of Dec. 22, 2026. See all analyst forecasts for SSRM on the Stock Forecast page.",
+    "overview_source": "The Globe and Mail",
     "stake": "",
     "numbers": [
      {
-      "label": "Per share",
-      "value": "$0.77 per share",
-      "quote": "Centerspace's (NYSE: CSR) Board of Trustees has declared a regular quarterly distribution of $0.77 per share/unit, payable December 30, 2026, to...",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "label": "Figure quoted in headlines",
+      "value": "C$6.75",
+      "quote": "The company completed its acquisition of all issued and outstanding Roxmore Resources shares, with securityholders receiving C$6.75 in cash and SpinCo shares per Roxmore share.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Exchange ratio",
-      "value": "0.004 shares",
-      "quote": "On December 24, 2026, as contemplated by the merger agreement entered into in connection with the Merger, the Centerspace Board of Trustees declared a special, prorated cash dividend of $0.004 per common share/unit (the \"Pro Rata Dividend\") for the period from and including January 1, 2027 through January 4, 2027, payable on January 6, 2027 to holders of record at the close of business on January 4, 2027.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Completion",
-      "value": "January 4, 2027",
-      "quote": "MINNEAPOLIS, Dec. 24, 2026 /PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing conditions.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "PHILADELPHIA, December 24, 2026--(BUSINESS WIRE)--Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\"), a multifamily real estate investment trust (\"REIT\"), today announced that the previously announced merger (\"Merger\") with Centerspace (NYSE: CSR) is expected to close on or about January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing conditions.",
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Under the terms of the Transaction, Roxmore securityholders received C$6.75 per Roxmore share (each, a \"Roxmore Share\") in cash consideration, together with common shares of RoxCore Resources Inc. (\"SpinCo\"), a new exploration company that will hold interests in Roxmore's Rattlesnake Hills Project, Shabu River Project, and Newton Property.",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
       "computed": false,
       "note": ""
      }
     ],
-    "terms": [],
-    "rationale": [],
+    "terms": [
+     {
+      "text": "Upon the completion of the Transaction, the Purchaser acquired ownership of an aggregate of 85,920,907 Roxmore Shares, representing 100% of the issued and outstanding Roxmore Shares, in consideration for C$6.75 in cash and 0.33 of a SpinCo Share per Roxmore Share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Overall score reflects strong fundamentals and outlook signals - especially the very strong balance sheet, improved TTM profitability, and positive earnings-call messaging around free cash flow and long-life U.S. growth - offset by a clearly weak technical trend (price well below key moving averages with bearish momentum) and persistent cost inflation that pushed AISC above guidance.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "text": "The Transaction adds a multi-million-ounce heap leachable resource to SSR Mining's development pipeline and further bolsters the Company's U.S. platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "Developing Converse as a contiguous asset to Marigold is expected to create opportunities for an expanded production profile in Nevada and deliver life-of-mine synergies compared to the development of the Project on a stand-alone basis.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "Further information and a copy of each early warning report may be obtained by contacting: Alex Hunchak, Vice President, Investor Relations & Capital Markets of SSR Mining, by email at invest@ssrmining.com or by telephone at +1 (888) 338-0046.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     }
+    ],
     "next_steps": [],
     "details": [
      {
-      "text": "Founded in 1970, as of November 30, 2026, Centerspace owned 47 apartment communities consisting of 10,456 homes located in Colorado, Minnesota, Montana, Nebraska, North Dakota, and Utah.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html"
+      "text": "The company completed its acquisition of all issued and outstanding Roxmore Resources shares, with securityholders receiving C$6.75 in cash and SpinCo shares per Roxmore share.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
      },
      {
-      "text": "IRT's main investment objective is to provide attractive risk-adjusted returns to shareholders through diligent portfolio management, strong operational performance, and a consistent return on capital through distributions and capital appreciation.",
+      "text": "Roxmore became a wholly owned subsidiary of SSR Mining, while SpinCo received Roxmore's Rattlesnake Hills, Shabu River and Newton interests and is owned 85.01% by former Roxmore securityholders and 14.99% by an SSR Mining subsidiary.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "text": "The most recent analyst rating on SSRM is a Buy with a price target of $25.00, from Lawson Winder of Bank of America Securities on Dec. 20, 2026, before this announcement.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
+     },
+     {
+      "text": "DENVER, December 23, 2026--(BUSINESS WIRE)--SSR Mining Inc. (Nasdaq/TSX: SSRM) (\"SSR Mining\" or the \"Company\") is pleased to announce that it has completed the previously announced acquisition of all of the issued and outstanding shares of Roxmore Resources Inc. (TSX:RM) (\"Roxmore\") by 1611454 B.C.",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "SpinCo will be owned 85.01% by former Roxmore securityholders and 14.99% by a wholly owned subsidiary of SSR Mining.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
+     },
+     {
+      "text": "SSR Mining expects to invest approximately $40 to $60 million in exploration, resource development and technical study expenses at Converse in 2027 as the Company advances the Project towards construction which is anticipated in the early 2030s.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
      }
     ],
     "pages_read": [
      {
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html"
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/"
      },
      {
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-announces-anticipated-181000940.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
      }
     ]
    }
@@ -550,7 +720,6 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ray-Ban maker EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -682,7 +851,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2a2ca0559b7a",
@@ -731,7 +901,6 @@
      "published": "2026-12-24T05:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ares for",
     "role": "Acquirer / buyer",
@@ -943,7 +1112,8 @@
       "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2e06c6e611dc",
@@ -953,26 +1123,24 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-24T06:02:00Z",
-   "first_seen": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
-    "$300,000,",
-    "$1 billion",
-    "$11.00"
+    "$1 billion"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "SEC EDGAR",
      "domain": "sec.gov",
      "tier": "official",
      "label": "Regulatory filing",
-     "title": "A cash closing credit of up to $300,000, subject to adjustment, which is credited against the first contingent cash payment and is not additional purchase consideration.",
-     "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-     "published": "2026-12-23T00:00:00Z"
+     "title": "Blackstone Digital Infrastructure Trust Inc. (BXDC) - Form 8-K filing (Item 1.01, 2.01, 2.03, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+     "published": "2026-12-21T00:00:00Z"
     },
     {
      "name": "Reuters",
@@ -982,17 +1150,9 @@
      "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
      "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
      "published": "2026-12-24T06:02:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit",
-     "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
-     "published": "2026-12-24T05:03:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -1185,8 +1345,220 @@
       "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
      }
     ]
+   }
+  },
+  {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-24T06:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
+     "url": "https://finance.yahoo.com/healthcare/articles/tiziana-life-sciences-announces-acquisition-140000730.html",
+     "published": "2026-12-24T06:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
    },
-   "archived": false
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
   },
   {
    "id": "6f5fcefe489e",
@@ -1225,7 +1597,6 @@
      "published": "2026-12-24T04:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Alpha Modus Plans",
     "role": "Acquirer / buyer",
@@ -1348,7 +1719,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/alpha-modus-holdings-inc-proposes-120000276.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "65301f586095",
@@ -1385,7 +1757,6 @@
      "published": "2026-12-24T02:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Dynamite Blockchain",
     "role": "Acquirer / buyer",
@@ -1615,7 +1986,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-completes-ai-data-100000764.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "75fe77647635",
@@ -1625,10 +1997,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-24T00:28:00Z",
-   "first_seen": "2026-12-23T12:14:00Z",
+   "first_seen": "2026-12-23T22:43:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -1650,17 +2022,9 @@
      "title": "EssilorLuxottica Agrees To Acquire North American Optical Retailer New Look Vision Group",
      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
      "published": "2026-12-23T22:43:00Z"
-    },
-    {
-     "name": "The Charlotte Observer",
-     "domain": "charlotteobserver.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group",
-     "url": "https://www.charlotteobserver.com/news/business/article318711524.html",
-     "published": "2026-12-23T12:14:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -1810,8 +2174,7 @@
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "d56dcc08161b",
@@ -1850,7 +2213,6 @@
      "published": "2026-12-20T20:37:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Samvardhana Motherson's subsidiary",
     "role": "Acquirer / buyer",
@@ -1976,7 +2338,8 @@
       "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "1aa559c2e468",
@@ -2935,6 +3298,7 @@
      "published": "2026-12-23T20:44:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Boroo",
     "role": "Acquirer / buyer",
@@ -3086,8 +3450,7 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "d96b33b911ad",
@@ -3127,7 +3490,6 @@
      "published": "2026-12-22T19:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "L&T",
     "role": "Acquirer / buyer",
@@ -3258,7 +3620,8 @@
       "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "621bb7657aad",
@@ -4089,7 +4452,6 @@
      "published": "2026-12-23T14:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Avante Corp",
     "role": "Acquirer / buyer",
@@ -4187,7 +4549,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/avante-corp-completes-acquisition-remaining-220100029.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "7a00b1e853b0",
@@ -4767,219 +5130,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "fd808b341345",
-   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-23T12:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-     "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html",
-     "published": "2026-12-22T13:01:00Z"
-    },
-    {
-     "name": "American City Business Journals",
-     "domain": "bizjournals.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "WakeMed-Atrium deal pushes North Carolina to weigh broader oversight of hospital mergers",
-     "url": "https://www.bizjournals.com/triad/news/2026/12/23/wakemed-atrium-merger-hospital-oversight-nc.html",
-     "published": "2026-12-23T12:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Space-Eyes",
-    "role": "Acquirer / buyer",
-    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Agreement",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Space-Eyes and Agreement have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "b070cdaf12da",
@@ -6200,7 +6350,6 @@
      "published": "2026-12-23T09:47:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "A&O Shearman-Led SAP",
     "role": "Acquirer / buyer",
@@ -6282,7 +6431,8 @@
       "url": "https://www.law360.com/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3cfc1fb72592",
@@ -6319,7 +6469,6 @@
      "published": "2026-12-22T16:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Nextech3D.ai",
     "role": "Acquirer / buyer",
@@ -6437,211 +6586,244 @@
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/NTAR-CN/pressreleases/9404131/nextech3dai-completes-arway-acquisition-advancing-its-ai-first-event-technology-strategy/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
-   "id": "d265c66d87ee",
-   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
+   "id": "6567e81684aa",
+   "title": "Polyrizon (PLRZ) Completes Acquisition Of 51% Stake In Arrow Aviation Valued At $17.2 Mln",
+   "primary_url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+   "primary_source": "RTTNews",
+   "status": "completed",
    "kind": "Acquisition",
-   "date": "2026-12-23T04:18:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
+   "date": "2026-12-23T00:58:00Z",
+   "first_seen": "2026-12-22T05:47:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
    "news_count": 2,
-   "has_sec": true,
+   "has_sec": false,
    "figures": [
-    "$6.75 Billion"
+    "$17.2 M"
    ],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
+     "name": "RTTNews",
+     "domain": "rttnews.com",
      "tier": "news",
      "label": "News",
-     "title": "Trane Targets $6.75 Billion Acquisition For Data Center Cooling",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT-N/pressreleases/9410101/trane-targets-6-75-billion-acquisition-for-data-center-cooling/",
-     "published": "2026-12-23T04:18:00Z"
+     "title": "Polyrizon (PLRZ) Completes Acquisition Of 51% Stake In Arrow Aviation Valued At $17.2 Mln",
+     "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+     "published": "2026-12-23T00:58:00Z"
     },
     {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
-     "label": "Trade press",
-     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
-     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
-     "published": "2026-12-22T11:04:00Z"
+     "label": "News",
+     "title": "Polyrizon Completes Acquisition of 51% Controlling Stake in Arrow Aviation Valued at Approximately $17.2 Million; Polyrizon Becomes Majority Shareholder",
+     "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+     "published": "2026-12-22T05:47:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Trane Technologies",
+    "name": "Polyrizon",
     "role": "Acquirer / buyer",
-    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "Baltimore Aircoil Company",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
+    "description": "Polyrizon will also assume a $4 million obligation related to Arrow Aviation's acquisition of RBK Brands Ltd., whose sole asset is a Hawker 800XP aircraft.",
+    "description_source": "Linked sources",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "Arrow Aviation",
+    "role": "Target / seller",
+    "description": "Arrow Aviation operates a fleet of executive aircraft, providing VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism, and specialised cargo flights.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
     ]
    },
    "countries": [
-    "United States",
-    "Ireland"
+    "Global / not stated"
    ],
    "sectors": [
-    "Industrials & Manufacturing",
-    "Technology"
+    "Transport & Logistics"
    ],
    "brief": {
     "plain": {
-     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
-     "price": "Figures quoted in the sources: $6.75 Billion.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "what": "Polyrizon has completed its acquisition of Arrow Aviation.",
+     "price": "Figures quoted in the sources: $17.2 M. Stake covered: 51% Stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-    "overview_source": "SEC EDGAR",
-    "stake": "",
+    "overview": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.",
+    "overview_source": "RTTNews",
+    "stake": "51% Stake",
     "numbers": [
      {
-      "label": "Purchase price",
-      "value": "$6.75 billion",
-      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "label": "Deal value",
+      "value": "$17.2 million",
+      "quote": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.2 million, following the definitive agreement announced on November 24, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Expected close",
-      "value": "second quarter of 2027",
-      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "label": "Per share",
+      "value": "$4.00 per share",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "4.00 shares",
+      "quote": "The conversion price under each of the RBK Note and the Pure Debt Note will be the lower of $7.85 and 82% of the lower of the lowest VWAP and the lowest closing price during the 20 trading days preceding the applicable conversion date, subject to a floor price of $4.00 per share and adjustments for stock splits and similar capital events.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "51% Stake",
+      "quote": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.2 million, following the definitive agreement announced on November 24, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
       "computed": false,
       "note": ""
      },
      {
       "label": "Financing",
       "value": "Financing details in quote",
-      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "quote": "Polyrizon will provide Arrow Aviation with a 24-month, interest-free revolving working capital credit facility of up to $1 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "label": "Revenue mentioned",
+      "value": "$17.6 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive adjusted EBITDA of approximately $2.3 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Employees mentioned",
-      "value": "3,500 employees",
-      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "label": "EBITDA mentioned",
+      "value": "$2.3 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive adjusted EBITDA of approximately $2.3 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
       "computed": false,
       "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$33.73 million",
+      "quote": "",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": true,
+      "note": "DealProof calculation: $17.2 million quoted for a 51% stake, divided by 51% to show 100%."
      }
     ],
     "terms": [
      {
-      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Polyrizon has a call option, while existing shareholders have a put option, covering the remaining 49% stake.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
      },
      {
-      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "With the closing, Polyrizon is now the majority shareholder of Arrow Aviation, while existing shareholders retain the remaining 49% stake.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon Signs Deal To Acquire Majority Stake In Private Aviation Company",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon To Acquire 51% Stake In Arrow Aviation For Approx. $17.2 Mln",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
      }
     ],
     "rationale": [
      {
-      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "This agreement marks a significant milestone for Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
      },
      {
-      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "With the closing, we expect to consolidate Arrow Aviation's results, adding an established operating business with approximately $17.6 million in 2025 revenues and strong growth momentum in 2026,\" said Tomer Izraeli, Chief Executive Officer of Polyrizon.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
      },
      {
-      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Polyrizon is a development stage biotech company specializing in the development of innovative medical device hydrogels delivered in the form of nasal sprays, which form a thin hydrogel-based shield containment barrier in the nasal cavity that can provide a barrier against viruses and allergens from contacting the nasal epithelial tissue.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
      },
      {
-      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "For example, the Company is using forward-looking statements when it discusses the expected closing of the transaction and the satisfaction of the closing conditions, the expected benefits of the transaction, the integration and consolidation of Arrow Aviation, Arrow Aviation's future financial performance and growth, and the potential exercise of the call and put options.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
      }
     ],
-    "next_steps": [
-     {
-      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
+    "next_steps": [],
     "details": [
      {
-      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Arrow Aviation operates a fleet of executive aircraft, providing VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism, and specialised cargo flights.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
      },
      {
-      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "The transaction includes a cash investment of approximately $5.4 million (NIS 18 million) in Arrow Aviation for newly issued shares representing 51% of its fully diluted share capital.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
      },
      {
-      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Polyrizon will also assume a $4 million obligation related to Arrow Aviation's acquisition of RBK Brands Ltd., whose sole asset is a Hawker 800XP aircraft.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
      },
      {
-      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "text": "Polyrizon will settle the obligation through a $3.5 million, two-year promissory note bearing 10% annual interest and $500,000 in pre-funded warrants.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "In October 2026, the company announced it had completed patient enrollment in its U.S. multicenter clinical study evaluating NASARIX, an investigational nasal hydrogel product candidate designed to protect against airborne allergens.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Raanana, Israel, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Polyrizon Ltd. (Nasdaq: PLRZ) (\"Polyrizon\" or the \"Company\") today announced that it has completed its acquisition of a 51% controlling stake in Arrow Aviation Ltd. (\"Arrow Aviation\"), valued at approximately $17.2 million (approximately NIS 57 million), following the definitive agreement announced on November 24, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
      }
     ],
     "pages_read": [
      {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/polyrizon-completes-acquisition-51-controlling-134700470.html"
      }
     ]
    }
@@ -8355,7 +8537,6 @@
      "published": "2026-12-22T13:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Northmark Metals",
     "role": "Acquirer / buyer",
@@ -8514,7 +8695,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/northmark-metals-corp-tsxv-nmrk-213005175.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "63757ad87657",
@@ -8973,247 +9155,208 @@
    "archived": false
   },
   {
-   "id": "ff6666d17c5c",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "primary_source": "CNBC",
+   "id": "d265c66d87ee",
+   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "primary_source": "SEC EDGAR",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-22T12:07:00Z",
-   "first_seen": "2026-12-21T21:05:55Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
+   "date": "2026-12-22T11:51:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
    "news_count": 2,
-   "has_sec": false,
+   "has_sec": true,
    "figures": [
-    "$993 million"
+    "$6.75 Billion"
    ],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to buy Cars.com for about $993 million",
-     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-     "published": "2026-12-21T21:05:55Z"
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+     "published": "2026-12-21T00:00:00Z"
     },
     {
      "name": "The Globe and Mail",
      "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
-     "title": "Cars.com Agrees to $993 Million Acquisition by Capital One",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CARS/pressreleases/9400740/carscom-agrees-to-993-million-acquisition-by-capital-one/",
-     "published": "2026-12-22T12:07:00Z"
+     "title": "Trane Technologies to Acquire Baltimore Aircoil for $6.75 Billion",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT/pressreleases/9400527/trane-technologies-to-acquire-baltimore-aircoil-for-675-billion/",
+     "published": "2026-12-22T11:51:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Capital One",
+    "name": "Trane Technologies",
     "role": "Acquirer / buyer",
-    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
     "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
     "country": "United States",
     "sectors": [
-     "Financial Services"
+     "Industrials & Manufacturing",
+     "Technology"
     ]
    },
    "target": {
-    "name": "Cars.com",
+    "name": "Baltimore Aircoil Company",
     "role": "Target / seller",
-    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-    "description_source": "Linked sources",
+    "description": "",
+    "description_source": "",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Financial Services"
+     "Industrials & Manufacturing",
+     "Technology"
     ]
    },
    "countries": [
-    "United States"
+    "United States",
+    "Ireland"
    ],
    "sectors": [
-    "Financial Services"
+    "Industrials & Manufacturing",
+    "Technology"
    ],
    "brief": {
     "plain": {
-     "what": "Capital One has agreed to acquire Cars.com.",
-     "price": "Figures quoted in the sources: $993 million.",
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
      "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "overview_source": "CNBC",
+    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+    "overview_source": "SEC EDGAR",
     "stake": "",
     "numbers": [
      {
-      "label": "Figure quoted in headlines",
-      "value": "$993 million",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$0.01 per share",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "964 shares",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      },
      {
       "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The deal is expected to close in the first quarter of 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      },
      {
       "label": "Advisers",
       "value": "Named in source quote",
-      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
       "computed": false,
       "note": ""
      }
     ],
     "terms": [
      {
-      "text": "Common Stock, $0.01 par value per share",
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "Entry Into a Material Definitive Agreement.",
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "rationale": [
      {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "next_steps": [
      {
-      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "details": [
      {
-      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      },
      {
-      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ],
     "pages_read": [
      {
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ]
    }
@@ -9376,7 +9519,7 @@
      "tier": "news",
      "label": "News",
      "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP-N/pressreleases/9400041/knot-offshore-partners-receives-12-50-per-unit-buyout-proposal-from-knutsen-nyk/",
      "published": "2026-12-22T11:03:00Z"
     },
     {
@@ -9529,7 +9672,6 @@
      "published": "2026-12-22T10:42:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Arcline Investment Management for Approximately",
     "role": "Acquirer / buyer",
@@ -9740,7 +9882,8 @@
       "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "0147ae482baa",
@@ -10338,6 +10481,252 @@
    "archived": false
   },
   {
+   "id": "ff6666d17c5c",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "primary_source": "CNBC",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T07:40:00Z",
+   "first_seen": "2026-12-21T21:05:55Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$993 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "published": "2026-12-21T21:05:55Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search",
+     "url": "https://finance.yahoo.com/small-business/articles/capital-one-agrees-buy-cars-154000820.html",
+     "published": "2026-12-22T07:40:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Capital One",
+    "role": "Acquirer / buyer",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cars.com",
+    "role": "Target / seller",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Capital One has agreed to acquire Cars.com.",
+     "price": "Figures quoted in the sources: $993 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$993 million",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.01 per share",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "964 shares",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Entry Into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "5f4f1edd8cf0",
    "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
    "primary_url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
@@ -10487,7 +10876,6 @@
      "published": "2026-12-22T07:31:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "DuPont",
     "role": "Acquirer / buyer",
@@ -10657,7 +11045,8 @@
       "url": "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "0653667bc53d",
@@ -12038,6 +12427,7 @@
      "published": "2026-12-22T05:16:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "AAR",
     "role": "Acquirer / buyer",
@@ -12237,8 +12627,7 @@
       "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "6c18d49f8c4a",
@@ -15899,7 +16288,7 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -15912,15 +16301,6 @@
      "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
      "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/VOXR/pressreleases/9379397/vox-royalty-to-acquire-cash-flowing-australian-royalty-eighth-transaction-announced-in-2026/",
-     "published": "2026-12-21T06:00:00Z"
     },
     {
      "name": "Yahoo Finance",
@@ -17474,7 +17854,6 @@
      "published": "2026-12-17T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Serapha Bio",
     "role": "Acquirer / buyer",
@@ -17575,7 +17954,8 @@
       "url": "https://www.biospace.com/press-releases/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "0df1a2d1a9cf",
@@ -17937,6 +18317,7 @@
      "published": "2026-12-20T03:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Perion",
     "role": "Acquirer / buyer",
@@ -18085,8 +18466,7 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/perion-announces-next-steps-merger-110000783.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "aeb2ecdbe5c8",
@@ -20802,10 +21182,10 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-18T18:16:00Z",
-   "first_seen": "2026-12-17T06:08:00Z",
+   "first_seen": "2026-12-18T09:07:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -20820,15 +21200,6 @@
      "published": "2026-12-18T18:16:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
-     "url": "https://finance.yahoo.com/healthcare/articles/rosemont-pharmaceuticals-completes-acquisition-aytu-140800484.html",
-     "published": "2026-12-17T06:08:00Z"
-    },
-    {
      "name": "BioSpace",
      "domain": "biospace.com",
      "tier": "news",
@@ -20838,6 +21209,7 @@
      "published": "2026-12-18T09:07:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Rosemont Pharmaceuticals",
     "role": "Acquirer / buyer",
@@ -20990,8 +21362,7 @@
       "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion"
      }
     ]
-   },
-   "archived": true
+   }
   },
   {
    "id": "220af83ca352",
@@ -25005,7 +25376,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "53f63b94c64e",
