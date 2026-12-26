@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-26T15:05:51Z",
+ "generated_at": "2026-12-26T19:34:35Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 210,
+  "deals": 211,
   "recent_deals": 94,
-  "archived_deals": 116,
-  "source_links": 530,
-  "outlets": 77,
-  "official_deals": 80,
+  "archived_deals": 117,
+  "source_links": 533,
+  "outlets": 76,
+  "official_deals": 81,
   "news_only_deals": 130,
-  "leads_checked": 989,
-  "relevance_filtered": 214,
+  "leads_checked": 960,
+  "relevance_filtered": 209,
   "queries": 177
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 449,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 527,
+   "items": 528,
    "detail": "16/16 feeds"
   },
   {
@@ -37,14 +37,14 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 126,
+   "items": 125,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 214,
-   "detail": "989 leads fetched, 214 M&A-relevant with allowed sources"
+   "items": 209,
+   "detail": "960 leads fetched, 209 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
@@ -55,8 +55,8 @@
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 6,
-   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
+   "items": 7,
+   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
   }
  ],
  "deals": [
@@ -391,7 +391,7 @@
    "first_seen": "2026-12-23T22:02:00Z",
    "verification": "Company release + news",
    "official_count": 1,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$11.00",
@@ -426,15 +426,6 @@
      "title": "NextEra Is the Quiet Winner in Ares' $11-a-Unit XPLR Buyout",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nextera-quiet-winner-ares-11-175806635.html",
      "published": "2026-12-25T09:58:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit",
-     "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
-     "published": "2026-12-24T05:03:00Z"
     }
    ],
    "archived": false,
@@ -1366,7 +1357,7 @@
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -1387,7 +1378,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -2168,7 +2159,6 @@
      "published": "2026-12-24T08:48:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp",
     "role": "Acquirer / buyer",
@@ -2216,7 +2206,8 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   }
+   },
+   "archived": false
   },
   {
    "id": "6538fa8a1f3e",
@@ -2542,6 +2533,219 @@
    }
   },
   {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-24T06:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
+     "url": "https://finance.yahoo.com/healthcare/articles/tiziana-life-sciences-announces-acquisition-140000730.html",
+     "published": "2026-12-24T06:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "6f5fcefe489e",
    "title": "Alpha Modus Plans To Acquire Majority Equity Stake In CycleX For $20 Mln, Stock Up In Pre-Market",
    "primary_url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx",
@@ -2711,10 +2915,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-24T02:06:00Z",
-   "first_seen": "2026-12-23T22:43:00Z",
+   "first_seen": "2026-12-23T16:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 4,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -2736,6 +2940,15 @@
      "title": "EssilorLuxottica Agrees To Acquire North American Optical Retailer New Look Vision Group",
      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
      "published": "2026-12-23T22:43:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
+     "published": "2026-12-23T16:00:00Z"
     },
     {
      "name": "WWD",
@@ -5053,210 +5266,6 @@
    "archived": false
   },
   {
-   "id": "fd808b341345",
-   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-23T16:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
-     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
-     "published": "2026-12-23T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Space-Eyes",
-    "role": "Acquirer / buyer",
-    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Agreement",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Space-Eyes and Agreement have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "621bb7657aad",
    "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
    "primary_url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
@@ -5868,7 +5877,6 @@
      "published": "2026-12-22T10:53:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "PharmaCorp",
     "role": "Acquirer / buyer",
@@ -6055,7 +6063,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "9c08e86dcf8e",
@@ -6878,7 +6887,6 @@
      "published": "2026-12-23T12:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cohere",
     "role": "Acquirer / buyer",
@@ -6986,7 +6994,8 @@
       "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b070cdaf12da",
@@ -11806,7 +11815,6 @@
      "published": "2026-12-21T07:46:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Knutsen NYK Offshore Tankers AS for",
     "role": "Acquirer / buyer",
@@ -11896,6 +11904,167 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "9ecd65b1c5b2",
+   "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+   "primary_source": "The Globe and Mail",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-22T11:03:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$12.50"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "KNOT Offshore Partners LP Receives Buyout Offer",
+     "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "published": "2026-12-22T11:03:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "KNOT Offshore Partners jumps 18% amid unsolicited cash buyout proposal",
+     "url": "https://seekingalpha.com/news/4685207-knot-offshore-partners-jumps-18-percent-amid-unsolicited-cash-buyout-proposal",
+     "published": "2026-12-21T07:46:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Knutsen NYK",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "KNOT Offshore Partners",
+    "role": "Target / seller",
+    "description": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Brazil",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Brazil"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Knutsen NYK has made a takeover offer for KNOT Offshore Partners. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $12.50.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$12.50",
+      "quote": "On Dec. 21, 2026, its board said it received an unsolicited, non-binding proposal from Knutsen NYK Offshore Tankers AS to acquire all publicly held common units for $12.50 in cash per unit through a merger with a Knutsen NYK subsidiary.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction would also be subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On Dec. 21, 2026, its board said it received an unsolicited, non-binding proposal from Knutsen NYK Offshore Tankers AS to acquire all publicly held common units for $12.50 in cash per unit through a merger with a Knutsen NYK subsidiary.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     },
+     {
+      "text": "If a definitive agreement is reached, the proposed transaction would require approvals from the conflicts committee, the KNOP Board and Knutsen NYK's board, approval from holders of a majority of the common, Class B and preferred units on an as-if-converted basis, and customary closing conditions; no transaction was assured.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Information contained herein contains certain forward-looking statements concerning future events and the Partnership's strategy, operations, performance and financial condition, or assumptions related thereto.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These statements involve known and unknown risks and are based upon a number of assumptions and estimates that are inherently subject to significant uncertainties and contingencies, many of which are beyond the Partnership's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     },
+     {
+      "text": "KNOT Offshore Partners owns, operates and acquires shuttle tankers, primarily under long-term charters in Brazil and North Sea offshore oil production regions.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     },
+     {
+      "text": "KNOT Offshore Partners owns, operates and acquires shuttle tankers primarily under long-term charters in offshore oil production regions of Brazil and the North Sea.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
      }
     ]
    }
@@ -12717,261 +12886,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "ff6666d17c5c",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "primary_source": "CNBC",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-22T07:40:00Z",
-   "first_seen": "2026-12-21T14:00:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 3,
-   "has_sec": false,
-   "figures": [
-    "$993 million"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to buy Cars.com for about $993 million",
-     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-     "published": "2026-12-21T21:05:55Z"
-    },
-    {
-     "name": "Associated Press",
-     "domain": "apnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-     "url": "https://apnews.com/article/capital-one-carscom-hartmann-1356d6a6bd8be5f0aa8f5f86f906f919",
-     "published": "2026-12-21T14:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search",
-     "url": "https://finance.yahoo.com/small-business/articles/capital-one-agrees-buy-cars-154000820.html",
-     "published": "2026-12-22T07:40:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Capital One",
-    "role": "Acquirer / buyer",
-    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
-    "country": "United States",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Cars.com",
-    "role": "Target / seller",
-    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Capital One has agreed to acquire Cars.com.",
-     "price": "Figures quoted in the sources: $993 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "overview_source": "CNBC",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$993 million",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$0.01 per share",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "964 shares",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The deal is expected to close in the first quarter of 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.01 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Entry Into a Material Definitive Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ]
-   }
   },
   {
    "id": "5f4f1edd8cf0",
@@ -15085,7 +14999,6 @@
      "published": "2026-12-22T04:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Inventus",
     "role": "Acquirer / buyer",
@@ -15212,7 +15125,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e7df75698ac9",
@@ -16405,6 +16319,252 @@
    "archived": true
   },
   {
+   "id": "ff6666d17c5c",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "primary_source": "CNBC",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T21:05:55Z",
+   "first_seen": "2026-12-21T06:03:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$993 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "published": "2026-12-21T21:05:55Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One To Acquire Cars.com For $993 Mln In All-Cash Deal",
+     "url": "https://www.rttnews.com/3724737/capital-one-to-acquire-cars-com-for-993-mln-in-all-cash-deal.aspx",
+     "published": "2026-12-21T06:03:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Capital One",
+    "role": "Acquirer / buyer",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cars.com",
+    "role": "Target / seller",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Capital One has agreed to acquire Cars.com.",
+     "price": "Figures quoted in the sources: $993 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$993 million",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.01 per share",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "964 shares",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Entry Into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "e709ad1e06ca",
    "title": "Guardian Pharmacy Services, Inc. Class A (GRDN) Receives a Buy from Oppenheimer",
    "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/GRDN/pressreleases/9207255/guardian-pharmacy-services-inc-class-a-grdn-receives-a-buy-from-oppenheimer/",
@@ -17176,7 +17336,6 @@
      "published": "2026-12-21T13:10:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Advantage Services Group",
     "role": "Acquirer / buyer",
@@ -17262,7 +17421,8 @@
       "url": "https://finance.yahoo.com/small-business/articles/advantage-services-group-expands-mid-211000848.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "be7e1d65dc2d",
@@ -19504,7 +19664,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "da6eac2022e6",

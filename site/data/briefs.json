@@ -32488,6 +32488,121 @@
     "pages_read": []
    },
    "_v": 13
+  },
+  "9ecd65b1c5b2": {
+   "acquirer": {
+    "name": "Knutsen NYK",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "KNOT Offshore Partners",
+    "role": "Target / seller",
+    "description": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Brazil",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Brazil"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Knutsen NYK has made a takeover offer for KNOT Offshore Partners. It is a bid, not a finished deal.",
+     "price": "Figures quoted in the sources: $12.50.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$12.50",
+      "quote": "On Dec. 21, 2026, its board said it received an unsolicited, non-binding proposal from Knutsen NYK Offshore Tankers AS to acquire all publicly held common units for $12.50 in cash per unit through a merger with a Knutsen NYK subsidiary.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction would also be subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On Dec. 21, 2026, its board said it received an unsolicited, non-binding proposal from Knutsen NYK Offshore Tankers AS to acquire all publicly held common units for $12.50 in cash per unit through a merger with a Knutsen NYK subsidiary.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     },
+     {
+      "text": "If a definitive agreement is reached, the proposed transaction would require approvals from the conflicts committee, the KNOP Board and Knutsen NYK's board, approval from holders of a majority of the common, Class B and preferred units on an as-if-converted basis, and customary closing conditions; no transaction was assured.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Information contained herein contains certain forward-looking statements concerning future events and the Partnership's strategy, operations, performance and financial condition, or assumptions related thereto.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These statements involve known and unknown risks and are based upon a number of assumptions and estimates that are inherently subject to significant uncertainties and contingencies, many of which are beyond the Partnership's control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "KNOT Offshore Partners LP owns, operates and acquires shuttle tankers primarily under long-term charters in the offshore oil production regions of Brazil and the North Sea.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     },
+     {
+      "text": "KNOT Offshore Partners owns, operates and acquires shuttle tankers, primarily under long-term charters in Brazil and North Sea offshore oil production regions.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     },
+     {
+      "text": "KNOT Offshore Partners owns, operates and acquires shuttle tankers primarily under long-term charters in offshore oil production regions of Brazil and the North Sea.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139379/tm2632426d1_ex99-1.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
