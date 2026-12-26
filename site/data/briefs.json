@@ -31956,6 +31956,487 @@
     ]
    },
    "_v": 13
+  },
+  "16e6748ae8fe": {
+   "acquirer": {
+    "name": "EssilorLuxottica",
+    "role": "Acquirer / buyer",
+    "description": "EssilorLuxottica said the transaction builds on its existing presence in North America and its established commercial relationship with New Look Vision Group, to which it already supplies products.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Italy",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "North American Optical Retailer New Look Vision Group",
+    "role": "Target / seller",
+    "description": "New Look Vision Group operates under several brands, including New Look Eyewear, Vogue Optical, IRIS The Visual Group, Greiche & Scaff and Robert Marc NYC.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Canada"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "EssilorLuxottica has agreed to acquire North American Optical Retailer New Look Vision Group.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 2 percent stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Eyewear maker EssilorLuxottica Société anonyme (ESLOY.PK, EL.PA, ESL.DE) announced on Thursday that it has signed an agreement to acquire New Look Vision Group, a Canadian vision care provider and optical retailer operating nearly 500 stores across North America.",
+    "overview_source": "RTTNews",
+    "stake": "2 percent stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "2 percent stake",
+      "quote": "News of the New Look Vision Group purchase comes just a week after the company took a 2 percent stake in its longstanding eyewear licensee Giorgio Armani.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second half of 2027",
+      "quote": "The transaction is expected to close in the second half of 2027, subject to customary closing conditions.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Eyewear maker EssilorLuxottica Société anonyme (ESLOY.PK,EL.PA,ESL.DE) announced on Thursday that it has signed an agreement to acquire New Look Vision Group, a Canadian vision care provider and optical retailer operating nearly 500 stores across North America.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     },
+     {
+      "text": "EssilorLuxottica has agreed to acquire New Look Vision Group, a provider of vision care products and services in Canada and a luxury optical retailer with North American stores.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     },
+     {
+      "text": "And on Dec. 2, EssilorLuxottica acquired a 65.1 percent stake in Mazzucchelli 1849 SpA, an Italian manufacturer of plastics used across eyewear.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition builds on EssilorLuxottica's longstanding presence in the region and reinforces its commitment to advancing vision care, raising industry standards and enhancing the premium consumer experience,\" said EssilorLuxottica and New Look Vision Group in a joint statement.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     },
+     {
+      "text": "Together, we will build on that legacy by combining trusted local relationships with our global scale, expertise in early diagnostics, clinical AI systems and wearables to bring a high-quality vision care experience to more people while continuing the development of a modern optical retail business model.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     },
+     {
+      "text": "Antoine Amiel, president and CEO of New Look Vision Group, said: \"Seeing how far New Look Vision Group has come, growing from its Montreal roots into a leading retail business across Canada and the United States, has been deeply gratifying.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     },
+     {
+      "text": "Joining EssilorLuxottica marks a compelling new chapter for our business and our colleagues, combining our established North American presence with the scale and capabilities of a global leader.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Financial terms of the deal, which is expected to close in the second half of 2027, were not disclosed.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     }
+    ],
+    "details": [
+     {
+      "text": "New Look Vision Group operates under several brands, including New Look Eyewear, Vogue Optical, IRIS The Visual Group, Greiche & Scaff and Robert Marc NYC.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     },
+     {
+      "text": "Shares of EssilorLuxottica closed Wednesday's trading 0.47% higher at 158.75 euros on XETRA.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     },
+     {
+      "text": "New Look Vision Group, for which EssilorLuxottica is already a product supplier, operates approximately 500 stores under names including New Look Eyewear, The Vision Clinic, Vogue Optical, Edward Benier, Greiche & Scaff, Morgenthal Frederics, IRIS The Visual Group and Robert Marc NYC.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     },
+     {
+      "text": "In 2025, New Look Vision Group generated consolidated sales of approximately 380 million euros, or $406.4 million.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     },
+     {
+      "text": "In addition to its own brands, ranging from Ray-Ban and Oakley to Persol, EssilorLuxottica produces and distributes eyewear for Brunello Cucinelli, Burberry, Chanel, Michael Kors, Moncler, Prada and Ralph Lauren, among others.",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     },
+     {
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "f0d1ea88d1b2": {
+   "acquirer": {
+    "name": "Polyrizon",
+    "role": "Acquirer / buyer",
+    "description": "Polyrizon Ltd. is a development-stage biotechnology company specializing in medical-device hydrogels delivered as nasal sprays, including its Capture and Contain technology for barriers against viruses and allergens and its earlier-stage Trap and Target technology for intranasal drug delivery. TipRanks feature: Looking for the best stocks to buy? Follow the recommendations of top-performing analysts.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "51% Arrow Aviation",
+    "role": "Target / seller",
+    "description": "Arrow Aviation operates executive aircraft worldwide for VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism and specialized cargo flights.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Polyrizon has completed its acquisition of 51% Arrow Aviation.",
+     "price": "Figures quoted in the sources: $17.2 Million. Stake covered: controlling stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.",
+    "overview_source": "RTTNews",
+    "stake": "controlling stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$17.2 million",
+      "quote": "On Dec. 22, 2026, it completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.2 million, making Polyrizon its majority shareholder.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PLRZ-Q/pressreleases/9413497/polyrizon-completes-17-2-million-acquisition-of-51-arrow-aviation-stake/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "controlling stake",
+      "quote": "On Dec. 22, 2026, it completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.2 million, making Polyrizon its majority shareholder.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PLRZ-Q/pressreleases/9413497/polyrizon-completes-17-2-million-acquisition-of-51-arrow-aviation-stake/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Polyrizon will provide Arrow Aviation with a 24-month, interest-free revolving working capital credit facility of up to $1 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$17.6 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive adjusted EBITDA of approximately $2.3 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "$2.3 million",
+      "quote": "For 2025, Arrow Aviation reported revenues of approximately $17.6 million, an operating loss of approximately $1.0 million, and positive adjusted EBITDA of approximately $2.3 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Polyrizon Ltd. (PLRZ), a clinical-stage biotechnology company, announced that it has completed the acquisition of a 51% controlling stake in Arrow Aviation Ltd., valued at approximately $17.2 million, following the definitive agreement announced on November 24, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon has a call option, while existing shareholders have a put option, covering the remaining 49% stake.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "With the closing, Polyrizon is now the majority shareholder of Arrow Aviation, while existing shareholders retain the remaining 49% stake.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon Signs Deal To Acquire Majority Stake In Private Aviation Company",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The transaction included a $5.4 million cash investment for newly issued shares, assumption of a $4 million obligation related to RBK Brands Ltd.'s aircraft acquisition, settlement through a $3.5 million two-year promissory note at 10% annual interest and $500,000 in pre-funded warrants, and an interest-free revolving working-capital facility of up to $1 million.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PLRZ-Q/pressreleases/9413497/polyrizon-completes-17-2-million-acquisition-of-51-arrow-aviation-stake/"
+     },
+     {
+      "text": "Arrow Aviation operates executive aircraft worldwide for VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism and specialized cargo flights.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PLRZ-Q/pressreleases/9413497/polyrizon-completes-17-2-million-acquisition-of-51-arrow-aviation-stake/"
+     },
+     {
+      "text": "Arrow Aviation operates a fleet of executive aircraft, providing VIP, government, air ambulance, medical evacuation, aerial rescue, medical tourism, and specialised cargo flights.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "The transaction includes a cash investment of approximately $5.4 million (NIS 18 million) in Arrow Aviation for newly issued shares representing 51% of its fully diluted share capital.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon will also assume a $4 million obligation related to Arrow Aviation's acquisition of RBK Brands Ltd., whose sole asset is a Hawker 800XP aircraft.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     },
+     {
+      "text": "Polyrizon will settle the obligation through a $3.5 million, two-year promissory note bearing 10% annual interest and $500,000 in pre-funded warrants.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/PLRZ-Q/pressreleases/9413497/polyrizon-completes-17-2-million-acquisition-of-51-arrow-aviation-stake/"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "9f03ac341526": {
+   "acquirer": {
+    "name": "Nippon Light Metal Holdings",
+    "role": "Acquirer / buyer",
+    "description": "Nippon Light Metal Holdings Company, Ltd. is a Japanese multinational public industrial holding company that through its subsidiaries is mainly engaged in the manufacture and sale of aluminum and chemical products.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Nippon_Light_Metal",
+    "country": "Japan",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "585",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Japan"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Nippon Light Metal Holdings has completed its acquisition of 585.",
+     "price": "Figures quoted in the sources: ¥1,499,904,000.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "TOKYO, Dec 24 : Japan's Nippon Light Metal Holdings and Kobe Steel said on Thursday they had signed a definitive agreement to integrate their domestic aluminium extrusion businesses.• The agreement follows a preliminary deal announced on June 15, 2026• The integration aims to develop new alloys by",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "¥1,499,904,000",
+      "quote": "Nippon Light Metal Holdings Company, Ltd. acquired 585,900 common shares on Dec. 25, 2026, for ¥1,499,904,000, or ¥2,560 per share, through the Tokyo Stock Exchange's ToSTNeT-3 off-auction repurchase trading.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9440593/nippon-light-metal-holdings-completes-purchase-of-585-900-treasury-shares-for-yen1-499-904-000/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "¥2,560 per share",
+      "quote": "Nippon Light Metal Holdings Company, Ltd. acquired 585,900 common shares on Dec. 25, 2026, for ¥1,499,904,000, or ¥2,560 per share, through the Tokyo Stock Exchange's ToSTNeT-3 off-auction repurchase trading.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9440593/nippon-light-metal-holdings-completes-purchase-of-585-900-treasury-shares-for-yen1-499-904-000/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "900 shares",
+      "quote": "Nippon Light Metal Holdings Company, Ltd. acquired 585,900 common shares on Dec. 25, 2026, for ¥1,499,904,000, or ¥2,560 per share, through the Tokyo Stock Exchange's ToSTNeT-3 off-auction repurchase trading.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9440593/nippon-light-metal-holdings-completes-purchase-of-585-900-treasury-shares-for-yen1-499-904-000/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "TOKYO, Dec 24 : Japan's Nippon Light Metal Holdings and Kobe Steel said on Thursday they had signed a definitive agreement to integrate their domestic aluminium extrusion businesses.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/nippon-light-metal-kobe-steel-sign-final-deal-merge-aluminium-extrusion-businesses-6735941"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The company said the repurchase was intended to pursue a flexible and agile capital policy, improve capital efficiency and strengthen shareholder returns.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9440593/nippon-light-metal-holdings-completes-purchase-of-585-900-treasury-shares-for-yen1-499-904-000/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The acquisition totaled 585,900 shares and ¥1,499,904,000 against the resolution's maximums of 600,000 shares and ¥1.5 billion, respectively, and formed part of a total payout ratio of approximately 40%, including share repurchases.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9440593/nippon-light-metal-holdings-completes-purchase-of-585-900-treasury-shares-for-yen1-499-904-000/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9440593/nippon-light-metal-holdings-completes-purchase-of-585-900-treasury-shares-for-yen1-499-904-000/"
+     },
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/nippon-light-metal-kobe-steel-sign-final-deal-merge-aluminium-extrusion-businesses-6735941"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "8a3b0312b578": {
+   "acquirer": {
+    "name": "Indonesia denies plans",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Indonesia",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Turkey's Russian-made S-400 systems",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Indonesia",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "Indonesia",
+    "Turkey"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Indonesia denies plans has agreed to acquire Turkey's Russian-made S-400 systems.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Indonesia denies report of S-400 transfer from Turkey Read more at straitstimes.com.",
+    "overview_source": "The Straits Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "JAKARTA - Indonesia said on Dec 26 that it had no plans to acquire Russian-made S-400 air defence systems from Turkey, denying a Reuters report of an imminent transfer.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
+     },
+     {
+      "text": "US law bars F-35 sales to Turkey while it retains the S-400s, making their disposal central to Ankara's efforts to acquire the jets.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indonesia's strategic defence priorities guide these assessments, which the Ministry conducts in accordance with applicable laws and regulations.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "To date, there is no agreement or decision by the Government of Indonesia to purchase the S-400 from Turkey, and no transfer is taking place,\" the ministry said.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
