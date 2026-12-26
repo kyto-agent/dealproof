@@ -31142,6 +31142,820 @@
     ]
    },
    "_v": 13
+  },
+  "37c589fe6141": {
+   "acquirer": {
+    "name": "Cipher Pharma (CPH.TO)",
+    "role": "Acquirer / buyer",
+    "description": "The most recent analyst rating on CPH is a Buy with a price target of C$20.50, from Justin Keywood of Stifel Nicolaus on Dec. 18, 2026, before this announcement.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Rights To Acne Drug Azelex From Almirall",
+    "role": "Target / seller",
+    "description": "Azelex® provides physicians with an additional U.S. treatment option for mild-to-moderate inflammatory acne.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cipher Pharma (CPH.TO) has completed its acquisition of Rights To Acne Drug Azelex From Almirall.",
+     "price": "Figures quoted in the sources: US$30.0 Million · $30 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "US$30.0 Million",
+      "quote": "Cipher completed the acquisition from Almirall, LLC of U.S. product rights for Azelex®, a topical treatment for mild-to-moderate inflammatory acne vulgaris, for US$30.0 million plus the cost of saleable inventory.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$30 Million",
+      "quote": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The company funded the purchase with US$15.0 million in cash and US$15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "It acquires products that fulfill unmet medical needs, manages clinical development and regulatory approval, and markets products directly or indirectly in Canada, the U.S. and South America.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "Cipher plans to integrate Azelex into its U.S. operations based out of Carmel, Indiana, and will utilise its commercial infrastructure to continue the marketing and distribution of Azelex.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Our acquisition of Azelex is a natural fit with our dermatology-focused strategy and more specifically builds upon our acne-focused portfolio \" said Craig Mull, Interim CEO of Cipher.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Cipher completed the acquisition from Almirall, LLC of U.S. product rights for Azelex®, a topical treatment for mild-to-moderate inflammatory acne vulgaris, for US$30.0 million plus the cost of saleable inventory.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "The most recent analyst rating on CPH is a Buy with a price target of C$20.50, from Justin Keywood of Stifel Nicolaus on Dec. 18, 2026, before this announcement.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "Cipher Pharmaceuticals is a specialty pharmaceutical company with a diversified portfolio of commercial and early-to-late-stage products.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "Under the transaction terms, Cipher paid $30 million in cash plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and $15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "CPH.TO has traded between C$12.76 and C$20.56 over the past 52 weeks.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher (CPH.TO) Wins Health Canada Approval For Natroba In Head Lice, Scabies",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "2c422a6ecab8": {
+   "acquirer": {
+    "name": "PharmaCorp",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities",
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "South Africa"
+   ],
+   "sectors": [
+    "Energy & Utilities",
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "PharmaCorp has completed its acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 50% interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "HALIFAX, NOVA SCOTIA - December 23, 2026 - Leads & Copy - Elcora Advanced Materials Corp. (TSX.V: ERA.V) provided an update on its proposed acquisition of the Eldorado Gold Mine, located in the Mpumalanga Province of South Africa. The transaction is proceeding with Elmaic Trading CC, the Vendor...",
+    "overview_source": "Yahoo Finance",
+    "stake": "50% interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$3,193,125,",
+      "quote": "Purchase price of $3,193,125, subject to customary closing adjustments",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "All cash payment obligations and funding requirements are contingent upon Elcora securing sufficient financing on terms acceptable to the Company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "50% interest",
+      "quote": "Tranche 1 involves the acquisition of an initial 50% interest.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The aggregate purchase price for the Acquisition was $3,193,125, subject to customary closing adjustments, and was funded using the Corporation's existing cash and credit facility resources.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The execution of a definitive agreement and satisfaction of closing conditions, including regulatory approvals, are also required.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$6.39 million",
+      "quote": "",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": true,
+      "note": "DealProof calculation: $3,193,125, quoted for a 50% stake, divided by 50% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform focused on empowering pharmacists as equity partners and supporting succession for retiring pharmacy owners.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "This acquisition includes all assets, rights, and interests associated with the Project, such as the prospecting right, mining permit, surface tailings, and exploration assets, subject to the definitive agreement's terms and necessary approvals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "Beyond the purchase consideration, Elcora is committed to providing a minimum of US$1,300,000 for capital and operating expenditures to advance the Project, subject to the Financing Condition.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "The Transaction remains subject to the execution of the definitive agreement, issuance of the Mining Licence, TSXV acceptance, satisfaction of the Financing Condition, and all other required regulatory and corporate approvals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The vendor's principal, a pharmacist, has agreed to remain with the pharmacy for up to two years following closing under a transition services agreement, supporting continuity of patient care and key relationships during the pharmacy's integration into the PharmaCorp platform.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "The closing of this transaction demonstrates that PharmaCorp continues to build operational scale through the acquisition and integration of high quality, community pharmacies,\" said Alan Simpson, Executive Chairman of PharmaCorp.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "As we look forward to 2027, we remain confident that we will continue to advance additional opportunities in our expanding pipeline.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "Through a combination of capital, strategic support and operational expertise, PharmaCorp is building a national network of community pharmacies under the PharmaChoice Canada banner.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The proposed acquisitions contemplated by the Outstanding LOIs (the \"Proposed LOI Acquisitions\") are non-binding and remain subject to the completion of satisfactory due diligence and the negotiation and execution of definitive purchase agreements.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "details": [
+     {
+      "text": "There can be no assurance that any of the Proposed LOI Acquisitions will be completed as proposed, or at all.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "PharmaCorp currently operates 18 PharmaChoice Canada-bannered pharmacies and intends to continue acquiring both PharmaChoice Canada-bannered and independent pharmacies across Canada, rebranding non-bannered locations under the PharmaChoice Canada platform in accordance with its strategic alliance with PharmaChoice Canada, where applicable.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "A cash payment of US$700,000 is due within 10 business days following the later of the prospecting right renewal or mining licence issuance, provided the Financing Condition is met.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "If, after 24 months from closing, less than US$1,300,000 has been paid in production-linked payments and an updated NI 43-101 technical report confirms at least 1,000,000 inferred ounces of gold, the unpaid balance will become payable in 12 equal monthly interest-free instalments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "There can be no assurance that the Transaction will be completed as described or at all.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "4e01a7870920": {
+   "acquirer": {
+    "name": "Angle Advisors",
+    "role": "Acquirer / buyer",
+    "description": "Angle Advisors, with offices in the United States, Germany, and China, specializes in mergers and acquisitions (M&A) advisory and capital raising services with a particular emphasis on the industrials and services sectors.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "M&R Home Assistance and 3 Doves Home Assistance",
+    "role": "Target / seller",
+    "description": "M&R is based in Sterling Heights and 3 Doves is based in Troy.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Angle Advisors has agreed to acquire M&R Home Assistance and 3 Doves Home Assistance.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Completion",
+      "value": "December 16, 2026",
+      "quote": "The transaction closed on December 16, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Birmingham, MI, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Angle Advisors is pleased to announce that M&R Home Assistance, LLC (\"M&R\") and 3 Doves Home Assistance, LLC (\"3 Doves\"), providers of in-home personal care and home and community-based support services in Southeast Michigan, have been acquired by VersiCare Group (\"VersiCare\"), a portfolio company of Seven Hills Capital.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     },
+     {
+      "text": "M&R Home Assistance and 3 Doves Home Assistance have been acquired by VersiCare Group, a portfolio company of Seven Hills Capital",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     },
+     {
+      "text": "VersiCare Group, a portfolio company of Seven Hills Capital, provides home and community-based services for individuals with intellectual and developmental disabilities and others with healthcare service needs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "048b2cf9b208": {
+   "acquirer": {
+    "name": "Haveli Investments for",
+    "role": "Acquirer / buyer",
+    "description": "Ellen Siminoff, Member of the Commerce Board of Directors, said, \"Our Board carefully evaluated the Company's standalone opportunities, as well as potential organic and inorganic alternatives and determined that the Haveli go-private transaction maximizes value for Commerce shareholders and is the best path forward for the Company.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Commerce",
+    "role": "Target / seller",
+    "description": "Commerce.com is a commerce software company operating an open, AI-driven commerce ecosystem through BigCommerce, Feedonomics and Makeswift. Its platform connects tools and systems for businesses, with a focus on B2B, regulated industries and complex retail. TipRanks feature: Looking for the best stocks to buy? Follow the recommendations of top-performing analysts.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Haveli Investments for has completed its acquisition of Commerce.",
+     "price": "Figures quoted in the sources: $4.15 · $380 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "TipRanks feature: Looking for the best stocks to buy? Follow the recommendations of top-performing analysts.",
+    "overview_source": "The Globe and Mail",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$380 million",
+      "quote": "AUSTIN, Texas - December 23, 2026 - Commerce.com, Inc. (Nasdaq: CMRC), the open commerce ecosystem built to help merchants win as AI reshapes how customers discover and buy, today announced that it has entered into a definitive agreement to be acquired by Haveli Investments, a technology-focused private equity firm, in an all-cash transaction valued at an enterprise value of approximately $380 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$4.15 per share, in cash",
+      "quote": "Under the terms of the agreement, Commerce shareholders will receive $4.15 per share in cash, representing a premium of approximately 28% to Commerce's closing stock price on December 23, 2026, and a premium of approximately 34% to the 90 trading day volume weighted average share price as of December 23, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "28%",
+      "quote": "Under the terms of the agreement, Commerce shareholders will receive $4.15 per share in cash, representing a premium of approximately 28% to Commerce's closing stock price on December 23, 2026, and a premium of approximately 34% to the 90 trading day volume weighted average share price as of December 23, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "AUSTIN, Texas - December 23, 2026 - Commerce.com, Inc. (Nasdaq: CMRC), the open commerce ecosystem built to help merchants win as AI reshapes how customers discover and buy, today announced that it has entered into a definitive agreement to be acquired by Haveli Investments, a technology-focused private equity firm, in an all-cash transaction valued at an enterprise value of approximately $380 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "4.15 shares",
+      "quote": "Under the terms of the agreement, Commerce shareholders will receive $4.15 per share in cash, representing a premium of approximately 28% to Commerce's closing stock price on December 23, 2026, and a premium of approximately 34% to the 90 trading day volume weighted average share price as of December 23, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027, subject to customary closing conditions, including the tender of shares representing a majority of the voting power of Commerce's outstanding common stock and the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC is serving as exclusive financial advisor to Commerce, Latham & Watkins LLP is serving as legal counsel and Joele Frank, Wilkinson Brimmer Katcher is serving as strategic communications advisor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Under the terms of the merger agreement, an affiliate of Haveli will commence a tender offer to acquire all issued and outstanding shares of Commerce common stock for $4.15 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Following the successful closing of the tender offer, Haveli will acquire all remaining issued and outstanding shares of Commerce common stock that are not tendered through a second-step merger under Section 251(h) of the Delaware General Corporation Law, in which those shares will be converted into the right to receive the same $4.15 per share in cash offered to Commerce shareholders in the tender offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The merger will be completed shortly after the closing of the tender offer and will not require a vote of Commerce's shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The tender offer described above has not yet commenced.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Haveli to accelerate Commerce's growth and innovation in B2B, regulated industries and complex retail through continued investment in its open commerce platform, product intelligence and agentic commerce capabilities",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The acquisition represents compelling and certain value for Commerce's shareholders and an important opportunity for Commerce, its customers, partners and employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "It enables Commerce to continue its growth strategy by benefiting from Haveli's deep operational expertise and technology investment experience to build on its current strategic plans.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "As commerce becomes more distributed and AI reshapes how customers discover and transact, our open architecture and product intelligence capabilities become increasingly valuable,\" said Travis Hess, CEO of Commerce.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The solicitation and the offer to buy shares of the Company's Series 1 Common Stock will only be made pursuant to a tender offer statement on Schedule TO, including an offer to purchase, a letter of transmittal and other related materials that Apollo H Parent, Inc. (\"Parent\") and Apollo H Merger Sub, Inc. (\"Purchaser\"), affiliates of Haveli, intend to file with the Securities and Exchange Commission (the \"SEC\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "In addition, the Company will file with the SEC a Solicitation/Recommendation Statement on Schedule 14D-9 with respect to the tender offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The tender offer had not commenced as of the announcement and is subject to customary conditions, including tenders representing more than 50% of voting power and the expiration or termination of the applicable Hart-Scott-Rodino waiting period.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     },
+     {
+      "text": "Following the tender offer, the agreement provides for a second-step merger without a shareholder vote, with remaining shares converted into the same cash consideration.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     }
+    ],
+    "details": [
+     {
+      "text": "The transaction will deliver a certain, immediate and compelling premium for shareholders while also creating exciting future opportunities for Commerce's employees and customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Commerce's Board of Directors unanimously approved the agreement and recommends that shareholders tender their shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Trusted by leading businesses like Coldwater Creek, Cole Haan, Dell, Harvey Nichols, King Arthur Baking Co., L'Oreal, Mizuno, Pacsun, Perry Ellis, Skechers, SportsShoes and Uplift Desk, Commerce delivers the storefront control, optimized data, and AI-ready tools businesses need to grow, serve diverse buyers, and operate with confidence in an increasingly intelligent, multi-surface world.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Haveli's experienced investors and software industry experts provide operational and strategic support, enabling portfolio companies to focus on driving innovation and accelerating growth, scale and operating margins.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "On Dec. 23, 2026, Commerce.com entered an agreement to be acquired by an affiliate of Haveli Investments for $4.15 per share in cash, valuing the transaction at approximately $380 million in enterprise value.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     },
+     {
+      "text": "The price represented premiums of approximately 28% to Commerce.com's closing stock price on Dec. 23, 2026, and 34% to its 90-trading-day volume-weighted average share price.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "a165ad8ec7c7": {
+   "acquirer": {
+    "name": "Dynamite Blockchain Corp",
+    "role": "Acquirer / buyer",
+    "description": "We believe that AI and blockchain represent two complementary areas of technological development, and our investment in SUBT3RRA provides our shareholders with early-stage exposure to AI infrastructure while we continue to execute on our core strategy,\" stated Akshay Sood, Chief Executive Officer of Dynamite.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "SUBT3RRA AI Data Centers Inc. (CSE",
+    "role": "Target / seller",
+    "description": "SUBT3RRA is a U.S.-headquartered infrastructure development company planning underground data centres in India for AI and other high-density computing workloads. Its proposed facilities are in development and are not yet operational. The information in this news release concerning SUBT3RRA and its plans has been provided by SUBT3RRA. Dow Jones S&P 500 DAX Index Nvidia Tesla DJT Tariffs",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Dynamite Blockchain Corp has completed its acquisition of SUBT3RRA AI Data Centers Inc. (CSE.",
+     "price": "Figures quoted in the sources: C$7 Million. Stake covered: 10% equity.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "VANCOUVER, BC - December 24, 2026 - Leads & Copy - Dynamite Blockchain Corp. has completed its previously announced acquisition of a 10% equity interest in SUBT3RRA AI Data Centers Inc. The acquisition, effective December 23, 2026, was carried out under the terms of a definitive arm's length...",
+    "overview_source": "Yahoo Finance",
+    "stake": "10% equity",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "C$7 Million",
+      "quote": "The company issued 140,000,000 common shares at a deemed C$0.05 each, for aggregate deemed consideration of C$7,000,000; 14,000,000 went to vendors and 126,000,000 were placed in escrow subject to performance milestones.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "C$0.05",
+      "quote": "The company issued 140,000,000 common shares at a deemed C$0.05 each, for aggregate deemed consideration of C$7,000,000; 14,000,000 went to vendors and 126,000,000 were placed in escrow subject to performance milestones.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "C$0.05 per share",
+      "quote": "This was in exchange for 140,000,000 common shares of Dynamite, issued at a deemed price of C$0.05 per share, for aggregate deemed consideration of C$7,000,000.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "This was in exchange for 140,000,000 common shares of Dynamite, issued at a deemed price of C$0.05 per share, for aggregate deemed consideration of C$7,000,000.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "10% equity",
+      "quote": "Effective Dec. 23, 2026, it completed acquisition of a 10% equity interest in SUBT3RRA AI Data Centers Inc., adding AI infrastructure exposure to its Holdings Division.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "C$0.5",
+      "quote": "",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+      "computed": true,
+      "note": "DealProof calculation: C$0.05 quoted for a 10% stake, divided by 10% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "VANCOUVER, BC - December 24, 2026 - Leads & Copy - Dynamite Blockchain Corp. has completed its previously announced acquisition of a 10% equity interest in SUBT3RRA AI Data Centers Inc. The acquisition, effective December 23, 2026, was carried out under the terms of a definitive arm's length share purchase agreement dated December 14, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "By structuring the Acquisition so that 90% of the Consideration Shares are subject to performance-based release conditions, we have aligned the release of consideration with SUBT3RRA's progress in executing on its development objectives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Dynamite Blockchain focuses on building its digital asset treasury and developing products and services supporting its holdings, within a three-division Blockchain Ecosystem Strategy spanning Holdings, Products and Services.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "text": "Dynamite also received a pro rata participation right in future SUBT3RRA equity financings, while retaining a minority position without responsibility for data-center development, construction or operation.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "text": "Its Blockchain Ecosystem Strategy has Holdings, Products and Services divisions.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "text": "This move strategically expands Dynamite's Holdings Division, adding early-stage exposure to AI infrastructure to complement its existing portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These escrowed shares are subject to a pooling agreement and will be released only upon the achievement of defined performance milestones within 36 months following closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "The agreement also provides Dynamite with a pro rata participation right in future SUBT3RRA equity financings, subject to the terms of the agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Dynamite Blockchain Corp. is a blockchain technology and AI infrastructure company focused on building shareholder value through its three primary divisions: Holdings, Products and Services.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Through its 10% equity interest in SUBT3RRA, Dynamite has secured a minority position in the proposed AI infrastructure platform, with the potential to benefit from SUBT3RRA's development and growth without assuming responsibility for the development, construction or operation of its data centres.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Pursuant to the agreement, Dynamite acquired all of the issued and outstanding shares of SUBT3RRA AI - International Data-Center Holdings Corp., which holds 10% of SUBT3RRA's issued and outstanding common shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "The milestones and other terms of the agreement are described in the company's news release dated December 15, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Dynamite's Holdings Division comprises a diversified portfolio of digital assets, blockchain investments and AI infrastructure interests, with an emphasis on real-world adoption and opportunities for monetization.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Together, the three divisions form an integrated business model that offers shareholders exposure to a diversified portfolio of digital assets, blockchain products and AI infrastructure interests.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "SUBT3RRA is a U.S.-headquartered infrastructure development company planning underground data centres in India for AI and other high-density computing workloads.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

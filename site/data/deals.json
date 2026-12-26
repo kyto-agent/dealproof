@@ -1,61 +1,71 @@
 {
- "generated_at": "2026-12-25T21:27:32Z",
+ "generated_at": "2026-12-26T01:33:57Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 200,
-  "recent_deals": 87,
-  "archived_deals": 113,
-  "source_links": 509,
-  "outlets": 75,
-  "official_deals": 79,
-  "news_only_deals": 121,
-  "leads_checked": 928,
-  "relevance_filtered": 183,
-  "queries": 157
+  "deals": 205,
+  "recent_deals": 91,
+  "archived_deals": 114,
+  "source_links": 518,
+  "outlets": 73,
+  "official_deals": 80,
+  "news_only_deals": 125,
+  "leads_checked": 962,
+  "relevance_filtered": 186,
+  "queries": 162
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 424,
+   "items": 494,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 543,
+   "items": 542,
    "detail": "16/16 feeds"
+  },
+  {
+   "source": "SEC EDGAR query: \"agreement and plan of merger\"",
+   "ok": false,
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22agreement+and+plan+of+merger%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-19&enddt=2026"
+  },
+  {
+   "source": "SEC EDGAR query: \"to acquire\"",
+   "ok": false,
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+acquire%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-19&enddt=2026-12-26: HTTP Error"
   },
   {
    "source": "SEC EDGAR query: \"completed the acquisition\"",
    "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22completed+the+acquisition%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-18&enddt=2026-12"
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22completed+the+acquisition%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-19&enddt=2026-12"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 507,
-   "detail": "6/7 queries over 7d"
+   "items": 288,
+   "detail": "4/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 102,
+   "items": 93,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 183,
-   "detail": "928 leads fetched, 183 M&A-relevant with allowed sources"
+   "items": 186,
+   "detail": "962 leads fetched, 186 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 92,
-   "detail": "checked 94 single-source leads"
+   "items": 97,
+   "detail": "checked 99 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -342,9 +352,445 @@
    "archived": false
   },
   {
+   "id": "048b2cf9b208",
+   "title": "Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-24T15:19:00Z",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [
+    "$4.15",
+    "$380 Million"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash",
+     "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+     "published": "2026-12-23T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Commerce.com to Be Acquired by Haveli Affiliate for $380 Million",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/",
+     "published": "2026-12-24T15:19:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Haveli Investments for",
+    "role": "Acquirer / buyer",
+    "description": "Ellen Siminoff, Member of the Commerce Board of Directors, said, \"Our Board carefully evaluated the Company's standalone opportunities, as well as potential organic and inorganic alternatives and determined that the Haveli go-private transaction maximizes value for Commerce shareholders and is the best path forward for the Company.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Commerce",
+    "role": "Target / seller",
+    "description": "Commerce.com is a commerce software company operating an open, AI-driven commerce ecosystem through BigCommerce, Feedonomics and Makeswift. Its platform connects tools and systems for businesses, with a focus on B2B, regulated industries and complex retail. TipRanks feature: Looking for the best stocks to buy? Follow the recommendations of top-performing analysts.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Haveli Investments for has completed its acquisition of Commerce.",
+     "price": "Figures quoted in the sources: $4.15 · $380 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "TipRanks feature: Looking for the best stocks to buy? Follow the recommendations of top-performing analysts.",
+    "overview_source": "The Globe and Mail",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Enterprise value",
+      "value": "$380 million",
+      "quote": "AUSTIN, Texas - December 23, 2026 - Commerce.com, Inc. (Nasdaq: CMRC), the open commerce ecosystem built to help merchants win as AI reshapes how customers discover and buy, today announced that it has entered into a definitive agreement to be acquired by Haveli Investments, a technology-focused private equity firm, in an all-cash transaction valued at an enterprise value of approximately $380 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$4.15 per share, in cash",
+      "quote": "Under the terms of the agreement, Commerce shareholders will receive $4.15 per share in cash, representing a premium of approximately 28% to Commerce's closing stock price on December 23, 2026, and a premium of approximately 34% to the 90 trading day volume weighted average share price as of December 23, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "28%",
+      "quote": "Under the terms of the agreement, Commerce shareholders will receive $4.15 per share in cash, representing a premium of approximately 28% to Commerce's closing stock price on December 23, 2026, and a premium of approximately 34% to the 90 trading day volume weighted average share price as of December 23, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "AUSTIN, Texas - December 23, 2026 - Commerce.com, Inc. (Nasdaq: CMRC), the open commerce ecosystem built to help merchants win as AI reshapes how customers discover and buy, today announced that it has entered into a definitive agreement to be acquired by Haveli Investments, a technology-focused private equity firm, in an all-cash transaction valued at an enterprise value of approximately $380 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "4.15 shares",
+      "quote": "Under the terms of the agreement, Commerce shareholders will receive $4.15 per share in cash, representing a premium of approximately 28% to Commerce's closing stock price on December 23, 2026, and a premium of approximately 34% to the 90 trading day volume weighted average share price as of December 23, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027, subject to customary closing conditions, including the tender of shares representing a majority of the voting power of Commerce's outstanding common stock and the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC is serving as exclusive financial advisor to Commerce, Latham & Watkins LLP is serving as legal counsel and Joele Frank, Wilkinson Brimmer Katcher is serving as strategic communications advisor.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Under the terms of the merger agreement, an affiliate of Haveli will commence a tender offer to acquire all issued and outstanding shares of Commerce common stock for $4.15 per share in cash.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Following the successful closing of the tender offer, Haveli will acquire all remaining issued and outstanding shares of Commerce common stock that are not tendered through a second-step merger under Section 251(h) of the Delaware General Corporation Law, in which those shares will be converted into the right to receive the same $4.15 per share in cash offered to Commerce shareholders in the tender offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The merger will be completed shortly after the closing of the tender offer and will not require a vote of Commerce's shareholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The tender offer described above has not yet commenced.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Haveli to accelerate Commerce's growth and innovation in B2B, regulated industries and complex retail through continued investment in its open commerce platform, product intelligence and agentic commerce capabilities",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The acquisition represents compelling and certain value for Commerce's shareholders and an important opportunity for Commerce, its customers, partners and employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "It enables Commerce to continue its growth strategy by benefiting from Haveli's deep operational expertise and technology investment experience to build on its current strategic plans.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "As commerce becomes more distributed and AI reshapes how customers discover and transact, our open architecture and product intelligence capabilities become increasingly valuable,\" said Travis Hess, CEO of Commerce.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The solicitation and the offer to buy shares of the Company's Series 1 Common Stock will only be made pursuant to a tender offer statement on Schedule TO, including an offer to purchase, a letter of transmittal and other related materials that Apollo H Parent, Inc. (\"Parent\") and Apollo H Merger Sub, Inc. (\"Purchaser\"), affiliates of Haveli, intend to file with the Securities and Exchange Commission (the \"SEC\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "In addition, the Company will file with the SEC a Solicitation/Recommendation Statement on Schedule 14D-9 with respect to the tender offer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "The tender offer had not commenced as of the announcement and is subject to customary conditions, including tenders representing more than 50% of voting power and the expiration or termination of the applicable Hart-Scott-Rodino waiting period.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     },
+     {
+      "text": "Following the tender offer, the agreement provides for a second-step merger without a shareholder vote, with remaining shares converted into the same cash consideration.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     }
+    ],
+    "details": [
+     {
+      "text": "The transaction will deliver a certain, immediate and compelling premium for shareholders while also creating exciting future opportunities for Commerce's employees and customers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Commerce's Board of Directors unanimously approved the agreement and recommends that shareholders tender their shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Trusted by leading businesses like Coldwater Creek, Cole Haan, Dell, Harvey Nichols, King Arthur Baking Co., L'Oreal, Mizuno, Pacsun, Perry Ellis, Skechers, SportsShoes and Uplift Desk, Commerce delivers the storefront control, optimized data, and AI-ready tools businesses need to grow, serve diverse buyers, and operate with confidence in an increasingly intelligent, multi-surface world.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "Haveli's experienced investors and software industry experts provide operational and strategic support, enabling portfolio companies to focus on driving innovation and accelerating growth, scale and operating margins.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "text": "On Dec. 23, 2026, Commerce.com entered an agreement to be acquired by an affiliate of Haveli Investments for $4.15 per share in cash, valuing the transaction at approximately $380 million in enterprise value.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     },
+     {
+      "text": "The price represented premiums of approximately 28% to Commerce.com's closing stock price on Dec. 23, 2026, and 34% to its 90-trading-day volume-weighted average share price.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CMRC-Q/pressreleases/9433240/commerce-com-to-be-acquired-by-haveli-affiliate-for-380-million/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "37c589fe6141",
+   "title": "Cipher Pharmaceuticals Closes Azelex U.S. Rights Acquisition for US$30.0 Million Plus Inventory Costs",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/",
+   "primary_source": "The Globe and Mail",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-24T14:31:00Z",
+   "first_seen": "2026-12-23T17:32:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "US$30.0 Million",
+    "$30 Million"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cipher Pharmaceuticals Closes Azelex U.S. Rights Acquisition for US$30.0 Million Plus Inventory Costs",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/",
+     "published": "2026-12-24T14:31:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Cipher Pharma (CPH.TO) Acquires U.S. Rights To Acne Drug Azelex From Almirall For $30 Million",
+     "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+     "published": "2026-12-23T21:05:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Cipher Pharmaceuticals Acquires Azelex®",
+     "url": "https://www.biospace.com/press-releases/cipher-pharmaceuticals-acquires-azelex",
+     "published": "2026-12-23T17:32:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Cipher Pharma (CPH.TO)",
+    "role": "Acquirer / buyer",
+    "description": "The most recent analyst rating on CPH is a Buy with a price target of C$20.50, from Justin Keywood of Stifel Nicolaus on Dec. 18, 2026, before this announcement.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Rights To Acne Drug Azelex From Almirall",
+    "role": "Target / seller",
+    "description": "Azelex® provides physicians with an additional U.S. treatment option for mild-to-moderate inflammatory acne.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cipher Pharma (CPH.TO) has completed its acquisition of Rights To Acne Drug Azelex From Almirall.",
+     "price": "Figures quoted in the sources: US$30.0 Million · $30 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "US$30.0 Million",
+      "quote": "Cipher completed the acquisition from Almirall, LLC of U.S. product rights for Azelex®, a topical treatment for mild-to-moderate inflammatory acne vulgaris, for US$30.0 million plus the cost of saleable inventory.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$30 Million",
+      "quote": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The company funded the purchase with US$15.0 million in cash and US$15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cipher Pharmaceuticals Inc. (CPH.TO), a speciality pharmaceutical company, announced that it has signed a definitive asset purchase agreement with Almirall, LLC and completed the acquisition of U.S. product rights to Azelex (azelaic acid cream) for $30 million, plus the cost of saleable inventory.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "It acquires products that fulfill unmet medical needs, manages clinical development and regulatory approval, and markets products directly or indirectly in Canada, the U.S. and South America.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "Cipher plans to integrate Azelex into its U.S. operations based out of Carmel, Indiana, and will utilise its commercial infrastructure to continue the marketing and distribution of Azelex.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Our acquisition of Azelex is a natural fit with our dermatology-focused strategy and more specifically builds upon our acne-focused portfolio \" said Craig Mull, Interim CEO of Cipher.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Cipher completed the acquisition from Almirall, LLC of U.S. product rights for Azelex®, a topical treatment for mild-to-moderate inflammatory acne vulgaris, for US$30.0 million plus the cost of saleable inventory.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "The most recent analyst rating on CPH is a Buy with a price target of C$20.50, from Justin Keywood of Stifel Nicolaus on Dec. 18, 2026, before this announcement.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "Cipher Pharmaceuticals is a specialty pharmaceutical company with a diversified portfolio of commercial and early-to-late-stage products.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "text": "Under the transaction terms, Cipher paid $30 million in cash plus the cost of saleable inventory, funded with US$15.0 million of cash on hand and $15.0 million from its syndicated revolving credit facility with the National Bank of Canada.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "CPH.TO has traded between C$12.76 and C$20.56 over the past 52 weeks.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     },
+     {
+      "text": "Cipher (CPH.TO) Wins Health Canada Approval For Natroba In Head Lice, Scabies",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CPHRF/pressreleases/9432879/cipher-pharmaceuticals-closes-azelex-us-rights-acquisition-for-us300-million-plus-inventory-costs/"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
+     }
+    ]
+   }
+  },
+  {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -365,7 +811,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -692,7 +1138,6 @@
      "published": "2026-12-24T09:09:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Organigram Gets the Green Light",
     "role": "Acquirer / buyer",
@@ -800,7 +1245,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-gets-green-light-buy-180215713.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "583f57cc4920",
@@ -1412,6 +1858,219 @@
    "archived": false
   },
   {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-24T06:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
+     "url": "https://finance.yahoo.com/healthcare/articles/tiziana-life-sciences-announces-acquisition-140000730.html",
+     "published": "2026-12-24T06:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "6f5fcefe489e",
    "title": "Alpha Modus Plans To Acquire Majority Equity Stake In CycleX For $20 Mln, Stock Up In Pre-Market",
    "primary_url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx",
@@ -1765,6 +2424,234 @@
      {
       "source": "RTTNews",
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a165ad8ec7c7",
+   "title": "Dynamite Blockchain Completes 10% SUBT3RRA Acquisition for C$7 Million in Shares, Effective Dec. 23, 2026",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+   "primary_source": "The Globe and Mail",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-24T02:00:00Z",
+   "first_seen": "2026-12-23T23:47:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "C$7 Million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Dynamite Blockchain Corp. Acquires 10% Stake in SUBT3RRA AI Data Centers Inc. (CSE:KAS)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+     "published": "2026-12-24T02:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Dynamite Blockchain Completes 10% SUBT3RRA Acquisition for C$7 Million in Shares, Effective Dec. 23, 2026",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+     "published": "2026-12-23T23:47:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Dynamite Blockchain Corp",
+    "role": "Acquirer / buyer",
+    "description": "We believe that AI and blockchain represent two complementary areas of technological development, and our investment in SUBT3RRA provides our shareholders with early-stage exposure to AI infrastructure while we continue to execute on our core strategy,\" stated Akshay Sood, Chief Executive Officer of Dynamite.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "SUBT3RRA AI Data Centers Inc. (CSE",
+    "role": "Target / seller",
+    "description": "SUBT3RRA is a U.S.-headquartered infrastructure development company planning underground data centres in India for AI and other high-density computing workloads. Its proposed facilities are in development and are not yet operational. The information in this news release concerning SUBT3RRA and its plans has been provided by SUBT3RRA. Dow Jones S&P 500 DAX Index Nvidia Tesla DJT Tariffs",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Dynamite Blockchain Corp has completed its acquisition of SUBT3RRA AI Data Centers Inc. (CSE.",
+     "price": "Figures quoted in the sources: C$7 Million. Stake covered: 10% equity.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "VANCOUVER, BC - December 24, 2026 - Leads & Copy - Dynamite Blockchain Corp. has completed its previously announced acquisition of a 10% equity interest in SUBT3RRA AI Data Centers Inc. The acquisition, effective December 23, 2026, was carried out under the terms of a definitive arm's length...",
+    "overview_source": "Yahoo Finance",
+    "stake": "10% equity",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "C$7 Million",
+      "quote": "The company issued 140,000,000 common shares at a deemed C$0.05 each, for aggregate deemed consideration of C$7,000,000; 14,000,000 went to vendors and 126,000,000 were placed in escrow subject to performance milestones.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "C$0.05",
+      "quote": "The company issued 140,000,000 common shares at a deemed C$0.05 each, for aggregate deemed consideration of C$7,000,000; 14,000,000 went to vendors and 126,000,000 were placed in escrow subject to performance milestones.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "C$0.05 per share",
+      "quote": "This was in exchange for 140,000,000 common shares of Dynamite, issued at a deemed price of C$0.05 per share, for aggregate deemed consideration of C$7,000,000.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "This was in exchange for 140,000,000 common shares of Dynamite, issued at a deemed price of C$0.05 per share, for aggregate deemed consideration of C$7,000,000.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "10% equity",
+      "quote": "Effective Dec. 23, 2026, it completed acquisition of a 10% equity interest in SUBT3RRA AI Data Centers Inc., adding AI infrastructure exposure to its Holdings Division.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "C$0.5",
+      "quote": "",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html",
+      "computed": true,
+      "note": "DealProof calculation: C$0.05 quoted for a 10% stake, divided by 10% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "VANCOUVER, BC - December 24, 2026 - Leads & Copy - Dynamite Blockchain Corp. has completed its previously announced acquisition of a 10% equity interest in SUBT3RRA AI Data Centers Inc. The acquisition, effective December 23, 2026, was carried out under the terms of a definitive arm's length share purchase agreement dated December 14, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "By structuring the Acquisition so that 90% of the Consideration Shares are subject to performance-based release conditions, we have aligned the release of consideration with SUBT3RRA's progress in executing on its development objectives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Dynamite Blockchain focuses on building its digital asset treasury and developing products and services supporting its holdings, within a three-division Blockchain Ecosystem Strategy spanning Holdings, Products and Services.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "text": "Dynamite also received a pro rata participation right in future SUBT3RRA equity financings, while retaining a minority position without responsibility for data-center development, construction or operation.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "text": "Its Blockchain Ecosystem Strategy has Holdings, Products and Services divisions.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "text": "This move strategically expands Dynamite's Holdings Division, adding early-stage exposure to AI infrastructure to complement its existing portfolio.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These escrowed shares are subject to a pooling agreement and will be released only upon the achievement of defined performance milestones within 36 months following closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "The agreement also provides Dynamite with a pro rata participation right in future SUBT3RRA equity financings, subject to the terms of the agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Dynamite Blockchain Corp. is a blockchain technology and AI infrastructure company focused on building shareholder value through its three primary divisions: Holdings, Products and Services.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Through its 10% equity interest in SUBT3RRA, Dynamite has secured a minority position in the proposed AI infrastructure platform, with the potential to benefit from SUBT3RRA's development and growth without assuming responsibility for the development, construction or operation of its data centres.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Pursuant to the agreement, Dynamite acquired all of the issued and outstanding shares of SUBT3RRA AI - International Data-Center Holdings Corp., which holds 10% of SUBT3RRA's issued and outstanding common shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "The milestones and other terms of the agreement are described in the company's news release dated December 15, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Dynamite's Holdings Division comprises a diversified portfolio of digital assets, blockchain investments and AI infrastructure interests, with an emphasis on real-world adoption and opportunities for monetization.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "Together, the three divisions form an integrated business model that offers shareholders exposure to a diversified portfolio of digital assets, blockchain products and AI infrastructure interests.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     },
+     {
+      "text": "SUBT3RRA is a U.S.-headquartered infrastructure development company planning underground data centres in India for AI and other high-density computing workloads.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRYBF/pressreleases/9438558/dynamite-blockchain-completes-10-subt3rra-acquisition-for-c7-million-in-shares-effective-dec-23-2026/"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
      }
     ]
    }
@@ -2238,6 +3125,7 @@
      "published": "2026-12-23T22:02:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -2430,8 +3318,7 @@
       "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "1aa559c2e468",
@@ -2675,6 +3562,7 @@
      "published": "2026-12-22T23:07:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Edelweiss Rental Yield Plus Fund",
     "role": "Acquirer / buyer",
@@ -2815,8 +3703,7 @@
       "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "3ed242c766b0",
@@ -3716,210 +4603,6 @@
    "archived": false
   },
   {
-   "id": "fd808b341345",
-   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-23T16:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
-     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
-     "published": "2026-12-23T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Space-Eyes",
-    "role": "Acquirer / buyer",
-    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Agreement",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Space-Eyes and Agreement have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "621bb7657aad",
    "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
    "primary_url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
@@ -4495,6 +5178,230 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "2c422a6ecab8",
+   "title": "PharmaCorp Closes Previously Announced Acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq",
+   "primary_source": "Business Insider",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-23T14:29:00Z",
+   "first_seen": "2026-12-22T10:53:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Elcora Advanced Materials Corp. (TSX.V: ERA) Provides Update on Proposed Acquisition of Eldorado Gold Mine in South Africa",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+     "published": "2026-12-23T14:29:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "PharmaCorp Closes Previously Announced Acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq",
+     "published": "2026-12-22T10:53:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "PharmaCorp",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Energy & Utilities",
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "South Africa"
+   ],
+   "sectors": [
+    "Energy & Utilities",
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "PharmaCorp has completed its acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 50% interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "HALIFAX, NOVA SCOTIA - December 23, 2026 - Leads & Copy - Elcora Advanced Materials Corp. (TSX.V: ERA.V) provided an update on its proposed acquisition of the Eldorado Gold Mine, located in the Mpumalanga Province of South Africa. The transaction is proceeding with Elmaic Trading CC, the Vendor...",
+    "overview_source": "Yahoo Finance",
+    "stake": "50% interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$3,193,125,",
+      "quote": "Purchase price of $3,193,125, subject to customary closing adjustments",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "All cash payment obligations and funding requirements are contingent upon Elcora securing sufficient financing on terms acceptable to the Company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "50% interest",
+      "quote": "Tranche 1 involves the acquisition of an initial 50% interest.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The aggregate purchase price for the Acquisition was $3,193,125, subject to customary closing adjustments, and was funded using the Corporation's existing cash and credit facility resources.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "The execution of a definitive agreement and satisfaction of closing conditions, including regulatory approvals, are also required.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$6.39 million",
+      "quote": "",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html",
+      "computed": true,
+      "note": "DealProof calculation: $3,193,125, quoted for a 50% stake, divided by 50% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform focused on empowering pharmacists as equity partners and supporting succession for retiring pharmacy owners.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "This acquisition includes all assets, rights, and interests associated with the Project, such as the prospecting right, mining permit, surface tailings, and exploration assets, subject to the definitive agreement's terms and necessary approvals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "Beyond the purchase consideration, Elcora is committed to providing a minimum of US$1,300,000 for capital and operating expenditures to advance the Project, subject to the Financing Condition.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "The Transaction remains subject to the execution of the definitive agreement, issuance of the Mining Licence, TSXV acceptance, satisfaction of the Financing Condition, and all other required regulatory and corporate approvals.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The vendor's principal, a pharmacist, has agreed to remain with the pharmacy for up to two years following closing under a transition services agreement, supporting continuity of patient care and key relationships during the pharmacy's integration into the PharmaCorp platform.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "The closing of this transaction demonstrates that PharmaCorp continues to build operational scale through the acquisition and integration of high quality, community pharmacies,\" said Alan Simpson, Executive Chairman of PharmaCorp.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "As we look forward to 2027, we remain confident that we will continue to advance additional opportunities in our expanding pipeline.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "Through a combination of capital, strategic support and operational expertise, PharmaCorp is building a national network of community pharmacies under the PharmaChoice Canada banner.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The proposed acquisitions contemplated by the Outstanding LOIs (the \"Proposed LOI Acquisitions\") are non-binding and remain subject to the completion of satisfactory due diligence and the negotiation and execution of definitive purchase agreements.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "details": [
+     {
+      "text": "There can be no assurance that any of the Proposed LOI Acquisitions will be completed as proposed, or at all.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "PharmaCorp currently operates 18 PharmaChoice Canada-bannered pharmacies and intends to continue acquiring both PharmaChoice Canada-bannered and independent pharmacies across Canada, rebranding non-bannered locations under the PharmaChoice Canada platform in accordance with its strategic alliance with PharmaChoice Canada, where applicable.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "A cash payment of US$700,000 is due within 10 business days following the later of the prospecting right renewal or mining licence issuance, provided the Financing Condition is met.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "If, after 24 months from closing, less than US$1,300,000 has been paid in production-linked payments and an updated NI 43-101 technical report confirms at least 1,000,000 inferred ounces of gold, the unpaid balance will become payable in 12 equal monthly interest-free instalments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     },
+     {
+      "text": "There can be no assurance that the Transaction will be completed as described or at all.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
+     }
+    ]
+   }
   },
   {
    "id": "9c08e86dcf8e",
@@ -10032,7 +10939,7 @@
      "tier": "news",
      "label": "News",
      "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP-N/pressreleases/9400041/knot-offshore-partners-receives-12-50-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
      "published": "2026-12-22T11:03:00Z"
     },
     {
@@ -10426,7 +11333,6 @@
      "published": "2026-12-22T09:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "SAP",
     "role": "Acquirer / buyer",
@@ -10558,7 +11464,8 @@
       "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e420b6352b5a",
@@ -10714,7 +11621,7 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 5,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
     "$993 million"
@@ -10740,15 +11647,6 @@
      "published": "2026-12-21T21:05:55Z"
     },
     {
-     "name": "Associated Press",
-     "domain": "apnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-     "url": "https://apnews.com/article/capital-one-carscom-hartmann-1356d6a6bd8be5f0aa8f5f86f906f919",
-     "published": "2026-12-21T14:00:00Z"
-    },
-    {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
@@ -10756,26 +11654,9 @@
      "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search",
      "url": "https://finance.yahoo.com/small-business/articles/capital-one-agrees-buy-cars-154000820.html",
      "published": "2026-12-22T07:40:00Z"
-    },
-    {
-     "name": "Miami Herald",
-     "domain": "miamiherald.com",
-     "tier": "news",
-     "label": "News",
-     "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
-     "url": "https://www.miamiherald.com/news/business/article318662483.html",
-     "published": "2026-12-21T07:47:00Z"
-    },
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One To Acquire Cars.com For $993 Mln In All-Cash Deal",
-     "url": "https://www.rttnews.com/3724737/capital-one-to-acquire-cars-com-for-993-mln-in-all-cash-deal.aspx",
-     "published": "2026-12-21T06:03:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Capital One",
     "role": "Acquirer / buyer",
@@ -10981,8 +11862,7 @@
       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "ff6666d17c5c",
@@ -11021,7 +11901,6 @@
      "published": "2026-12-22T07:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Capital One",
     "role": "Acquirer / buyer",
@@ -11228,7 +12107,8 @@
       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "5f4f1edd8cf0",
@@ -15330,6 +16210,119 @@
    "archived": true
   },
   {
+   "id": "4e01a7870920",
+   "title": "Angle Advisors announces VersiCare Group, a portfolio company of Seven Hills Capital, has acquired M&R Home Assistance and 3 Doves Home Assistance",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-21T15:33:00Z",
+   "first_seen": "2026-12-21T07:49:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Angle Advisors announces VersiCare Group, a portfolio company of Seven Hills Capital, has acquired M&R Home Assistance and 3 Doves Home Assistance",
+     "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html",
+     "published": "2026-12-21T15:33:00Z"
+    },
+    {
+     "name": "Detroit Free Press",
+     "domain": "freep.com",
+     "tier": "news",
+     "label": "News",
+     "title": "VersiCare Group expands Michigan footprint with acquisition of M&R Home Assistance and 3 Doves Home Assistance",
+     "url": "https://www.freep.com/press-release/story/285083/versicare-group-expands-michigan-footprint-with-acquisition-of-mr-home-assistance-and-3-doves-home-assistance/",
+     "published": "2026-12-21T07:49:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Angle Advisors",
+    "role": "Acquirer / buyer",
+    "description": "Angle Advisors, with offices in the United States, Germany, and China, specializes in mergers and acquisitions (M&A) advisory and capital raising services with a particular emphasis on the industrials and services sectors.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "M&R Home Assistance and 3 Doves Home Assistance",
+    "role": "Target / seller",
+    "description": "M&R is based in Sterling Heights and 3 Doves is based in Troy.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Angle Advisors has agreed to acquire M&R Home Assistance and 3 Doves Home Assistance.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Completion",
+      "value": "December 16, 2026",
+      "quote": "The transaction closed on December 16, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Birmingham, MI, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Angle Advisors is pleased to announce that M&R Home Assistance, LLC (\"M&R\") and 3 Doves Home Assistance, LLC (\"3 Doves\"), providers of in-home personal care and home and community-based support services in Southeast Michigan, have been acquired by VersiCare Group (\"VersiCare\"), a portfolio company of Seven Hills Capital.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     },
+     {
+      "text": "M&R Home Assistance and 3 Doves Home Assistance have been acquired by VersiCare Group, a portfolio company of Seven Hills Capital",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     },
+     {
+      "text": "VersiCare Group, a portfolio company of Seven Hills Capital, provides home and community-based services for individuals with intellectual and developmental disabilities and others with healthcare service needs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/angle-advisors-announces-versicare-group-233300994.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "8bc9dc9525a5",
    "title": "Caliber Expands South Louisiana Footprint Through Acquisition of Collision Works",
    "primary_url": "https://finance.yahoo.com/small-business/articles/caliber-expands-south-louisiana-footprint-153900884.html",
@@ -15474,6 +16467,7 @@
      "published": "2026-12-21T13:10:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Advantage Services Group",
     "role": "Acquirer / buyer",
@@ -15559,8 +16553,7 @@
       "url": "https://finance.yahoo.com/small-business/articles/advantage-services-group-expands-mid-211000848.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "be7e1d65dc2d",
@@ -16816,7 +17809,6 @@
      "published": "2026-12-21T06:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Vox Royalty",
     "role": "Acquirer / buyer",
@@ -16993,7 +17985,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "0cced740f466",
@@ -21017,7 +22010,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "b7e331a6b2cc",
