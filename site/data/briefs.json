@@ -32437,6 +32437,57 @@
     ]
    },
    "_v": 13
+  },
+  "30af190cbe4d": {
+   "acquirer": {
+    "name": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail",
+     "Food & Agriculture"
+    ]
+   },
+   "target": {
+    "name": "Conagra Brands' Canadian Tomato Business",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail",
+     "Food & Agriculture"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Consumer & Retail",
+    "Food & Agriculture"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp has agreed to acquire Conagra Brands' Canadian Tomato Business.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
+   },
+   "_v": 13
   }
  }
 }

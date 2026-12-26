@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-26T08:16:46Z",
+ "generated_at": "2026-12-26T15:05:51Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 209,
+  "deals": 210,
   "recent_deals": 94,
-  "archived_deals": 115,
-  "source_links": 528,
-  "outlets": 76,
+  "archived_deals": 116,
+  "source_links": 530,
+  "outlets": 77,
   "official_deals": 80,
-  "news_only_deals": 129,
-  "leads_checked": 981,
-  "relevance_filtered": 210,
-  "queries": 175
+  "news_only_deals": 130,
+  "leads_checked": 989,
+  "relevance_filtered": 214,
+  "queries": 177
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 496,
+   "items": 497,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 532,
+   "items": 527,
    "detail": "16/16 feeds"
   },
   {
@@ -37,20 +37,20 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 125,
+   "items": 126,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 210,
-   "detail": "981 leads fetched, 210 M&A-relevant with allowed sources"
+   "items": 214,
+   "detail": "989 leads fetched, 214 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 110,
-   "detail": "checked 112 single-source leads"
+   "items": 112,
+   "detail": "checked 114 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -60,6 +60,206 @@
   }
  ],
  "deals": [
+  {
+   "id": "58d8db7f7aa1",
+   "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
+   "primary_url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+   "primary_source": "The Economic Times",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-26T02:23:00Z",
+   "first_seen": "2026-12-23T21:04:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "₹17,200 crore"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
+     "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+     "published": "2026-12-23T21:04:00Z"
+    },
+    {
+     "name": "bne IntelliNews",
+     "domain": "intellinews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "India's Strides Pharma completes acquisition of Sandoz generics portfolio in Africa",
+     "url": "https://www.intellinews.com/indias-strides-pharma-completes-acquisition-of-sandoz-generics-portfolio-in-africa/",
+     "published": "2026-12-26T02:23:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Aditya Birla Group",
+    "role": "Acquirer / buyer",
+    "description": "Aryaman Vikram Birla said, \"This acquisition is a significant step forward in our ambition to build one of India's leading renewable energy platforms.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "EEF Erneuerbare Energien Fabrik GmbH",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Aditya Birla Group has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
+     "price": "Figures quoted in the sources: ₹17,200 crore · Rs 17,200-cr.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Aditya Birla Group has closed its ₹17,200 crore purchase of Sprng Energy from Shell plc. The combined ABRen and Sprng Energy platform now stands at about 9.3 GWp, with leadership pointing to a larger renewable ambition.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 17,200-cr",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "₹17,200 crore",
+      "quote": "Aditya Birla Group has completed its ₹17,200 crore acquisition of Sprng Energy, a deal worth about $1.8 billion, according to Indian Chemical News.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition was funded through a mix of debt financing and equity capital from Grasim Industries Limited and funds managed by Global Infrastructure Partners, part of BlackRock.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction structure and ownership transfer",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     },
+     {
+      "text": "The deal transfers 100 per cent ownership of Solenergi Power, the holding entity for Sprng Energy, from Shell Overseas Investment B.V. after clearance from the Competition Commission of India in October.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
+     }
+    ]
+   }
+  },
   {
    "id": "8a3b0312b578",
    "title": "Indonesia denies plans to buy Turkey's Russian-made S-400 systems",
@@ -104,7 +304,6 @@
      "published": "2026-12-25T15:33:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Indonesia denies plans",
     "role": "Acquirer / buyer",
@@ -178,7 +377,8 @@
       "url": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2a2ca0559b7a",
@@ -1831,7 +2031,6 @@
      "published": "2026-12-23T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Nippon Light Metal Holdings",
     "role": "Acquirer / buyer",
@@ -1931,6 +2130,92 @@
       "url": "https://www.channelnewsasia.com/business/nippon-light-metal-kobe-steel-sign-final-deal-merge-aluminium-extrusion-businesses-6735941"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "30af190cbe4d",
+   "title": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp to Acquire Conagra Brands' Canadian Tomato Business",
+   "primary_url": "https://www.jsonline.com/press-release/story/282832/red-harvest-foods-a-subsidiary-of-highbury-canco-corp-to-acquire-conagra-brands-canadian-tomato-business/",
+   "primary_source": "Milwaukee Journal Sentinel",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-24T08:49:00Z",
+   "first_seen": "2026-12-24T08:48:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Milwaukee Journal Sentinel",
+     "domain": "jsonline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp to Acquire Conagra Brands' Canadian Tomato Business",
+     "url": "https://www.jsonline.com/press-release/story/282832/red-harvest-foods-a-subsidiary-of-highbury-canco-corp-to-acquire-conagra-brands-canadian-tomato-business/",
+     "published": "2026-12-24T08:49:00Z"
+    },
+    {
+     "name": "Detroit Free Press",
+     "domain": "freep.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp to Acquire Conagra Brands' Canadian Tomato Business",
+     "url": "https://www.freep.com/press-release/story/286067/red-harvest-foods-a-subsidiary-of-highbury-canco-corp-to-acquire-conagra-brands-canadian-tomato-business/",
+     "published": "2026-12-24T08:48:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail",
+     "Food & Agriculture"
+    ]
+   },
+   "target": {
+    "name": "Conagra Brands' Canadian Tomato Business",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Consumer & Retail",
+     "Food & Agriculture"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Consumer & Retail",
+    "Food & Agriculture"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Red Harvest Foods, A Subsidiary of Highbury Canco Corp has agreed to acquire Conagra Brands' Canadian Tomato Business.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": []
    }
   },
   {
@@ -2462,6 +2747,7 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -2611,8 +2897,7 @@
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "16e6748ae8fe",
@@ -2649,7 +2934,6 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -2792,7 +3076,8 @@
       "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "a165ad8ec7c7",
@@ -4406,207 +4691,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "58d8db7f7aa1",
-   "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
-   "primary_url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-   "primary_source": "The Economic Times",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-23T21:04:00Z",
-   "first_seen": "2026-12-22T14:43:34Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "₹17,200 crore",
-    "Rs 17,200-cr"
-   ],
-   "figure_conflict": true,
-   "sources": [
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "India's Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy, strengthens renewable energy portfolio",
-     "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-     "published": "2026-12-23T21:04:00Z"
-    },
-    {
-     "name": "The Hindu BusinessLine",
-     "domain": "thehindubusinessline.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
-     "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
-     "published": "2026-12-22T14:43:34Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Aditya Birla Group",
-    "role": "Acquirer / buyer",
-    "description": "Aryaman Vikram Birla said, \"This acquisition is a significant step forward in our ambition to build one of India's leading renewable energy platforms.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "India",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "EEF Erneuerbare Energien Fabrik GmbH",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "India"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Aditya Birla Group has completed its acquisition of EEF Erneuerbare Energien Fabrik GmbH.",
-     "price": "Figures quoted in the sources: ₹17,200 crore · Rs 17,200-cr.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Aditya Birla Group has closed its ₹17,200 crore purchase of Sprng Energy from Shell plc. The combined ABRen and Sprng Energy platform now stands at about 9.3 GWp, with leadership pointing to a larger renewable ambition.",
-    "overview_source": "The Economic Times",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "Rs 17,200-cr",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Deal value",
-      "value": "₹17,200 crore",
-      "quote": "Aditya Birla Group has completed its ₹17,200 crore acquisition of Sprng Energy, a deal worth about $1.8 billion, according to Indian Chemical News.",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The acquisition was funded through a mix of debt financing and equity capital from Grasim Industries Limited and funds managed by Global Infrastructure Partners, part of BlackRock.",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The transaction structure and ownership transfer",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
-     },
-     {
-      "text": "The deal transfers 100 per cent ownership of Solenergi Power, the holding entity for Sprng Energy, from Shell Overseas Investment B.V. after clearance from the Competition Commission of India in October.",
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Market and Industry Data Unless otherwise indicated, information contained in this presentation concerning the industry, competitive position and the mar kets in which the Company operates is based on information from independent industry and research organizations, other third - par ty sources and management estimates.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Management estimates are derived from publicly available information released by independent industry a nal ysts and other third - party sources, as well as data from the Company's internal research, and are based on assumptions made by t he Company upon reviewing such data, and the Company's experience in, and knowledge of, such industry and markets, which the Company believes to be reasonable.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Non - IFRS Financial Metrics This presentation presents certain non - IFRS financial metrics, including EBITDA, which is provided as a complement to the result s provided in accordance with IFRS.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "The best team in the most attractive market A founder - led team of ~ 80 , with the same DNA and business model of Enlight, in Europe's largest power market ; chosen from > 100 platforms screened.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The estimates underlying such projections are preliminary an d a re thus inherently uncertain, subject to change and based on assumptions that may not come true.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "In addition, projections, assumptions and estimates of the future performance of the industry in which the Com pa ny operates, and the Company's future performance are necessarily subject to uncertainty and risk due to a variety of factors, including those des cri bed above.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Forecas ts and other forward - looking information obtained from these sources are subject to the same qualifications and uncertainties as the other forward - lo oking statements in this presentation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Neither we nor any of our affiliates, or our or their respective officers, employees or agents, make any representatio n o r warranty, express or implied as to the achievement or reasonableness of any such projections or other forward - looking data.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Accelerating Enlight ' s growth position Proven M&A experience Adds a scaled German platform to Enlight's 12 - country European presence: increasing Enlight ' s EU portfolio by 30 % , doubling the wind portfolio and development team.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Next decade of growth in Europe : turn a developer into a leading IPP and a project portfolio into owned, cash - generating assets.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "2030 target, GW 68 115 End-2025 installed 2030 target + 47 GW still to build: ~ 9.4 GW a year 80 % Renewables target for 2030 , vs ~ 55 % in 2025 .",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "2 % of land By 2032 Mandatory land allocation for onshore wind, backed by legal priority for renewables and streamlined permitting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "text": "Sources: Bundesnetzagentur; Fachagentur Wind und Solar; BDEW/ZSW; EEG 2023 ; WindBG (Wind - an - Land - Gesetz); Eurostat; AFRY; LBBW Research, Nov 2026 ; SMARD via Bloomberg, Jan 2026 ; Montel € 158 /MWh",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/exhibit_99-1.htm"
-     },
-     {
-      "source": "The Economic Times",
-      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
-     }
-    ]
-   }
   },
   {
    "id": "017be4e204a5",
@@ -8792,11 +8876,9 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": true,
-   "figures": [
-    "$6.75 Billion"
-   ],
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
@@ -8807,15 +8889,6 @@
      "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
      "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-     "published": "2026-12-21T05:05:00Z"
     },
     {
      "name": "The Globe and Mail",
@@ -12653,10 +12726,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-22T07:40:00Z",
-   "first_seen": "2026-12-21T21:05:55Z",
+   "first_seen": "2026-12-21T14:00:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$993 million"
@@ -12671,6 +12744,15 @@
      "title": "Capital One to buy Cars.com for about $993 million",
      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
      "published": "2026-12-21T21:05:55Z"
+    },
+    {
+     "name": "Associated Press",
+     "domain": "apnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
+     "url": "https://apnews.com/article/capital-one-carscom-hartmann-1356d6a6bd8be5f0aa8f5f86f906f919",
+     "published": "2026-12-21T14:00:00Z"
     },
     {
      "name": "Yahoo Finance",
@@ -12928,7 +13010,6 @@
      "published": "2026-12-22T07:31:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "DuPont",
     "role": "Acquirer / buyer",
@@ -12995,7 +13076,8 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   }
+   },
+   "archived": false
   },
   {
    "id": "7e0811934c6a",
@@ -17094,6 +17176,7 @@
      "published": "2026-12-21T13:10:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Advantage Services Group",
     "role": "Acquirer / buyer",
@@ -17179,8 +17262,7 @@
       "url": "https://finance.yahoo.com/small-business/articles/advantage-services-group-expands-mid-211000848.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "be7e1d65dc2d",
@@ -20850,6 +20932,7 @@
      "published": "2026-12-20T22:10:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "filing stated that Belrise Industries",
     "role": "Acquirer / buyer",
@@ -21016,8 +21099,7 @@
       "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "fb33187ae8f2",
@@ -22211,7 +22293,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "fca5709d73fa",
