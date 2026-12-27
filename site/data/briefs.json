@@ -32773,6 +32773,152 @@
     ]
    },
    "_v": 13
+  },
+  "b835175ef381": {
+   "acquirer": {
+    "name": "Cred gets RBI approval",
+    "role": "Acquirer / buyer",
+    "description": "Newtap Finance is an RBI-registered NBFC classified in the Base Layer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "NBFC Newtap Finance",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Cred gets RBI approval has agreed to acquire NBFC Newtap Finance.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "RBI has approved Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance. The deal will expand Cred's presence in regulated financial services as lending AUM crosses ₹23,000 crore.",
+    "overview_source": "Mint",
+    "stake": "100% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "100% stake",
+      "quote": "RBI has approved Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Cred parent company Dreamplug Technologies Private Limited (DTPL) has received approval from the Reserve Bank of India (RBI) to acquire a 100% stake in Newtap Finance, NDTV Profit reported.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "DTPL currently holds a 25.22% stake in Newtap Finance.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "Cred's earlier attempt to increase stake in Newtap Finance",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "Cred founder Kunal Shah indirectly held a 74.78% stake in Newtap Finance after acquiring the lender through Newtap Technologies in January 2022.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The deal will expand Cred's presence in regulated financial services as lending AUM crosses ₹23,000 crore.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "The companies said the deal would provide Newtap Finance with the backing of a financially strong shareholder, helping it diversify its lending products, expand partnerships and support its next phase of growth, CNBC-TV18 reported.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "How will the acquisition expand Cred's financial services business?",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "The acquisition will strengthen the Bengaluru-based company's presence across regulated financial services, including payments, lending, insurance and wealth management.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The companies said the transaction will provide Newtap Finance with a strong, well-capitalised shareholder.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/rbi-approves-cred-operator-dreamplug-techs-acquisition-of-100-stake-in-newtap-fin-20060921.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The approval paves the way for the fintech company to take full control of the non-banking financial company (NBFC).",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "The RBI granted its approval through a letter dated December 22, 2026.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "The approval also covers the resulting change in control of Newtap Finance.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "The transaction will be completed after the expiry of a 30-day public notice period and fulfilment of the agreed conditions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "The RBI's approval comes more than three years after an earlier attempt by Cred to increase its shareholding in Newtap Finance failed to get the reserve bank's go ahead in August, 2023 .",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "text": "The acquisition comes at a time when lending has emerged as a significant contributor to Cred's business, with its assets under management (AUM) exceeding ₹23,000 crore, The Economic Times reported.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+     },
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/business/rbi-approves-cred-operator-dreamplug-techs-acquisition-of-100-stake-in-newtap-fin-20060921.htm"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
