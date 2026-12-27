@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-27T09:53:50Z",
+ "generated_at": "2026-12-27T16:50:20Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 213,
-  "recent_deals": 96,
+  "deals": 214,
+  "recent_deals": 97,
   "archived_deals": 117,
-  "source_links": 537,
+  "source_links": 542,
   "outlets": 78,
   "official_deals": 82,
-  "news_only_deals": 131,
-  "leads_checked": 969,
-  "relevance_filtered": 203,
-  "queries": 174
+  "news_only_deals": 132,
+  "leads_checked": 967,
+  "relevance_filtered": 206,
+  "queries": 170
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 494,
+   "items": 497,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 527,
+   "items": 526,
    "detail": "16/16 feeds"
   },
   {
@@ -37,29 +37,201 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 126,
+   "items": 125,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 203,
-   "detail": "969 leads fetched, 203 M&A-relevant with allowed sources"
+   "items": 206,
+   "detail": "967 leads fetched, 206 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 109,
-   "detail": "checked 111 single-source leads"
+   "items": 105,
+   "detail": "checked 107 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 5,
-   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
+   "items": 4,
+   "detail": "dropped 4 deal(s) missing a named acquirer or target (e.g. Bending Spoons: A Big Bet On Future Acquisitions)"
   }
  ],
  "deals": [
+  {
+   "id": "0a711b947852",
+   "title": "stc group expands regional operations through acquisition of Jordan's Umniah Telecommunications Company",
+   "primary_url": "https://www.arabnews.com/corporate-and-sponsored-content/stc-group-expands-regional-operations-through-acquisition-of-jordans-umniah-telecommunications-company-3017941",
+   "primary_source": "Arab News",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-26T21:53:00Z",
+   "first_seen": "2026-12-26T21:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Arab News",
+     "domain": "arabnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "stc group expands regional operations through acquisition of Jordan's Umniah Telecommunications Company",
+     "url": "https://www.arabnews.com/corporate-and-sponsored-content/stc-group-expands-regional-operations-through-acquisition-of-jordans-umniah-telecommunications-company-3017941",
+     "published": "2026-12-26T21:53:00Z"
+    },
+    {
+     "name": "Zawya",
+     "domain": "zawya.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Stc group expands its regional operations through the acquisition of Jordan's Umniah Telecommunications Company",
+     "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907",
+     "published": "2026-12-26T21:12:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "announced that it",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Jordan's Umniah Telecommunications Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "announced that it has agreed to acquire Jordan's Umniah Telecommunications Company.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 49% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The transaction includes Umniah's existing 49% stake in FiberTech, an open-access fiber-optic network co-owned with Jordan Electric Power Company, with more than 1.7 million homes and business premises passed. Umniah also holds a 66.67% stake in UWallet, which had approximately 643,000 registered wallets and processed 24.5 million transactions in 2025.",
+    "overview_source": "Zawya",
+    "stake": "49% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "49% stake",
+      "quote": "The transaction includes Umniah's existing 49% stake in FiberTech, an open-access fiber-optic network co-owned with Jordan Electric Power Company, with more than 1.7 million homes and business premises passed.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The acquisition will be financed through stc group's internal resources and bank loans.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "Completion of the transaction remains subject to obtaining all required regulatory approvals and satisfying the other conditions precedent under the SPA, including approvals from the Telecommunications Regulatory Commission of Jordan, the Central Bank of Jordan (in respect of UWallet) and the relevant competition and antitrust authorities, as well as other applicable regulatory and commercial conditions.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Riyadh, Saudi Telecom Company (stc group) announced that it has signed a sale and purchase agreement with Beyon B.S.C. to acquire a 96% stake in Umniah Telecommunications Company, one of Jordan's leading integrated telecommunications operators, with a 5G-enabled network, fiber-optic infrastructure and a digital services platform.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     },
+     {
+      "text": "The transaction is based on an equity value of USD 575 million (approximately SAR 2.2 billion), including the value attributable to those interests.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     },
+     {
+      "text": "The final consideration payable for the 96% stake will be subject to adjustments in accordance with the mechanism agreed in the SPA.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     },
+     {
+      "text": "Umniah also holds a 66.67% stake in UWallet, which had approximately 643,000 registered wallets and processed 24.5 million transactions in 2025.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition will extend stc group's regional footprint and provide an established platform for growth across consumer, enterprise and digital services",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     },
+     {
+      "text": "The acquisition adds a profitable, growing and integrated telecommunications platform with strong market shares in mobile and fixed broadband, continuing stc group's regional growth strategy and supporting the development of Jordan's digital economy",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     },
+     {
+      "text": "Umniah's revenue has grown by approximately 8% a year over the past two years to approximately SAR 1.2 billion in 2025, while net profit rose by approximately 40% to SAR 126 million, reflecting an established customer base and a diversified service offering.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     },
+     {
+      "text": "Its network comprises approximately 3,300 telecommunications sites, fiber-optic infrastructure and seven data centre sites, including sites under development, supporting opportunities to grow higher-speed mobile, home broadband and enterprise services.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 2005, Umniah Telecommunications Company served more than 2 million mobile subscribers and 0.4 million home broadband subscriptions in 2025.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     },
+     {
+      "text": "Umniah's established customer base and diversified business portfolio offer attractive growth opportunities across fiber adoption, 5G, enterprise ICT and digital payments.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/corporate-and-sponsored-content/stc-group-expands-regional-operations-through-acquisition-of-jordans-umniah-telecommunications-company-3017941"
+     },
+     {
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
+     }
+    ]
+   }
+  },
   {
    "id": "b835175ef381",
    "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
@@ -3104,6 +3276,219 @@
    }
   },
   {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-24T06:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
+     "url": "https://finance.yahoo.com/healthcare/articles/tiziana-life-sciences-announces-acquisition-140000730.html",
+     "published": "2026-12-24T06:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "6f5fcefe489e",
    "title": "Alpha Modus Plans To Acquire Majority Equity Stake In CycleX For $20 Mln, Stock Up In Pre-Market",
    "primary_url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx",
@@ -5622,210 +6007,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "fd808b341345",
-   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-23T16:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
-     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
-     "published": "2026-12-23T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Space-Eyes",
-    "role": "Acquirer / buyer",
-    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Agreement",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Space-Eyes and Agreement have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ]
-   }
   },
   {
    "id": "621bb7657aad",
@@ -9268,9 +9449,11 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": true,
-   "figures": [],
+   "figures": [
+    "$6.75 Billion"
+   ],
    "figure_conflict": false,
    "sources": [
     {
@@ -9281,6 +9464,15 @@
      "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
      "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
+     "published": "2026-12-21T05:05:00Z"
     },
     {
      "name": "The Globe and Mail",
@@ -12028,6 +12220,231 @@
    "archived": false
   },
   {
+   "id": "1c1c70ebcd6d",
+   "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T11:19:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "A$3.35 Million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Vox Royalty Agrees to Acquire Uncapped 1.0% Wonmunna Royalty for A$3.35 Million",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/VOXR/pressreleases/9400223/vox-royalty-agrees-to-acquire-uncapped-10-wonmunna-royalty-for-a335-million/",
+     "published": "2026-12-22T11:19:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Vox Royalty Corp. Acquires Additional Royalty on Wonmunna Iron Ore Mine (NASDAQ:VOXR)",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-corp-acquires-additional-140015940.html",
+     "published": "2026-12-21T06:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Vox Royalty",
+    "role": "Acquirer / buyer",
+    "description": "Vox Royalty Corp. (NASDAQ: VOXR) (TSX: VOXR) is a returns-focused mining royalty and streaming company built on disciplined capital allocation and risk-adjusted value creation.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Cash-Flowing Australian Royalty",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Australia",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Australia",
+    "United States"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Vox Royalty has agreed to acquire Cash-Flowing Australian Royalty.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "DENVER, CO / ACCESS Newswire / December 21, 2026 / (NASDAQ:VOXR)(TSX:VOXR) (\"Vox\" or the \"Company\"), a returns-focused mining royalty and streaming company, is pleased to announce that its wholly owned subsidiary, Vox Royalty Australia Pty Ltd. (\"Vox Australia\"), has entered into a binding agreement to acquire an additional uncapped 1.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "A$3.35 million",
+      "quote": "Vox Australia entered into a binding royalty sale and purchase agreement with Talisman Mining Limited (\"Talisman\") to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine (\"Wonmunna\"), operated by Mineral Resources Limited (\"MinRes\"), for total cash consideration of A$3.35 million (approximately $2.2 million)(1) (the \"Wonmunna Acquisition\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Vox Australia entered into a binding royalty sale and purchase agreement with Talisman Mining Limited (\"Talisman\") to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine (\"Wonmunna\"), operated by Mineral Resources Limited (\"MinRes\"), for total cash consideration of A$3.35 million (approximately $2.2 million)(1) (the \"Wonmunna Acquisition\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Combined with A$117 million of equity raised, Boab has secured more than A$350 million in total funding and has stated that Sorby Hills is fully funded through to first production(6).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Agreed to acquire the Kalman copper-gold 2.0% production royalty in Queensland and the Sylvania 1.0% NSR (precious minerals) and 1.5% NSR (all other minerals) royalty in Western Australia from Latitude 66 Limited for up to A$3.4 million; completion announced September 14th (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Agreed to acquire a 2.0% NSR royalty over the producing White Dam gold mine in South Australia for A$5.0 million; completion announced September 14th (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Agreed to acquire an effective 0.75% NSR royalty over the construction-stage Sorby Hills silver-lead project in Western Australia for $13.0 million; completion expected by the end of January 2027 (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Agreed to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine in Western Australia, operated by MinRes, for A$3.35 million, increasing Vox's combined royalty interest at Wonmunna to an uncapped 2.25% - 2.50% GRR.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "We believe the strong momentum in 2026 will be followed by another successful year in 2027 as the transaction pipeline remains robust and the organic growth continues to progress very positively.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Wonmunna's lower-phosphorus ore has historically complemented higher-phosphorus Iron Valley ore in that blend(4).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Vox Royalty Corp. (NASDAQ: VOXR) (TSX: VOXR) is a returns-focused mining royalty and streaming company built on disciplined capital allocation and risk-adjusted value creation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "None of the TSX, its Regulation Services Provider (as that term is defined in policies of the TSX) or The Nasdaq Stock Market LLC accepts responsibility for the adequacy or accuracy of this press release.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Wonmunna Acquisition is Vox's eighth transaction of 2026, reflecting the Company's disciplined approach of acquiring and divesting royalties and streams to maximise shareholder returns.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Completion of the Wonmunna Acquisition remains subject to the satisfaction or waiver of conditions precedent customary for a royalty transaction of this nature, and is expected to occur by January 31, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Completion of the Sorby Hills Acquisition remains subject to the satisfaction of final conditions precedent, which is expected to occur by January 31, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Accordingly, mineral reserve and mineral resource information contained or incorporated by reference herein may not be comparable to similar information disclosed by companies domiciled in the U.S. subject to U.S. federal securities laws and the rules and regulations thereunder.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "We lift our combined Wonmunna interest to an uncapped 2.25% - 2.50% GRR over a mine that Vox management expects to resume significant production in 2029/2030.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "In 2026, we purchased 6 new royalties largely over gold and copper assets, we have recycled capital by selling capped gold assets at premium gold prices near $5,000/oz meanwhile we have acquired iron ore royalties at countercyclical prices.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Restructured Vox's 35% gold offtake over Equinox Gold's Brazilian mines, converting the ~226,000 ounces remaining under the original offtake-stream agreement to a 29% production-linked gold offtake-stream over the Greenstone gold mine in Ontario, Canada (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Acquired a capped 4.5% gold royalty over the Hera tenement in New South Wales, together with an uncapped feasibility-stage copper tonnage royalty in Western Australia, for up to A$650,000, of which A$550,000 has been paid to date (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Sold the Federation royalty for A$8.0 million in cash, a ~14x return on invested capital over a holding period of less than four months (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "text": "Sold Vox's capped i-80 Gold offtake-stream for $4.8 million in i-80 Gold shares, realizing approximately 2x carrying value after a nine-month holding period (press release).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "7345b39fd647",
    "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
    "primary_url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
@@ -13553,6 +13970,7 @@
      "published": "2026-12-22T07:31:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "DuPont",
     "role": "Acquirer / buyer",
@@ -13619,8 +14037,7 @@
     "next_steps": [],
     "details": [],
     "pages_read": []
-   },
-   "archived": false
+   }
   },
   {
    "id": "7e0811934c6a",
@@ -15596,8 +16013,8 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
-   "primary_source": "Business Insider",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+   "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
@@ -15619,12 +16036,12 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
@@ -19025,220 +19442,6 @@
     ]
    },
    "archived": false
-  },
-  {
-   "id": "1c1c70ebcd6d",
-   "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-21T06:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Vox Royalty to Acquire Cash-Flowing Australian Royalty, Eighth Transaction Announced in 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Vox Royalty Corp. Acquires Additional Royalty on Wonmunna Iron Ore Mine (NASDAQ:VOXR)",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-corp-acquires-additional-140015940.html",
-     "published": "2026-12-21T06:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Vox Royalty",
-    "role": "Acquirer / buyer",
-    "description": "Vox Royalty Corp. (NASDAQ: VOXR) (TSX: VOXR) is a returns-focused mining royalty and streaming company built on disciplined capital allocation and risk-adjusted value creation.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Media & Telecom"
-    ]
-   },
-   "target": {
-    "name": "Cash-Flowing Australian Royalty",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Australia",
-    "sectors": [
-     "Media & Telecom"
-    ]
-   },
-   "countries": [
-    "Australia",
-    "United States"
-   ],
-   "sectors": [
-    "Media & Telecom"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Vox Royalty has agreed to acquire Cash-Flowing Australian Royalty.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "DENVER, CO / ACCESS Newswire / December 21, 2026 / (NASDAQ:VOXR)(TSX:VOXR) (\"Vox\" or the \"Company\"), a returns-focused mining royalty and streaming company, is pleased to announce that its wholly owned subsidiary, Vox Royalty Australia Pty Ltd. (\"Vox Australia\"), has entered into a binding agreement to acquire an additional uncapped 1.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Deal value",
-      "value": "A$3.35 million",
-      "quote": "Vox Australia entered into a binding royalty sale and purchase agreement with Talisman Mining Limited (\"Talisman\") to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine (\"Wonmunna\"), operated by Mineral Resources Limited (\"MinRes\"), for total cash consideration of A$3.35 million (approximately $2.2 million)(1) (the \"Wonmunna Acquisition\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "Cash",
-      "quote": "Vox Australia entered into a binding royalty sale and purchase agreement with Talisman Mining Limited (\"Talisman\") to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine (\"Wonmunna\"), operated by Mineral Resources Limited (\"MinRes\"), for total cash consideration of A$3.35 million (approximately $2.2 million)(1) (the \"Wonmunna Acquisition\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "Combined with A$117 million of equity raised, Boab has secured more than A$350 million in total funding and has stated that Sorby Hills is fully funded through to first production(6).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Agreed to acquire the Kalman copper-gold 2.0% production royalty in Queensland and the Sylvania 1.0% NSR (precious minerals) and 1.5% NSR (all other minerals) royalty in Western Australia from Latitude 66 Limited for up to A$3.4 million; completion announced September 14th (press release).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Agreed to acquire a 2.0% NSR royalty over the producing White Dam gold mine in South Australia for A$5.0 million; completion announced September 14th (press release).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Agreed to acquire an effective 0.75% NSR royalty over the construction-stage Sorby Hills silver-lead project in Western Australia for $13.0 million; completion expected by the end of January 2027 (press release).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Agreed to acquire Talisman's uncapped 1.0% GRR over the Wonmunna iron ore mine in Western Australia, operated by MinRes, for A$3.35 million, increasing Vox's combined royalty interest at Wonmunna to an uncapped 2.25% - 2.50% GRR.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "We believe the strong momentum in 2026 will be followed by another successful year in 2027 as the transaction pipeline remains robust and the organic growth continues to progress very positively.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Wonmunna's lower-phosphorus ore has historically complemented higher-phosphorus Iron Valley ore in that blend(4).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Vox Royalty Corp. (NASDAQ: VOXR) (TSX: VOXR) is a returns-focused mining royalty and streaming company built on disciplined capital allocation and risk-adjusted value creation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "None of the TSX, its Regulation Services Provider (as that term is defined in policies of the TSX) or The Nasdaq Stock Market LLC accepts responsibility for the adequacy or accuracy of this press release.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The Wonmunna Acquisition is Vox's eighth transaction of 2026, reflecting the Company's disciplined approach of acquiring and divesting royalties and streams to maximise shareholder returns.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Completion of the Wonmunna Acquisition remains subject to the satisfaction or waiver of conditions precedent customary for a royalty transaction of this nature, and is expected to occur by January 31, 2027.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Completion of the Sorby Hills Acquisition remains subject to the satisfaction of final conditions precedent, which is expected to occur by January 31, 2027.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Accordingly, mineral reserve and mineral resource information contained or incorporated by reference herein may not be comparable to similar information disclosed by companies domiciled in the U.S. subject to U.S. federal securities laws and the rules and regulations thereunder.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "We lift our combined Wonmunna interest to an uncapped 2.25% - 2.50% GRR over a mine that Vox management expects to resume significant production in 2029/2030.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "In 2026, we purchased 6 new royalties largely over gold and copper assets, we have recycled capital by selling capped gold assets at premium gold prices near $5,000/oz meanwhile we have acquired iron ore royalties at countercyclical prices.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Restructured Vox's 35% gold offtake over Equinox Gold's Brazilian mines, converting the ~226,000 ounces remaining under the original offtake-stream agreement to a 29% production-linked gold offtake-stream over the Greenstone gold mine in Ontario, Canada (press release).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Acquired a capped 4.5% gold royalty over the Hera tenement in New South Wales, together with an uncapped feasibility-stage copper tonnage royalty in Western Australia, for up to A$650,000, of which A$550,000 has been paid to date (press release).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Sold the Federation royalty for A$8.0 million in cash, a ~14x return on invested capital over a holding period of less than four months (press release).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "text": "Sold Vox's capped i-80 Gold offtake-stream for $4.8 million in i-80 Gold shares, realizing approximately 2x carrying value after a nine-month holding period (press release).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html"
-     }
-    ]
-   }
   },
   {
    "id": "0cced740f466",
