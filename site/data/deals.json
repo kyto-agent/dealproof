@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-27T02:44:24Z",
+ "generated_at": "2026-12-27T09:53:50Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
   "deals": 213,
-  "recent_deals": 97,
-  "archived_deals": 116,
-  "source_links": 540,
+  "recent_deals": 96,
+  "archived_deals": 117,
+  "source_links": 537,
   "outlets": 78,
   "official_deals": 82,
   "news_only_deals": 131,
-  "leads_checked": 966,
+  "leads_checked": 969,
   "relevance_filtered": 203,
-  "queries": 172
+  "queries": 174
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 493,
+   "items": 494,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 522,
+   "items": 527,
    "detail": "16/16 feeds"
   },
   {
@@ -44,19 +44,19 @@
    "source": "Relevance filter",
    "ok": true,
    "items": 203,
-   "detail": "966 leads fetched, 203 M&A-relevant with allowed sources"
+   "detail": "969 leads fetched, 203 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 107,
-   "detail": "checked 109 single-source leads"
+   "items": 109,
+   "detail": "checked 111 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
    "items": 5,
-   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. Seven & i Scoping Out Multiple US Acquisition Targets, CEO Says)"
+   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
   }
  ],
  "deals": [
@@ -571,7 +571,7 @@
    "first_seen": "2026-12-23T22:02:00Z",
    "verification": "Company release + news",
    "official_count": 1,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "$11.00",
@@ -606,15 +606,6 @@
      "title": "NextEra Is the Quiet Winner in Ares' $11-a-Unit XPLR Buyout",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nextera-quiet-winner-ares-11-175806635.html",
      "published": "2026-12-25T09:58:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit",
-     "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
-     "published": "2026-12-24T05:03:00Z"
     }
    ],
    "archived": false,
@@ -1171,7 +1162,6 @@
      "published": "2026-12-21T07:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Altria, Japan Tobacco",
     "role": "Acquirer / buyer",
@@ -1283,7 +1273,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "048b2cf9b208",
@@ -1724,7 +1715,7 @@
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -1745,7 +1736,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -2798,7 +2789,6 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -2965,7 +2955,8 @@
       "url": "https://ca.finance.yahoo.com/news/essilorluxottica-acquiring-look-vision-group-150641117.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "cdb868e5cfad",
@@ -2978,7 +2969,7 @@
    "first_seen": "2026-12-21T20:35:00Z",
    "verification": "Company release + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -2991,15 +2982,6 @@
      "title": "NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio",
      "url": "https://www.prnewswire.com/in/news-releases/nec-software-solutions-india-completes-acquisition-of-a5e-consulting-to-enhance-sap-services-and-digital-solutions-portfolio-302973353.html",
      "published": "2026-12-21T20:35:00Z"
-    },
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "CAM advises SKF Engineering and Lubrication India on acquisition of 100% stake in Luberr",
-     "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/cam-advises-skf-engineering-and-lubrication-india-on-acquisition-of-100-stake-in-luberr/136969098",
-     "published": "2026-12-23T09:49:00Z"
     },
     {
      "name": "Bar and Bench",
@@ -3117,219 +3099,6 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/articles/nec-software-solutions-india-completes-043300562.html"
-     }
-    ]
-   }
-  },
-  {
-   "id": "fd808b341345",
-   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-24T06:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
-     "url": "https://finance.yahoo.com/healthcare/articles/tiziana-life-sciences-announces-acquisition-140000730.html",
-     "published": "2026-12-24T06:00:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
-     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
-     "published": "2026-12-23T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Space-Eyes",
-    "role": "Acquirer / buyer",
-    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Agreement",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Space-Eyes and Agreement have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
      }
     ]
    }
@@ -3736,6 +3505,7 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -3878,8 +3648,7 @@
       "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "a165ad8ec7c7",
@@ -5853,6 +5622,210 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-23T16:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
   },
   {
    "id": "621bb7657aad",
@@ -9102,6 +9075,7 @@
      "published": "2026-12-23T05:30:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Earn unlimited cash back on all your",
     "role": "Acquirer / buyer",
@@ -9281,8 +9255,7 @@
       "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "d265c66d87ee",
@@ -9297,9 +9270,7 @@
    "official_count": 1,
    "news_count": 2,
    "has_sec": true,
-   "figures": [
-    "$6.75 Billion"
-   ],
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
@@ -9312,15 +9283,6 @@
      "published": "2026-12-21T00:00:00Z"
     },
     {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-     "published": "2026-12-21T05:05:00Z"
-    },
-    {
      "name": "The Globe and Mail",
      "domain": "theglobeandmail.com",
      "tier": "news",
@@ -9328,6 +9290,15 @@
      "title": "Wells Fargo Sticks to Its Buy Rating for Trane Technologies (TT)",
      "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT/pressreleases/9409353/wells-fargo-sticks-to-its-buy-rating-for-trane-technologies-tt/",
      "published": "2026-12-23T03:35:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
     }
    ],
    "archived": false,
@@ -12214,7 +12185,7 @@
      "tier": "news",
      "label": "News",
      "title": "KNOT Offshore Partners Receives $12.50-Per-Unit Buyout Proposal From Knutsen NYK",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP-N/pressreleases/9400041/knot-offshore-partners-receives-12-50-per-unit-buyout-proposal-from-knutsen-nyk/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/KNOP/pressreleases/9400041/knot-offshore-partners-receives-1250-per-unit-buyout-proposal-from-knutsen-nyk/",
      "published": "2026-12-22T11:03:00Z"
     },
     {
@@ -21095,7 +21066,6 @@
      "published": "2026-12-20T03:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Perion",
     "role": "Acquirer / buyer",
@@ -21244,7 +21214,8 @@
       "url": "https://finance.yahoo.com/media-advertising/articles/perion-announces-next-steps-merger-110000783.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "aeb2ecdbe5c8",
