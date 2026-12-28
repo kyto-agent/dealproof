@@ -33202,6 +33202,405 @@
     ]
    },
    "_v": 13
+  },
+  "c7e08fa06b0e": {
+   "acquirer": {
+    "name": "PharmaCorp",
+    "role": "Acquirer / buyer",
+    "description": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform dedicated to empowering pharmacists as equity partners and assisting retiring pharmacy owners with succession planning.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "PharmaCorp has completed its acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SASKATOON, Saskatchewan, December 22, 2026 - Leads & Copy - PharmaCorp Rx Inc. (\"PharmaCorp\" or the \"Corporation\") announced today the completion of its acquisition of a PharmaChoice Canada-bannered pharmacy located in Western Canada. This acquisition marks the expansion of PharmaCorp's...",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$3,193,125,",
+      "quote": "The aggregate purchase price for the transaction was $3,193,125, subject to customary closing adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Funding for the acquisition was provided through the Corporation's existing cash reserves and credit facility resources.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform dedicated to empowering pharmacists as equity partners and assisting retiring pharmacy owners with succession planning.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "Purchase price of $3,193,125, subject to customary closing adjustments",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "The aggregate purchase price for the Acquisition was $3,193,125, subject to customary closing adjustments, and was funded using the Corporation's existing cash and credit facility resources.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform focused on empowering pharmacists as equity partners and supporting succession for retiring pharmacy owners.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This transition period, facilitated by a transition services agreement, is intended to ensure the continuity of patient care and support key relationships during the pharmacy's integration into the PharmaCorp platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The closing of this transaction demonstrates that PharmaCorp continues to build operational scale through the acquisition and integration of high quality, community pharmacies,\" said Alan Simpson, Executive Chairman of PharmaCorp.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "As we look forward to 2027, we remain confident that we will continue to advance additional opportunities in our expanding pipeline.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The company aims to build a national network of community pharmacies under the PharmaChoice Canada banner by providing capital, strategic support, and operational expertise.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These proposed acquisitions are subject to satisfactory due diligence and the negotiation and execution of definitive purchase agreements.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The proposed acquisitions contemplated by the Outstanding LOIs (the \"Proposed LOI Acquisitions\") are non-binding and remain subject to the completion of satisfactory due diligence and the negotiation and execution of definitive purchase agreements.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "details": [
+     {
+      "text": "As part of the agreement, the vendor's principal, a pharmacist, will remain with the pharmacy for up to two years following the closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "There is no guarantee that these acquisitions will be completed as proposed, or at all.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "PharmaCorp currently operates 18 PharmaChoice Canada-bannered pharmacies and plans to continue acquiring both PharmaChoice Canada-bannered and independent pharmacies across Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The vendor's principal, a pharmacist, has agreed to remain with the pharmacy for up to two years following closing under a transition services agreement, supporting continuity of patient care and key relationships during the pharmacy's integration into the PharmaCorp platform.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "There can be no assurance that any of the Proposed LOI Acquisitions will be completed as proposed, or at all.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "PharmaCorp currently operates 18 PharmaChoice Canada-bannered pharmacies and intends to continue acquiring both PharmaChoice Canada-bannered and independent pharmacies across Canada, rebranding non-bannered locations under the PharmaChoice Canada platform in accordance with its strategic alliance with PharmaChoice Canada, where applicable.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "00fff4ac80d0": {
+   "acquirer": {
+    "name": "Prysmian",
+    "role": "Acquirer / buyer",
+    "description": "Prysmian S.p.A. is a multinational company with headquarters in Bicocca, Milan, Italy, specializing in the production, installation and maintenance of electrical cables and optical cables for digital connections.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Prysmian_Group",
+    "country": "Italy",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "TKH Group's optical fibre business",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Netherlands",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Netherlands"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Prysmian has agreed to acquire TKH Group's optical fibre business.",
+     "price": "Figures quoted in the sources: $240 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.The Italian group has been acquiring several companies this year, including US electrical products maker Atkore, as it bets on AI-driven infr",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$240 million",
+      "quote": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "The company said that the all-cash transaction will strengthen Prysmian's Digital Solutions business by increasing its production capacity and ability to supply optical fiber and cables to customers worldwide.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "The transaction completion is expected in the first half of 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Deal strengthens Prysmian's capacity to supply data centre hyperscalers, Prysmian said",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "On Wednesday, Prysmian closed trading 1.84% higher at EUR 105.05 on the Milan Stock Exchange.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "e7e2fcb1b6de": {
+   "acquirer": {
+    "name": "Sumitomo Mitsui Set",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Yes Bank",
+    "role": "Target / seller",
+    "description": "Yes Bank is an Indian private sector bank, headquartered in Mumbai. Founded in 2004 by Rana Kapoor and Ashok Kapur.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Yes_Bank",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sumitomo Mitsui Set has agreed to acquire Yes Bank.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: Controlling Stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sumitomo Mitsui is considering an additional investment in Yes Bank, the lender said Monday in a stock exchange filing.",
+    "overview_source": "The Japan Times",
+    "stake": "Controlling Stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$2 billion",
+      "quote": "Sumitomo Mitsui acquired a majority stake in Indian shadow lender Fullerton India Credit in 2021 for about $2 billion.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Controlling Stake",
+      "quote": "Sumitomo Mitsui Financial Group Inc. is planning to acquire a controlling stake in Yes Bank Ltd. and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Sumitomo Mitsui Financial Group bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Now it's reportedly eyeing a controlling stake. | BLOOMBERG",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Sumitomo Mitsui Financial Group is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "The Economic Times on Friday reported Sumitomo Mitsui's plan to increase its stake in Yes Bank.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "It's not clear what precise stake that would yield, but Sumitomo Mitsui is considering acquiring more shares to raise its holding to about 60% eventually, said the people, who cautioned the details are subject to change.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "details": [
+     {
+      "text": "Shares of Yes Bank jumped as much as 6.6% on Monday before paring some of those gains.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Sumitomo Mitsui's shares rose as much as 2% and are trading slightly higher.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Japan's second-largest lender bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "In an interview earlier this month, Sumitomo Mitsui Chief Executive Officer Toru Nakashima said his bank is open to raising its stake in Yes Bank, noting he does not necessarily see its 25% stake as the upper limit.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "The Japanese lender also has its own banking operations in the country.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+     },
+     {
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

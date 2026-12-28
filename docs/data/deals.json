@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-28T01:29:24Z",
+ "generated_at": "2026-12-28T08:46:47Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 214,
-  "recent_deals": 95,
-  "archived_deals": 119,
-  "source_links": 542,
-  "outlets": 78,
-  "official_deals": 82,
-  "news_only_deals": 132,
-  "leads_checked": 962,
-  "relevance_filtered": 193,
-  "queries": 165
+  "deals": 217,
+  "recent_deals": 80,
+  "archived_deals": 137,
+  "source_links": 546,
+  "outlets": 79,
+  "official_deals": 80,
+  "news_only_deals": 137,
+  "leads_checked": 941,
+  "relevance_filtered": 146,
+  "queries": 150
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 449,
+   "items": 496,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 533,
+   "items": 547,
    "detail": "16/16 feeds"
   },
   {
@@ -37,29 +37,570 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 125,
+   "items": 74,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 193,
-   "detail": "962 leads fetched, 193 M&A-relevant with allowed sources"
+   "items": 146,
+   "detail": "941 leads fetched, 146 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 100,
-   "detail": "checked 102 single-source leads"
+   "items": 85,
+   "detail": "checked 87 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 2,
-   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
+   "items": 1,
+   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. Bending Spoons: A Big Bet On Future Acquisitions)"
   }
  ],
  "deals": [
+  {
+   "id": "00fff4ac80d0",
+   "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+   "primary_url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+   "primary_source": "CNA",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-28T08:30:47Z",
+   "first_seen": "2026-12-27T23:16:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$240 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNA",
+     "domain": "channelnewsasia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+     "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+     "published": "2026-12-28T08:30:47Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Prysmian To Acquire TKH Group's Optical Fiber Business For EUR225 Mln",
+     "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+     "published": "2026-12-27T23:16:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Prysmian",
+    "role": "Acquirer / buyer",
+    "description": "Prysmian S.p.A. is a multinational company with headquarters in Bicocca, Milan, Italy, specializing in the production, installation and maintenance of electrical cables and optical cables for digital connections.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Prysmian_Group",
+    "country": "Italy",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "TKH Group's optical fibre business",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Netherlands",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Netherlands"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Prysmian has agreed to acquire TKH Group's optical fibre business.",
+     "price": "Figures quoted in the sources: $240 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.The Italian group has been acquiring several companies this year, including US electrical products maker Atkore, as it bets on AI-driven infr",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$240 million",
+      "quote": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "The company said that the all-cash transaction will strengthen Prysmian's Digital Solutions business by increasing its production capacity and ability to supply optical fiber and cables to customers worldwide.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "The transaction completion is expected in the first half of 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Deal strengthens Prysmian's capacity to supply data centre hyperscalers, Prysmian said",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "On Wednesday, Prysmian closed trading 1.84% higher at EUR 105.05 on the Milan Stock Exchange.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7e2fcb1b6de",
+   "title": "Sumitomo Mitsui Set to Acquire Controlling Stake in Yes Bank",
+   "primary_url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+   "primary_source": "Bloomberg",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-27T21:03:00Z",
+   "first_seen": "2026-12-27T16:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "domain": "bloomberg.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Sumitomo Mitsui Set to Acquire Controlling Stake in Yes Bank",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+     "published": "2026-12-27T21:03:00Z"
+    },
+    {
+     "name": "The Japan Times",
+     "domain": "japantimes.co.jp",
+     "tier": "news",
+     "label": "News",
+     "title": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
+     "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+     "published": "2026-12-27T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Sumitomo Mitsui Set",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Yes Bank",
+    "role": "Target / seller",
+    "description": "Yes Bank is an Indian private sector bank, headquartered in Mumbai. Founded in 2004 by Rana Kapoor and Ashok Kapur.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Yes_Bank",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sumitomo Mitsui Set has agreed to acquire Yes Bank.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: Controlling Stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sumitomo Mitsui is considering an additional investment in Yes Bank, the lender said Monday in a stock exchange filing.",
+    "overview_source": "The Japan Times",
+    "stake": "Controlling Stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$2 billion",
+      "quote": "Sumitomo Mitsui acquired a majority stake in Indian shadow lender Fullerton India Credit in 2021 for about $2 billion.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Controlling Stake",
+      "quote": "Sumitomo Mitsui Financial Group Inc. is planning to acquire a controlling stake in Yes Bank Ltd. and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Sumitomo Mitsui Financial Group bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Now it's reportedly eyeing a controlling stake. | BLOOMBERG",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Sumitomo Mitsui Financial Group is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "The Economic Times on Friday reported Sumitomo Mitsui's plan to increase its stake in Yes Bank.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "It's not clear what precise stake that would yield, but Sumitomo Mitsui is considering acquiring more shares to raise its holding to about 60% eventually, said the people, who cautioned the details are subject to change.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "details": [
+     {
+      "text": "Shares of Yes Bank jumped as much as 6.6% on Monday before paring some of those gains.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Sumitomo Mitsui's shares rose as much as 2% and are trading slightly higher.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Japan's second-largest lender bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "In an interview earlier this month, Sumitomo Mitsui Chief Executive Officer Toru Nakashima said his bank is open to raising its stake in Yes Bank, noting he does not necessarily see its 25% stake as the upper limit.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "The Japanese lender also has its own banking operations in the country.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+     },
+     {
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2e06c6e611dc",
+   "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+   "primary_url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
+   "primary_source": "Reuters",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-27T11:52:00Z",
+   "first_seen": "2026-12-23T22:02:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$1 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Reuters",
+     "domain": "reuters.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+     "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
+     "published": "2026-12-23T22:02:00Z"
+    },
+    {
+     "name": "Renewables Now",
+     "domain": "renewablesnow.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Ares to buy renewables infrastructure firm XPLR",
+     "url": "https://renewablesnow.com/news/ares-to-buy-renewables-infrastructure-firm-xplr-1307436/",
+     "published": "2026-12-27T11:52:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ares",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "XPLR Infrastructure's public units",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ares has agreed to acquire XPLR Infrastructure's public units.",
+     "price": "Figures quoted in the sources: $300,000, · $1 billion · $11.00.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Ares Management (ARES) on Thursday announced an acquisition of the clean energy infrastructure company XPLR Infrastructure (XIFR).",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$300,000,",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11.00",
+      "quote": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "000 shares",
+      "quote": "10,000 shares of DTST common stock issuable within 30 days after the 90-day anniversary of closing, without a performance condition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Closing conditions may not be satisfied or waived, the APA may be terminated, and actual contingent payments may be lower than the stated maximum or may not be earned.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$200,000",
+      "quote": "Up to $1 million in cash and 250,000 shares of DTST common stock based on twelve-month revenue and net income benchmarks, plus up to $200,000 in cash and 75,000 additional shares for performance above the specified targets.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "On December 17, 2026, Infinite Group, Inc. (\"IG\") and its wholly owned subsidiary, Nodeware, Inc. (together with IG, the \"Sellers\"), entered into an Asset Purchase Agreement (the \"APA\") with Data Storage Corporation (\"DTST\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Under the APA, DTST or a wholly owned subsidiary will acquire substantially all of the assets of the Sellers' Nodeware vulnerability-management and related cybersecurity services business (the \"Business\") and assume certain specified liabilities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The consideration under the APA includes:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "DTST also committed $1 million in working and growth capital for the Business following closing.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consideration is subject to the applicable thresholds, conditions, adjustments, setoff rights and share issuance limits in the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The Sellers are also subject to five-year post-closing noncompetition and nonsolicitation covenants.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Subject to the terms of the APA, DTST or IG may terminate the APA if closing has not occurred on or before February 15, 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Approval by IG's stockholders is not a condition to closing under the APA.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Up to $1 million in cash based on six-month sales and net income benchmarks, with a potential twelve-month true-up.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "The maximum stated consideration is $2.2 million in cash, inclusive of the closing credit and before any cash paid in lieu of shares, and 335,000 shares of DTST common stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Asset Purchase Agreement dated December 17, 2026 among Data Storage Corporation, Infinite Group, Inc. and Nodeware, Inc.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Regulation S-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "text": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
+     }
+    ]
+   }
+  },
   {
    "id": "0a711b947852",
    "title": "stc group expands regional operations through acquisition of Jordan's Umniah Telecommunications Company",
@@ -95,6 +636,7 @@
      "published": "2026-12-26T21:12:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "announced that it",
     "role": "Acquirer / buyer",
@@ -229,8 +771,7 @@
       "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "b835175ef381",
@@ -789,7 +1330,6 @@
      "published": "2026-12-24T05:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ares for",
     "role": "Acquirer / buyer",
@@ -1001,7 +1541,8 @@
       "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "32818a0f3875",
@@ -1287,16 +1828,15 @@
    "status": "rejected",
    "kind": "Takeover bid",
    "date": "2026-12-24T15:28:06Z",
-   "first_seen": "2026-12-20T23:23:00Z",
+   "first_seen": "2026-12-21T07:05:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 6,
+   "news_count": 4,
    "has_sec": false,
    "figures": [
-    "£30bn",
-    "$38.5 billion"
+    "£30bn"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "BBC News",
@@ -1308,15 +1848,6 @@
      "published": "2026-12-24T15:28:06Z"
     },
     {
-     "name": "The Guardian",
-     "domain": "theguardian.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tobacco group Imperial Brands 'minded to recommend' fifth takeover offer from rivals",
-     "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-     "published": "2026-12-24T09:10:00Z"
-    },
-    {
      "name": "The Wall Street Journal",
      "domain": "wsj.com",
      "tier": "news",
@@ -1326,22 +1857,13 @@
      "published": "2026-12-24T02:44:00Z"
     },
     {
-     "name": "The Sacramento Bee",
-     "domain": "sacbee.com",
+     "name": "The Guardian",
+     "domain": "theguardian.com",
      "tier": "news",
      "label": "News",
-     "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
-     "url": "https://www.sacbee.com/news/business/article318714693.html",
-     "published": "2026-12-23T23:18:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "US tobacco giant tables fresh takeover bid for Imperial Brands",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-tobacco-giant-tables-fresh-072334631.html",
-     "published": "2026-12-20T23:23:00Z"
+     "title": "Tobacco group Imperial Brands 'minded to recommend' fifth takeover offer from rivals",
+     "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse?googsrc=ai-uk",
+     "published": "2026-12-23T23:55:00Z"
     },
     {
      "name": "Seeking Alpha",
@@ -1353,6 +1875,7 @@
      "published": "2026-12-21T07:05:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Altria, Japan Tobacco",
     "role": "Acquirer / buyer",
@@ -1464,8 +1987,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "048b2cf9b208",
@@ -1766,6 +2288,7 @@
      "published": "2026-12-23T17:32:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Cipher Pharma (CPH.TO)",
     "role": "Acquirer / buyer",
@@ -1900,8 +2423,7 @@
       "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "d58eb4a9d2d0",
@@ -2944,23 +3466,14 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-24T07:05:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
+   "first_seen": "2026-12-23T22:43:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
    "news_count": 2,
-   "has_sec": true,
+   "has_sec": false,
    "figures": [],
    "figure_conflict": false,
    "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Vision Marine Technologies Inc. (VMAR) - Form 8-K filing (Item 1.01, 3.03, 8.01, 9.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926139388/tm2632427d2_ex99-1.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
     {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
@@ -2980,6 +3493,7 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -3146,8 +3660,7 @@
       "url": "https://ca.finance.yahoo.com/news/essilorluxottica-acquiring-look-vision-group-150641117.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "cdb868e5cfad",
@@ -3509,7 +4022,6 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -3659,7 +4171,8 @@
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "16e6748ae8fe",
@@ -4499,239 +5012,7 @@
      }
     ]
    },
-   "archived": false
-  },
-  {
-   "id": "2e06c6e611dc",
-   "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-   "primary_url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
-   "primary_source": "Reuters",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-23T22:02:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": true,
-   "figures": [
-    "$1 billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Blackstone Digital Infrastructure Trust Inc. (BXDC) - Form 8-K filing (Item 1.01, 2.01, 2.03, 7.01, 9.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Reuters",
-     "domain": "reuters.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-     "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
-     "published": "2026-12-23T22:02:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Ares",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "XPLR Infrastructure's public units",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ares has agreed to acquire XPLR Infrastructure's public units.",
-     "price": "Figures quoted in the sources: $300,000, · $1 billion · $11.00.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Ares Management (ARES) on Thursday announced an acquisition of the clean energy infrastructure company XPLR Infrastructure (XIFR).",
-    "overview_source": "Seeking Alpha",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$300,000,",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1 billion",
-      "quote": "",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$11.00",
-      "quote": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "000 shares",
-      "quote": "10,000 shares of DTST common stock issuable within 30 days after the 90-day anniversary of closing, without a performance condition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Closing conditions may not be satisfied or waived, the APA may be terminated, and actual contingent payments may be lower than the stated maximum or may not be earned.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Revenue mentioned",
-      "value": "$200,000",
-      "quote": "Up to $1 million in cash and 250,000 shares of DTST common stock based on twelve-month revenue and net income benchmarks, plus up to $200,000 in cash and 75,000 additional shares for performance above the specified targets.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Entry into a Material Definitive Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "On December 17, 2026, Infinite Group, Inc. (\"IG\") and its wholly owned subsidiary, Nodeware, Inc. (together with IG, the \"Sellers\"), entered into an Asset Purchase Agreement (the \"APA\") with Data Storage Corporation (\"DTST\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Under the APA, DTST or a wholly owned subsidiary will acquire substantially all of the assets of the Sellers' Nodeware vulnerability-management and related cybersecurity services business (the \"Business\") and assume certain specified liabilities.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "The consideration under the APA includes:",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "DTST also committed $1 million in working and growth capital for the Business following closing.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "The consideration is subject to the applicable thresholds, conditions, adjustments, setoff rights and share issuance limits in the APA.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "The Sellers are also subject to five-year post-closing noncompetition and nonsolicitation covenants.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Subject to the terms of the APA, DTST or IG may terminate the APA if closing has not occurred on or before February 15, 2027.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "Approval by IG's stockholders is not a condition to closing under the APA.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Up to $1 million in cash based on six-month sales and net income benchmarks, with a potential twelve-month true-up.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "The maximum stated consideration is $2.2 million in cash, inclusive of the closing credit and before any cash paid in lieu of shares, and 335,000 shares of DTST common stock.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Asset Purchase Agreement dated December 17, 2026 among Data Storage Corporation, Infinite Group, Inc. and Nodeware, Inc.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Regulation S-K.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "text": "Affiliates of an Ares Infrastructure Equity fund will acquire all of the outstanding publicly traded XPLR common units for $11.00 per unit in cash.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/884650/000182912626013760/igi_8k.htm"
-     },
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
-     }
-    ]
-   },
-   "archived": false
+   "archived": true
   },
   {
    "id": "1aa559c2e468",
@@ -5849,7 +6130,6 @@
      "published": "2026-12-23T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Space-Eyes",
     "role": "Acquirer / buyer",
@@ -6016,7 +6296,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "621bb7657aad",
@@ -6630,7 +6911,6 @@
      "published": "2026-12-22T10:53:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "PharmaCorp",
     "role": "Acquirer / buyer",
@@ -6817,7 +7097,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "9c08e86dcf8e",
@@ -9170,7 +9451,6 @@
      "published": "2026-12-22T05:47:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Polyrizon",
     "role": "Acquirer / buyer",
@@ -9322,7 +9602,8 @@
       "url": "https://www.rttnews.com/3725178/polyrizon-plrz-completes-acquisition-of-51-stake-in-arrow-aviation-valued-at-17-2-mln.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3cfc1fb72592",
@@ -9516,7 +9797,6 @@
      "published": "2026-12-23T05:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Earn unlimited cash back on all your",
     "role": "Acquirer / buyer",
@@ -9694,6 +9974,132 @@
      {
       "source": "CNBC",
       "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "7345b39fd647",
+   "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+   "primary_url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
+   "primary_source": "The Wall Street Journal",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-23T03:35:00Z",
+   "first_seen": "2026-12-21T05:05:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$6.75 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
+     "published": "2026-12-21T05:05:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Wells Fargo Sticks to Its Buy Rating for Trane Technologies (TT)",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT/pressreleases/9409353/wells-fargo-sticks-to-its-buy-rating-for-trane-technologies-tt/",
+     "published": "2026-12-23T03:35:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Trane Technologies",
+    "role": "Acquirer / buyer",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Baltimore Aircoil",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Trane Technologies' deal adds roughly four points of data center exposure and could lift organic growth by two; shares trade at roughly 25x earnings.",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$6.75 Billion",
+      "quote": "",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Time to establish an investment thesis on Trane Technologies plc (TT), as the company announced a multi-billion deal to acquire Baltimore Aircoil Company.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Baltimore Aircoil acquisition adds roughly four points of data center exposure and could lift organic growth by two points.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
+     },
+     {
+      "text": "Baltimore's effective $6.23 billion price looks largely fair given forecasted 50% sales growth, while pro forma leverage remains manageable.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
      }
     ]
    }
@@ -11808,252 +12214,6 @@
    "archived": false
   },
   {
-   "id": "ff6666d17c5c",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "primary_source": "CNBC",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-22T13:04:00Z",
-   "first_seen": "2026-12-21T21:05:55Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$993 million"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to buy Cars.com for about $993 million",
-     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-     "published": "2026-12-21T21:05:55Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One agrees to purchase Cars.com for $993M: Reports",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-agrees-purchase-cars-210439672.html",
-     "published": "2026-12-22T13:04:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Capital One",
-    "role": "Acquirer / buyer",
-    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
-    "country": "United States",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Cars.com",
-    "role": "Target / seller",
-    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Capital One has agreed to acquire Cars.com.",
-     "price": "Figures quoted in the sources: $993 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "overview_source": "CNBC",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$993 million",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$0.01 per share",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "964 shares",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The deal is expected to close in the first quarter of 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.01 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Entry Into a Material Definitive Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "63757ad87657",
    "title": "Space-Eyes also signs definitive agreement to acquire full ownership of Navy engineering services provider KMS Solutions",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
@@ -12507,7 +12667,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "d265c66d87ee",
@@ -12555,7 +12715,6 @@
      "published": "2026-12-22T11:04:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Trane Technologies",
     "role": "Acquirer / buyer",
@@ -12714,7 +12873,8 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "1c1c70ebcd6d",
@@ -12762,7 +12922,6 @@
      "published": "2026-12-21T06:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Vox Royalty",
     "role": "Acquirer / buyer",
@@ -12939,123 +13098,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/vox-royalty-acquire-cash-flowing-140000401.html"
      }
     ]
-   }
-  },
-  {
-   "id": "7345b39fd647",
-   "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-   "primary_url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-   "primary_source": "The Wall Street Journal",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-22T11:04:00Z",
-   "first_seen": "2026-12-21T05:05:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$6.75 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-     "published": "2026-12-21T05:05:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
-     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
-     "published": "2026-12-22T11:04:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Trane Technologies",
-    "role": "Acquirer / buyer",
-    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
-    "country": "United States",
-    "sectors": [
-     "Technology"
-    ]
    },
-   "target": {
-    "name": "Baltimore Aircoil",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Technology"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Technology"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil.",
-     "price": "Figures quoted in the sources: $6.75 Billion.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Trane Technologies' deal adds roughly four points of data center exposure and could lift organic growth by two; shares trade at roughly 25x earnings.",
-    "overview_source": "Seeking Alpha",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$6.75 Billion",
-      "quote": "",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Time to establish an investment thesis on Trane Technologies plc (TT), as the company announced a multi-billion deal to acquire Baltimore Aircoil Company.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "The Baltimore Aircoil acquisition adds roughly four points of data center exposure and could lift organic growth by two points.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
-     },
-     {
-      "text": "Baltimore's effective $6.23 billion price looks largely fair given forecasted 50% sales growth, while pro forma leverage remains manageable.",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
-     }
-    ],
-    "next_steps": [],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
-     }
-    ]
-   },
-   "archived": false
+   "archived": true
   },
   {
    "id": "f71a3a98d539",
@@ -13112,7 +13156,6 @@
      "published": "2026-12-21T07:46:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Knutsen NYK Offshore Tankers AS for",
     "role": "Acquirer / buyer",
@@ -13204,7 +13247,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/knot-offshore-partners-lp-receives-123000362.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "9ecd65b1c5b2",
@@ -13364,7 +13408,201 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
+  },
+  {
+   "id": "c7e08fa06b0e",
+   "title": "PharmaCorp Rx Inc. (TSXV: PCRX) Completes Acquisition, Expanding Pharmacy Network to 18 Locations",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-22T10:53:00Z",
+   "first_seen": "2026-12-22T10:53:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "PharmaCorp Rx Inc. (TSXV: PCRX) Completes Acquisition, Expanding Pharmacy Network to 18 Locations",
+     "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html",
+     "published": "2026-12-22T10:53:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "PharmaCorp Closes Previously Announced Acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq",
+     "published": "2026-12-22T10:53:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "PharmaCorp",
+    "role": "Acquirer / buyer",
+    "description": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform dedicated to empowering pharmacists as equity partners and assisting retiring pharmacy owners with succession planning.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Canada"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "PharmaCorp has completed its acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipelin.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SASKATOON, Saskatchewan, December 22, 2026 - Leads & Copy - PharmaCorp Rx Inc. (\"PharmaCorp\" or the \"Corporation\") announced today the completion of its acquisition of a PharmaChoice Canada-bannered pharmacy located in Western Canada. This acquisition marks the expansion of PharmaCorp's...",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$3,193,125,",
+      "quote": "The aggregate purchase price for the transaction was $3,193,125, subject to customary closing adjustments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Funding for the acquisition was provided through the Corporation's existing cash reserves and credit facility resources.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform dedicated to empowering pharmacists as equity partners and assisting retiring pharmacy owners with succession planning.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "Purchase price of $3,193,125, subject to customary closing adjustments",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "The aggregate purchase price for the Acquisition was $3,193,125, subject to customary closing adjustments, and was funded using the Corporation's existing cash and credit facility resources.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "PharmaCorp is a Canadian pharmacy acquisition and ownership platform focused on empowering pharmacists as equity partners and supporting succession for retiring pharmacy owners.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This transition period, facilitated by a transition services agreement, is intended to ensure the continuity of patient care and support key relationships during the pharmacy's integration into the PharmaCorp platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The closing of this transaction demonstrates that PharmaCorp continues to build operational scale through the acquisition and integration of high quality, community pharmacies,\" said Alan Simpson, Executive Chairman of PharmaCorp.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "As we look forward to 2027, we remain confident that we will continue to advance additional opportunities in our expanding pipeline.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The company aims to build a national network of community pharmacies under the PharmaChoice Canada banner by providing capital, strategic support, and operational expertise.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These proposed acquisitions are subject to satisfactory due diligence and the negotiation and execution of definitive purchase agreements.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The proposed acquisitions contemplated by the Outstanding LOIs (the \"Proposed LOI Acquisitions\") are non-binding and remain subject to the completion of satisfactory due diligence and the negotiation and execution of definitive purchase agreements.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "details": [
+     {
+      "text": "As part of the agreement, the vendor's principal, a pharmacist, will remain with the pharmacy for up to two years following the closing.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "There is no guarantee that these acquisitions will be completed as proposed, or at all.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "PharmaCorp currently operates 18 PharmaChoice Canada-bannered pharmacies and plans to continue acquiring both PharmaChoice Canada-bannered and independent pharmacies across Canada.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "text": "The vendor's principal, a pharmacist, has agreed to remain with the pharmacy for up to two years following closing under a transition services agreement, supporting continuity of patient care and key relationships during the pharmacy's integration into the PharmaCorp platform.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "There can be no assurance that any of the Proposed LOI Acquisitions will be completed as proposed, or at all.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     },
+     {
+      "text": "PharmaCorp currently operates 18 PharmaChoice Canada-bannered pharmacies and intends to continue acquiring both PharmaChoice Canada-bannered and independent pharmacies across Canada, rebranding non-bannered locations under the PharmaChoice Canada platform in accordance with its strategic alliance with PharmaChoice Canada, where applicable.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/pharmacorp-rx-inc-tsxv-pcrx-185330898.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update-p5zjwq"
+     }
+    ]
+   }
   },
   {
    "id": "0147ae482baa",
@@ -13932,7 +14170,253 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
+  },
+  {
+   "id": "ff6666d17c5c",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "primary_source": "CNBC",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T07:40:00Z",
+   "first_seen": "2026-12-21T21:05:55Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$993 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "published": "2026-12-21T21:05:55Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search",
+     "url": "https://finance.yahoo.com/small-business/articles/capital-one-agrees-buy-cars-154000820.html",
+     "published": "2026-12-22T07:40:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Capital One",
+    "role": "Acquirer / buyer",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cars.com",
+    "role": "Target / seller",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Capital One has agreed to acquire Cars.com.",
+     "price": "Figures quoted in the sources: $993 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$993 million",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.01 per share",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "964 shares",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Entry Into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ]
+   }
   },
   {
    "id": "5f4f1edd8cf0",
@@ -14881,7 +15365,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c6cac5185b98",
@@ -15626,7 +16110,6 @@
      "published": "2026-12-22T05:16:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "AAR",
     "role": "Acquirer / buyer",
@@ -15826,7 +16309,8 @@
       "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "6c18d49f8c4a",
@@ -16386,7 +16870,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "624fb066a92c",
@@ -16563,7 +17047,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "1f449ff25470",
@@ -18349,7 +18833,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "1c4df0f0be5e",
@@ -18853,7 +19337,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "1c2338aa894e",
@@ -19214,7 +19698,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3f66edf94513",
@@ -19442,7 +19926,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "0cced740f466",
@@ -19614,7 +20098,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "e71c0f14e867",
@@ -20015,7 +20499,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "eab0a5db00f9",
@@ -21846,7 +22330,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "fb33187ae8f2",
