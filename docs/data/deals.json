@@ -1,370 +1,214 @@
 {
- "generated_at": "2026-12-28T08:46:47Z",
+ "generated_at": "2026-12-28T19:50:11Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 217,
-  "recent_deals": 80,
-  "archived_deals": 137,
-  "source_links": 546,
+  "deals": 221,
+  "recent_deals": 76,
+  "archived_deals": 145,
+  "source_links": 557,
   "outlets": 79,
-  "official_deals": 80,
-  "news_only_deals": 137,
-  "leads_checked": 941,
-  "relevance_filtered": 146,
-  "queries": 150
+  "official_deals": 82,
+  "news_only_deals": 139,
+  "leads_checked": 955,
+  "relevance_filtered": 159,
+  "queries": 153
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 496,
+   "items": 499,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 547,
+   "items": 549,
    "detail": "16/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 505,
+   "items": 537,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 74,
+   "items": 92,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 146,
-   "detail": "941 leads fetched, 146 M&A-relevant with allowed sources"
+   "items": 159,
+   "detail": "955 leads fetched, 159 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 85,
-   "detail": "checked 87 single-source leads"
+   "items": 88,
+   "detail": "checked 91 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 1,
-   "detail": "dropped 1 deal(s) missing a named acquirer or target (e.g. Bending Spoons: A Big Bet On Future Acquisitions)"
+   "items": 2,
+   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
   }
  ],
  "deals": [
   {
-   "id": "00fff4ac80d0",
-   "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
-   "primary_url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-   "primary_source": "CNA",
-   "status": "announced",
+   "id": "39540e50ba01",
+   "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
    "kind": "Acquisition",
-   "date": "2026-12-28T08:30:47Z",
-   "first_seen": "2026-12-27T23:16:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$240 million"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "CNA",
-     "domain": "channelnewsasia.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
-     "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-     "published": "2026-12-28T08:30:47Z"
-    },
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Prysmian To Acquire TKH Group's Optical Fiber Business For EUR225 Mln",
-     "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
-     "published": "2026-12-27T23:16:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Prysmian",
-    "role": "Acquirer / buyer",
-    "description": "Prysmian S.p.A. is a multinational company with headquarters in Bicocca, Milan, Italy, specializing in the production, installation and maintenance of electrical cables and optical cables for digital connections.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Prysmian_Group",
-    "country": "Italy",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "target": {
-    "name": "TKH Group's optical fibre business",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Netherlands",
-    "sectors": [
-     "Industrials & Manufacturing"
-    ]
-   },
-   "countries": [
-    "Italy",
-    "Netherlands"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Prysmian has agreed to acquire TKH Group's optical fibre business.",
-     "price": "Figures quoted in the sources: $240 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.The Italian group has been acquiring several companies this year, including US electrical products maker Atkore, as it bets on AI-driven infr",
-    "overview_source": "CNA",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$240 million",
-      "quote": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "The company said that the all-cash transaction will strengthen Prysmian's Digital Solutions business by increasing its production capacity and ability to supply optical fiber and cables to customers worldwide.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first half of 2027",
-      "quote": "The transaction completion is expected in the first half of 2027.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Deal strengthens Prysmian's capacity to supply data centre hyperscalers, Prysmian said",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "On Wednesday, Prysmian closed trading 1.84% higher at EUR 105.05 on the Milan Stock Exchange.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
-     },
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
-     }
-    ]
-   }
-  },
-  {
-   "id": "e7e2fcb1b6de",
-   "title": "Sumitomo Mitsui Set to Acquire Controlling Stake in Yes Bank",
-   "primary_url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
-   "primary_source": "Bloomberg",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-27T21:03:00Z",
-   "first_seen": "2026-12-27T16:00:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
+   "date": "2026-12-28T10:30:00Z",
+   "first_seen": "2026-12-28T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
    "figures": [],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "Bloomberg",
-     "domain": "bloomberg.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Sumitomo Mitsui Set to Acquire Controlling Stake in Yes Bank",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
-     "published": "2026-12-27T21:03:00Z"
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "MIMEDX GROUP, INC. (MDXG) - Form 8-K filing (Item 1.01, 1.02, 2.01, 2.03, 7.01, 8.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+     "published": "2026-12-28T00:00:00Z"
     },
     {
-     "name": "The Japan Times",
-     "domain": "japantimes.co.jp",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
-     "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
-     "published": "2026-12-27T16:00:00Z"
+     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+     "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html",
+     "published": "2026-12-28T10:30:00Z"
     }
    ],
    "archived": false,
    "acquirer": {
-    "name": "Sumitomo Mitsui Set",
+    "name": "MIMEDX",
     "role": "Acquirer / buyer",
     "description": "",
     "description_source": "",
     "description_url": "",
     "country": "",
     "sectors": [
-     "Financial Services"
+     "Healthcare & Pharma"
     ]
    },
    "target": {
-    "name": "Yes Bank",
+    "name": "Sanara MedTech",
     "role": "Target / seller",
-    "description": "Yes Bank is an Indian private sector bank, headquartered in Mumbai. Founded in 2004 by Rana Kapoor and Ashok Kapur.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Yes_Bank",
-    "country": "India",
+    "description": "Building on the combined heritage of MIMEDX and Sanara MedTech, including more than 15 years of leadership in placental-based therapies, the Company delivers evidence-based solutions across a range of surgical subspecialties and in advanced wound care.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
     "sectors": [
-     "Financial Services"
+     "Healthcare & Pharma"
     ]
    },
    "countries": [
-    "India"
+    "Global / not stated"
    ],
    "sectors": [
-    "Financial Services"
+    "Healthcare & Pharma"
    ],
    "brief": {
     "plain": {
-     "what": "Sumitomo Mitsui Set has agreed to acquire Yes Bank.",
-     "price": "The verified sources do not quote a deal price yet. Stake covered: Controlling Stake.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "what": "MIMEDX has completed its acquisition of Sanara MedTech.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
      "kind_plain": "This is recorded as an acquisition."
     },
-    "overview": "Sumitomo Mitsui is considering an additional investment in Yes Bank, the lender said Monday in a stock exchange filing.",
-    "overview_source": "The Japan Times",
-    "stake": "Controlling Stake",
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
     "numbers": [
      {
-      "label": "Deal value",
-      "value": "$2 billion",
-      "quote": "Sumitomo Mitsui acquired a majority stake in Indian shadow lender Fullerton India Credit in 2021 for about $2 billion.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
       "computed": false,
       "note": ""
      },
      {
-      "label": "Stake acquired",
-      "value": "Controlling Stake",
-      "quote": "Sumitomo Mitsui Financial Group Inc. is planning to acquire a controlling stake in Yes Bank Ltd. and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
       "computed": false,
       "note": ""
      }
     ],
-    "terms": [
-     {
-      "text": "Sumitomo Mitsui Financial Group bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
-     },
-     {
-      "text": "Now it's reportedly eyeing a controlling stake. | BLOOMBERG",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
-     },
-     {
-      "text": "Sumitomo Mitsui Financial Group is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
-     },
-     {
-      "text": "The Economic Times on Friday reported Sumitomo Mitsui's plan to increase its stake in Yes Bank.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
-     }
-    ],
+    "terms": [],
     "rationale": [
      {
-      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
      }
     ],
     "next_steps": [
      {
-      "text": "It's not clear what precise stake that would yield, but Sumitomo Mitsui is considering acquiring more shares to raise its holding to about 60% eventually, said the people, who cautioned the details are subject to change.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+      "text": "Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
      }
     ],
     "details": [
      {
-      "text": "Shares of Yes Bank jumped as much as 6.6% on Monday before paring some of those gains.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
      },
      {
-      "text": "Sumitomo Mitsui's shares rose as much as 2% and are trading slightly higher.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
      },
      {
-      "text": "Japan's second-largest lender bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
-     },
-     {
-      "text": "In an interview earlier this month, Sumitomo Mitsui Chief Executive Officer Toru Nakashima said his bank is open to raising its stake in Yes Bank, noting he does not necessarily see its 25% stake as the upper limit.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
-     },
-     {
-      "text": "The Japanese lender also has its own banking operations in the country.",
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+      "text": "MARIETTA, Ga. and FORT WORTH, Texas, Dec. 28, 2026 (GLOBE NEWSWIRE) -- MiMedx Group, Inc. (Nasdaq: MDXG) (\"MIMEDX\" or the \"Company\") today announced that it has completed its previously announced acquisition of Sanara MedTech (\"Sanara\") (Nasdaq: SMTI).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
      }
     ],
     "pages_read": [
      {
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
      },
      {
-      "source": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
      }
     ]
    }
@@ -376,7 +220,7 @@
    "primary_source": "Reuters",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-27T11:52:00Z",
+   "date": "2026-12-28T09:08:00Z",
    "first_seen": "2026-12-23T22:02:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
@@ -397,13 +241,13 @@
      "published": "2026-12-23T22:02:00Z"
     },
     {
-     "name": "Renewables Now",
-     "domain": "renewablesnow.com",
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "Ares to buy renewables infrastructure firm XPLR",
-     "url": "https://renewablesnow.com/news/ares-to-buy-renewables-infrastructure-firm-xplr-1307436/",
-     "published": "2026-12-27T11:52:00Z"
+     "title": "Ares Management's XPLR Acquisition: Renewed Interest In Clean Energy Growth",
+     "url": "https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth",
+     "published": "2026-12-28T09:08:00Z"
     }
    ],
    "archived": false,
@@ -602,6 +446,987 @@
    }
   },
   {
+   "id": "00fff4ac80d0",
+   "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+   "primary_url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+   "primary_source": "CNA",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-28T08:30:47Z",
+   "first_seen": "2026-12-27T23:16:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$240 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNA",
+     "domain": "channelnewsasia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+     "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+     "published": "2026-12-28T08:30:47Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Prysmian To Acquire TKH Group's Optical Fiber Business For EUR225 Mln",
+     "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+     "published": "2026-12-27T23:16:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Prysmian",
+    "role": "Acquirer / buyer",
+    "description": "Prysmian S.p.A. is a multinational company with headquarters in Bicocca, Milan, Italy, specializing in the production, installation and maintenance of electrical cables and optical cables for digital connections.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Prysmian_Group",
+    "country": "Italy",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "TKH Group's optical fibre business",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Netherlands",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Netherlands"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Prysmian has agreed to acquire TKH Group's optical fibre business.",
+     "price": "Figures quoted in the sources: $240 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.The Italian group has been acquiring several companies this year, including US electrical products maker Atkore, as it bets on AI-driven infr",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$240 million",
+      "quote": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "The company said that the all-cash transaction will strengthen Prysmian's Digital Solutions business by increasing its production capacity and ability to supply optical fiber and cables to customers worldwide.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first half of 2027",
+      "quote": "The transaction completion is expected in the first half of 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Dec 28 : Italy's Prysmian will acquire the optical fibre business of Dutch technology firm TKH Group for €225 million ($240.66 million), the cablemaker said on Monday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Deal strengthens Prysmian's capacity to supply data centre hyperscalers, Prysmian said",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "On Wednesday, Prysmian closed trading 1.84% higher at EUR 105.05 on the Milan Stock Exchange.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3f197a93849f",
+   "title": "FANGDD ANNOUNCES US$96 MILLION ACQUISITION AGREEMENT TO DEEPEN SYNERGIES BETWEEN ITS ONLINE PLATFORM AND REAL ESTATE TRANSACTION BUSINESS",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-28T06:37:00Z",
+   "first_seen": "2026-12-28T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 3,
+   "has_sec": true,
+   "figures": [
+    "US$96 MILLION",
+    "$96 M"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "FANGDD ANNOUNCES US$96 MILLION ACQUISITION AGREEMENT TO DEEPEN SYNERGIES BETWEEN ITS ONLINE PLATFORM AND REAL ESTATE TRANSACTION BUSINESS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm",
+     "published": "2026-12-28T00:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "FangDD To Acquire Online Consumer Platform For $96 Mln To Expand Digital Business",
+     "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx",
+     "published": "2026-12-28T06:37:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "FangDD Announces US$96 Million Acquisition Agreement to Deepen Synergies Between Its Online Platform and Real Estate Transaction Business",
+     "url": "https://finance.yahoo.com/real-estate/articles/fangdd-announces-us-96-million-133000660.html",
+     "published": "2026-12-28T05:30:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "FangDD agrees to acquire online consumer platform for $96M",
+     "url": "https://seekingalpha.com/news/4686869-fangdd-agrees-to-acquire-online-consumer-platform-for-96m",
+     "published": "2026-12-28T06:20:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "FangDD",
+    "role": "Acquirer / buyer",
+    "description": "Fangdd Network Group Ltd. (Nasdaq: DUO) is a customer-oriented property technology company in China, focusing on providing real estate transaction digitalization services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "China",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "Online Consumer Platform",
+    "role": "Target / seller",
+    "description": "The target company, through its subsidiaries and controlled entities, operates an online lifestyle and consumer platform with capabilities in online traffic acquisition, user engagement and connecting consumers with lifestyle offerings.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction",
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "China"
+   ],
+   "sectors": [
+    "Real Estate & Construction",
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "FangDD has agreed to acquire Online Consumer Platform.",
+     "price": "Figures quoted in the sources: US$96 MILLION · $96 M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Fangdd Network Group Ltd. (DUO), a real estate software solutions provider, on Monday announced that it has entered into a share purchase agreement to acquire all issued and outstanding shares of a Cayman Islands-based company for $96 million.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$96 M",
+      "quote": "Fangdd Network Group Ltd. (DUO), a real estate software solutions provider, on Monday announced that it has entered into a share purchase agreement to acquire all issued and outstanding shares of a Cayman Islands-based company for $96 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Purchase price",
+      "value": "US$96 million",
+      "quote": "Under the Share Purchase Agreement, the aggregate purchase price is US$96 million, payable without interest within three months after closing by wire transfer of funds or other lawful means at the Company's discretion.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "SHENZHEN, China, December 28, 2026 (GLOBE NEWSWIRE) -- Fangdd Network Group Ltd. (Nasdaq: DUO) (\"FangDD\" or the \"Company\") today announced that it has entered into a share purchase agreement (the \"Share Purchase Agreement\") to acquire all of the issued and outstanding shares of a Cayman Islands company (the \"Target\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     },
+     {
+      "text": "Closing is subject to the satisfaction or waiver of the conditions in the Share Purchase Agreement, including the Company's satisfaction with the results of due diligence.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     },
+     {
+      "text": "If the purchase price remains unpaid at the end of the three-month period following closing, the Company may terminate the Share Purchase Agreement by written notice to the seller, in which case the parties will cooperate in good faith to unwind the completed transactions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     },
+     {
+      "text": "This description is qualified in its entirety by reference to the full Share Purchase Agreement, which will be furnished to the U.S. Securities and Exchange Commission on a current report on Form 6-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Target, through its subsidiaries and controlled entities, is principally engaged in the operation of an online lifestyle and consumer platform with capabilities in online traffic acquisition, user engagement, and connecting consumers with lifestyle offerings.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     },
+     {
+      "text": "The acquisition is intended to combine the Target's online traffic and consumer engagement capabilities with the Company's real estate software-as-a-service (SaaS) platform and support the exploration of opportunities in real estate e-commerce and related services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     },
+     {
+      "text": "The transaction forms part of the Company's strategy to expand its online business presence and diversify its operations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     },
+     {
+      "text": "Fangdd Network Group Ltd. (Nasdaq: DUO) is a customer-oriented property technology company in China, focusing on providing real estate transaction digitalization services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Fangdd Network Group Ltd. (DUO), a real estate software solutions provider, on Monday announced that it has entered into a share purchase agreement to acquire all issued and outstanding shares of a Cayman Islands-based company for $96 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx"
+     },
+     {
+      "text": "The target company, through its subsidiaries and controlled entities, operates an online lifestyle and consumer platform with capabilities in online traffic acquisition, user engagement and connecting consumers with lifestyle offerings.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx"
+     },
+     {
+      "text": "The $96 million purchase price will be payable without interest within three months following the completion of the transaction.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx"
+     },
+     {
+      "text": "Under the agreement, if the purchase price remains unpaid at the end of the three months following closing, FangDD may terminate the agreement through written notice to the seller.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/ea031666701ex99-1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c2aa1919ee9c",
+   "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+   "primary_url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+   "primary_source": "BioSpace",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-28T06:28:00Z",
+   "first_seen": "2026-12-28T05:56:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$2.2 B"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Johnson & Johnson Acquires Ollin Biosciences For $2.2 Bln To Expand Ophthalmology Portfolio",
+     "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx",
+     "published": "2026-12-28T05:56:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+     "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+     "published": "2026-12-28T06:28:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Johnson & Johnson",
+    "role": "Acquirer / buyer",
+    "description": "Johnson & Johnson (J&J) is an American multinational pharmaceutical, biotechnology, and medical technologies corporation headquartered in New Brunswick, New Jersey. The company is ranked No.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Johnson_%26_Johnson",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Ollin Biosciences Strengthening Ophthalmology Pipeline",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Johnson & Johnson has completed its acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline.",
+     "price": "Figures quoted in the sources: $2.2 B.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Johnson & Johnson (JNJ) on Monday announced the completion of its acquisition of Ollin Biosciences, Inc., a privately held clinical-stage biopharmaceutical company developing treatments for serious eye diseases.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.2 B",
+      "quote": "NEW BRUNSWICK, N.J.--(BUSINESS WIRE)--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with potential for additional regulatory and commercial milestone payments.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.90 per share",
+      "quote": "As previously disclosed in the Current Report on Form 8-K furnished to the SEC on December 1, 2026, this transaction is expected to reduce the Company's adjusted operational earnings per share (Adjusted Operational EPS) and adjusted earnings per share (Adjusted EPS) by approximately $0.90 in 2026 and $0.07 in 2027.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The most directly comparable GAAP measure to adjusted operational earnings per share and adjusted earnings per share is earnings per share, or EPS.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "The company expects the acquisition to reduce its adjusted operational earnings per share and adjusted earnings per share by approximately $0.90 in 2026 and $0.07 in 2027, as previously disclosed.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Acquisition brings OLN324, an investigational Phase 3 bispecific fusion protein with best-in-class potential for retinal vascular diseases, into the Company's pipeline",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "Combines Ollin's innovative science with global capabilities of Johnson & Johnson to pursue meaningful advances in ophthalmology",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "NEW BRUNSWICK, N.J.--(BUSINESS WIRE)--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with potential for additional regulatory and commercial milestone payments.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "The addition of OLN324 strengthens our ability to pursue meaningful advances in the treatment of some of today's most devastating retinal vascular diseases,\" said Kip Connor, Vice President, Ophthalmology Disease Area Stronghold Leader, Johnson & Johnson.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "GSK buys Clement for up to $1.4B to bolster respiratory pipeline",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "The acquisition was completed for an upfront payment of $2.2 billion, with additional regulatory and commercial milestone payments potentially payable.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6bc561e59dc",
+   "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-28T03:53:00Z",
+   "first_seen": "2026-12-24T10:31:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Eos SENOLYTIX To Debut On Nasdaq Under 'MTXL' Ticker Following Merger; Plans PTC-2105 Trial In '27",
+     "url": "https://www.rttnews.com/3725640/eos-senolytix-to-debut-on-nasdaq-under-mtxl-ticker-following-merger-plans-ptc-2105-trial-in-27.aspx",
+     "published": "2026-12-28T03:53:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+     "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html",
+     "published": "2026-12-24T10:31:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Eos SENOLYTIX",
+    "role": "Acquirer / buyer",
+    "description": "Eos SENOLYTIX, based in Houston, Texas, is a longevity biotechnology company developing novel gerotherapeutics that target the fundamental mechanisms of aging.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Pulmatrix and Receives Nasdaq Initial Listing Approval",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Eos SENOLYTIX has completed its acquisition of Pulmatrix and Receives Nasdaq Initial Listing Approval.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "As a closing condition of the merger, the Company had previously raised $18 million in financing, with an additional $1 million invested by certain Eos investors directly into Pulmatrix to facilitate the closing of the merger.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Palladium Capital Group, LLC acted as the financial advisor for the merger and the placement agent for the concurrent financing.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The combined company will operate under the name Eos SENOLYTIX, Inc. (the \"Combined Company\"), and its common stock will begin trading on Nasdaq on December 28, 2026.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "In connection with the reverse stock split and closing the merger, on Monday, December 28, 2026, the Combined Company's shares of common stock will trade on Nasdaq under the new ticker symbol \"MTXL\" and the new CUSIP number 74584P509.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "The Combined Company's cash and cash equivalents balance at closing, including the funds from the private placement financing, is anticipated to provide runway through key milestones for Eos' lead product candidate, PTC-2105, as it advances toward the clinic.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "Following the completion of the merger (inclusive of the reverse stock split), the Combined Company will have approximately 5.4 million shares outstanding (excluding options, warrants, and RSUs).",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Eos expects to begin first-in-human single and multiple ascending dose (SAD/MAD) studies of PTC-2105 in Australia in late 2027, followed by a Phase 1b/2a study in participants aged 60 or older with sarcopenia in late 2028, subject to Investigational New Drug (IND) application submission and allowance.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c05988ba48b5",
+   "title": "EssilorLuxottica agrees to acquire New Look Vision Group",
+   "primary_url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-28T02:36:00Z",
+   "first_seen": "2026-12-23T22:43:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica agrees to acquire New Look Vision Group",
+     "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html",
+     "published": "2026-12-28T02:36:00Z"
+    },
+    {
+     "name": "Euronews",
+     "domain": "euronews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+     "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+     "published": "2026-12-24T00:28:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "EssilorLuxottica Agrees To Acquire North American Optical Retailer New Look Vision Group",
+     "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
+     "published": "2026-12-23T22:43:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "EssilorLuxottica",
+    "role": "Acquirer / buyer",
+    "description": "EssilorLuxottica SA is a Franco-Italian vertically integrated multinational holding company registered in Charenton-Le-Pont and headquartered both in Paris and Milan. It designs, produces and markets ophthalmic lenses, equipment and instruments, prescription glasses and sunglasse…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/EssilorLuxottica",
+    "country": "Italy",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "New Look Vision Group",
+    "role": "Target / seller",
+    "description": "The company operates nearly 500 stores under banners including New Look Eyewear, The Vision Clinic, Vogue Optical, Edward Beiner, Greiche & Scaff, Morgenthal Frederics, IRIS The Visual Group and Robert Marc NYC.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Italy",
+    "Canada"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "EssilorLuxottica has agreed to acquire New Look Vision Group.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "New Look Vision Group operates nearly 500 stores under banners including New Look Eyewear.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Completion",
+      "value": "2018",
+      "quote": "The merger was completed on 1 October 2018 with the creation of EssilorLuxottica, a company under French law based in Charenton-le-Pont, in the Paris metropolitan area, and listed on the Paris stock exchange.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€380 million",
+      "quote": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "EssilorLuxottica has agreed to acquire New Look Vision Group, a Canada-based optical retailer.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html"
+     },
+     {
+      "text": "On the shareholder side, Delfin is the main shareholder with a 32.4 per cent stake, while the remaining capital is held mainly by institutional investors and the market.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "New Look Vision Group president and CEO Antoine Amiel said: \"Seeing how far New Look Vision Group has come, growing from its Montreal roots into a leading retail business across Canada and the United States, has been deeply gratifying.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html"
+     },
+     {
+      "text": "Joining EssilorLuxottica marks a compelling new chapter for our business and our colleagues, combining our established North American presence with the scale and capabilities of a global leader.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html"
+     },
+     {
+      "text": "Together, we will build on that legacy by combining trusted local relationships with our global scale, expertise in early diagnostics, clinical AI systems and wearables to bring a high-quality vision care experience to more people while continuing the development of a modern optical retail business model.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html"
+     },
+     {
+      "text": "The eyewear giant EssilorLuxottica is strengthening its presence in North America with the acquisition of New Look Vision Group, one of the main Canadian players in eye care and eyewear retailing.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Completion of the transaction is expected in the second half of 2027, subject to customary market conditions.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+     }
+    ],
+    "details": [
+     {
+      "text": "The company operates nearly 500 stores under banners including New Look Eyewear, The Vision Clinic, Vogue Optical, Edward Beiner, Greiche & Scaff, Morgenthal Frederics, IRIS The Visual Group and Robert Marc NYC.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html"
+     },
+     {
+      "text": "The deal is due to be completed in the second half of 2027, contingent on fulfilment of customary conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html"
+     },
+     {
+      "text": "The deal, announced on 24 December, concerns a company that operates almost 500 outlets across Canada and the United States, under banners ranging from traditional opticians to the luxury segment.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+     },
+     {
+      "text": "The story of EssilorLuxottica is that of the merger of two major European groups: the French Essilor, specialised in the production of ophthalmic lenses, and the Italian Luxottica, founded in 1961 in Agordo, in the province of Belluno, by Leonardo Del Vecchio.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+     },
+     {
+      "text": "Another decisive step came in 2021, with the completion of the acquisition of the Dutch chain GrandVision, which owns optical retail networks in numerous countries.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html"
+     },
+     {
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7e2fcb1b6de",
+   "title": "Sumitomo Mitsui Set to Acquire Controlling Stake in Yes Bank",
+   "primary_url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+   "primary_source": "Bloomberg",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-27T21:03:00Z",
+   "first_seen": "2026-12-27T16:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "domain": "bloomberg.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Sumitomo Mitsui Set to Acquire Controlling Stake in Yes Bank",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+     "published": "2026-12-27T21:03:00Z"
+    },
+    {
+     "name": "The Japan Times",
+     "domain": "japantimes.co.jp",
+     "tier": "news",
+     "label": "News",
+     "title": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
+     "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+     "published": "2026-12-27T16:00:00Z"
+    }
+   ],
+   "acquirer": {
+    "name": "Sumitomo Mitsui Set",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Yes Bank",
+    "role": "Target / seller",
+    "description": "Yes Bank is an Indian private sector bank, headquartered in Mumbai. Founded in 2004 by Rana Kapoor and Ashok Kapur.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Yes_Bank",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Sumitomo Mitsui Set has agreed to acquire Yes Bank.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: Controlling Stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Sumitomo Mitsui is considering an additional investment in Yes Bank, the lender said Monday in a stock exchange filing.",
+    "overview_source": "The Japan Times",
+    "stake": "Controlling Stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$2 billion",
+      "quote": "Sumitomo Mitsui acquired a majority stake in Indian shadow lender Fullerton India Credit in 2021 for about $2 billion.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "Controlling Stake",
+      "quote": "Sumitomo Mitsui Financial Group Inc. is planning to acquire a controlling stake in Yes Bank Ltd. and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Sumitomo Mitsui Financial Group bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Now it's reportedly eyeing a controlling stake. | BLOOMBERG",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Sumitomo Mitsui Financial Group is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender, people familiar with the matter said.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "The Economic Times on Friday reported Sumitomo Mitsui's plan to increase its stake in Yes Bank.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "It's not clear what precise stake that would yield, but Sumitomo Mitsui is considering acquiring more shares to raise its holding to about 60% eventually, said the people, who cautioned the details are subject to change.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "details": [
+     {
+      "text": "Shares of Yes Bank jumped as much as 6.6% on Monday before paring some of those gains.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Sumitomo Mitsui's shares rose as much as 2% and are trading slightly higher.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "Japan's second-largest lender bought a 20% stake in Yes Bank last year for $1.6 billion, and later raised it to 25%.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "In an interview earlier this month, Sumitomo Mitsui Chief Executive Officer Toru Nakashima said his bank is open to raising its stake in Yes Bank, noting he does not necessarily see its 25% stake as the upper limit.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     },
+     {
+      "text": "The Japanese lender also has its own banking operations in the country.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank"
+     },
+     {
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
    "id": "0a711b947852",
    "title": "stc group expands regional operations through acquisition of Jordan's Umniah Telecommunications Company",
    "primary_url": "https://www.arabnews.com/corporate-and-sponsored-content/stc-group-expands-regional-operations-through-acquisition-of-jordans-umniah-telecommunications-company-3017941",
@@ -636,7 +1461,6 @@
      "published": "2026-12-26T21:12:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "announced that it",
     "role": "Acquirer / buyer",
@@ -771,7 +1595,8 @@
       "url": "https://www.zawya.com/en/press-release/companies-news/stc-group-expands-its-regional-operations-through-the-acquisition-of-jordans-umniah-telecommunications-company-3297907"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b835175ef381",
@@ -808,7 +1633,6 @@
      "published": "2026-12-25T23:38:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cred gets RBI approval",
     "role": "Acquirer / buyer",
@@ -951,7 +1775,8 @@
       "url": "https://www.cnbctv18.com/business/rbi-approves-cred-operator-dreamplug-techs-acquisition-of-100-stake-in-newtap-fin-20060921.htm"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "58d8db7f7aa1",
@@ -990,7 +1815,6 @@
      "published": "2026-12-26T02:23:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Aditya Birla Group",
     "role": "Acquirer / buyer",
@@ -1151,7 +1975,8 @@
       "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/indias-aditya-birla-group-completes-17200-crore-acquisition-of-sprng-energy-strengthens-renewable-energy-portfolio/136989218"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8a3b0312b578",
@@ -1875,7 +2700,6 @@
      "published": "2026-12-21T07:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Altria, Japan Tobacco",
     "role": "Acquirer / buyer",
@@ -1987,7 +2811,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "048b2cf9b208",
@@ -2428,12 +3253,12 @@
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-24T11:35:00Z",
-   "first_seen": "2026-12-23T06:30:00Z",
+   "first_seen": "2026-12-24T06:48:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -2449,7 +3274,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -2457,9 +3282,9 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
-     "published": "2026-12-23T06:30:00Z"
+     "title": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-strengthens-us-portfolio-144800781.html",
+     "published": "2026-12-24T06:48:00Z"
     }
    ],
    "archived": false,
@@ -2594,143 +3419,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "b6bc561e59dc",
-   "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
-   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
-   "primary_source": "Business Insider",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-24T10:31:00Z",
-   "first_seen": "2026-12-24T10:31:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
-     "published": "2026-12-24T10:31:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
-     "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html",
-     "published": "2026-12-24T10:31:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Eos SENOLYTIX",
-    "role": "Acquirer / buyer",
-    "description": "Eos SENOLYTIX, based in Houston, Texas, is a longevity biotechnology company developing novel gerotherapeutics that target the fundamental mechanisms of aging.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Pulmatrix and Receives Nasdaq Initial Listing Approval",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Eos SENOLYTIX has completed its acquisition of Pulmatrix and Receives Nasdaq Initial Listing Approval.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "As a closing condition of the merger, the Company had previously raised $18 million in financing, with an additional $1 million invested by certain Eos investors directly into Pulmatrix to facilitate the closing of the merger.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Palladium Capital Group, LLC acted as the financial advisor for the merger and the placement agent for the concurrent financing.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "The combined company will operate under the name Eos SENOLYTIX, Inc. (the \"Combined Company\"), and its common stock will begin trading on Nasdaq on December 28, 2026.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "text": "In connection with the reverse stock split and closing the merger, on Monday, December 28, 2026, the Combined Company's shares of common stock will trade on Nasdaq under the new ticker symbol \"MTXL\" and the new CUSIP number 74584P509.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "text": "The Combined Company's cash and cash equivalents balance at closing, including the funds from the private placement financing, is anticipated to provide runway through key milestones for Eos' lead product candidate, PTC-2105, as it advances toward the clinic.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "text": "Following the completion of the merger (inclusive of the reverse stock split), the Combined Company will have approximately 5.4 million shares outstanding (excluding options, warrants, and RSUs).",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Eos expects to begin first-in-human single and multiple ascending dose (SAD/MAD) studies of PTC-2105 in Australia in late 2027, followed by a Phase 1b/2a study in participants aged 60 or older with sarcopenia in late 2028, subject to Investigational New Drug (IND) application submission and allowance.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     }
-    ],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "2be1f152e815",
@@ -2924,7 +3612,6 @@
      "published": "2026-12-23T15:45:33Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Chalet Hotels",
     "role": "Acquirer / buyer",
@@ -3054,7 +3741,8 @@
       "url": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "9f03ac341526",
@@ -3493,7 +4181,6 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -3660,7 +4347,8 @@
       "url": "https://ca.finance.yahoo.com/news/essilorluxottica-acquiring-look-vision-group-150641117.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "cdb868e5cfad",
@@ -3697,7 +4385,6 @@
      "published": "2026-12-24T06:15:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "NEC Software Solutions India",
     "role": "Acquirer / buyer",
@@ -3805,7 +4492,8 @@
       "url": "https://finance.yahoo.com/technology/articles/nec-software-solutions-india-completes-043300562.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "6f5fcefe489e",
@@ -5256,7 +5944,6 @@
      "published": "2026-12-22T23:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Edelweiss Rental Yield Plus Fund",
     "role": "Acquirer / buyer",
@@ -5397,7 +6084,8 @@
       "url": "https://realty.economictimes.indiatimes.com/news/commercial/edelweiss-alternatives-fund-acquires-tablespace-towers-in-bengaluru-for-700-crore/136969870"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3ed242c766b0",
@@ -10025,7 +10713,6 @@
      "published": "2026-12-22T11:04:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Trane Technologies",
     "role": "Acquirer / buyer",
@@ -10102,7 +10789,8 @@
       "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "6567e81684aa",
@@ -13916,7 +14604,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "4fbec4c643e6",
@@ -14209,7 +14897,6 @@
      "published": "2026-12-22T07:40:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Capital One",
     "role": "Acquirer / buyer",
@@ -14416,7 +15103,8 @@
       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "5f4f1edd8cf0",
@@ -14522,7 +15210,7 @@
     "details": [],
     "pages_read": []
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "7e0811934c6a",
@@ -16530,7 +17218,6 @@
      "published": "2026-12-22T04:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Inventus",
     "role": "Acquirer / buyer",
@@ -16657,7 +17344,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e7df75698ac9",
@@ -18474,7 +19162,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8bc9dc9525a5",
@@ -18707,7 +19395,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "be7e1d65dc2d",
@@ -18966,7 +19654,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "d4f0ed8c8016",
@@ -20255,7 +20943,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8a19aafe997e",
