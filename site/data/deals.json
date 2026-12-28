@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-27T21:16:37Z",
+ "generated_at": "2026-12-28T01:29:24Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
   "deals": 214,
-  "recent_deals": 97,
-  "archived_deals": 117,
-  "source_links": 544,
+  "recent_deals": 95,
+  "archived_deals": 119,
+  "source_links": 542,
   "outlets": 78,
   "official_deals": 82,
   "news_only_deals": 132,
-  "leads_checked": 966,
-  "relevance_filtered": 202,
-  "queries": 168
+  "leads_checked": 962,
+  "relevance_filtered": 193,
+  "queries": 165
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 496,
+   "items": 449,
    "detail": "42/42 queries"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 529,
+   "items": 533,
    "detail": "16/16 feeds"
   },
   {
@@ -37,26 +37,26 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 126,
+   "items": 125,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 202,
-   "detail": "966 leads fetched, 202 M&A-relevant with allowed sources"
+   "items": 193,
+   "detail": "962 leads fetched, 193 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 103,
-   "detail": "checked 105 single-source leads"
+   "items": 100,
+   "detail": "checked 102 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
    "items": 2,
-   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Bending Spoons: A Big Bet On Future Acquisitions)"
+   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
   }
  ],
  "deals": [
@@ -1353,7 +1353,6 @@
      "published": "2026-12-21T07:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Altria, Japan Tobacco",
     "role": "Acquirer / buyer",
@@ -1465,7 +1464,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-rivals-final-30bn-takeover-171831378.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "048b2cf9b208",
@@ -1766,7 +1766,6 @@
      "published": "2026-12-23T17:32:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cipher Pharma (CPH.TO)",
     "role": "Acquirer / buyer",
@@ -1901,12 +1900,13 @@
       "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -1927,7 +1927,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -3295,219 +3295,6 @@
    }
   },
   {
-   "id": "fd808b341345",
-   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Merger",
-   "date": "2026-12-24T06:00:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 2,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
-     "url": "https://finance.yahoo.com/healthcare/articles/tiziana-life-sciences-announces-acquisition-140000730.html",
-     "published": "2026-12-24T06:00:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
-     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
-     "published": "2026-12-23T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Space-Eyes",
-    "role": "Acquirer / buyer",
-    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "target": {
-    "name": "Agreement",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Aerospace & Defense"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Space-Eyes and Agreement have agreed to merge.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Shareholder approval",
-      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "details": [
-     {
-      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     },
-     {
-      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "6f5fcefe489e",
    "title": "Alpha Modus Plans To Acquire Majority Equity Stake In CycleX For $20 Mln, Stock Up In Pre-Market",
    "primary_url": "https://www.rttnews.com/3725454/alpha-modus-plans-to-acquire-majority-equity-stake-in-cyclex-for-20-mln-stock-up-in-pre-market.aspx",
@@ -3722,6 +3509,7 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -3871,8 +3659,7 @@
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "16e6748ae8fe",
@@ -3909,7 +3696,6 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -4052,7 +3838,8 @@
       "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "a165ad8ec7c7",
@@ -4091,7 +3878,6 @@
      "published": "2026-12-23T23:47:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Dynamite Blockchain Corp",
     "role": "Acquirer / buyer",
@@ -4280,7 +4066,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/dynamite-blockchain-corp-acquires-10-100050239.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "65301f586095",
@@ -6028,6 +5815,210 @@
    "archived": false
   },
   {
+   "id": "fd808b341345",
+   "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-23T16:00:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Dr Phillip L'Huillier, Chief Executive Officer, Scancell, commented: \"The SEC declaring our Form F-4 effective brings us closer to completing our merger agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Space-Eyes",
+    "role": "Acquirer / buyer",
+    "description": "S. geospatial intelligence and technology company delivering space-driven awareness for high-stakes environments through advanced analytics and multi-sensor integration. The company develops data-driven systems that prioritize accuracy, integrity, and operational usefulness to support decision-makers. Its work spans maritime operations, disaster monitoring, and defense and security missions. With continued investment in analytics, sensor fusion, and space-layer infrastructure, Space-Eyes is building intelligence systems designed for scale, reliability, and mission impact.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Agreement",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Space-Eyes and Agreement have agreed to merge.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "We currently anticipate completion following the Neuphoria stockholder vote, which will unlock access to U.S. investors and the broader U.S. life sciences sector, helping to support the delivery of our global registrational Phase 3 trial and our broader ambitions as a leader in discovery and development of active immunotherapies for cancers of unmet needs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "Scancell and Neuphoria currently anticipate that the merger will complete in February 2027, subject to Neuphoria stockholder approval and satisfaction or waiver of the remaining closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Special meeting of Neuphoria stockholders will be held on 26 January 2027 to vote on the approval and adoption of the merger agreement between Scancell and Neuphoria",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "The purchase agreement is expected to close upon Space-Eyes becoming a publicly-traded company following the proposed business combination with McKinley Acquisition Corporation",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Miami, Florida, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Space-Eyes, Inc. (\"Space-Eyes\"), a provider of next-generation geospatial intelligence and AI-enabled technologies for defense, security and enterprise operations worldwide, announced today that it has signed a definitive purchase agreement on December 14, 2026, to acquire 100% of KMS Solutions, LLC (\"KMS\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Under the terms of the previously signed option agreement, Space-Eyes has exercised its option to acquire KMS subject to the effectiveness of the related registration statement and the completion of its proposed business combination with McKinley Acquisition Corporation (Nasdaq: MKLY) (\"McKinley\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Upon completion of the merger, the combined company plans to operate under the name Scancell and will apply to have its American Depositary Shares traded on Nasdaq under the ticker symbol \"SCLT\", whilst maintaining the existing listing on AIM (ticker SCLP).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell (LSE:SCLP; www.scancell.co.uk) is a late-stage clinical biotechnology company developing targeted, off-the-shelf, active immunotherapies, generated by the ImmunoBody® and Moditope® platforms, designed to stimulate durable anti-tumour responses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Following the announcement from the AFFIRM-1 Phase 3 clinical trial on October 20, 2025, in which Neuphoria announced that the trial missed its primary and secondary endpoints, Neuphoria has halted development of BNC210 in social anxiety disorder and is conducting a strategic review.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "In addition, Neuphoria has a strategic partnership with two drugs in early-stage clinical trials for the treatment of cognitive deficits in Alzheimer's disease and other central nervous system conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Scancell and Neuphoria anticipate that the merger will complete shortly after the Neuphoria stockholder vote",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "A special meeting of Neuphoria's stockholders to consider and vote on, among other matters, the proposed merger will be held at 10:00 a.m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "KMS will continue to operate in the ordinary course of business until the acquisition closes, subject to the execution of other mutually satisfactory documentation with terms and conditions customary for acquisitions of this kind and the completion of Space-Eyes' planned business combination with McKinley.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "As previously announced the transaction was unanimously approved by the Board of Directors of each company, and Scancell previously received approval from Scancell shareholders of the resolutions required to effect the merger and the associated financing at the Scancell general meeting, held on 20 October 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Results from earlier trials may not be predictive of later-stage trial results, and regulatory designations do not guarantee approval or an accelerated development or review timeline.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "text": "Both companies have already successfully teamed up for selection to receive a Participant Basic Agreement to be included as a participant within the Next Generation Undersea Security Initiative (NG-USI) consortium.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "The proposed transaction was unanimously approved by the boards of directors of both Space-Eyes and McKinley and is expected to close in the first half of 2027, subject to customary closing conditions, including regulatory and shareholder approval.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     },
+     {
+      "text": "Upon closing, the combined company will be named Space-Eyes, Inc., and its common stock is expected to be listed on The Nasdaq Stock Market LLC (\"Nasdaq\") and trade under the ticker symbol \"CUAS,\" subject to approval by Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1191070/000110465926139648/tm2632441d1_425.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-eyes-signs-definitive-purchase-210100308.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "621bb7657aad",
    "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
    "primary_url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
@@ -6639,6 +6630,7 @@
      "published": "2026-12-22T10:53:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "PharmaCorp",
     "role": "Acquirer / buyer",
@@ -6825,8 +6817,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/elcora-advanced-materials-corp-tsx-223012812.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "9c08e86dcf8e",
@@ -9525,6 +9516,7 @@
      "published": "2026-12-23T05:30:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Earn unlimited cash back on all your",
     "role": "Acquirer / buyer",
@@ -9702,223 +9694,6 @@
      {
       "source": "CNBC",
       "url": "https://www.cnbc.com/select/bank-of-america-unlimited-cash-rewards-credit-card-review/"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
-   "id": "d265c66d87ee",
-   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-   "primary_source": "SEC EDGAR",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-23T03:35:00Z",
-   "first_seen": "2026-12-21T00:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 3,
-   "has_sec": true,
-   "figures": [
-    "$6.75 Billion"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-     "published": "2026-12-21T00:00:00Z"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "domain": "wsj.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
-     "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87",
-     "published": "2026-12-21T05:05:00Z"
-    },
-    {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Wells Fargo Sticks to Its Buy Rating for Trane Technologies (TT)",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT/pressreleases/9409353/wells-fargo-sticks-to-its-buy-rating-for-trane-technologies-tt/",
-     "published": "2026-12-23T03:35:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
-     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
-     "published": "2026-12-22T11:04:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Trane Technologies",
-    "role": "Acquirer / buyer",
-    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "target": {
-    "name": "Baltimore Aircoil Company",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Technology"
-    ]
-   },
-   "countries": [
-    "United States",
-    "Ireland"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing",
-    "Technology"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
-     "price": "Figures quoted in the sources: $6.75 Billion.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-    "overview_source": "SEC EDGAR",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Purchase price",
-      "value": "$6.75 billion",
-      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "second quarter of 2027",
-      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Financing details in quote",
-      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Employees mentioned",
-      "value": "3,500 employees",
-      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     },
-     {
-      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
      }
     ]
    }
@@ -12069,7 +11844,6 @@
      "published": "2026-12-22T13:04:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Capital One",
     "role": "Acquirer / buyer",
@@ -12276,7 +12050,8 @@
       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "63757ad87657",
@@ -12733,6 +12508,213 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "d265c66d87ee",
+   "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T11:51:00Z",
+   "first_seen": "2026-12-21T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$6.75 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Trane Technologies to Acquire Baltimore Aircoil for $6.75 Billion",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TT/pressreleases/9400527/trane-technologies-to-acquire-baltimore-aircoil-for-675-billion/",
+     "published": "2026-12-22T11:51:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Trane Technologies: New Points Of Datacenter Exposure After Acquisition",
+     "url": "https://seekingalpha.com/article/4979764-trane-technologies-a-big-datacenter-deal",
+     "published": "2026-12-22T11:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Trane Technologies",
+    "role": "Acquirer / buyer",
+    "description": "Trane Technologies plc is an American company domiciled in Ireland focused on heating, ventilation, and air conditioning (HVAC) and refrigeration systems. The company traces its corporate history back more than 150 years and was created after a series of mergers and spin-offs.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Baltimore Aircoil Company",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States",
+    "Ireland"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company.",
+     "price": "Figures quoted in the sources: $6.75 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$6.75 billion",
+      "quote": "SWORDS, Ireland ─ December 21, 2026 ─ Trane Technologies (NYSE: TT), a global climate innovator, announced today that it has entered into a definitive agreement with Amsted Industries to acquire Baltimore Aircoil Company, Inc. (BAC), a global leader in heat rejection technology and products with one of the industry's broadest portfolios, for $6.75 billion, or $6.23 billion net of tax benefits (net purchase price).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "second quarter of 2027",
+      "quote": "The transaction is expected to close late in the second quarter of 2027, subject to customary closing conditions and regulatory approvals.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The transaction will be funded through a combination of cash on hand and debt financing, retaining capital allocation optionality.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Morgan Stanley & Co. LLC served as the exclusive financial advisor and Latham & Watkins LLP served as legal advisor to Trane Technologies in this transaction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "3,500 employees",
+      "quote": "The acquisition includes BAC's global operations and its highly skilled team of more than 3,500 employees.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The net purchase price represents 16.3x fiscal year 2027 estimated adjusted EBITDA*.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "The acquisition is expected to be accretive to adjusted earnings per share** in the first full year post acquisition.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Adds BAC's industry-leading heat rejection technology to Trane Technologies' mechanical cooling and system controls solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Enhances ability to support growing demand for smart, hybrid thermal management solutions",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Expands end-to-end capabilities across core commercial and industrial verticals and mission-critical data centers",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Strategic acquisition adds business with attractive growth and margins, expected to be accretive to adjusted EPS** in the first full year post acquisition",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "These forward-looking statements are based on our current expectations and are subject to risks and uncertainties, which may cause actual results to differ materially from our current expectations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "BAC's broad portfolio spans packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Through our strategic brands Trane® and Thermo King®, and our environmentally responsible portfolio of products and services, we bring efficient and sustainable climate solutions to buildings, homes, and transportation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Operating under the Amsted Industries umbrella since 1962, today we meet the growing needs of a global market with dozens of facilities across multiple countries on six continents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     },
+     {
+      "text": "Amsted is employee-owned (ESOP), allowing its employees to share directly in the success of the company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+     }
+    ]
+   }
   },
   {
    "id": "1c1c70ebcd6d",
@@ -16032,8 +16014,8 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
-   "primary_source": "The Globe and Mail",
+   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+   "primary_source": "Business Insider",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
@@ -16055,12 +16037,12 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/IVS-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
@@ -17127,7 +17109,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "4a8bccd63a9e",
@@ -18697,7 +18679,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8911e1497436",
