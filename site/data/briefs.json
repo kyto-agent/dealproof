@@ -34591,6 +34591,993 @@
     ]
    },
    "_v": 13
+  },
+  "9326886c4e1b": {
+   "acquirer": {
+    "name": "Proofpoint",
+    "role": "Acquirer / buyer",
+    "description": "Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing how people, data and AI agents connect across email, cloud and collaboration tools. Proofpoint is a trusted partner to over 80 of the Fortune 100, over 14,000 large enterprises, and millions of smaller organizations in stopping threats, preventing data loss, and building resilience across people and AI workflows. Proofpoint's collaboration, data, and AI security platform helps organizations of all sizes protect their people, defend their data, and adopt AI securely and confidently. Learn more at www.proofpoint.com. Connect with Proofpo…",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Varonis",
+    "role": "Target / seller",
+    "description": "Varonis Systems, Inc. is a software company based in Miami, Florida.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Varonis_Systems",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Proofpoint has completed its acquisition of Varonis.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$6.3 billion",
+      "quote": "Dubai, United Arab Emirates - Proofpoint, Inc. (\"Proofpoint\"), a global leader in human and agent cybersecurity, announced that it has completed its acquisition of Varonis Systems, Inc. (\"Varonis\"), a data and AI security leader, in an all-cash transaction valued at approximately $6.3 billion.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Dubai, United Arab Emirates - Proofpoint, Inc. (\"Proofpoint\"), a global leader in human and agent cybersecurity, announced that it has completed its acquisition of Varonis Systems, Inc. (\"Varonis\"), a data and AI security leader, in an all-cash transaction valued at approximately $6.3 billion.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Goldman Sachs & Co. LLC served as exclusive financial advisor and Paul Hastings LLP served as legal counsel to Varonis.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "REAL ESTATE Driven | Forbes Global Properties supports Stake's first tokenized property transaction as digital ownership reshapes Dubai real estate investment",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827"
+     },
+     {
+      "text": "MIAMI and SUNNYVALE, Calif., Dec. 28, 2026 (GLOBE NEWSWIRE) -- Proofpoint, Inc. (\"Proofpoint\"), a global leader in human and agent cybersecurity, today announced that it has completed its acquisition of Varonis Systems, Inc. (\"Varonis\"), a data and AI security leader, in an all-cash transaction valued at approximately $6.3 billion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/proofpoint-completes-acquisition-varonis-141600587.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "As one platform, Proofpoint will help organizations understand what data they have, control what people and AI agents can access, and protect data as it moves across cloud, collaboration and AI workflows.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827"
+     },
+     {
+      "text": "Proofpoint now brings these complementary capabilities together at global scale, serving more than 16,000 enterprises and millions of organizations worldwide.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827"
+     },
+     {
+      "text": "The company will begin integrating the two businesses, aligning go-to-market efforts and accelerating delivery of the combined platform to customers.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827"
+     },
+     {
+      "text": "With Varonis now part of Proofpoint, we can connect intelligence about data and access with deep knowledge about behavior and intent, helping customers secure data across its full lifecycle.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "We have continued to deliver double-digit year-over-year growth and with approximately $3.5 billion in ARR, Proofpoint is now the third-largest pure-play cybersecurity software company globally, giving us the scale and solutions to serve more customers around the world.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/proofpoint-completes-acquisition-varonis-141600587.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "e845e52b49c3": {
+   "acquirer": {
+    "name": "Surf Air Mobility",
+    "role": "Acquirer / buyer",
+    "description": "Surf Air Mobility is a Los Angeles-based air mobility platform.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Tuvoli In",
+    "role": "Target / seller",
+    "description": "Tuvoli provides integrated software products for charter operators and brokers to quote trips, check out, and submit payments.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Surf Air Mobility has agreed to acquire Tuvoli In.",
+     "price": "Figures quoted in the sources: $30.7 M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Aviation technology company Surf Air Mobility Inc. (SRFM) announced on Tuesday that it has signed a binding agreement to acquire private aviation commerce and payments platform Tuvoli Holdings in a cash-and-stock transaction valued at up to approximately $30.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$30.7 million",
+      "quote": "Aviation technology company Surf Air Mobility Inc. (SRFM) announced on Tuesday that it has signed a binding agreement to acquire private aviation commerce and payments platform Tuvoli Holdings in a cash-and-stock transaction valued at up to approximately $30.7 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "35%",
+      "quote": "Based on unaudited information provided by Tuvoli management, Tuvoli expects 2026 revenue of approximately $9.3 million, up approximately 35% over 2025.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash and stock",
+      "quote": "Aviation technology company Surf Air Mobility Inc. (SRFM) announced on Tuesday that it has signed a binding agreement to acquire private aviation commerce and payments platform Tuvoli Holdings in a cash-and-stock transaction valued at up to approximately $30.7 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The acquisition is expected to close in the first quarter of 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction is expected to close in the first quarter of 2027, subject to customary closing conditions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Earn-out",
+      "value": "Earn-out terms included",
+      "quote": "Surf Air Mobility will acquire Tuvoli for up to approximately $30.7 million in cash, stock, and earn-out payments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$9.3 million",
+      "quote": "Based on unaudited information provided by Tuvoli management, the company expects revenue of approximately $9.3 million in 2026, an increase of about 35% from 2025.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "280 customers",
+      "quote": "Tuvoli currently serves more than 280 customers and has facilitated over $4 billion in gross platform volume since its inception, the company said.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "LOS ANGELES, December 29, 2026--(BUSINESS WIRE)--Surf Air Mobility Inc. (NYSE: SRFM) (\"Surf Air Mobility\") today announced that it has entered a binding agreement to acquire Tuvoli Holdings LLC (\"Tuvoli\"), an established private aviation commerce and payments platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     },
+     {
+      "text": "Under the terms of the agreement, Surf Air Mobility will acquire Tuvoli in a cash and stock transaction valued at up to approximately $30.7 million, including shares of Surf Air Mobility common stock (before its previously announced reverse stock split) representing approximately 9.99% of its outstanding shares.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Surf Air Mobility said the deal will expand the financial technology capabilities of its artificial intelligence-enabled SurfOS platform, powered by Palantir Technologies Inc. (PLTR), while adding transaction-based revenue opportunities and an established customer network.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Acquisition of Tuvoli will introduce a new financial technology solution that establishes a transaction-based revenue stream embedded within the SurfOS ecosystem, in addition to the ability to distribute additional SurfOS products across an industry-leading installed base.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     },
+     {
+      "text": "Tuvoli brings an established network of more than 280 customers, including more than 110 operators and brokers that transact through the platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     },
+     {
+      "text": "Tuvoli's commerce platform has facilitated more than $4 billion in gross platform volume since inception through its financial technology solutions demonstrating its established presence in private aviation commerce.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The transaction includes shares of Surf Air Mobility common stock representing approximately 9.99% of its outstanding shares before its previously announced reverse stock split.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Surf Air Mobility said it expects total SurfOS software revenue, including Tuvoli, to exceed $25 million in 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Shares of Surf Air Mobility rose 8.28% to $0.4081 in premarket trading after ending Monday's session down 31.74%.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Surf Air Mobility expects the SurfOS software business to generate more than $25 million for the full year 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     },
+     {
+      "text": "Surf Air Mobility expects total SurfOS software revenue to exceed $25 million in 2027, including Tuvoli.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     },
+     {
+      "text": "Surf Air Mobility currently operates one of the largest commuter airlines in the United States by scheduled departures and provides private charter services.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "61e9993fdf89": {
+   "acquirer": {
+    "name": "Hall Lidar and Velodyne Space",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "80",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Hall Lidar and Velodyne Space has agreed to acquire 80.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Hall Lidar and Velodyne Space, high-tech sister companies founded by David Hall, inventor of real-time 3D lidar and a pioneer of autonomous...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The expansion is expected to create hundreds of jobs in Montana as operations grow, with employment opportunities for engineers, fabricators, engineering technicians, machinists, manufacturing personnel, facilities staff, administrative professionals and other skilled workers.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     },
+     {
+      "text": "The acquisition comes at a time of growing national interest in Montana as a destination for aerospace innovation and defense testing.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     },
+     {
+      "text": "Hall's long-term vision is to enable the transportation of materials into orbit at a scale that makes the construction of large space stations and orbital infrastructure possible.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     },
+     {
+      "text": "Hall's approach to innovation has consistently centered on recognizing emerging markets and developing original solutions to unmet needs, with a proven track record that spans decades and across multiple industry sectors.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "New facility in Manhattan, Montana, will support advanced drone defense and next-generation space launch technologies, with operations beginning in the first quarter of 2027.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     },
+     {
+      "text": "MANHATTAN, Mont., Dec. 29, 2026 /PRNewswire/ -- Hall Lidar and Velodyne Space, high-tech sister companies founded by David Hall, inventor of real-time 3D lidar and a pioneer of autonomous vehicle technology, today announced the acquisition of an 80,000-square-foot facility in Manhattan, Montana, near Bozeman.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     },
+     {
+      "text": "The Montana facility will also house the development, construction and testing of Velodyne Space's next-generation electromagnetic launch system, advancing its objective of achieving Single-Stage-to-Orbit (SSTO) through Magnetic-Electric Launch (MEL) technology.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/hall-lidar-velodyne-space-acquire-163000019.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "9ea420a4e176": {
+   "acquirer": {
+    "name": "Forafric Global",
+    "role": "Acquirer / buyer",
+    "description": "Forafric Global PLC is an industrial group primarily focused on defense, with additional activities in food security and selected opportunities under consideration in energy.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "target": {
+    "name": "Al Nasr",
+    "role": "Target / seller",
+    "description": "Its indirect wholly owned subsidiary, AL NASR Industries & Systems, holds interests in Moroccan defense manufacturing companies licensed under Law No. 10-20 and develops industrial partnerships with international defense companies; the group controls MDS in West Africa and holds a 28% interest in Forafric Maroc.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Morocco",
+    "sectors": [
+     "Industrials & Manufacturing"
+    ]
+   },
+   "countries": [
+    "Morocco"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Forafric Global has completed its acquisition of Al Nasr.",
+     "price": "Figures quoted in the sources: $8.9 Million. Stake covered: 28% interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "GIBRALTAR, December 28, 2026--Forafric Global PLC (Nasdaq: AFRI) today announced that it has completed its previously announced acquisition of AL NASR Industries & Systems (\"AL NASR\"). AL NASR becomes the Group's defense industrial platform in Morocco.",
+    "overview_source": "Yahoo Finance",
+    "stake": "28% interest",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$8.9 Million",
+      "quote": "Forafric Global completed its acquisition of all outstanding shares of Aliscorp Holdings on Dec. 28, 2026, giving it indirect ownership of AL NASR Industries & Systems, from 1823 Holdings for $8.9 million paid entirely in newly issued ordinary shares.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Forafric Global completed its acquisition of all outstanding shares of Aliscorp Holdings on Dec. 28, 2026, giving it indirect ownership of AL NASR Industries & Systems, from 1823 Holdings for $8.9 million paid entirely in newly issued ordinary shares.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "text": "Forafric Global PLC is an industrial group primarily focused on defense, with additional activities in food security and selected opportunities under consideration in energy.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "text": "Forafric Global PLC (Nasdaq: AFRI) is an industrial group primarily focused on defense, with additional activities in food security and selected opportunities under consideration in energy.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The transaction made AL NASR Forafric Global's Moroccan defense industrial platform; AL NASR holds minority interests in two companies developing facilities for armored-vehicle turrets, remotely operated weapon stations and medium- and large-caliber ammunition.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "text": "The integration of AL NASR marks the first step in implementing Forafric Global's defense strategy.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     },
+     {
+      "text": "AL NASR becomes the Group's defense industrial platform in Morocco.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     },
+     {
+      "text": "The acquisition of AL NASR marks a defining moment in Forafric Global's strategic transformation, positioning the defense industry as the Group's primary growth driver.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "AL NASR also established a joint holding company with Elbit Systems and signed proposed joint-venture arrangements with Israel Aerospace Industries and Rafael, which remained subject to definitive agreements, approvals and implementation decisions.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "text": "The transaction was a related-party transaction because the seller and Forafric Global's majority shareholder share the same ultimate beneficial owner.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "text": "Through its Moroccan industrial platform, Forafric Global aims to build a portfolio of high-value defense and technology businesses, supported by targeted investments and international partnerships, with a clear focus on long-term growth and sustainable shareholder value creation,\" said Khalid Assari, Chairman of Forafric Global.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     },
+     {
+      "text": "They are subject to a number of known and unknown risks, uncertainties and other factors, many of which are beyond the Company's control, that could cause actual results, performance or achievements to differ materially from those expressed or implied by such statements.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "The company issued 815,766 shares at $10.91 each, increasing shares outstanding from 26,963,815 to 27,779,581 and causing 2.94% relative dilution for shareholders not receiving new shares.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "text": "Its indirect wholly owned subsidiary, AL NASR Industries & Systems, holds interests in Moroccan defense manufacturing companies licensed under Law No. 10-20 and develops industrial partnerships with international defense companies; the group controls MDS in West Africa and holds a 28% interest in Forafric Maroc.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "text": "GIBRALTAR, December 28, 2026--(BUSINESS WIRE)--Forafric Global PLC (Nasdaq: AFRI) today announced that it has completed its previously announced acquisition of AL NASR Industries & Systems (\"AL NASR\").",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     },
+     {
+      "text": "AL NASR holds minority interests in two Moroccan companies licensed under Law No. 10-20, each of which is developing an industrial facility.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     },
+     {
+      "text": "AL NASR entered into an agreement with Rafael Advanced Defense Systems to establish a separate joint venture in Morocco.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     },
+     {
+      "text": "In food security, Forafric Global controls MDS in West Africa and holds a 28% interest in Forafric Maroc.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AFRI/pressreleases/9464382/forafric-global-completes-89-million-al-nasr-acquisition/"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "dd4a97cc52aa": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Corp",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Corp is the company at the centre of this merger.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval (step cleared)",
+      "quote": "Any proposed Qualifying Transaction must be approved by the Exchange and, in the case of a Non-Arm's Length Qualifying Transaction, must also receive majority approval of the minority shareholders.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/woodbridge-ventures-ii-inc-announces-181800829.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "NOW, THEREFORE, in consideration of the mutual covenants contained herein and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties hereby agree as follows:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "WHEREAS, the Parties entered into that certain Agreement and Plan of Merger, dated as of April 17, 2026 (as may be amended from time to time, the \"Original Agreement\"), which, among other things, provides for a business combination transaction involving the Parties; and",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     },
+     {
+      "text": "WHEREAS, the Parties desire to amend certain terms of the Original Agreement as set forth below;",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     },
+     {
+      "text": "WHEREAS, Section 10.10 of the Original Agreement provides that the Original Agreement may be amended by written agreement executed and delivered by the Parties;",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     },
+     {
+      "text": "Amendment to Section 9.1(c) of the Original Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     },
+     {
+      "text": "Section 9.1(c) of the Original Agreement is hereby amended to add the following additional definition:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     },
+     {
+      "text": "Capitalized terms not defined herein shall have the meaning ascribed to them in the Original Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/cmca_ex21.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/woodbridge-ventures-ii-inc-announces-181800829.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "ae91985c8c21": {
+   "acquirer": {
+    "name": "Johnson & Johnson",
+    "role": "Acquirer / buyer",
+    "description": "Johnson & Johnson completed its previously announced acquisition of Ollin Biosciences, which specializes in serious eye disease therapies.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Ollin",
+    "role": "Target / seller",
+    "description": "Ollin, a clinical-stage biopharmaceutical company, specializes in innovations in therapies for serious eye diseases.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Johnson & Johnson has completed its acquisition of Ollin.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Johnson & Johnson completed its previously announced acquisition of Ollin Biosciences, which specializes in serious eye disease therapies.",
+    "overview_source": "Contract Pharma",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$0.90 per share",
+      "quote": "As previously disclosed in the Current Report on Form 8-K furnished to the SEC on December 1, 2026, this transaction is expected to reduce the Company's adjusted operational earnings per share (Adjusted Operational EPS) and adjusted earnings per share (Adjusted EPS) by approximately $0.90 in 2026 and $0.07 in 2027.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The most directly comparable GAAP measure to adjusted operational earnings per share and adjusted earnings per share is earnings per share, or EPS.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Ollin, a clinical-stage biopharmaceutical company, specializes in innovations in therapies for serious eye diseases.",
+      "source": "Contract Pharma",
+      "url": "https://www.contractpharma.com/breaking-news/johnson-johnson-completes-ollin-acquisition/"
+     },
+     {
+      "text": "As reported in November, the acquisition came at a $2.2 million upfront price, plus additional potential milestone payments.",
+      "source": "Contract Pharma",
+      "url": "https://www.contractpharma.com/breaking-news/johnson-johnson-completes-ollin-acquisition/"
+     },
+     {
+      "text": "Johnson & Johnson did not provide further specific details about future payments outside of being for regulatory and commercial milestones.",
+      "source": "Contract Pharma",
+      "url": "https://www.contractpharma.com/breaking-news/johnson-johnson-completes-ollin-acquisition/"
+     },
+     {
+      "text": "Acquisition brings OLN324, an investigational Phase 3 bispecific fusion protein with best-in-class potential for retinal vascular diseases, into the Company's pipeline",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The deal closed with a $2.2 million upfront payment.",
+      "source": "Contract Pharma",
+      "url": "https://www.contractpharma.com/breaking-news/johnson-johnson-completes-ollin-acquisition/"
+     },
+     {
+      "text": "Johnson & Johnson completed its previously announced acquisition of Ollin Biosciences.",
+      "source": "Contract Pharma",
+      "url": "https://www.contractpharma.com/breaking-news/johnson-johnson-completes-ollin-acquisition/"
+     },
+     {
+      "text": "NEW BRUNSWICK, N.J.--(BUSINESS WIRE)--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with potential for additional regulatory and commercial milestone payments.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Contract Pharma",
+      "url": "https://www.contractpharma.com/breaking-news/johnson-johnson-completes-ollin-acquisition/"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "b15b67289368": {
+   "acquirer": {
+    "name": "Gland Pharma",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "JTW Therapeutics",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Gland Pharma has agreed to acquire JTW Therapeutics.",
+     "price": "Figures quoted in the sources: $2 mn. Stake covered: 19.9% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+    "overview_source": "The Economic Times",
+    "stake": "19.9% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2 mn",
+      "quote": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "January 31, 2027",
+      "quote": "The cash transaction, routed through wholly owned subsidiary Gland Pharma International Pte Ltd, is expected to be completed on or before January 31, 2027, subject to applicable closing conditions.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "A representative image.Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "Subject to milestone completion, the company will invest up to $8 million in two more tranches, raising its total equity stake in the Singapore firm to 49.91%",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     },
+     {
+      "text": "Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Subject to the completion of milestones, the company would make further investments of up to $8 million in another two tranches, taking its total paid-up equity shareholding in the Singapore-incorporated firm to 49.91 per cent, Gland Pharma said in a regulatory filing.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "JTW Therapeutics, incorporated on April 2, 2026, is focused on identifying and developing differentiated innovative medicines from China and other markets for commercialisation in India and emerging markets.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "The investment complements Gland Pharma's business development and in-licensing initiatives, supporting its expansion in India beyond generic injectables, and gives it preferential access to potential manufacturing and commercialisation opportunities in India, the filing said.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "2a935eba1d57": {
+   "acquirer": {
+    "name": "SBC Medical",
+    "role": "Acquirer / buyer",
+    "description": "Sakura Vision provides management support to Keishokai Medical Corporation, which operates four Sakura Eye Clinic locations in western Tokyo.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Sakura Vision",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Japan"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "SBC Medical has completed its acquisition of Sakura Vision.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Expands support in non-aesthetic medical fields and advances longevity strategy through ophthalmology",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     },
+     {
+      "text": "SBC Medical has expanded its management support beyond aesthetic healthcare into non-aesthetic medical fields, including orthopedics, fertility treatment, dentistry and ophthalmology.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     },
+     {
+      "text": "Adding management support for the four Sakura Eye Clinic locations further strengthens the Company's support in non-aesthetic fields.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     },
+     {
+      "text": "Good vision underpins daily life and independence as people age, and SBC Medical sees ophthalmology as a natural extension of its longevity strategy, which aims to help people live healthier lives for longer.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Company cautions readers not to place undue reliance upon any forward-looking statements, which are current only as of the date of this release and are subject to various risks, uncertainties, assumptions, or changes in circumstances that are difficult to predict or quantify.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Sakura Vision provides management support to Keishokai Medical Corporation, which operates four Sakura Eye Clinic locations in western Tokyo.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     },
+     {
+      "text": "The Company manages a diverse portfolio of clinic brands and is actively expanding its global presence, particularly in the United States and Asia, through both direct operations and medical tourism initiatives.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261228774104/en/SBC-Medical-Completes-Acquisition-of-Sakura-Vision-Management-Support-Provider-to-Sakura-Eye-Clinic"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
