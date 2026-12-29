@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-28T19:50:11Z",
+ "generated_at": "2026-12-29T02:48:42Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
   "deals": 221,
-  "recent_deals": 76,
-  "archived_deals": 145,
-  "source_links": 557,
-  "outlets": 79,
+  "recent_deals": 73,
+  "archived_deals": 148,
+  "source_links": 560,
+  "outlets": 80,
   "official_deals": 82,
   "news_only_deals": 139,
-  "leads_checked": 955,
-  "relevance_filtered": 159,
-  "queries": 153
+  "leads_checked": 991,
+  "relevance_filtered": 184,
+  "queries": 164
  },
  "health": [
   {
@@ -31,32 +31,32 @@
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 537,
+   "items": 486,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 92,
+   "items": 120,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 159,
-   "detail": "955 leads fetched, 159 M&A-relevant with allowed sources"
+   "items": 184,
+   "detail": "991 leads fetched, 184 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 88,
-   "detail": "checked 91 single-source leads"
+   "items": 99,
+   "detail": "checked 102 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 2,
-   "detail": "dropped 2 deal(s) missing a named acquirer or target (e.g. Tobacco group Imperial Brands 'minded to recommend' fifth takeover off)"
+   "items": 5,
+   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. UMB Financial's $500M acquisition of El Dorado Savings Bank clears reg)"
   }
  ],
  "deals": [
@@ -67,11 +67,11 @@
    "primary_source": "Yahoo Finance",
    "status": "completed",
    "kind": "Acquisition",
-   "date": "2026-12-28T10:30:00Z",
-   "first_seen": "2026-12-28T00:00:00Z",
+   "date": "2026-12-28T13:01:00Z",
+   "first_seen": "2026-12-27T16:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 3,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -93,6 +93,24 @@
      "title": "MIMEDX Completes Acquisition of Sanara MedTech",
      "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html",
      "published": "2026-12-28T10:30:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety",
+     "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety",
+     "published": "2026-12-28T13:01:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+     "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech",
+     "published": "2026-12-27T16:00:00Z"
     }
    ],
    "archived": false,
@@ -209,6 +227,179 @@
      {
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c2aa1919ee9c",
+   "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-completes-acquisition-ollin-130000312.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-28T11:46:00Z",
+   "first_seen": "2026-12-28T05:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "$2.2 B"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Johnson & Johnson Acquires Ollin Biosciences For $2.2 Bln To Expand Ophthalmology Portfolio",
+     "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx",
+     "published": "2026-12-28T05:56:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+     "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-completes-acquisition-ollin-130000312.html",
+     "published": "2026-12-28T05:00:00Z"
+    },
+    {
+     "name": "Contract Pharma",
+     "domain": "contractpharma.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Johnson & Johnson Completes Ollin Acquisition",
+     "url": "https://www.contractpharma.com/breaking-news/johnson-johnson-completes-ollin-acquisition/",
+     "published": "2026-12-28T11:46:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+     "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+     "published": "2026-12-28T06:28:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Johnson & Johnson",
+    "role": "Acquirer / buyer",
+    "description": "Johnson & Johnson (J&J) is an American multinational pharmaceutical, biotechnology, and medical technologies corporation headquartered in New Brunswick, New Jersey. The company is ranked No.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Johnson_%26_Johnson",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Ollin Biosciences Strengthening Ophthalmology Pipeline",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Johnson & Johnson has completed its acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline.",
+     "price": "Figures quoted in the sources: $2.2 B.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Johnson & Johnson (JNJ) on Monday announced the completion of its acquisition of Ollin Biosciences, Inc., a privately held clinical-stage biopharmaceutical company developing treatments for serious eye diseases.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2.2 B",
+      "quote": "NEW BRUNSWICK, N.J.--(BUSINESS WIRE)--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with potential for additional regulatory and commercial milestone payments.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.90 per share",
+      "quote": "As previously disclosed in the Current Report on Form 8-K furnished to the SEC on December 1, 2026, this transaction is expected to reduce the Company's adjusted operational earnings per share (Adjusted Operational EPS) and adjusted earnings per share (Adjusted EPS) by approximately $0.90 in 2026 and $0.07 in 2027.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The most directly comparable GAAP measure to adjusted operational earnings per share and adjusted earnings per share is earnings per share, or EPS.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "The company expects the acquisition to reduce its adjusted operational earnings per share and adjusted earnings per share by approximately $0.90 in 2026 and $0.07 in 2027, as previously disclosed.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Acquisition brings OLN324, an investigational Phase 3 bispecific fusion protein with best-in-class potential for retinal vascular diseases, into the Company's pipeline",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "Combines Ollin's innovative science with global capabilities of Johnson & Johnson to pursue meaningful advances in ophthalmology",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "NEW BRUNSWICK, N.J.--(BUSINESS WIRE)--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with potential for additional regulatory and commercial milestone payments.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "The addition of OLN324 strengthens our ability to pursue meaningful advances in the treatment of some of today's most devastating retinal vascular diseases,\" said Kip Connor, Vice President, Ophthalmology Disease Area Stronghold Leader, Johnson & Johnson.",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "GSK buys Clement for up to $1.4B to bolster respiratory pipeline",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "text": "The acquisition was completed for an upfront payment of $2.2 billion, with additional regulatory and commercial milestone payments potentially payable.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
      }
     ]
    }
@@ -456,7 +647,7 @@
    "first_seen": "2026-12-27T23:16:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$240 million"
@@ -480,6 +671,15 @@
      "title": "Prysmian To Acquire TKH Group's Optical Fiber Business For EUR225 Mln",
      "url": "https://www.rttnews.com/3725577/prysmian-to-acquire-tkh-group-s-optical-fiber-business-for-eur225-mln.aspx",
      "published": "2026-12-27T23:16:00Z"
+    },
+    {
+     "name": "Telecompaper",
+     "domain": "telecompaper.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Prysmian to buy TKF Telecom for EUR 225 million to expand optical cable production",
+     "url": "https://www.telecompaper.com/news/prysmian-to-buy-tkf-telecom-for-eur-225-million-to-expand-optical-cable-production--1593009",
+     "published": "2026-12-28T08:09:00Z"
     }
    ],
    "archived": false,
@@ -592,17 +792,16 @@
    "primary_source": "SEC EDGAR",
    "status": "announced",
    "kind": "Acquisition",
-   "date": "2026-12-28T06:37:00Z",
+   "date": "2026-12-28T05:30:00Z",
    "first_seen": "2026-12-28T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 3,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
-    "US$96 MILLION",
-    "$96 M"
+    "US$96 MILLION"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "SEC EDGAR",
@@ -614,15 +813,6 @@
      "published": "2026-12-28T00:00:00Z"
     },
     {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "FangDD To Acquire Online Consumer Platform For $96 Mln To Expand Digital Business",
-     "url": "https://www.rttnews.com/3725697/fangdd-to-acquire-online-consumer-platform-for-96-mln-to-expand-digital-business.aspx",
-     "published": "2026-12-28T06:37:00Z"
-    },
-    {
      "name": "Yahoo Finance",
      "domain": "finance.yahoo.com",
      "tier": "news",
@@ -630,15 +820,6 @@
      "title": "FangDD Announces US$96 Million Acquisition Agreement to Deepen Synergies Between Its Online Platform and Real Estate Transaction Business",
      "url": "https://finance.yahoo.com/real-estate/articles/fangdd-announces-us-96-million-133000660.html",
      "published": "2026-12-28T05:30:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "FangDD agrees to acquire online consumer platform for $96M",
-     "url": "https://seekingalpha.com/news/4686869-fangdd-agrees-to-acquire-online-consumer-platform-for-96m",
-     "published": "2026-12-28T06:20:00Z"
     }
    ],
    "archived": false,
@@ -782,161 +963,6 @@
    }
   },
   {
-   "id": "c2aa1919ee9c",
-   "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
-   "primary_url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
-   "primary_source": "BioSpace",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-28T06:28:00Z",
-   "first_seen": "2026-12-28T05:56:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$2.2 B"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Johnson & Johnson Acquires Ollin Biosciences For $2.2 Bln To Expand Ophthalmology Portfolio",
-     "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx",
-     "published": "2026-12-28T05:56:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
-     "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
-     "published": "2026-12-28T06:28:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Johnson & Johnson",
-    "role": "Acquirer / buyer",
-    "description": "Johnson & Johnson (J&J) is an American multinational pharmaceutical, biotechnology, and medical technologies corporation headquartered in New Brunswick, New Jersey. The company is ranked No.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Johnson_%26_Johnson",
-    "country": "United States",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "Ollin Biosciences Strengthening Ophthalmology Pipeline",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Johnson & Johnson has completed its acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline.",
-     "price": "Figures quoted in the sources: $2.2 B.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Johnson & Johnson (JNJ) on Monday announced the completion of its acquisition of Ollin Biosciences, Inc., a privately held clinical-stage biopharmaceutical company developing treatments for serious eye diseases.",
-    "overview_source": "RTTNews",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$2.2 B",
-      "quote": "NEW BRUNSWICK, N.J.--(BUSINESS WIRE)--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with potential for additional regulatory and commercial milestone payments.",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$0.90 per share",
-      "quote": "As previously disclosed in the Current Report on Form 8-K furnished to the SEC on December 1, 2026, this transaction is expected to reduce the Company's adjusted operational earnings per share (Adjusted Operational EPS) and adjusted earnings per share (Adjusted EPS) by approximately $0.90 in 2026 and $0.07 in 2027.",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "The most directly comparable GAAP measure to adjusted operational earnings per share and adjusted earnings per share is earnings per share, or EPS.",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
-     },
-     {
-      "text": "The company expects the acquisition to reduce its adjusted operational earnings per share and adjusted earnings per share by approximately $0.90 in 2026 and $0.07 in 2027, as previously disclosed.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Acquisition brings OLN324, an investigational Phase 3 bispecific fusion protein with best-in-class potential for retinal vascular diseases, into the Company's pipeline",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
-     },
-     {
-      "text": "Combines Ollin's innovative science with global capabilities of Johnson & Johnson to pursue meaningful advances in ophthalmology",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
-     },
-     {
-      "text": "NEW BRUNSWICK, N.J.--(BUSINESS WIRE)--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with potential for additional regulatory and commercial milestone payments.",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
-     },
-     {
-      "text": "The addition of OLN324 strengthens our ability to pursue meaningful advances in the treatment of some of today's most devastating retinal vascular diseases,\" said Kip Connor, Vice President, Ophthalmology Disease Area Stronghold Leader, Johnson & Johnson.",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "GSK buys Clement for up to $1.4B to bolster respiratory pipeline",
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
-     },
-     {
-      "text": "The acquisition was completed for an upfront payment of $2.2 billion, with additional regulatory and commercial milestone payments potentially payable.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "BioSpace",
-      "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
-     },
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3725682/johnson-johnson-acquires-ollin-biosciences-for-2-2-bln-to-expand-ophthalmology-portfolio.aspx"
-     }
-    ]
-   }
-  },
-  {
    "id": "b6bc561e59dc",
    "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
    "primary_url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html",
@@ -971,7 +997,6 @@
      "published": "2026-12-24T10:31:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Eos SENOLYTIX",
     "role": "Acquirer / buyer",
@@ -1071,7 +1096,8 @@
       "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "c05988ba48b5",
@@ -1117,7 +1143,6 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -1255,7 +1280,8 @@
       "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e7e2fcb1b6de",
@@ -3258,7 +3284,7 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-24T11:35:00Z",
-   "first_seen": "2026-12-24T06:48:00Z",
+   "first_seen": "2026-12-23T06:30:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -3282,9 +3308,9 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-strengthens-us-portfolio-144800781.html",
-     "published": "2026-12-24T06:48:00Z"
+     "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
+     "published": "2026-12-23T06:30:00Z"
     }
    ],
    "archived": false,
@@ -4149,7 +4175,7 @@
   {
    "id": "c7b8fe585a9a",
    "title": "EssilorLuxottica Is Acquiring New Look Vision Group",
-   "primary_url": "https://ca.finance.yahoo.com/news/essilorluxottica-acquiring-look-vision-group-150641117.html",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-acquiring-look-vision-group-150641117.html",
    "primary_source": "Yahoo Finance",
    "status": "announced",
    "kind": "Acquisition",
@@ -4168,7 +4194,7 @@
      "tier": "news",
      "label": "News",
      "title": "EssilorLuxottica Is Acquiring New Look Vision Group",
-     "url": "https://ca.finance.yahoo.com/news/essilorluxottica-acquiring-look-vision-group-150641117.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-acquiring-look-vision-group-150641117.html",
      "published": "2026-12-24T07:05:00Z"
     },
     {
@@ -4181,6 +4207,7 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -4347,8 +4374,7 @@
       "url": "https://ca.finance.yahoo.com/news/essilorluxottica-acquiring-look-vision-group-150641117.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "cdb868e5cfad",
@@ -4493,7 +4519,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "6f5fcefe489e",
@@ -12902,6 +12928,252 @@
    "archived": false
   },
   {
+   "id": "ff6666d17c5c",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "primary_source": "CNBC",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-22T13:04:00Z",
+   "first_seen": "2026-12-21T21:05:55Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$993 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "published": "2026-12-21T21:05:55Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Capital One agrees to purchase Cars.com for $993M: Reports",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-agrees-purchase-cars-210439672.html",
+     "published": "2026-12-22T13:04:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Capital One",
+    "role": "Acquirer / buyer",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
+    "country": "United States",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Cars.com",
+    "role": "Target / seller",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Capital One has agreed to acquire Cars.com.",
+     "price": "Figures quoted in the sources: $993 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "overview_source": "CNBC",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$993 million",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$0.01 per share",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "964 shares",
+      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The deal is expected to close in the first quarter of 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Common Stock, $0.01 par value per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Entry Into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "63757ad87657",
    "title": "Space-Eyes also signs definitive agreement to acquire full ownership of Navy engineering services provider KMS Solutions",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130286/ea031420901ex99-1.htm",
@@ -14859,252 +15131,6 @@
     ]
    },
    "archived": true
-  },
-  {
-   "id": "ff6666d17c5c",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "primary_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "primary_source": "CNBC",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-22T07:40:00Z",
-   "first_seen": "2026-12-21T21:05:55Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$993 million"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One to buy Cars.com for about $993 million",
-     "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-     "published": "2026-12-21T21:05:55Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search",
-     "url": "https://finance.yahoo.com/small-business/articles/capital-one-agrees-buy-cars-154000820.html",
-     "published": "2026-12-22T07:40:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Capital One",
-    "role": "Acquirer / buyer",
-    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the largest banks in the United States, one of the largest car finance companies in the Unit…",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Capital_One",
-    "country": "United States",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Cars.com",
-    "role": "Target / seller",
-    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Capital One has agreed to acquire Cars.com.",
-     "price": "Figures quoted in the sources: $993 million.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "overview_source": "CNBC",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$993 million",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$0.01 per share",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Consideration",
-      "value": "All cash",
-      "quote": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "964 shares",
-      "quote": "At the close of business on November 2, 2026, the voting record date, there were 22,812,964 shares of the Company's common stock, par value $0.01 per share (the \"Common Stock\"), issued and outstanding and entitled to vote at the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "first quarter of 2027",
-      "quote": "The deal is expected to close in the first quarter of 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "Proposal 1: Approval of the Reincorporation of the Company to the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "At the Special Meeting, 20,713,058.24 shares, or 90.80%, of the outstanding Common Stock entitled to vote were represented by proxy or in person.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Common Stock, $0.01 par value per share",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Entry Into a Material Definitive Agreement.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Common Stock of the Nevada Corporation continues to be traded on the Nasdaq Global Market under the symbol \"WLFC.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "On December 15, 2026, the Company held a special meeting of stockholders (the \"Special Meeting\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The proposals presented at the Special Meeting are described in detail in the Company's definitive proxy statement for the Special Meeting filed with the U.S. Securities and Exchange Commission on November 5, 2026 (as amended and supplemented from time to time, the \"Proxy Statement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Proposal 2: Approval of Adjournment of the Special Meeting.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The stockholders approved the adjournment of the Special Meeting if necessary or appropriate to permit further solicitation and voting of proxies if there are insufficient votes at the time of the Special Meeting to approve Proposal 1.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "On December 17, 2026, in connection with and effective at the Effective Time, the Company entered into an amendment (the \"Rights Agreement Amendment\") to the Rights Agreement, dated as of September 24, 1999, by and between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company) (as amended from time to time, the \"Rights Agreement\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Rights Agreement Amendment modified the Rights Agreement to reflect the Reincorporation and the Company's resulting organization and continuing existence under the laws of the State of Nevada.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "A copy of the Rights Agreement Amendment is filed as Exhibit 4.2 to this Current Report on Form 8-K and is hereby incorporated by reference into this Item 1.01.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "The Reincorporation did not result in any change in the headquarters, business, jobs, management, properties, location of any of the Company's offices or facilities, number of employees, obligations, assets, liabilities or net worth of the Company (other than as a result of the transaction costs related to the Reincorporation and the cost of corporate franchise taxes).",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "In addition, certain ministerial changes were made to the indentures for the Company's 2.50% Convertible Senior Notes due 2031 (the \"2031 Notes\").",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "text": "Fifth Amendment to Amended and Restated Rights Agreement, dated as of December 17, 2026, between Willis Lease Finance Corporation and Equiniti Trust Company, LLC (f/k/a American Stock Transfer and Trust Company), as rights agent",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm"
-     },
-     {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-     }
-    ]
-   },
-   "archived": false
   },
   {
    "id": "5f4f1edd8cf0",
@@ -17186,8 +17212,8 @@
   {
    "id": "3aefc67e7008",
    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-   "primary_url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
-   "primary_source": "Business Insider",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
+   "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-22T04:00:00Z",
@@ -17209,15 +17235,16 @@
      "published": "2026-12-22T04:00:00Z"
     },
     {
-     "name": "Business Insider",
-     "domain": "businessinsider.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
      "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update-9kus6s",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/CQR-X/pressreleases/9392459/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update/",
      "published": "2026-12-22T04:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Inventus",
     "role": "Acquirer / buyer",
@@ -17344,8 +17371,7 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "e7df75698ac9",
@@ -17900,7 +17926,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c41508f061bb",
@@ -18787,7 +18813,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "cf13b552f476",

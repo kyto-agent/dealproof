@@ -34121,6 +34121,333 @@
     ]
    },
    "_v": 13
+  },
+  "e977009e0e64": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Zim Integrated Shipping: The Merger Scenario Is Still Profitable",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "ATHENS, GREECE, December 28, 2026 - Performance Shipping Inc. (NASDAQ: PSHG), (\"we\" or the \"Company\"), a global shipping company specializing in the ownership of tanker vessels, today announced the release of its 2025 Environmental, Social and Governance (\"ESG\") Report (the \"Report\") reflecting the Company's commitment to transparency and accountability.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1481241/000114036126049652/ef20088739_ex99-1.htm"
+     },
+     {
+      "text": "Performance Shipping Inc. is a global provider of shipping transportation services through its ownership of tanker vessels.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1481241/000114036126049652/ef20088739_ex99-1.htm"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [
+     {
+      "text": "Although we believe that these assumptions were reasonable when made, because these assumptions are inherently subject to significant uncertainties and contingencies which are difficult or impossible to predict and are beyond our control, we cannot assure you that we will achieve or accomplish these expectations, beliefs, or projections.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1481241/000114036126049652/ef20088739_ex99-1.htm"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1481241/000114036126049652/ef20088739_ex99-1.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "bcacfabedd25": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Subsidiary",
+    "role": "Merger partner",
+    "description": "A subsidiary, subsidiary company, or daughter company is a company completely or partially owned or controlled by another company, known as the parent company or holding company, which has legal and financial control over the subsidiary company. Unlike regional branches or divisi…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Subsidiary",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Subsidiary is the company at the centre of this merger.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval (step cleared)",
+      "quote": "Any proposed Qualifying Transaction must be approved by the Exchange and, in the case of a Non-Arm's Length Qualifying Transaction, must also receive majority approval of the minority shareholders.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/woodbridge-ventures-ii-inc-announces-181800829.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "WHEREAS, the Parties entered into the Agreement and Plan of Merger and Reorganization on March 6, 2026, which was previously amended on June 30, 2026, August 5, 2026, September 30, 2026, October 19, 2026, October 30, 2026 and November 19, 2026 (as amended, the \"Merger Agreement\"); and",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "WHEREAS, the Parties desire to further amend the Merger Agreement to extend the Outside Termination Date.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "Capitalized words and terms not otherwise defined in this Amendment shall have the meaning ascribed to such words and terms set forth in the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "Section 1.2 of the Merger Agreement is hereby amended and restated as follows:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [
+     {
+      "text": "NOW, THEREFORE, the Parties, each intending to be legally bound hereby, do mutually covenant and agree as follows, subject to and effective as of the Effective Time (as defined below):",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "As used in this Agreement, the term \"Business Day\" means any day other than a Saturday, a Sunday or a day on which banks in the state of New York are required or authorized by applicable Law to close.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "Section 8.2 of the Merger Agreement is hereby amended and restated as follows:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "This Agreement shall automatically be terminated if the Closing Date shall not have occurred by February 11, 2027, unless extended by the mutual written agreement of the Parties (the \"Outside Termination Date\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "In the event of any conflict between the Merger Agreement and this Amendment, the terms as contained in this Amendment shall control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "Except as expressly modified by this Amendment, all other terms and conditions of the Merger Agreement shall remain in full force and effect and are hereby ratified and confirmed in all respects.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "text": "This Amendment may be executed in one or more counterparts, each of which shall be deemed to be one and the same agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/ex2-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/woodbridge-ventures-ii-inc-announces-181800829.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "0b554eba3d64": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Proposal",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Proposal is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $500M.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$500M",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "WHEREAS, as a condition and an inducement to Buyer's willingness to enter into the Merger Agreement, Buyer has required that each NEE Holder agree to, and the NEE Holders have agreed to, enter into this Agreement with respect to all Common Units and Special Voting Units (collectively, the \"Bruno Units\") that each NEE Holder or its Subsidiaries Beneficially Owns;",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "NOW, THEREFORE, in consideration of the foregoing and the respective representations, warranties, covenants and agreements set forth below and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties hereto, intending to be legally bound, do hereby agree as follows:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "Capitalized terms used but not otherwise defined herein shall have the respective meanings ascribed to such terms in the Merger Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "Beneficially Own\" or \"Beneficial Ownership\" has the meaning assigned to such term in Rule 13d-3 under the Exchange Act, and a Person's beneficial ownership of securities shall be calculated in accordance with the provisions of such Rule (in each case, irrespective of whether or not such Rule is actually applicable in such circumstance).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [
+     {
+      "text": "WHEREAS, Buyer desires that each NEE Holder agree, and each NEE Holder is willing to agree, not to Transfer any of its Subject Securities (as defined below), and to vote its Subject Securities in a manner so as to facilitate consummation of the Mergers, subject to the terms and conditions hereof.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "This Agreement has been duly and validly executed and delivered by such NEE Holder and, assuming the due and valid execution and delivery hereof by Buyer, constitutes a valid and binding agreement of such NEE Holder enforceable against it in accordance with its terms, subject to the Bankruptcy and Equity Exception.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "This Agreement has been duly and validly executed and delivered by Buyer and, assuming the due and valid execution and delivery hereof by the NEE Holders, constitutes a valid and binding agreement of Buyer enforceable against it in accordance with its terms, subject to the Bankruptcy and Equity Exception.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "Subject to the preceding sentence, this Agreement will be binding upon, inure to the benefit of and be enforceable by the Parties and their respective successors and permitted assigns.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "When used in this Agreement, the following terms in all of their tenses, cases and correlative forms shall have the meanings assigned to them in this Section 1 or elsewhere in this Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "For purposes of this Agreement, the NEE Holders and their Subsidiaries shall not include any of the Partnership or its Subsidiaries.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "For the avoidance of doubt, Beneficially Own and Beneficial Ownership shall also include record ownership of securities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "Beneficial Owners\" shall mean Persons who Beneficially Own the referenced securities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "For purposes of this Agreement, \"capital stock\" shall include interests in a partnership or limited liability company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     },
+     {
+      "text": "In the event of any unit split, unit dividend, merger, reorganization, recapitalization, reclassification, combination, exchange of units or the like of the equity interests of the Partnership affecting the Subject Securities, the terms of this Agreement shall apply to the resulting securities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-1.htm"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
