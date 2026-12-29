@@ -34448,6 +34448,149 @@
     ]
    },
    "_v": 13
+  },
+  "a2e03f41b197": {
+   "acquirer": {
+    "name": "AAR",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "MRO Holdings",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AAR has completed its acquisition of MRO Holdings.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "controlling interest",
+    "numbers": [
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Sichenzia Ross Ference Carmel LLP acted as legal counsel to Powell Max.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Powell Max Signs Definitive Agreement for 100% of the Class B Units of Remington Firearms' Parent Company, Marking a New Chapter for the 210-Year-Old American Brand",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Powell Max Limited (Nasdaq: PMAX) (\"Powell Max\" or the \"Company\") today announced that it has entered into a definitive agreement to acquire 100% of the Class B common units of Blackrod Holdings, LLC (\"Blackrod\"), the parent company of Remington Firearms.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "The definitive agreement announced today represents the next step in its strategy to establish a global defense and security group, with Remington Firearms intended to serve as a foundational business and flagship brand.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Powell Max makes its first investment in Blackrod in September and, in December, signs a definitive agreement for 100% of its Class B units.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Remington: From an American Icon to an American Opportunity",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "And a potential opportunity for more Americans to participate in the future of one of the country's most iconic brands.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Now, there is an opportunity to write the next chapter of that story and give more people a chance to be part of it.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Upon closing, Powell Max will own 100% of Blackrod's Class B common units, establishing a new connection between Remington Firearms and the public markets through a Nasdaq-listed company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Our strategic priorities remain centered on operational excellence, financial discipline, sustainable growth, and long-term shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Closing is subject to conditions, including the consent of the lender to Rockwell One Holdings, LLC, the Blackrod affiliate that owns the LaGrange factory.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "A new production facility in LaGrange, Georgia.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "The full terms of the agreement, including the terms relating to Blackrod's other class of units, will be in the Company's Report on Form 6-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "The agreement represents an important step in building a stronger Remington Firearms, supporting American manufacturing and creating a foundation for the company's next generation of growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "For decades, Americans didn't just own Remington firearms, they could own a piece of the company as well.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Nearly 47 years after Remington Arms Company's shares ceased trading, Powell Max's agreement represents a potential new chapter in that history.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Remington Firearms has established a new home in LaGrange, Georgia, with a state-of-the-art 280,000-square-foot manufacturing facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

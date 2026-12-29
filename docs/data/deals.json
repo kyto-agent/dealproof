@@ -1,32 +1,37 @@
 {
- "generated_at": "2026-12-29T02:48:42Z",
+ "generated_at": "2026-12-29T10:31:22Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 221,
-  "recent_deals": 73,
-  "archived_deals": 148,
-  "source_links": 560,
+  "deals": 222,
+  "recent_deals": 62,
+  "archived_deals": 160,
+  "source_links": 561,
   "outlets": 80,
-  "official_deals": 82,
+  "official_deals": 83,
   "news_only_deals": 139,
-  "leads_checked": 991,
-  "relevance_filtered": 184,
-  "queries": 164
+  "leads_checked": 903,
+  "relevance_filtered": 144,
+  "queries": 146
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 499,
+   "items": 463,
    "detail": "42/42 queries"
+  },
+  {
+   "source": "RSS: bs_companies",
+   "ok": false,
+   "error": "fetch failed: https://www.business-standard.com/rss/companies-101.rss: HTTP Error 403: Forbidden"
   },
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 549,
-   "detail": "16/16 feeds"
+   "items": 515,
+   "detail": "15/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
@@ -37,26 +42,26 @@
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 120,
+   "items": 92,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 184,
-   "detail": "991 leads fetched, 184 M&A-relevant with allowed sources"
+   "items": 144,
+   "detail": "903 leads fetched, 144 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 99,
-   "detail": "checked 102 single-source leads"
+   "items": 81,
+   "detail": "checked 82 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 5,
-   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. UMB Financial's $500M acquisition of El Dorado Savings Bank clears reg)"
+   "items": 4,
+   "detail": "dropped 4 deal(s) missing a named acquirer or target (e.g. UMB Financial's $500M acquisition of El Dorado Savings Bank clears reg)"
   }
  ],
  "deals": [
@@ -441,7 +446,6 @@
      "published": "2026-12-28T09:08:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -634,7 +638,8 @@
       "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "00fff4ac80d0",
@@ -647,7 +652,7 @@
    "first_seen": "2026-12-27T23:16:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 4,
    "has_sec": false,
    "figures": [
     "$240 million"
@@ -662,6 +667,15 @@
      "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
      "published": "2026-12-28T08:30:47Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Prysmian to buy TKH Group's optical fiber business for 225 million euros",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
+     "published": "2026-12-28T01:12:00Z"
     },
     {
      "name": "RTTNews",
@@ -1282,6 +1296,183 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "a2e03f41b197",
+   "title": "AAR completes acquisition of controlling interest in MRO Holdings",
+   "primary_url": "https://www.barrons.com/press-release/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-f6c1e368",
+   "primary_source": "Barron's",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-22T05:16:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "1933: DuPont acquires a controlling interest.",
+     "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm",
+     "published": "2026-12-28T00:00:00Z"
+    },
+    {
+     "name": "Barron's",
+     "domain": "barrons.com",
+     "tier": "news",
+     "label": "News",
+     "title": "AAR completes acquisition of controlling interest in MRO Holdings",
+     "url": "https://www.barrons.com/press-release/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-f6c1e368",
+     "published": "2026-12-22T05:16:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "AAR",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "MRO Holdings",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AAR has completed its acquisition of MRO Holdings.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling interest.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "controlling interest",
+    "numbers": [
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Sichenzia Ross Ference Carmel LLP acted as legal counsel to Powell Max.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Powell Max Signs Definitive Agreement for 100% of the Class B Units of Remington Firearms' Parent Company, Marking a New Chapter for the 210-Year-Old American Brand",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Powell Max Limited (Nasdaq: PMAX) (\"Powell Max\" or the \"Company\") today announced that it has entered into a definitive agreement to acquire 100% of the Class B common units of Blackrod Holdings, LLC (\"Blackrod\"), the parent company of Remington Firearms.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "The definitive agreement announced today represents the next step in its strategy to establish a global defense and security group, with Remington Firearms intended to serve as a foundational business and flagship brand.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Powell Max makes its first investment in Blackrod in September and, in December, signs a definitive agreement for 100% of its Class B units.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Remington: From an American Icon to an American Opportunity",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "And a potential opportunity for more Americans to participate in the future of one of the country's most iconic brands.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Now, there is an opportunity to write the next chapter of that story and give more people a chance to be part of it.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Upon closing, Powell Max will own 100% of Blackrod's Class B common units, establishing a new connection between Remington Firearms and the public markets through a Nasdaq-listed company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Our strategic priorities remain centered on operational excellence, financial discipline, sustainable growth, and long-term shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Closing is subject to conditions, including the consent of the lender to Rockwell One Holdings, LLC, the Blackrod affiliate that owns the LaGrange factory.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "A new production facility in LaGrange, Georgia.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "The full terms of the agreement, including the terms relating to Blackrod's other class of units, will be in the Company's Report on Form 6-K.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "The agreement represents an important step in building a stronger Remington Firearms, supporting American manufacturing and creating a foundation for the company's next generation of growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "For decades, Americans didn't just own Remington firearms, they could own a piece of the company as well.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Nearly 47 years after Remington Arms Company's shares ceased trading, Powell Max's agreement represents a potential new chapter in that history.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     },
+     {
+      "text": "Remington Firearms has established a new home in LaGrange, Georgia, with a state-of-the-art 280,000-square-foot manufacturing facility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012096/000121390026132696/ea031655401ex99-3.htm"
+     }
+    ]
+   }
   },
   {
    "id": "e7e2fcb1b6de",
@@ -3139,7 +3330,6 @@
      "published": "2026-12-23T17:32:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cipher Pharma (CPH.TO)",
     "role": "Acquirer / buyer",
@@ -3274,17 +3464,18 @@
       "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-24T11:35:00Z",
-   "first_seen": "2026-12-23T06:30:00Z",
+   "first_seen": "2026-12-24T06:48:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -3300,7 +3491,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -3308,9 +3499,9 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
-     "published": "2026-12-23T06:30:00Z"
+     "title": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-strengthens-us-portfolio-144800781.html",
+     "published": "2026-12-24T06:48:00Z"
     }
    ],
    "archived": false,
@@ -4207,7 +4398,6 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -4374,7 +4564,8 @@
       "url": "https://ca.finance.yahoo.com/news/essilorluxottica-acquiring-look-vision-group-150641117.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "cdb868e5cfad",
@@ -4691,10 +4882,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-24T02:06:00Z",
-   "first_seen": "2026-12-23T16:00:00Z",
+   "first_seen": "2026-12-24T00:28:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -4709,24 +4900,6 @@
      "published": "2026-12-24T00:28:00Z"
     },
     {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "EssilorLuxottica Agrees To Acquire North American Optical Retailer New Look Vision Group",
-     "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx",
-     "published": "2026-12-23T22:43:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-signs-agreement-acquire-look-000000243.html",
-     "published": "2026-12-23T16:00:00Z"
-    },
-    {
      "name": "WWD",
      "domain": "wwd.com",
      "tier": "news",
@@ -4736,6 +4909,7 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -4885,8 +5059,7 @@
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "16e6748ae8fe",
@@ -9906,7 +10079,6 @@
      "published": "2026-12-23T07:03:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Arcline Investment Management for Approximately",
     "role": "Acquirer / buyer",
@@ -10117,7 +10289,8 @@
       "url": "https://www.rttnews.com/3724992/sifco-industries-agrees-to-arcline-acquisition-agreement-for-230-mln-stock-up-in-pre-market.aspx"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "f0d1ea88d1b2",
@@ -11840,7 +12013,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "0419215bc397",
@@ -12729,7 +12902,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "0684ca02b0e4",
@@ -12964,7 +13137,6 @@
      "published": "2026-12-22T13:04:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Capital One",
     "role": "Acquirer / buyer",
@@ -13171,7 +13343,8 @@
       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "63757ad87657",
@@ -15443,7 +15616,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "0653667bc53d",
@@ -15584,7 +15757,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "ff92bfff7947",
@@ -15733,7 +15906,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "0cf399da63a3",
@@ -15877,7 +16050,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "13a54c735c78",
@@ -17024,7 +17197,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "6c18d49f8c4a",
@@ -17207,7 +17380,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3aefc67e7008",
@@ -17244,7 +17417,6 @@
      "published": "2026-12-22T04:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Inventus",
     "role": "Acquirer / buyer",
@@ -17371,7 +17543,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/inventus-mining-corp-acquires-golden-120010421.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "e7df75698ac9",
@@ -18114,7 +18287,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "9bc09f5d83ff",
