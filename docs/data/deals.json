@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-29T18:35:00Z",
+ "generated_at": "2026-12-30T00:10:51Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 229,
-  "recent_deals": 56,
-  "archived_deals": 173,
-  "source_links": 578,
-  "outlets": 80,
-  "official_deals": 85,
-  "news_only_deals": 144,
-  "leads_checked": 896,
-  "relevance_filtered": 155,
-  "queries": 149
+  "deals": 234,
+  "recent_deals": 57,
+  "archived_deals": 177,
+  "source_links": 588,
+  "outlets": 82,
+  "official_deals": 86,
+  "news_only_deals": 148,
+  "leads_checked": 925,
+  "relevance_filtered": 150,
+  "queries": 145
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 462,
+   "items": 499,
    "detail": "42/42 queries"
   },
   {
@@ -30,38 +30,43 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 515,
+   "items": 511,
    "detail": "15/16 feeds"
+  },
+  {
+   "source": "SEC EDGAR query: \"to buy\" \"definitive agreement\"",
+   "ok": false,
+   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+buy%22+%22definitive+agreement%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-23&enddt"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 497,
-   "detail": "7/7 queries over 7d"
+   "items": 384,
+   "detail": "6/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 100,
+   "items": 102,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 155,
-   "detail": "896 leads fetched, 155 M&A-relevant with allowed sources"
+   "items": 150,
+   "detail": "925 leads fetched, 150 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 84,
-   "detail": "checked 85 single-source leads"
+   "items": 80,
+   "detail": "checked 81 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 3,
-   "detail": "dropped 3 deal(s) missing a named acquirer or target (e.g. UMB Financial's $500M acquisition of El Dorado Savings Bank clears reg)"
+   "items": 6,
+   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. In The Hyper-Competitive World Of Streaming, Merging Two Services Into)"
   }
  ],
  "deals": [
@@ -100,7 +105,6 @@
      "published": "2026-12-29T08:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Hall Lidar and Velodyne Space",
     "role": "Acquirer / buyer",
@@ -194,6 +198,303 @@
       "url": "https://finance.yahoo.com/technology/articles/hall-lidar-velodyne-space-acquire-163000019.html"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "af924d0940a8",
+   "title": "Surf Air Mobility to Acquire Fintech Company Tuvoli",
+   "primary_url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-29T13:00:00Z",
+   "first_seen": "2026-12-29T04:28:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$30.7 M"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Surf Air Mobility to Acquire Fintech Company Tuvoli",
+     "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
+     "published": "2026-12-29T13:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Surf Air Mobility To Acquire Tuvoli In Deal Valued At Up To $30.7 Mln",
+     "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+     "published": "2026-12-29T04:28:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Surf Air Mobility",
+    "role": "Acquirer / buyer",
+    "description": "Los Angeles-based Surf Air Mobility said Tuesday that it plans to acquire aviation fintech company Tuvoli-which provides software products for charter operators and brokers to quote trips, check out, and submit payments-for about $30.7 million in cash, stock, and earn-out payments.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology",
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Tuvoli",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology",
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Technology",
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Surf Air Mobility has agreed to acquire Tuvoli.",
+     "price": "Figures quoted in the sources: $30.7 M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Integration will create transaction-based revenue stream within AI-powered SurfOS, operator says.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$30.7 million",
+      "quote": "Los Angeles-based Surf Air Mobility said Tuesday that it plans to acquire aviation fintech company Tuvoli-which provides software products for charter operators and brokers to quote trips, check out, and submit payments-for about $30.7 million in cash, stock, and earn-out payments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash and stock",
+      "quote": "Aviation technology company Surf Air Mobility Inc. (SRFM) announced on Tuesday that it has signed a binding agreement to acquire private aviation commerce and payments platform Tuvoli Holdings in a cash-and-stock transaction valued at up to approximately $30.7 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "It expects to close the deal in the first quarter of 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Earn-out",
+      "value": "Earn-out terms included",
+      "quote": "Los Angeles-based Surf Air Mobility said Tuesday that it plans to acquire aviation fintech company Tuvoli-which provides software products for charter operators and brokers to quote trips, check out, and submit payments-for about $30.7 million in cash, stock, and earn-out payments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$25 billion",
+      "quote": "Surf, which recorded $36.5 million in third-quarter revenue, estimated that the acquisition of Tuvoli will help grow SurfOS into a $25 billion business.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "280 customers",
+      "quote": "Tuvoli currently serves more than 280 customers and has facilitated over $4 billion in gross platform volume since its inception, the company said.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Surf said the acquisition will create a transaction-based revenue stream within its SurfOS platform, an AI-powered software for private aviation and advanced air mobility (AAM) that the firm now expects to generate more than $25 million in revenue in 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html"
+     },
+     {
+      "text": "The platform organizes data across charter brokers, air operators, and aircraft owners into one operating system, with specialized offerings for different users.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html"
+     },
+     {
+      "text": "According to Surf, Tuvoli's commerce platform has handled more than $4 billion in transaction volume for the more than 110 operators and brokers that transact through the platform.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html"
+     },
+     {
+      "text": "Surf said the deal will help it distribute more SurfOS products across an established base of small-to-medium businesses, complementing its sales to large enterprise customers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The acquisition is expected to close in the first quarter of 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ],
+    "details": [
+     {
+      "text": "Surf operates scheduled flights under the Southern Airways Express and Mokulele Airlines brands, as well as on-demand private charter flights using a brokered network of more than 100 aircraft types, from piston engines to ultra-long-range jets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html"
+     },
+     {
+      "text": "Surf has already onboarded a few key customers for the platform, including Flexjet, which this month signed an enterprise agreement worth up to $51 million, and Wheels Up, its first enterprise BrokerOS customer.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html"
+     },
+     {
+      "text": "The transaction includes shares of Surf Air Mobility common stock representing approximately 9.99% of its outstanding shares before its previously announced reverse stock split.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Based on unaudited information provided by Tuvoli management, the company expects revenue of approximately $9.3 million in 2026, an increase of about 35% from 2025.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Surf Air Mobility said it expects total SurfOS software revenue, including Tuvoli, to exceed $25 million in 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Shares of Surf Air Mobility rose 8.28% to $0.4081 in premarket trading after ending Monday's session down 31.74%.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bf46b4dcb683",
+   "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+   "primary_url": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835",
+   "primary_source": "The Wall Street Journal",
+   "status": "bid",
+   "kind": "Takeover bid",
+   "date": "2026-12-29T07:13:00Z",
+   "first_seen": "2026-12-28T06:53:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "domain": "wsj.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+     "url": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835",
+     "published": "2026-12-28T06:53:00Z"
+    },
+    {
+     "name": "Healthcare Finance News",
+     "domain": "healthcarefinancenews.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "UnitedHealth's offer to buy Surgery Partners could result in a 'superior proposal'",
+     "url": "https://www.healthcarefinancenews.com/news/unitedhealths-offer-buy-surgery-partners-could-result-superior-proposal",
+     "published": "2026-12-29T07:13:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "UnitedHealth Group",
+    "role": "Acquirer / buyer",
+    "description": "UnitedHealth Group Incorporated is an American multinational company based in Eden Prairie, Minnesota, specializing in health insurance and health care services. Selling insurance products under UnitedHealthcare, and health care services under the Optum brand, it is the world's f…",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/UnitedHealth_Group",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Surgery Partners",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "UnitedHealth Group has made a takeover offer for Surgery Partners. It is a bid, not a finished deal.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "A bid is an offer, not a final agreement. The other side can accept, negotiate or walk away.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Healthcare Finance News",
+      "url": "https://www.healthcarefinancenews.com/news/unitedhealths-offer-buy-surgery-partners-could-result-superior-proposal"
+     }
+    ]
    }
   },
   {
@@ -242,7 +543,6 @@
      "published": "2026-12-29T05:37:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Forafric Global",
     "role": "Acquirer / buyer",
@@ -395,7 +695,8 @@
       "url": "https://finance.yahoo.com/technology/articles/forafric-global-completes-acquisition-al-120100366.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e845e52b49c3",
@@ -443,7 +744,6 @@
      "published": "2026-12-29T03:47:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Surf Air Mobility",
     "role": "Acquirer / buyer",
@@ -633,6 +933,165 @@
       "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "6932087768f3",
+   "title": "Enilive completes acquisition of 318 oil service stations across Europe",
+   "primary_url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738",
+   "primary_source": "Zawya",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-29T04:05:00Z",
+   "first_seen": "2026-12-22T19:35:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Zawya",
+     "domain": "zawya.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Enilive completes acquisition of 318 oil service stations across Europe",
+     "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738",
+     "published": "2026-12-22T19:35:00Z"
+    },
+    {
+     "name": "Rigzone",
+     "domain": "rigzone.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Eni Completes Acquisition of Prax Service Stations in Europe",
+     "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/",
+     "published": "2026-12-29T04:05:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Enilive",
+    "role": "Acquirer / buyer",
+    "description": "Its HVO diesel is currently available at more than 1,700 European stations, while its Enilive Café brand operates over 1,200 locations across the continent, including more than 330 in Germany.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Germany",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "318 oil service stations across Europe",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Germany"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Enilive has completed its acquisition of 318 oil service stations across Europe.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 10% stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The stations will be gradually integrated into Enilive's network, which now exceeds 5,600 locations across Europe",
+    "overview_source": "Zawya",
+    "stake": "10% stake",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "10% stake",
+      "quote": "ACQUISITION CI Capital advises NSPO on TAQA Arabia's acquisition of 10% stake in Quick Fuel",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "5,600 locations",
+      "quote": "The stations will be gradually integrated into Enilive's network, which now exceeds 5,600 locations across Europe",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Enilive has completed the acquisition of a 100 per cent stake in OIL!",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Special Coverage: Corporate Earnings UAE Realty Market AI: Shaping Digital Future Politics of Oil Abu Dhabi Focus The Future of Crypto",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     },
+     {
+      "text": "Tankstellen from Prax Limited through its subsidiary Enilive Deutschland, expanding its presence in the European mobility retail market.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     },
+     {
+      "text": "The acquisition strengthens Enilive's position in Germany, Austria and Switzerland while marking its entry into the Danish market.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     },
+     {
+      "text": "In Germany, it will particularly expand the company's presence in northern regions and create opportunities for operational synergies.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Enilive's retail offering includes conventional fuels, HVO diesel produced from 100 per cent renewable feedstocks, electric vehicle fast-charging facilities, convenience stores and food services.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     },
+     {
+      "text": "Its HVO diesel is currently available at more than 1,700 European stations, while its Enilive Café brand operates over 1,200 locations across the continent, including more than 330 in Germany.",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     },
+     {
+      "text": "Eni SpA has completed the acquisition of OIL!",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/"
+     },
+     {
+      "text": "Eni owns 70 percent in Enilive, having transferred 30 percent to KKR & Co Inc. Proceeds totaled EUR 3.6 billion, including EUR 500 million allotted for a capital increase at Enilive, according to an online statement from Eni on April 11, 2025.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/enilive-completes-acquisition-of-318-oil-service-stations-across-europe-3151738"
+     },
+     {
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/"
+     }
+    ]
    }
   },
   {
@@ -785,6 +1244,160 @@
    }
   },
   {
+   "id": "179da6d94c36",
+   "title": "Ambros Completes Merger With Werewolf, To Debut On Nasdaq Under Ticker 'AMBX' On Dec. 29",
+   "primary_url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx",
+   "primary_source": "RTTNews",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-29T01:12:00Z",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Werewolf Therapeutics, Inc. (HOWL) - Form 8-K filing (Item 1.01, 2.01, 2.02, 3.02, 3.03, 5.01, 5.02, 5.03, 5.05, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm",
+     "published": "2026-12-29T00:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ambros Completes Merger With Werewolf, To Debut On Nasdaq Under Ticker 'AMBX' On Dec. 29",
+     "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx",
+     "published": "2026-12-29T01:12:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ambros",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Werewolf",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ambros has completed its acquisition of Werewolf.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Ambros Therapeutics, a clinical-stage biotechnology company, announced on Monday the closing of a merger with biopharmaceutical firm Werewolf Therapeutics (HOWL).",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Exchange ratio",
+      "value": "0.5889 shares",
+      "quote": "Prior to closing the merger, the company carried out a 1-for-16 reverse stock split, exchanging each share of Ambros' common stock for 0.5889 shares of the combined company's common stock.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The combined company, called Ambros Therapeutics Inc., will begin trading on the Nasdaq Global Select Market under the ticker 'AMBX' on December 29, 2026.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx"
+     },
+     {
+      "text": "With the completion of the merger, Werewolf equity holders own 8.2%, and Ambros equity holders own 71% of the combined company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx"
+     },
+     {
+      "text": "The investors participating in the financing will thus own 20.8% of the combined company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The payment will be made on or before December 31, 2026 and is subject to full repayment (within 15 days of notice from the Company) of such amount to the Company if you do not timely execute and deliver the Release (as defined in the Retention Agreement) and allow it to become effective and irrevocable.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Reference is made to that certain letter agreement dated February 15, 2026, entered into by and between you and Werewolf Therapeutics, Inc. (the \"Company\"), as amended on August 25, 2026 (the \"Retention Agreement\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm"
+     },
+     {
+      "text": "Such employment termination will constitute a \"Qualifying Termination during the Change of Control Period\" for purposes of the Retention Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm"
+     },
+     {
+      "text": "By signing below, you expressly agree that the Retention Agreement is amended as set forth in this letter agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm"
+     },
+     {
+      "text": "Notwithstanding anything to the contrary in this letter agreement, nothing herein or in the Release waives or limits any right of you or your qualified beneficiaries to elect and maintain continuation coverage under COBRA or applicable state law, in accordance with the terms of the applicable plan and at your or their own expense.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm"
+     },
+     {
+      "text": "Except as set forth in this letter agreement, the Retention Agreement remains in full force and effect.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm"
+     },
+     {
+      "text": "The exchange rate was based on a pre-merger valuation of Ambros at $500 million, and of Werewolf at $51 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex1026.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx"
+     }
+    ]
+   }
+  },
+  {
    "id": "9326886c4e1b",
    "title": "Proofpoint completes acquisition of Varonis",
    "primary_url": "https://www.zawya.com/en/press-release/companies-news/proofpoint-completes-acquisition-of-varonis-3304827",
@@ -819,7 +1432,6 @@
      "published": "2026-12-28T06:16:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Proofpoint",
     "role": "Acquirer / buyer",
@@ -939,7 +1551,8 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/proofpoint-completes-acquisition-varonis-141600587.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2a935eba1d57",
@@ -976,7 +1589,6 @@
      "published": "2026-12-28T15:59:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "SBC Medical",
     "role": "Acquirer / buyer",
@@ -1068,7 +1680,8 @@
       "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-completes-acquisition-sakura-000000941.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "39540e50ba01",
@@ -2263,6 +2876,114 @@
    "archived": false
   },
   {
+   "id": "273d87de3ee3",
+   "title": "Ares To Acquire XPLR Infrastructure In $12.20 Billion Deal - Merger Arbitrage Mondays",
+   "primary_url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6376532-ares-to-acquire-xplr-infrastructure-in-12-20-billion-deal-merger-arbitrage-mondays",
+   "primary_source": "Seeking Alpha",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2026-12-28T03:35:00Z",
+   "first_seen": "2026-12-28T01:52:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$12.20 Billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Ares To Acquire XPLR Infrastructure In $12.20 Billion Deal - Merger Arbitrage Mondays",
+     "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6376532-ares-to-acquire-xplr-infrastructure-in-12-20-billion-deal-merger-arbitrage-mondays",
+     "published": "2026-12-28T03:35:00Z"
+    },
+    {
+     "name": "Renewables Now",
+     "domain": "renewablesnow.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Ares to buy renewables infrastructure firm XPLR",
+     "url": "https://renewablesnow.com/news/ares-to-buy-renewables-infrastructure-firm-xplr-1307436/",
+     "published": "2026-12-28T01:52:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ares",
+    "role": "Acquirer / buyer",
+    "description": "XPLR Infrastructure, LP (XIFR): $10.78Market Cap: $1.02 BDeal Value: $12.20 BXPLR Infrastructure, a renewable energy company with projects across the US, entered a merger agreement on December 24, 2026, to be acquired by Ares Management Corporation (ARES) in a deal valued at $12.20 billion.XPLR is a ...",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "XPLR Infrastructure",
+    "role": "Merger partner",
+    "description": "XPLR Infrastructure is a publicly traded subsidiary of NextEra Energy, a Juno Beach, Florida-based renewable energy company.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/XPLR_Infrastructure",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ares and XPLR Infrastructure have agreed to merge.",
+     "price": "Figures quoted in the sources: $12.20 Billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "XPLR Infrastructure, LP (XIFR): $10.78Market Cap: $1.02 BDeal Value: $12.20 BXPLR Infrastructure, a renewable energy company with projects across the US,...",
+    "overview_source": "Seeking Alpha",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$12.20 Billion",
+      "quote": "XPLR Infrastructure, LP (XIFR): $10.78Market Cap: $1.02 BDeal Value: $12.20 BXPLR Infrastructure, a renewable energy company with projects across the US, entered a merger agreement on December 24, 2026, to be acquired by Ares Management Corporation (ARES) in a deal valued at $12.20 billion.XPLR is a ...",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6376532-ares-to-acquire-xplr-infrastructure-in-12-20-billion-deal-merger-arbitrage-mondays",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Transaction value",
+      "value": "$10.78M",
+      "quote": "XPLR Infrastructure, LP (XIFR): $10.78Market Cap: $1.02 BDeal Value: $12.20 BXPLR Infrastructure, a renewable energy company with projects across the US, entered a merger agreement on December 24, 2026, to be acquired by Ares Management Corporation (ARES) in a deal valued at $12.20 billion.XPLR is a ...",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6376532-ares-to-acquire-xplr-infrastructure-in-12-20-billion-deal-merger-arbitrage-mondays",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/mp/1394-inside-arbitrage/articles/6376532-ares-to-acquire-xplr-infrastructure-in-12-20-billion-deal-merger-arbitrage-mondays"
+     }
+    ]
+   }
+  },
+  {
    "id": "c05988ba48b5",
    "title": "EssilorLuxottica agrees to acquire New Look Vision Group",
    "primary_url": "https://finance.yahoo.com/news/essilorluxottica-agrees-acquire-look-vision-103612776.html",
@@ -2999,6 +3720,7 @@
      "published": "2026-12-25T23:38:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Cred gets RBI approval",
     "role": "Acquirer / buyer",
@@ -3141,8 +3863,7 @@
       "url": "https://www.cnbctv18.com/business/rbi-approves-cred-operator-dreamplug-techs-acquisition-of-100-stake-in-newtap-fin-20060921.htm"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "58d8db7f7aa1",
@@ -6067,7 +6788,6 @@
      "published": "2026-12-24T02:06:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -6217,7 +6937,8 @@
       "url": "https://www.rttnews.com/3725382/essilorluxottica-agrees-to-acquire-north-american-optical-retailer-new-look-vision-group.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "16e6748ae8fe",
@@ -7612,7 +8333,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "9c962c56e904",
@@ -9787,6 +10508,7 @@
      "published": "2026-12-23T12:07:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Cohere",
     "role": "Acquirer / buyer",
@@ -9894,8 +10616,7 @@
       "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "b070cdaf12da",
@@ -11803,7 +12524,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "519e4edc4f45",
@@ -12987,7 +13708,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "bade0ec93a4d",
@@ -14256,7 +14977,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "ff6666d17c5c",
