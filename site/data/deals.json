@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-30T14:59:12Z",
+ "generated_at": "2026-12-30T21:13:48Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 245,
-  "recent_deals": 56,
-  "archived_deals": 189,
-  "source_links": 615,
-  "outlets": 83,
-  "official_deals": 86,
-  "news_only_deals": 159,
-  "leads_checked": 872,
-  "relevance_filtered": 135,
-  "queries": 135
+  "deals": 249,
+  "recent_deals": 55,
+  "archived_deals": 194,
+  "source_links": 627,
+  "outlets": 85,
+  "official_deals": 88,
+  "news_only_deals": 161,
+  "leads_checked": 867,
+  "relevance_filtered": 138,
+  "queries": 139
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 498,
    "detail": "42/42 queries"
   },
   {
@@ -30,41 +30,224 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 514,
+   "items": 509,
    "detail": "15/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 447,
+   "items": 458,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 67,
+   "items": 70,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 135,
-   "detail": "872 leads fetched, 135 M&A-relevant with allowed sources"
+   "items": 138,
+   "detail": "867 leads fetched, 138 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 70,
-   "detail": "checked 71 single-source leads"
+   "items": 74,
+   "detail": "checked 75 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
    "items": 4,
-   "detail": "dropped 4 deal(s) missing a named acquirer or target (e.g. South Korea blocks Naver's $11 billion takeover of crypto exchange ope)"
+   "detail": "dropped 4 deal(s) missing a named acquirer or target (e.g. SK Minerals' UAE acquisition to expand India's chemical sector's inter)"
   }
  ],
  "deals": [
+  {
+   "id": "d3c2c29dc4ac",
+   "title": "South Korean regulator blocks Naver's $11b purchase of crypto exchange",
+   "primary_url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+   "primary_source": "Al Jazeera",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T16:23:27Z",
+   "first_seen": "2026-12-30T06:02:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$11b",
+    "US$11 billion"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Korean regulator blocks Naver's $11b purchase of crypto exchange",
+     "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+     "published": "2026-12-30T16:23:27Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+     "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+     "published": "2026-12-30T08:50:53Z"
+    },
+    {
+     "name": "The Straits Times",
+     "domain": "straitstimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "South Korea blocks Naver's US$11 billion takeover of crypto exchange operator",
+     "url": "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator",
+     "published": "2026-12-30T06:02:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "South Korean regulator blocks Naver's $11b",
+    "role": "Acquirer / buyer",
+    "description": "On Wednesday, the Fair Trade Commission (FTC) prevented Naver Financial, Naver's financial arm, from buying Dunamu, which operates the country's largest cryptocurrency exchange, Upbit.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "South Korea",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "of crypto exchange",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "South Korea",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "South Korea"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "South Korean regulator blocks Naver's $11b has agreed to acquire of crypto exchange.",
+     "price": "Figures quoted in the sources: $11b · US$11 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+    "overview_source": "Al Jazeera",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11b",
+      "quote": "South Korea has blocked internet company Naver from an $11bn takeover of cryptocurrency exchange operator Dunamu, citing competition risks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "US$11 billion",
+      "quote": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "South Korea's antitrust regulator blocked on Wednesday internet company Naver's proposed takeover of Dunamu, the operator of the country's largest cryptocurrency exchange Upbit, citing serious risks to competition.The transaction, unveiled in late 2025, put Dunamu's valuation at 15.1 trillion won ($11.34 billion).Check out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Naver is one of South Korea's most dominant internet companies, with significant market share in online search and digital payments - at about 60 percent each - as well as in e-commerce and cloud computing.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "The FTC said allowing Naver and Dunamu to merge could create a business that dominates the won-based stablecoin market by controlling issuance, distribution and payments.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "The company would have an early lead in South Korea's yet-to-be-established won-denominated stablecoin market, the FTC said.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "Naver, Naver Financial and Dunamu expressed deep regret over the decision, saying it limited their opportunity to compete in the global digital asset market.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "South Korea has blocked internet company Naver from an $11bn takeover of cryptocurrency exchange operator Dunamu, citing competition risks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "On Wednesday, the Fair Trade Commission (FTC) prevented Naver Financial, Naver's financial arm, from buying Dunamu, which operates the country's largest cryptocurrency exchange, Upbit.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "The deal valued Dunamu at 15.1 trillion won ($11.34bn).",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "Announced in late 2025 at 15.1 trillion won ($11.34 billion), the deal raised concerns about the firms' combined influence in crypto, payments, and search.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "text": "South Korea blocks Naver Dunamu takeoverNaver Dunamu merger blockedNaver $11 billion acquisition of DunamuSouth Korea Fair Trade Commission crypto merger decisionUpbit operator Dunamu acquisition",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "text": "SBI Funds to manage $200 million social impact fund for Global South's digital infrastructure",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     }
+    ]
+   }
+  },
   {
    "id": "5e8bb2447e6c",
    "title": "Borrow from Broadcom, lease to OpenAI: Oracle's up to $15.7 billion loop to buy the ChatGPT maker's own chips",
@@ -73,16 +256,15 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-30T13:18:39Z",
-   "first_seen": "2026-12-30T02:52:48Z",
+   "first_seen": "2026-12-30T10:18:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
    "has_sec": false,
    "figures": [
-    "$15.7 billion",
-    "$16 billion"
+    "$15.7 billion"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "Mint",
@@ -94,13 +276,13 @@
      "published": "2026-12-30T13:18:39Z"
     },
     {
-     "name": "CNA",
-     "domain": "channelnewsasia.com",
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-     "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
-     "published": "2026-12-30T02:52:48Z"
+     "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom's Own Chips",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-lend-oracle-15-7-181905362.html",
+     "published": "2026-12-30T10:18:00Z"
     }
    ],
    "archived": false,
@@ -545,6 +727,562 @@
    }
   },
   {
+   "id": "b15b67289368",
+   "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+   "primary_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T07:31:00Z",
+   "first_seen": "2026-12-29T11:49:51Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$2 mn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+     "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
+     "published": "2026-12-30T07:31:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 million",
+     "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece",
+     "published": "2026-12-29T11:49:51Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Gland Pharma",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "JTW Therapeutics",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Gland Pharma has agreed to acquire JTW Therapeutics.",
+     "price": "Figures quoted in the sources: $2 mn. Stake covered: 19.9% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+    "overview_source": "The Economic Times",
+    "stake": "19.9% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2 mn",
+      "quote": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "January 31, 2027",
+      "quote": "The cash transaction, routed through wholly owned subsidiary Gland Pharma International Pte Ltd, is expected to be completed on or before January 31, 2027, subject to applicable closing conditions.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "A representative image.Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "Subject to milestone completion, the company will invest up to $8 million in two more tranches, raising its total equity stake in the Singapore firm to 49.91%",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     },
+     {
+      "text": "Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Subject to the completion of milestones, the company would make further investments of up to $8 million in another two tranches, taking its total paid-up equity shareholding in the Singapore-incorporated firm to 49.91 per cent, Gland Pharma said in a regulatory filing.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "JTW Therapeutics, incorporated on April 2, 2026, is focused on identifying and developing differentiated innovative medicines from China and other markets for commercialisation in India and emerging markets.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "The investment complements Gland Pharma's business development and in-licensing initiatives, supporting its expansion in India beyond generic injectables, and gives it preferential access to potential manufacturing and commercialisation opportunities in India, the filing said.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     }
+    ]
+   }
+  },
+  {
+   "id": "90b534d2b601",
+   "title": "MEDS Targets Cancer and Alzheimer's Diagnostics with Todos Medical Asset Purchase",
+   "primary_url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98",
+   "primary_source": "Business Insider",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T06:41:00Z",
+   "first_seen": "2026-12-30T05:45:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "MEDS Targets Cancer and Alzheimer's Diagnostics with Todos Medical Asset Purchase",
+     "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98",
+     "published": "2026-12-30T06:41:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "DataMEDS AI Signs Definitive Agreement to Acquire TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical",
+     "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html",
+     "published": "2026-12-30T05:45:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "DataMEDS AI",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "DataMEDS AI has agreed to acquire TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "MEDS Targets Cancer and Alzheimer's Diagnostics With Todos Medical Asset Purchase",
+    "overview_source": "Business Insider",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$4.3 million",
+      "quote": "(247MarketNews) - DataMEDS AI (NASDAQ:MEDS) signed a definitive agreement to acquire the TBIA cancer blood test and LymPro Alzheimer's blood test from the estate of Todos Medical for approximately $4.3 million, adding two diagnostic programs to a healthcare business that already owns the Helomics clinical laboratory.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "Upon ratification, the Company expects to complete the remaining payments for the Assets throughout 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The agreement calls for a deposit of approximately $430,000, representing 10% of the purchase price, with the remaining payments expected throughout 2027 after ratification by an Israeli bankruptcy court.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "TAMPA, FL / ACCESS Newswire / December 30, 2026 / DataMEDS AI, Inc. (NASDAQ:MEDS) (\"DataMEDS AI\" or the \"Company\"), a physical and digital healthcare technology company, today announced that it has executed a definitive agreement to acquire certain assets from the estate of Todos Medical, Ltd. (\"Todos\") in Tel Aviv, Israel.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "The execution of the definitive agreement formally binds the court appointed liquidator of the Todos estate (the \"Liquidator\") to sell the Assets to DataMEDS AI, subject to ratification by the bankruptcy court in Israel.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "The Company has agreed to deposit 10% of the total purchase price for the Assets with the Liquidator (deposit = NIS 1,432,112 - approximately $430,000 USD, total purchase price = NIS 14,321,117 - approximately $4,300,000 USD), in anticipation of the bankruptcy court in Israel ratifying the transaction, expected by mid-January 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "DataMEDS is positioning its Helomics CLIA laboratory in Pittsburgh as the initial development and testing base.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "We believe this presents a significant opportunity for the TBIA Cancer AI Blood Test to gather the data needed to gain regulatory authorization, especially given the improving landscape for artificial intelligence-based medical devices and the proposed mechanism of the TBIA Cancer AI Blood Test being able to identify cancer at the earliest stages, including Ductal carcinoma in situ (DCIS).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "DataMEDS AI, Inc. (NASDAQ:MEDS), formerly Wellgistics Health, Inc., is a physical and digital healthcare technology company focused on the vertical integration of technology, pharmacy, pharmaceutical-adjacent and telemedicine business units through its health information technology platforms to deliver a better experience for consumers and providers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The company expects that approval by mid-January.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "Until the court approves the transaction and the remaining payments are completed, the acquisition should not be treated as fully closed.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "TBIA results presented at the 2018 San Antonio Breast Cancer Symposium included 190 participants and reported 86% sensitivity and 98% specificity for breast cancer detection.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "Earlier colorectal cancer data, published in the Journal of Gastroenterology in 2015, involved 62 participants and reported 81.5% sensitivity and 71.4% specificity.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "TBIA Cancer AI Blood Test data presented at SABCS in 2018 (n = 190) demonstrated 86% sensitivity and 98% specificity in detection of breast cancer",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "TBIA Cancer AI Blood Test data presented at SABCS in 2018 in dense breast patients (n = 104) demonstrated 83% sensitivity and 99% specificity",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b745ae0dff89",
+   "title": "Entrust acquires Israeli cybersecurity startup PlainID for an estimated $250 million",
+   "primary_url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+   "primary_source": "Calcalist",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T06:25:00Z",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$250 million"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "AXON ENTERPRISE, INC. (AXON) - Form 8-K filing (Item 2.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+     "published": "2026-12-29T00:00:00Z"
+    },
+    {
+     "name": "Calcalist",
+     "domain": "calcalistech.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Entrust acquires Israeli cybersecurity startup PlainID for an estimated $250 million",
+     "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+     "published": "2026-12-29T08:15:00Z"
+    },
+    {
+     "name": "SiliconANGLE",
+     "domain": "siliconangle.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+     "url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+     "published": "2026-12-30T06:25:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Entrust",
+    "role": "Acquirer / buyer",
+    "description": "Entrust, a company specializing in identity-centric security, is acquiring Israeli company PlainID, which develops enterprise authorization management technology and real-time security solutions for AI agents, Calcalist has learned.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "cybersecurity startup PlainID for an estimated $250 million",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Israel"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Entrust has agreed to acquire cybersecurity startup PlainID for an estimated $250 million.",
+     "price": "Figures quoted in the sources: $250 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal brings approximately 100 employees into Entrust, where they will lead a new business unit focused on securing autonomous AI agents. PlainID has raised about $100 million from investors including Insight Partners, Viola Ventures and SAP.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$250 million",
+      "quote": "The value of the deal was not disclosed but is estimated at approximately $250 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$914.9 million",
+      "quote": "On December 22, 2026, Axon completed the Secondary Closing and the settlement of the Tender Offer, acquiring approximately 89.7 million shares of Series G Preferred Stock for aggregate cash consideration of approximately $914.9 million and substantially completing the Skydio Investment.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$1.1 billion",
+      "quote": "The aggregate consideration paid to date for the Skydio Investment, including the Additional Secondary Purchases, is approximately $1.2 billion, consisting of approximately $1.1 billion in cash and 323,975 shares of Axon Stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "On December 22, 2026, Axon completed the Secondary Closing and the settlement of the Tender Offer, acquiring approximately 89.7 million shares of Series G Preferred Stock for aggregate cash consideration of approximately $914.9 million and substantially completing the Skydio Investment.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "975 shares",
+      "quote": "Additionally, Axon delivered 323,975 shares of Axon Stock to Skydio as the Equity Consideration for the Primary Purchase.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Axon expects to acquire the remaining approximately 1.5 million shares to reach the Series G Target through the Committed Secondary in the first quarter of 2027, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "100 employees",
+      "quote": "The deal brings approximately 100 employees into Entrust, where they will lead a new business unit focused on securing autonomous AI agents.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On November 5, 2026, Axon Enterprise, Inc. (\"Axon\") announced the Skydio Investment, an incremental minority investment of approximately $1.2 billion in Skydio, Inc. (\"Skydio\") to acquire 120 million shares of Series G Preferred Stock in the aggregate (the \"Series G Target\"), as described in Axon's Current Reports on Form 8-K filed on November 5, 2026 and November 18, 2026 (collectively, the \"Skydio 8-Ks\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "Series G Preferred Stock Purchase Agreement dated November 5, 2026, by and between Skydio, Inc. and Axon Enterprise, Inc. (incorporated by reference to Exhibit 10.1 of Axon's Current Report on Form 8-K, filed November 5, 2026)",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "Axon and Skydio are also party to a commercial partnership pursuant to which, among other things, each party resells certain of the other party's products to its respective customers, including through Axon's distribution of Skydio products to public safety agencies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "PlainID was founded in 2014 by Oren Ohayon Harel and Gal Helemski and is backed by leading investors, including Viola Ventures, Insight Partners, Capri Ventures, iAngels and INCapital.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Axon owned approximately 15% of Skydio on a fully diluted basis as of September 30, 2026, which is expected to increase to approximately 37% on a fully diluted basis upon the closing of the Skydio Investment.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "In connection with the Primary Closing, Axon, Skydio and certain of Skydio's stockholders entered into certain ancillary agreements, including an investors' rights agreement, a right of first refusal and co-sale agreement and a voting agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "Secondary Stock Purchase and Exchange Agreement dated November 5, 2026, by and among Skydio, Inc., the Sellers party thereto and Axon Enterprise, Inc. (incorporated by reference to Exhibit 10.2 of Axon's Current Report on Form 8-K, filed November 5, 2026)",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "PlainID has raised about $100 million from investors including Insight Partners, Viola Ventures and SAP.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     },
+     {
+      "text": "The value of the deal was not disclosed but is estimated at approximately $250 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     },
+     {
+      "text": "PlainID has raised about $100 million to date.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     }
+    ]
+   }
+  },
+  {
    "id": "71aec790e023",
    "title": "Standard Communities Acquires 26 Affordable Housing Communities in $808.9 Million Deal",
    "primary_url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition",
@@ -583,7 +1321,6 @@
      "published": "2026-12-23T10:22:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Standard Communities",
     "role": "Acquirer / buyer",
@@ -722,7 +1459,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/standard-communities-surpasses-8-billion-182200653.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "66b10fc800bc",
@@ -762,7 +1500,6 @@
      "published": "2026-12-30T02:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "SMBC",
     "role": "Acquirer / buyer",
@@ -964,7 +1701,8 @@
       "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "6d47b3c837c6",
@@ -1003,7 +1741,6 @@
      "published": "2026-12-30T00:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Samsung SDI",
     "role": "Acquirer / buyer",
@@ -1093,7 +1830,8 @@
       "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2ce0ea16e7c9",
@@ -1820,155 +2558,6 @@
    "archived": false
   },
   {
-   "id": "b15b67289368",
-   "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
-   "primary_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
-   "primary_source": "The Economic Times",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-29T17:31:00Z",
-   "first_seen": "2026-12-29T11:49:51Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$2 mn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
-     "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
-     "published": "2026-12-29T17:31:00Z"
-    },
-    {
-     "name": "The Hindu BusinessLine",
-     "domain": "thehindubusinessline.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 million",
-     "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece",
-     "published": "2026-12-29T11:49:51Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Gland Pharma",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "JTW Therapeutics",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Singapore",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Singapore"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Gland Pharma has agreed to acquire JTW Therapeutics.",
-     "price": "Figures quoted in the sources: $2 mn. Stake covered: 19.9% stake.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-    "overview_source": "The Economic Times",
-    "stake": "19.9% stake",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$2 mn",
-      "quote": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Completion",
-      "value": "January 31, 2027",
-      "quote": "The cash transaction, routed through wholly owned subsidiary Gland Pharma International Pte Ltd, is expected to be completed on or before January 31, 2027, subject to applicable closing conditions.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "A representative image.Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "Subject to milestone completion, the company will invest up to $8 million in two more tranches, raising its total equity stake in the Singapore firm to 49.91%",
-      "source": "The Hindu BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
-     },
-     {
-      "text": "Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Subject to the completion of milestones, the company would make further investments of up to $8 million in another two tranches, taking its total paid-up equity shareholding in the Singapore-incorporated firm to 49.91 per cent, Gland Pharma said in a regulatory filing.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "JTW Therapeutics, incorporated on April 2, 2026, is focused on identifying and developing differentiated innovative medicines from China and other markets for commercialisation in India and emerging markets.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "The investment complements Gland Pharma's business development and in-licensing initiatives, supporting its expansion in India beyond generic injectables, and gives it preferential access to potential manufacturing and commercialisation opportunities in India, the filing said.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     }
-    ],
-    "next_steps": [],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "source": "The Hindu BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
-     }
-    ]
-   }
-  },
-  {
    "id": "af924d0940a8",
    "title": "Surf Air Mobility to Acquire Fintech Company Tuvoli",
    "primary_url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
@@ -2221,7 +2810,6 @@
      "published": "2026-12-29T04:35:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Warriors",
     "role": "Acquirer / buyer",
@@ -2286,6 +2874,218 @@
      {
       "source": "Los Angeles Times",
       "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "70c3c84760da",
+   "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-29T08:36:00Z",
+   "first_seen": "2026-12-27T16:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 3,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "MIMEDX GROUP, INC. (MDXG) - Form 8-K filing (Item 1.01, 1.02, 2.01, 2.03, 7.01, 8.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+     "published": "2026-12-28T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+     "published": "2026-12-29T08:36:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety",
+     "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety",
+     "published": "2026-12-28T13:01:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+     "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech",
+     "published": "2026-12-27T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Insider",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "lifts MiMedx stock 3% a day after closing Sanara acquisition",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Insider has completed its acquisition of lifts MiMedx stock 3% a day after closing Sanara acquisition.",
+     "price": "Figures quoted in the sources: $1 million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H. Capper purchased nearly $1 million of company stock in the open market. The insider buy immediately followed the regenerative medicine company's announcement on Monday that it had closed its acquisition of Sanara MedTech.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1 million",
+      "quote": "Capper purchased nearly $1 million of company stock in the open market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$3.3451 per share",
+      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "500 shares",
+      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Capper purchased nearly $1 million of company stock in the open market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Under the terms of the agreement, Sanara shareholders received $33.00 in cash alongside 0.4735 shares of MiMedx common stock for each share held.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
      }
     ]
    }
@@ -3613,7 +4413,6 @@
      "published": "2026-12-28T06:28:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Johnson & Johnson",
     "role": "Acquirer / buyer",
@@ -3720,7 +4519,8 @@
       "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "39540e50ba01",
@@ -3766,7 +4566,6 @@
      "published": "2026-12-27T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "MIMEDX",
     "role": "Acquirer / buyer",
@@ -3882,7 +4681,8 @@
       "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "00fff4ac80d0",
@@ -4394,7 +5194,6 @@
      "published": "2026-12-28T03:35:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -4587,7 +5386,8 @@
       "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "273d87de3ee3",
@@ -7059,7 +7859,7 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-24T11:35:00Z",
-   "first_seen": "2026-12-23T06:30:00Z",
+   "first_seen": "2026-12-24T06:48:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -7083,11 +7883,12 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
-     "published": "2026-12-23T06:30:00Z"
+     "title": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-strengthens-us-portfolio-144800781.html",
+     "published": "2026-12-24T06:48:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "pleased to announce that it",
     "role": "Acquirer / buyer",
@@ -7218,8 +8019,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
      }
     ]
-   },
-   "archived": true
+   }
   },
   {
    "id": "2be1f152e815",
@@ -7373,7 +8173,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "583f57cc4920",
@@ -10922,7 +11722,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "f7256db8fa83",
@@ -11108,7 +11908,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "ff677e0b8205",
@@ -11930,7 +12730,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "7a00b1e853b0",
@@ -12330,7 +13130,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "b070cdaf12da",

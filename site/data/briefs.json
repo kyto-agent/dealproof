@@ -38224,6 +38224,858 @@
     ]
    },
    "_v": 13
+  },
+  "bf34a339e737": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Destination XL Shareholders Reject Merger Deal",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 65.3 percent.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "After more than a year of on-and-off merger agreements with FullBeauty, an inclusive size retailer, stockholders of the men's big and tall merchant voted late Tuesday to reject the deal.",
+    "overview_source": "Yahoo Finance",
+    "stake": "65.3 percent",
+    "numbers": [
+     {
+      "label": "Stake acquired",
+      "value": "65.3 percent",
+      "quote": "The Canton, Mass.-based DXL reported Wednesday that 65.3 percent of the votes at a special meeting were cast against the merger.FullBeauty must have seen the handwriting on the wall since DXL said that immediately prior to the meeting, FullBeauty notified DXL that it was terminating the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/destination-xl-shareholders-reject-merger-144332189.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "A month later, DXL did an about-face and said that a merger with FullBeauty was \"not in the best interest of DXL shareholders.\"FullBeauty raised its offer and even launched a tender offer last week of 85 cents a share, but DXL still continued to recommend a vote against the deal, saying the company was better off alone.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/destination-xl-shareholders-reject-merger-144332189.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Our team remains focused on serving the big and tall customer and creating long-term value for our stockholders.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/destination-xl-shareholders-reject-merger-144332189.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/destination-xl-shareholders-reject-merger-144332189.html"
+     },
+     {
+      "source": "WWD",
+      "url": "https://wwd.com/menswear-news/mens-retail-business/destination-xl-shareholders-reject-merger-deal-fullbeauty-1239515850/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "d3c2c29dc4ac": {
+   "acquirer": {
+    "name": "South Korean regulator blocks Naver's $11b",
+    "role": "Acquirer / buyer",
+    "description": "On Wednesday, the Fair Trade Commission (FTC) prevented Naver Financial, Naver's financial arm, from buying Dunamu, which operates the country's largest cryptocurrency exchange, Upbit.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "South Korea",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "of crypto exchange",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "South Korea",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "South Korea"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "South Korean regulator blocks Naver's $11b has agreed to acquire of crypto exchange.",
+     "price": "Figures quoted in the sources: $11b · US$11 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+    "overview_source": "Al Jazeera",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11b",
+      "quote": "South Korea has blocked internet company Naver from an $11bn takeover of cryptocurrency exchange operator Dunamu, citing competition risks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "US$11 billion",
+      "quote": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "South Korea's antitrust regulator blocked on Wednesday internet company Naver's proposed takeover of Dunamu, the operator of the country's largest cryptocurrency exchange Upbit, citing serious risks to competition.The transaction, unveiled in late 2025, put Dunamu's valuation at 15.1 trillion won ($11.34 billion).Check out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Naver is one of South Korea's most dominant internet companies, with significant market share in online search and digital payments - at about 60 percent each - as well as in e-commerce and cloud computing.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "The FTC said allowing Naver and Dunamu to merge could create a business that dominates the won-based stablecoin market by controlling issuance, distribution and payments.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "The company would have an early lead in South Korea's yet-to-be-established won-denominated stablecoin market, the FTC said.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "Naver, Naver Financial and Dunamu expressed deep regret over the decision, saying it limited their opportunity to compete in the global digital asset market.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "South Korea has blocked internet company Naver from an $11bn takeover of cryptocurrency exchange operator Dunamu, citing competition risks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "On Wednesday, the Fair Trade Commission (FTC) prevented Naver Financial, Naver's financial arm, from buying Dunamu, which operates the country's largest cryptocurrency exchange, Upbit.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "The deal valued Dunamu at 15.1 trillion won ($11.34bn).",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "text": "Announced in late 2025 at 15.1 trillion won ($11.34 billion), the deal raised concerns about the firms' combined influence in crypto, payments, and search.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "text": "South Korea blocks Naver Dunamu takeoverNaver Dunamu merger blockedNaver $11 billion acquisition of DunamuSouth Korea Fair Trade Commission crypto merger decisionUpbit operator Dunamu acquisition",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "text": "SBI Funds to manage $200 million social impact fund for Global South's digital infrastructure",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "b745ae0dff89": {
+   "acquirer": {
+    "name": "Entrust",
+    "role": "Acquirer / buyer",
+    "description": "Entrust, a company specializing in identity-centric security, is acquiring Israeli company PlainID, which develops enterprise authorization management technology and real-time security solutions for AI agents, Calcalist has learned.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "cybersecurity startup PlainID for an estimated $250 million",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Israel",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Israel"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Entrust has agreed to acquire cybersecurity startup PlainID for an estimated $250 million.",
+     "price": "Figures quoted in the sources: $250 million.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal brings approximately 100 employees into Entrust, where they will lead a new business unit focused on securing autonomous AI agents. PlainID has raised about $100 million from investors including Insight Partners, Viola Ventures and SAP.",
+    "overview_source": "Calcalist",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$250 million",
+      "quote": "The value of the deal was not disclosed but is estimated at approximately $250 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$914.9 million",
+      "quote": "On December 22, 2026, Axon completed the Secondary Closing and the settlement of the Tender Offer, acquiring approximately 89.7 million shares of Series G Preferred Stock for aggregate cash consideration of approximately $914.9 million and substantially completing the Skydio Investment.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Cash portion",
+      "value": "$1.1 billion",
+      "quote": "The aggregate consideration paid to date for the Skydio Investment, including the Additional Secondary Purchases, is approximately $1.2 billion, consisting of approximately $1.1 billion in cash and 323,975 shares of Axon Stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "On December 22, 2026, Axon completed the Secondary Closing and the settlement of the Tender Offer, acquiring approximately 89.7 million shares of Series G Preferred Stock for aggregate cash consideration of approximately $914.9 million and substantially completing the Skydio Investment.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "975 shares",
+      "quote": "Additionally, Axon delivered 323,975 shares of Axon Stock to Skydio as the Equity Consideration for the Primary Purchase.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Axon expects to acquire the remaining approximately 1.5 million shares to reach the Series G Target through the Committed Secondary in the first quarter of 2027, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "100 employees",
+      "quote": "The deal brings approximately 100 employees into Entrust, where they will lead a new business unit focused on securing autonomous AI agents.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "On November 5, 2026, Axon Enterprise, Inc. (\"Axon\") announced the Skydio Investment, an incremental minority investment of approximately $1.2 billion in Skydio, Inc. (\"Skydio\") to acquire 120 million shares of Series G Preferred Stock in the aggregate (the \"Series G Target\"), as described in Axon's Current Reports on Form 8-K filed on November 5, 2026 and November 18, 2026 (collectively, the \"Skydio 8-Ks\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "Series G Preferred Stock Purchase Agreement dated November 5, 2026, by and between Skydio, Inc. and Axon Enterprise, Inc. (incorporated by reference to Exhibit 10.1 of Axon's Current Report on Form 8-K, filed November 5, 2026)",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "Axon and Skydio are also party to a commercial partnership pursuant to which, among other things, each party resells certain of the other party's products to its respective customers, including through Axon's distribution of Skydio products to public safety agencies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "PlainID was founded in 2014 by Oren Ohayon Harel and Gal Helemski and is backed by leading investors, including Viola Ventures, Insight Partners, Capri Ventures, iAngels and INCapital.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Axon owned approximately 15% of Skydio on a fully diluted basis as of September 30, 2026, which is expected to increase to approximately 37% on a fully diluted basis upon the closing of the Skydio Investment.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "In connection with the Primary Closing, Axon, Skydio and certain of Skydio's stockholders entered into certain ancillary agreements, including an investors' rights agreement, a right of first refusal and co-sale agreement and a voting agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "Secondary Stock Purchase and Exchange Agreement dated November 5, 2026, by and among Skydio, Inc., the Sellers party thereto and Axon Enterprise, Inc. (incorporated by reference to Exhibit 10.2 of Axon's Current Report on Form 8-K, filed November 5, 2026)",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "text": "PlainID has raised about $100 million from investors including Insight Partners, Viola Ventures and SAP.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     },
+     {
+      "text": "The value of the deal was not disclosed but is estimated at approximately $250 million.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     },
+     {
+      "text": "PlainID has raised about $100 million to date.",
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+     },
+     {
+      "source": "Calcalist",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "90b534d2b601": {
+   "acquirer": {
+    "name": "DataMEDS AI",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "DataMEDS AI has agreed to acquire TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "MEDS Targets Cancer and Alzheimer's Diagnostics With Todos Medical Asset Purchase",
+    "overview_source": "Business Insider",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$4.3 million",
+      "quote": "(247MarketNews) - DataMEDS AI (NASDAQ:MEDS) signed a definitive agreement to acquire the TBIA cancer blood test and LymPro Alzheimer's blood test from the estate of Todos Medical for approximately $4.3 million, adding two diagnostic programs to a healthcare business that already owns the Helomics clinical laboratory.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "Upon ratification, the Company expects to complete the remaining payments for the Assets throughout 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The agreement calls for a deposit of approximately $430,000, representing 10% of the purchase price, with the remaining payments expected throughout 2027 after ratification by an Israeli bankruptcy court.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "TAMPA, FL / ACCESS Newswire / December 30, 2026 / DataMEDS AI, Inc. (NASDAQ:MEDS) (\"DataMEDS AI\" or the \"Company\"), a physical and digital healthcare technology company, today announced that it has executed a definitive agreement to acquire certain assets from the estate of Todos Medical, Ltd. (\"Todos\") in Tel Aviv, Israel.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "The execution of the definitive agreement formally binds the court appointed liquidator of the Todos estate (the \"Liquidator\") to sell the Assets to DataMEDS AI, subject to ratification by the bankruptcy court in Israel.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "The Company has agreed to deposit 10% of the total purchase price for the Assets with the Liquidator (deposit = NIS 1,432,112 - approximately $430,000 USD, total purchase price = NIS 14,321,117 - approximately $4,300,000 USD), in anticipation of the bankruptcy court in Israel ratifying the transaction, expected by mid-January 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "DataMEDS is positioning its Helomics CLIA laboratory in Pittsburgh as the initial development and testing base.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "We believe this presents a significant opportunity for the TBIA Cancer AI Blood Test to gather the data needed to gain regulatory authorization, especially given the improving landscape for artificial intelligence-based medical devices and the proposed mechanism of the TBIA Cancer AI Blood Test being able to identify cancer at the earliest stages, including Ductal carcinoma in situ (DCIS).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "DataMEDS AI, Inc. (NASDAQ:MEDS), formerly Wellgistics Health, Inc., is a physical and digital healthcare technology company focused on the vertical integration of technology, pharmacy, pharmaceutical-adjacent and telemedicine business units through its health information technology platforms to deliver a better experience for consumers and providers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The company expects that approval by mid-January.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "Until the court approves the transaction and the remaining payments are completed, the acquisition should not be treated as fully closed.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "TBIA results presented at the 2018 San Antonio Breast Cancer Symposium included 190 participants and reported 86% sensitivity and 98% specificity for breast cancer detection.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "Earlier colorectal cancer data, published in the Journal of Gastroenterology in 2015, involved 62 participants and reported 81.5% sensitivity and 71.4% specificity.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "text": "TBIA Cancer AI Blood Test data presented at SABCS in 2018 (n = 190) demonstrated 86% sensitivity and 98% specificity in detection of breast cancer",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     },
+     {
+      "text": "TBIA Cancer AI Blood Test data presented at SABCS in 2018 in dense breast patients (n = 104) demonstrated 83% sensitivity and 99% specificity",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/2026/12/30/meds-targets-cancer-and-alzheimers-diagnostics-with-todos-medical-asset-purchase-nyox98"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/datameds-ai-signs-definitive-agreement-134500195.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "70c3c84760da": {
+   "acquirer": {
+    "name": "Insider",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "lifts MiMedx stock 3% a day after closing Sanara acquisition",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Insider has completed its acquisition of lifts MiMedx stock 3% a day after closing Sanara acquisition.",
+     "price": "Figures quoted in the sources: $1 million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H. Capper purchased nearly $1 million of company stock in the open market. The insider buy immediately followed the regenerative medicine company's announcement on Monday that it had closed its acquisition of Sanara MedTech.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1 million",
+      "quote": "Capper purchased nearly $1 million of company stock in the open market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$3.3451 per share",
+      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "500 shares",
+      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Capper purchased nearly $1 million of company stock in the open market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Under the terms of the agreement, Sanara shareholders received $33.00 in cash alongside 0.4735 shares of MiMedx common stock for each share held.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "053677cef651": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining",
+     "Chemicals"
+    ]
+   },
+   "target": {
+    "name": "price equal to par",
+    "role": "Target / seller",
+    "description": "(a) The Borrowers agree to pay to the Administrative Agent, for the account of each Consenting Revolving Lender and each Replacement Revolving Lender an upfront fee in an aggregate amount, (i) for each such Person that is a Lender immediately prior to the 2026 Amendment and Restatement Effective Date, equal to the sum of (A) 0.30% of the lesser of (x) such Lender's Existing Exposure (as defined below)",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining",
+     "Chemicals"
+    ]
+   },
+   "countries": [
+    "India",
+    "United Arab Emirates"
+   ],
+   "sectors": [
+    "Materials & Mining",
+    "Chemicals"
+   ],
+   "brief": {
+    "plain": {
+     "what": "price equal to par is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: ₹2.74 crore.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SK Minerals & Additives will buy 100 per cent of Synergy Trade Links DMCC for AED 10.71 lakh, or about ₹2.74 crore, after shareholder approval. The deal is targeted for completion by June 30, 2027 and will make Synergy a wholly owned foreign subsidiary.",
+    "overview_source": "The Economic Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹2.74 crore",
+      "quote": "The company said the ₹2.74 crore equivalent was based on independent valuation reports from Corporate Makers Capital Limited and Suntech Auditors & Consultants, Dubai, both of which used the net asset value method.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/sk-minerals-uae-acquisition-to-expand-indias-chemical-sectors-international-trading-reach/137176358",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Section 7.02 Procedure for Term Loan Borrowing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "NOW, THEREFORE, in consideration of the mutual agreements herein contained and other good and valuable consideration, the sufficiency and receipt of which are hereby acknowledged, and subject to the conditions set forth herein, the parties hereto hereby agree as follows:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "The Section headings used herein are for convenience of reference only, are not part of this Agreement and are not to affect the construction of, or to be taken into consideration in interpreting, this Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "The transaction is classified as a related-party deal because Mohit Jindal, SK Minerals' promoter and managing director, owns Synergy's entire equity stake before the sale.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/sk-minerals-uae-acquisition-to-expand-indias-chemical-sectors-international-trading-reach/137176358"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "JPMORGAN CHASE BANK, N.A.,BOFA SECURITIES, INC., COÖPERATIEVE RABOBANK U.A., NEW YORK BRANCH, PNC CAPITAL MARKETS LLC, THE BANK OF NOVA SCOTIA and WELLS FARGO SECURITIES, LLC,as Joint Lead Arrangers and Joint Bookrunners,BANK OF AMERICA, N.A., COÖPERATIEVE RABOBANK U.A., NEW YORK BRANCH, PNC BANK NATIONAL ASSOCIATION, THE BANK OF NOVA SCOTIA and WELLS FARGO BANK, NATIONAL ASSOCIATION,as Co-Syndication Agents",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "The deal is targeted for completion by June 30, 2027 and will make Synergy a wholly owned foreign subsidiary.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/sk-minerals-uae-acquisition-to-expand-indias-chemical-sectors-international-trading-reach/137176358"
+     },
+     {
+      "text": "The deal covers all 50 fully paid equity shares of Synergy and will be settled entirely in cash.",
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/sk-minerals-uae-acquisition-to-expand-indias-chemical-sectors-international-trading-reach/137176358"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The consummation of the transactions set forth in Sections 3 and 4 hereof shall be subject to the satisfaction of the following conditions precedent:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Capitalized terms used but not defined herein shall have the meanings assigned to such terms in the 2026 Restated Credit Agreement (as defined below), except as otherwise expressly set forth herein.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "The rules of interpretation set forth in Section 1.02 of the 2026 Restated Credit Agreement are hereby incorporated by reference herein, mutatis mutandis.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "Concerning the Revolving Commitments and the Revolving Loans under the Existing Credit Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "Lender\" under the Existing Credit Agreement and (ii) each Replacement Revolving Lender shall have, and each Consenting Revolving Lender shall continue to have, all the rights and obligations of a Revolving Lender and a Lender holding a Revolving Commitment or a Revolving Loan under the Existing Credit Agreement and the other Loan Documents.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "Amendment and Restatement of the Existing Credit Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "text": "Guarantee and Collateral Agreement and each other Security Document (other than the Brazilian Quota Pledge Agreement).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/exhibit101.htm"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/sk-minerals-uae-acquisition-to-expand-indias-chemical-sectors-international-trading-reach/137176358"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
