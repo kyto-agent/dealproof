@@ -36950,6 +36950,1280 @@
     ]
    },
    "_v": 13
+  },
+  "5e8bb2447e6c": {
+   "acquirer": {
+    "name": "Borrow from Broadcom, lease to OpenAI: Oracle's up to",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "ChatGPT maker's own chips",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Borrow from Broadcom, lease to OpenAI: Oracle's up to has agreed to acquire ChatGPT maker's own chips.",
+     "price": "Figures quoted in the sources: $15.7 billion · $16 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Oracle could borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips and lease them back to the ChatGPT maker.",
+    "overview_source": "Mint",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$15.7 billion",
+      "quote": "Oracle could borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips and lease them back to the ChatGPT maker.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$16 billion",
+      "quote": "Dec 29 : Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Oracle's proposed $15.7 billion Broadcom financing deal could help it purchase OpenAI's Jalapeño chips as its $300 billion computing partnership expands.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "The arrangement, reported by The Information, highlights how Oracle is structuring its expanding partnership with OpenAI as demand for computing infrastructure grows.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "The funding strategy includes customer prepayments, supplier financing and arrangements under which customers provide their own hardware.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "Oracle's expanding $300 billion OpenAI computing partnership",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Oracle could borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips and lease them back to the ChatGPT maker.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "Oracle has lined up a financing arrangement worth up to $15.7 billion from Broadcom to purchase OpenAI's custom-made AI chips, in a deal that could see the cloud computing giant buy the hardware and then lease it back to the ChatGPT maker.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "Oracle-Broadcom $15.7 billion loan: What the agreement entails",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "According to Oracle's regulatory filing, the company can draw funds under the agreement until March 29, 2029.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "The loan carries a fixed annual interest rate of 5.5%, with each borrowing to be repaid in 20 equal quarterly instalments over five years.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "However, the total cost of the planned chip purchases could be higher than the $15.7 billion financing commitment, The Information reported.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "ba79ae45184b": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Dunamu",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "South Korea"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Dunamu is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $11 billion · US$11 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SEOUL, Dec 30 : South Korea on Wednesday blocked internet firm Naver's $11 billion takeover of cryptocurrency exchange operator Dunamu, citing competition risks and dealing a blow to the companies' plan to build a global digital finance platform.The Fair Trade Commission (FTC) barred Naver Financial, the comp",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11 billion",
+      "quote": "South Korea blocks Naver Dunamu takeoverNaver Dunamu merger blockedNaver $11 billion acquisition of DunamuSouth Korea Fair Trade Commission crypto merger decisionUpbit operator Dunamu acquisition",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "US$11 billion",
+      "quote": "",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "South Korea's antitrust regulator blocked on Wednesday internet company Naver's proposed takeover of Dunamu, the operator of the country's largest cryptocurrency exchange Upbit, citing serious risks to competition.The transaction, unveiled in late 2025, put Dunamu's valuation at 15.1 trillion won ($11.34 billion).Check out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Overall in Asia excluding Japan, the Naver-Dunamu deal would be the second-largest failed marriage in history due to regulatory intervention, after Li Ka-shing's CK Infrastructure Holdings failed to acquire Australian gas pipeline giant APA for $17 billion including net debt in 2018, according to LSEG.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+     },
+     {
+      "text": "Dunamu co-founder and Vice Chairman Kim Hyoung-nyun tendered his resignation on December 3, citing excessive regulation, prolonged regulatory scrutiny and proposed ownership restrictions, South Korean media reported.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Naver, Naver Financial and Dunamu expressed deep regret over the decision, saying it limited their opportunity to compete in the global digital asset market.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "text": "SEOUL, Dec 30 : South Korea on Wednesday blocked internet firm Naver's $11 billion takeover of cryptocurrency exchange operator Dunamu, citing competition risks and dealing a blow to the companies' plan to build a global digital finance platform.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Announced in late 2025 at 15.1 trillion won ($11.34 billion), the deal raised concerns about the firms' combined influence in crypto, payments, and search.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "text": "South Korea blocks Naver Dunamu takeoverNaver Dunamu merger blockedNaver $11 billion acquisition of DunamuSouth Korea Fair Trade Commission crypto merger decisionUpbit operator Dunamu acquisition",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "text": "The Fair Trade Commission (FTC) barred Naver Financial, the company's financial arm, from acquiring Dunamu, operator of the country's largest cryptocurrency exchange Upbit, through a share swap that valued Dunamu at 15.1 trillion won ($11.34 billion).",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+     },
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "7d68cf90b6cd": {
+   "acquirer": {
+    "name": "Ashok Leyland",
+    "role": "Acquirer / buyer",
+    "description": "Ashok Leyland Limited is an Indian multinational automotive manufacturer headquartered in Chennai and owned by the Hinduja Group. Founded in 1948 as Ashok Motors, it was renamed Ashok Leyland in 1955 following a collaboration with British Leyland.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Ashok_Leyland",
+    "country": "India",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "NDL Ventures",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Automotive"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ashok Leyland has completed its acquisition of NDL Ventures.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Ashok Leyland confirms HLFL's merger with NDL Ventures is effective, transferring assets and dissolving HLFL as a subsidiary.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "text": "In an exchange filing dated December 30, Ashok Leyland said that it has completed the merger of its material subsidiary, Hinduja Leyland Finance Limited, with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-announces-completion-of-hinduja-leyland-finances-merger-with-ndl-ventures/article71872392.ece"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "66b10fc800bc": {
+   "acquirer": {
+    "name": "SMBC",
+    "role": "Acquirer / buyer",
+    "description": "SMFG is the parent holding company of SMBC, which operates as its wholly owned core commercial banking subsidiary.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "YES Bank in landmark $7.5 billion",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Japan"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "SMBC has agreed to acquire YES Bank in landmark $7.5 billion.",
+     "price": "Figures quoted in the sources: $7.5 billion · ₹53,180 cr. Stake covered: 62% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The offer price is 4.2 per cent higher than Yes Bank's closing price on Tuesday, and slightly above what SMBC paid for its initial stake in the lender last September. Yes Bank shares rose 3.8 per cent to close at a three-month high of Rs 22 on Wednesday after the deal was announced.",
+    "overview_source": "Business Standard",
+    "stake": "62% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$7.5 billion",
+      "quote": "Japan's Sumitomo Mitsui Banking Corporation (SMBC) will infuse up to ₹53,180 crore ($5.7 billion) in fresh equity capital into YES Bank as part of a composite transaction valued at up to ₹69,928 crore ($7.5 billion).",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Transaction value",
+      "value": "₹53,180 crore",
+      "quote": "Japan's Sumitomo Mitsui Banking Corporation (SMBC) will infuse up to ₹53,180 crore ($5.7 billion) in fresh equity capital into YES Bank as part of a composite transaction valued at up to ₹69,928 crore ($7.5 billion).",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹21.71 per share",
+      "quote": "Shares of Yes Bank closed 2.40% at ₹21.71 per share with a market capitalisation of ₹68,151.07 crore on Wednesday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "21.71 shares",
+      "quote": "Shares of Yes Bank closed 2.40% at ₹21.71 per share with a market capitalisation of ₹68,151.07 crore on Wednesday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "62% stake",
+      "quote": "The deal could see SMBC invest up to ₹53,180 crore, raise its stake to 62%, and merge four Indian branches with Yes Bank, subject to regulatory approvals.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "BofA Securities India is acting as the exclusive financial adviser to YES Bank, while AZB & Partners is its legal adviser.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "₹857.74 billion",
+      "quote": "",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+      "computed": true,
+      "note": "DealProof calculation: ₹53,180 crore quoted for a 62% stake, divided by 62% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction envisages a minimum capital infusion of ₹16,000 crore, subject to certain adjustments arising from regulatory limits on foreign ownership.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "The offer price is 4.2 per cent higher than Yes Bank's closing price on Tuesday, and slightly above what SMBC paid for its initial stake in the lender last September.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "Separately, YES Bank will issue 757.84 crore equity shares to SMBC at the same price as consideration for the amalgamation of the Japanese lender's Indian branches in Mumbai, New Delhi, Chennai, and Bengaluru, which have been valued at ₹16,748 crore, or 1.18 times their net worth as of September 30, 2026.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "SMBC will also make a mandatory open offer to eligible public shareholders to acquire up to 26 per cent of the expanded voting share capital of YES Bank at ₹22.10 apiece.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The amalgamation is expected to complement YES Bank's domestic franchise across retail, micro, small and medium enterprise (MSME), and corporate banking segments, besides strengthening its cross-border banking capabilities, particularly along the India-Japan business corridor.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "India is one of the most important markets for the SMBC group's long-term growth, and this investment reflects our strong confidence in the country's economic potential and the future of YES Bank,\" said Toru Nakashima, director president and group chief executive officer (CEO), Sumitomo Mitsui Financial Group (SMFG).",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "By combining our domestic franchise, customer relationships, and digital capabilities with SMBC's global network, corporate banking expertise, and financial strength, we can create a significantly more powerful banking platform,\" said Vinay M Tonse, managing director (MD) and CEO, YES Bank.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "The prospect of SMBC becoming (YES) Bank's long-term strategic promoter, together with a substantial strengthening of its capital base and the addition of an established banking franchise, creates an exceptional opportunity to build an institution of greater scale, resilience, and relevance,\" said R Gandhi, non-executive chairman, YES Bank.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Additionally, SMBC will have the right to require YES Bank to incorporate a reference to \"SMBC\" in its existing name, subject to requisite regulatory approvals.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "The transaction is also subject to approvals from the Reserve Bank of India (RBI), the Government of India (GoI), the Competition Commission of India (CCI), the Securities and Exchange Board of India (Sebi), the stock exchanges, and Japan's Financial Services Agency, among others.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Including its existing investments in YES Bank, SMBC's cumulative potential outlay for the private sector bank would rise to around ₹86,258 crore ($9.4 billion).",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "Under the proposed scheme, YES Bank will issue up to 2,406.33 crore equity shares to SMBC at ₹22.10 apiece, aggregating to ₹53,180 crore.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "SMFG is the parent holding company of SMBC, which operates as its wholly owned core commercial banking subsidiary.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "Following the amalgamation, YES Bank's asset base will increase by around 18 per cent to ₹6.05 trillion, while its advances and deposits will rise to ₹3.43 trillion and ₹4.19 trillion, respectively, based on pro forma financials as of September 30, 2026.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "YES Bank's net worth would more than double to around ₹1.21 trillion from ₹53,268 crore as of September 30, 2026, while its common equity tier-I (CET-I) capital ratio could rise to around 27 per cent, providing the lender with significant headroom to grow its loan book.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "text": "The Mumbai-headquartered lender has convened an extraordinary general meeting (EGM) on January 23, 2027, to seek shareholders' approval for the proposed transaction.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "71aec790e023": {
+   "acquirer": {
+    "name": "Standard Communities",
+    "role": "Acquirer / buyer",
+    "description": "Standard Communities is a national affordable housing investment, development, and operations platform with more than $8 billion in assets under management, nearly 35,000 units, and more than 200 communities across 26 states and Washington, D.C.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": []
+   },
+   "target": {
+    "name": "26 Affordable Housing Communities",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Standard Communities has agreed to acquire 26 Affordable Housing Communities.",
+     "price": "Figures quoted in the sources: $808.9 Million · $8 Billion · $800M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Standard Communities acquired 26 affordable housing communities with 3,870 homes in eight states, a deal capitalized at $808.9 million. Get the state-by-state breakdown and financing details.",
+    "overview_source": "Los Angeles Times",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$808.9 Million",
+      "quote": "Los Angeles-based Standard Communities, one of the nation's largest and fastest-growing affordable housing investors, developers and operators, has announced the acquisition of 26 affordable housing communities across eight states, comprising 3,870 multifamily homes, with a total deal capitalization of $808.9 million.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$8 Billion",
+      "quote": "Standard ends 2026 larger than ever before with more than $8 billion in assets under management and a portfolio of nearly 35,000 homes,\" said Jeff Jaeger, co-founder and principal of Standard Communities.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$800M",
+      "quote": "Portfolio acquisition across eight states comprises 26 affordable housing communities, which will remain affordable; Total deal capitalization is more than $800 million.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The deal required approval from four HUD field offices, housing agencies in each of the eight states and 12 local housing authorities, in addition to lenders, tax credit investors and other interested parties.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Deal expands Standard Communities' portfolio to nearly 35,000 affordable homes and $8.1B AUM across 26 states and Washington, D.C.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "The purchase marks Standard's first investments in New Hampshire and Maine, expanding its footprint to 26 states and Washington, D.C.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "This acquisition demonstrates Standard Communities' ability to execute complex transactions that preserve and expand our nation's supply of affordable housing at a time when so many American families continue to struggle with the rising cost of living,\" said Scott Alter, co-founder and principal of Standard Communities.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "We will integrate all 26 communities into the Affordable Housing Operating Platform we have built to deliver well-maintained homes, more responsive operations and a better resident experience.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Portfolio acquisition across eight states comprises 26 affordable housing communities, which will remain affordable; Total deal capitalization is more than $800 million.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "Los Angeles-based Standard Communities, one of the nation's largest and fastest-growing affordable housing investors, developers and operators, has announced the acquisition of 26 affordable housing communities across eight states, comprising 3,870 multifamily homes, with a total deal capitalization of $808.9 million.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "The deal increases Standard Communities' portfolio to 34,703 affordable homes and $8.1 billion in AUM.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "The transaction caps a landmark year for Standard Communities, with 22 closings that resulted in 46 communities and $2 billion in total capitalization, bringing its portfolio to 34,703 affordable homes and $8.1 billion in assets under management.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "Standard ends 2026 larger than ever before with more than $8 billion in assets under management and a portfolio of nearly 35,000 homes,\" said Jeff Jaeger, co-founder and principal of Standard Communities.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "text": "The Silver Street portfolio acquisition was financed in part through Fannie Mae senior loans arranged by Newmark, which also brokered the transaction.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/b2b/commercial-real-estate/story/2026-12-30/standard-communities-affordable-housing-acquisition"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/standard-communities-surpasses-8-billion-182200653.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "6d47b3c837c6": {
+   "acquirer": {
+    "name": "Samsung SDI",
+    "role": "Acquirer / buyer",
+    "description": "Samsung SDI Co., Ltd. is a battery and electronic materials manufacturer headquartered in Yongin, Gyeonggi-do, South Korea.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Samsung_SDI",
+    "country": "South Korea",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "South Korea",
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Samsung SDI has agreed to acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture.",
+     "price": "Figures quoted in the sources: $811.9M. Stake covered: 49% equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA, 8TI.DE, STLAP.PA, STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
+    "overview_source": "RTTNews",
+    "stake": "49% equity",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$811.9M",
+      "quote": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "49% equity",
+      "quote": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA,8TI.DE,STLAP.PA,STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "SAMSUNG SDI noted that, once finalized, StarPlus Energy will become the company's second wholly owned battery manufacturing base in North America, following Synergy Cells.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     },
+     {
+      "text": "SAMSUNG SDI and Stellantis will maintain their strategic partnership, continuing to explore opportunities to work together on battery supply and technical collaboration.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "SAMSUNG SDI shares are trading at 4,73,500 won on Korea Exchange, up 0.64%.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "9bb5c18d14ef": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "target": {
+    "name": "Wisk",
+    "role": "Target / seller",
+    "description": "This is a pivotal moment in Archer's history and future success as we accelerate the company's transition into a diversified aerospace and defense platform while significantly growing our revenue-generating operations,\" Archer founder and Chief Executive Adam Goldstein said in a statement announcing the closure of the deal with Wisk.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Aerospace & Defense"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Aerospace & Defense"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Wisk is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Days after air taxi company Archer Aviation completed its acquisition of Wisk Aero, Wisk notified 306 employees that their jobs would be cut.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Completion",
+      "value": "Closed",
+      "quote": "Archer's acquisition of Wisk, which was announced in August, was closed on Dec. 2.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "306 employees",
+      "quote": "Wisk filed a Worker Adjustment and Retraining Notification with California's Employment Development Department on Dec. 3, saying it will permanently lay off 306 employees on Feb. 2.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The positions cut at Wisk include dozens of engineers and technicians, as well as executives and the company's general counsel.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     },
+     {
+      "text": "This is a pivotal moment in Archer's history and future success as we accelerate the company's transition into a diversified aerospace and defense platform while significantly growing our revenue-generating operations,\" Archer founder and Chief Executive Adam Goldstein said in a statement announcing the closure of the deal with Wisk.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Boeing is now Archer's largest shareholder, under the terms of the deal.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Wisk Aero, the air taxi company that was started by Boeing and acquired by Archer Aviation this year, is laying off about 75% of its workforce in February.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     },
+     {
+      "text": "The cuts affect about 20% of Archer and Wisk's combined workforce post-acquisition and will cost the company $20 million to $30 million, according to an Archer filing with the U.S. Securities and Exchange Commission.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     },
+     {
+      "text": "The company notified affected employees of a planned workforce realignment following the close of the acquisition,\" Archer wrote in its SEC filing earlier this month.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     },
+     {
+      "text": "The company completed its first piloted flight in the city this month with its four-passenger aircraft dubbed Midnight.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html"
+     },
+     {
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "83a5eaae54b6": {
+   "acquirer": {
+    "name": "Mamaearth parent Honasa",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Fang Oral",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Mamaearth parent Honasa has agreed to acquire Fang Oral.",
+     "price": "Figures quoted in the sources: ₹85-crore.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "Honasa Consumer Ltd, the parent of Mamaearth, will buy an additional 26% of Couch Commerce Pvt Ltd, owner of oral care brand Fang Oral, for ₹85 crore in cash. Its board approved the deal on Wednesday.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹85-crore",
+      "quote": "Honasa Consumer, the parent of Mamaearth, will acquire an additional 26 per cent stake in Fang Oral owner Couch Commerce for ₹85 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Equity value",
+      "value": "₹327 crore",
+      "quote": "Based on the price of the 26 per cent stake, the implied equity value of Couch is about ₹327 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "Honasa expects to complete it within a week of signing definitive agreements, dated December 30.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "₹85 crore",
+      "quote": "The company said Fang has since grown more than tenfold to an annual revenue run rate of about ₹85 crore, based on September 2026 sales.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Honasa to take control of Fang Oral with ₹85 cr stake purchase - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     },
+     {
+      "text": "The acquisition will increase Honasa's ownership to 51 per cent, making the oral care business a subsidiary of the consumer products company",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     },
+     {
+      "text": "Honasa Consumer, the parent of Mamaearth, will acquire an additional 26 per cent stake in Fang Oral owner Couch Commerce for ₹85 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     },
+     {
+      "text": "Our increased ownership reflects the strength of this partnership and our shared conviction in Fang's future,\" said Varun Alagh, Honasa's chairman and chief executive.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The acquisition expands Honasa's presence in oral care, a market it valued at more than ₹16,000 crore in calendar year 2025.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The transaction is subject to closing adjustments and conditions.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "Honasa Consumer Ltd, the parent of Mamaearth, will buy an additional 26 per cent of Couch Commerce Pvt Ltd, owner of oral care brand Fang Oral, for ₹85 crore in cash.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     },
+     {
+      "text": "Honasa shares were trading at ₹575 on the NSE at 12.51 pm, up 1.68 per cent from the previous close.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     },
+     {
+      "text": "Honasa first invested about ₹10 crore in Couch in December 2025.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     },
+     {
+      "text": "Honasa to buy 26% more in Fang Oral for Rs 85 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Fang will become a subsidiary with 51% total stake.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+     },
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "e1b64c7d4023": {
+   "acquirer": {
+    "name": "Wolters Kluwer",
+    "role": "Acquirer / buyer",
+    "description": "Wolters Kluwer N.V. is a Dutch multinational company that provides information, software, and services for accountants, doctors, lawyers, and other professionals.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Wolters_Kluwer",
+    "country": "Netherlands",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Tech Company AgileMD",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Netherlands",
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Wolters Kluwer has completed its acquisition of Tech Company AgileMD.",
+     "price": "Figures quoted in the sources: $100 million · $40 million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dutch information services provider Wolters Kluwer Health said on Tuesday that it has completed the takeover of US AI health-care tech firm AgileMD. In November 2026, Wolters Kluwer Health signed an agreement to acquire San Francisco-based AgileMD for up to $100 million, including an upfront payment of $40 million and deferred consideration contingent on certain performance targets being met.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$100 million",
+      "quote": "In November 2026, Wolters Kluwer Health signed an agreement to acquire San Francisco-based AgileMD for up to $100 million, including an upfront payment of $40 million and deferred consideration contingent on certain performance targets being met.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-health-completes-takeover-073323458.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$40 million",
+      "quote": "In November 2026, Wolters Kluwer Health signed an agreement to acquire San Francisco-based AgileMD for up to $100 million, including an upfront payment of $40 million and deferred consideration contingent on certain performance targets being met.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-health-completes-takeover-073323458.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is subject to customary closing conditions and relevant governmental approvals and is expected to close in the first quarter of 2027 or earlier.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-health-completes-takeover-073323458.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "In November 2026, Wolters Kluwer Health signed an agreement to acquire San Francisco-based AgileMD for up to $100 million, including an upfront payment of $40 million and deferred consideration contingent on certain performance targets being met.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-health-completes-takeover-073323458.html"
+     },
+     {
+      "text": "In November 2026, Wolters Kluwer Health had signed an agreement to acquire AgileMD for a total of up to $100 million, including an upfront payment of $40 million and deferred consideration contingent on certain performance targets being met.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     }
+    ],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Dutch information services provider Wolters Kluwer Health said on Tuesday that it has completed the takeover of US AI health-care tech firm AgileMD.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-health-completes-takeover-073323458.html"
+     },
+     {
+      "text": "The acquisition is expected to deliver a return on invested capital (ROIC) at or above the after-tax weighted average cost of capital (WACC) of 8% within three to five years, while having an immaterial impact on Wolters Kluwer's adjusted earnings.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-health-completes-takeover-073323458.html"
+     },
+     {
+      "text": "Wolters Kluwer Health (WTKWY.PK,WKL.AS,WOSB.DE) Tuesday said that it has completed the earlier announced takeover of AgileMD, a San Francisco-based AI healthcare technology company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     },
+     {
+      "text": "Wolters Kluwer Acquires Zeno For Up To €30 Mln",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     },
+     {
+      "text": "Wolters Kluwer Agrees To Divest German Consumer Tax Business For €40 Mln",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-health-completes-takeover-073323458.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "92318b93b60d": {
+   "acquirer": {
+    "name": "Physicswallah",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "SmartSchool Education",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Physicswallah has agreed to acquire SmartSchool Education.",
+     "price": "Figures quoted in the sources: ₹169-crore · Rs 169 cr. Stake covered: 65.85% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Physicswallah to acquire up to 65.85% of SmartSchool Education for ₹169 crore, expanding its institutional reach via a scalable AI-driven platform.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "65.85% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹169-crore",
+      "quote": "",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Enterprise value",
+      "value": "Rs 169 crore",
+      "quote": "Edtech firm Physicswallah on Tuesday said it will acquire a 25.85 per cent stake in SmartSchool Education at an enterprise value of around Rs 169 crore.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "65.85% stake",
+      "quote": "Physicswallah to acquire 65.85% stake in SmartSchool Education by FY32 - The HinduBusinessLine",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Physicswallah plans to acquire up to 65.85 per cent stake in SmartSchool Education in six tranches by FY32.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     },
+     {
+      "text": "Physicswallah (PW) has plans to acquire a total of 65.85 per cent stake in the company in six tranches by the fiscal year 2031-32, the company said in a regulatory filing.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     },
+     {
+      "text": "The company will initially acquire \"up to 25.85 per cent for an aggregate purchase consideration not exceeding Rs 43,72,01,795\" over the next three months.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     },
+     {
+      "text": "PW plans to acquire up to a further 40 per cent in five subsequent tranches from FY 2028-29 to FY 2031-32, at a consideration to be determined for each tranche by applying the agreed multiple to SmartSchool's Profit After Tax for the relevant financial year,\" the filing said.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The proposed acquisition will give Physicswallah access to an established network of schools and government institutions through a technology-led platform",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     },
+     {
+      "text": "Strengthening institutional education presence",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     },
+     {
+      "text": "The proposed acquisition aligns with the company's strategy to strengthen PW's presence in the institutional education segment by providing access to an established network of schools and government institutions through a scalable technology-led platform,\" the filing said.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     },
+     {
+      "text": "SmartSchool posted Rs 15.82 crore profit after tax in FY26 with a 10.4 per cent margin on Rs 151.96 crore in revenue, following two years of 4 times top-line growth.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Physicswallah SmartSchool Acquisition: Physicswallah to Acquire 25.85% Stake in SmartSchool at Rs 169 Crore Valuation, ETBrandEquity",
+      "source": "The Economic Times",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/physicswallah-to-acquire-26-pc-stake-in-smartschool-valued-at-rs-169-cr/137161924"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/education/physicswallah-to-acquire-6585-stake-in-smartschool-education-in-169-crore-deal/article71870455.ece"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/physicswallah-to-acquire-26-pc-stake-in-smartschool-valued-at-rs-169-cr/137161924"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
