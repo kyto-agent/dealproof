@@ -36555,6 +36555,401 @@
     ]
    },
    "_v": 13
+  },
+  "4f6e1ea4e6cc": {
+   "acquirer": {
+    "name": "Ashok Leyland",
+    "role": "Acquirer / buyer",
+    "description": "Ashok Leyland Limited is an Indian multinational automotive manufacturer headquartered in Chennai and owned by the Hinduja Group. Founded in 1948 as Ashok Motors, it was renamed Ashok Leyland in 1955 following a collaboration with British Leyland.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Ashok_Leyland",
+    "country": "India",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "Hinduja Leyland Finance with NDL Ventures",
+    "role": "Merger partner",
+    "description": "Abhinav Ranjan is a business journalist with nearly 15 years of experience in covering news across various domains.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Automotive"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ashok Leyland has completed its acquisition of Hinduja Leyland Finance with NDL Ventures.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited. Consequently, HLFL stands dissolved without winding up.",
+    "overview_source": "Mint",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Commercial vehicle major Ashok Leyland on Wednesday said it has completed the merger of Hinduja Leyland Finance Limited with the NDL Ventures Ltd following the approval of the scheme of arrangement by the Mumbai bench of NCLT and its subsequent filing with the Registrar of Companies (RoC).",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Hehas covered around 30 RBI Monetary Policy Committee (MPC) meetings and 10 Union Budgets, along with several landmark events in India's financial markets, including the Covid-induced market crash, demonetisation, the introduction of GST, and the market volatility triggered by the 2024 Lok Sabha election results, among others.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "text": "Share Markets News IPO Dashboard Gold rate today Silver rate today Fuel prices Diesel price today Petrol price today Nifty 50 BSE Sensex Top Gainers Today Top Losers Today Stock Market Today Gold & Silver News Commodities News Personal Finance News Results Calendar 52 Week High 52 Week Low What are Mutual Funds",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "text": "In an exchange filing dated December 30, Ashok Leyland said that it has completed the merger of its material subsidiary, Hinduja Leyland Finance Limited, with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "2ce0ea16e7c9": {
+   "acquirer": {
+    "name": "Oracle borrowing up to",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "OpenAI's Jalapeño chips",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Oracle borrowing up to has agreed to acquire OpenAI's Jalapeño chips.",
+     "price": "Figures quoted in the sources: $16 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dec 29 : Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$16 billion",
+      "quote": "Dec 29 : Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Dec 29 : Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "text": "Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the purchases under an arrangement that could see Oracle own the chips outright and lease them back to OpenAI, the report said, citing people familiar with the matter.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "text": "Oracle disclosed a loan agreement for up to $15.7 billion in a filing earlier this month without naming the supplier.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "text": "Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/technology/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report-20062517.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "7841d73c2228": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "South Korea"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Ju Biung-ghi: \"Naver-Dunamu Merger Review to Be Completed Before the 30th\"",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "South Korea's antitrust watchdog on Wednesday rejected Naver Financial Corp.'s proposed takeover of a local cryptocurrency exchange operator, citing concerns th",
+    "overview_source": "The Korea Herald",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval",
+      "quote": "South Korea's antitrust watchdog on Wednesday rejected Naver Financial Corp.'s proposed takeover of a local cryptocurrency exchange operator, citing concerns that the deal could undermine competition in related markets.",
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984177",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "There is a need to review the merger from the perspective of the business groups as a whole in terms of market definition and anticompetitive effects,\" said Lee Soon-mi, standing commissioner at the watchdog.",
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984177"
+     },
+     {
+      "text": "Naver and Dunamu are by far the largest players in most of the markets related to the merger, with market shares exceeding 50 percent,\" the watchdog said.",
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984177"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612281748489469"
+     },
+     {
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984177"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "1a5355db1808": {
+   "acquirer": {
+    "name": "Warriors",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Anthony Davis in four-player deal with Wizards",
+    "role": "Target / seller",
+    "description": "Davis is a 10-time All-Star and was part of the Lakers team that won the 2020 NBA title.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Warriors has agreed to acquire Anthony Davis in four-player deal with Wizards.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Washington also receives Kristaps Poringis, Moses Moody and an unprotected first-round draft pick in the deal for the 10-time All-Star and former Laker.",
+    "overview_source": "Los Angeles Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Davis was the centerpiece of a blockbuster deal the Warriors struck on Tuesday with the Washington Wizards, who will be getting Draymond Green, Moses Moody, Kristaps Porzingis and a first-round draft pick, according to a person familiar with the terms of the agreement.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     },
+     {
+      "text": "Davis has been fantastic for Washington this season, averaging 24.2 points and 11.3 rebounds on 53% shooting while playing nearly 35 minutes per game.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     },
+     {
+      "text": "But their contracts proved valuable to the Warriors: Green, Porzingis and Moody are making about $60 million combined this season, just shy of what Davis is making - and that's the math that made the trade work from a Golden State perspective.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     },
+     {
+      "text": "Davis has a $62.8-million player option for next season, which means it's likely that he and the Warriors will engage in extension talks.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "4045457b0bcd": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "South Korea"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: South Korea blocks Naver's US$11 billion takeover of crypto exchange operator",
+     "price": "Figures quoted in the sources: US$11 billion · $11 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SEOUL, Dec 30 : South Korea on Wednesday blocked internet firm Naver's $11 billion takeover of cryptocurrency exchange operator Dunamu, citing competition risks and dealing a blow to the companies' plan to build a global digital finance platform.The Fair Trade Commission (FTC) barred Naver Financial, the comp",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "US$11 billion",
+      "quote": "",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11 billion",
+      "quote": "",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The Fair Trade Commission (FTC) barred Naver Financial, the company's financial arm, from acquiring Dunamu, operator of the country's largest cryptocurrency exchange Upbit, through a share swap that valued Dunamu at 15.1 trillion won ($11.34 billion).",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

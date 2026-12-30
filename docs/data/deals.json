@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-30T00:10:51Z",
+ "generated_at": "2026-12-30T07:00:08Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 234,
-  "recent_deals": 57,
-  "archived_deals": 177,
-  "source_links": 588,
-  "outlets": 82,
+  "deals": 237,
+  "recent_deals": 52,
+  "archived_deals": 185,
+  "source_links": 597,
+  "outlets": 84,
   "official_deals": 86,
-  "news_only_deals": 148,
-  "leads_checked": 925,
-  "relevance_filtered": 150,
-  "queries": 145
+  "news_only_deals": 151,
+  "leads_checked": 881,
+  "relevance_filtered": 124,
+  "queries": 135
  },
  "health": [
   {
@@ -30,46 +30,311 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 511,
+   "items": 512,
    "detail": "15/16 feeds"
-  },
-  {
-   "source": "SEC EDGAR query: \"to buy\" \"definitive agreement\"",
-   "ok": false,
-   "error": "fetch failed: https://efts.sec.gov/LATEST/search-index?q=%22to+buy%22+%22definitive+agreement%22&forms=8-K%2C6-K%2C425&dateRange=custom&startdt=2026-12-23&enddt"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 384,
-   "detail": "6/7 queries over 7d"
+   "items": 433,
+   "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 102,
+   "items": 66,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 150,
-   "detail": "925 leads fetched, 150 M&A-relevant with allowed sources"
+   "items": 124,
+   "detail": "881 leads fetched, 124 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 80,
-   "detail": "checked 81 single-source leads"
+   "items": 70,
+   "detail": "checked 71 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 6,
-   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. In The Hyper-Competitive World Of Streaming, Merging Two Services Into)"
+   "items": 4,
+   "detail": "dropped 4 deal(s) missing a named acquirer or target (e.g. South Korea blocks Naver's US$11 billion takeover of crypto exchange o)"
   }
  ],
  "deals": [
+  {
+   "id": "2ce0ea16e7c9",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+   "primary_url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+   "primary_source": "CNA",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T02:52:48Z",
+   "first_seen": "2026-12-29T11:35:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [
+    "$16 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNA",
+     "domain": "channelnewsasia.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+     "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+     "published": "2026-12-30T02:52:48Z"
+    },
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips: Report",
+     "url": "https://www.cnbctv18.com/technology/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report-20062517.htm",
+     "published": "2026-12-29T20:06:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+     "url": "https://www.charlotteobserver.com/news/business/article318787985.html",
+     "published": "2026-12-29T14:08:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips",
+     "url": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece",
+     "published": "2026-12-29T11:35:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Oracle borrowing up to",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "OpenAI's Jalapeño chips",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Oracle borrowing up to has agreed to acquire OpenAI's Jalapeño chips.",
+     "price": "Figures quoted in the sources: $16 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Dec 29 : Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the",
+    "overview_source": "CNA",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$16 billion",
+      "quote": "Dec 29 : Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Dec 29 : Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "text": "Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the purchases under an arrangement that could see Oracle own the chips outright and lease them back to OpenAI, the report said, citing people familiar with the matter.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "text": "Oracle disclosed a loan agreement for up to $15.7 billion in a filing earlier this month without naming the supplier.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "text": "Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     },
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/technology/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report-20062517.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "4f6e1ea4e6cc",
+   "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
+   "primary_url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
+   "primary_source": "Mint",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-29T22:48:00Z",
+   "first_seen": "2026-12-29T13:18:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
+     "published": "2026-12-29T22:48:00Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.business-standard.com/companies/news/ashok-leyland-hinduja-leyland-finance-ndl-ventures-merger-nclt-126123000250_1.html",
+     "published": "2026-12-29T21:21:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece",
+     "published": "2026-12-29T13:18:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ashok Leyland",
+    "role": "Acquirer / buyer",
+    "description": "Ashok Leyland Limited is an Indian multinational automotive manufacturer headquartered in Chennai and owned by the Hinduja Group. Founded in 1948 as Ashok Motors, it was renamed Ashok Leyland in 1955 following a collaboration with British Leyland.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Ashok_Leyland",
+    "country": "India",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "Hinduja Leyland Finance with NDL Ventures",
+    "role": "Merger partner",
+    "description": "Abhinav Ranjan is a business journalist with nearly 15 years of experience in covering news across various domains.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Automotive"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ashok Leyland has completed its acquisition of Hinduja Leyland Finance with NDL Ventures.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited. Consequently, HLFL stands dissolved without winding up.",
+    "overview_source": "Mint",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Commercial vehicle major Ashok Leyland on Wednesday said it has completed the merger of Hinduja Leyland Finance Limited with the NDL Ventures Ltd following the approval of the scheme of arrangement by the Mumbai bench of NCLT and its subsequent filing with the Registrar of Companies (RoC).",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Hehas covered around 30 RBI Monetary Policy Committee (MPC) meetings and 10 Union Budgets, along with several landmark events in India's financial markets, including the Covid-induced market crash, demonetisation, the introduction of GST, and the market volatility triggered by the 2024 Lok Sabha election results, among others.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "text": "Share Markets News IPO Dashboard Gold rate today Silver rate today Fuel prices Diesel price today Petrol price today Nifty 50 BSE Sensex Top Gainers Today Top Losers Today Stock Market Today Gold & Silver News Commodities News Personal Finance News Results Calendar 52 Week High 52 Week Low What are Mutual Funds",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "text": "In an exchange filing dated December 30, Ashok Leyland said that it has completed the merger of its material subsidiary, Hinduja Leyland Finance Limited, with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece"
+     }
+    ]
+   }
+  },
   {
    "id": "61e9993fdf89",
    "title": "Hall Lidar and Velodyne Space Acquire 80,000-Square-Foot Montana Headquarters, Bringing High-Tech Manufacturing and Hundreds of Jobs to the State",
@@ -202,6 +467,155 @@
    "archived": false
   },
   {
+   "id": "b15b67289368",
+   "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+   "primary_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-29T17:31:00Z",
+   "first_seen": "2026-12-28T21:19:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$2 mn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+     "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
+     "published": "2026-12-29T17:31:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 million",
+     "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece",
+     "published": "2026-12-28T21:19:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Gland Pharma",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "JTW Therapeutics",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Gland Pharma has agreed to acquire JTW Therapeutics.",
+     "price": "Figures quoted in the sources: $2 mn. Stake covered: 19.9% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+    "overview_source": "The Economic Times",
+    "stake": "19.9% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2 mn",
+      "quote": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "January 31, 2027",
+      "quote": "The cash transaction, routed through wholly owned subsidiary Gland Pharma International Pte Ltd, is expected to be completed on or before January 31, 2027, subject to applicable closing conditions.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "A representative image.Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "Subject to milestone completion, the company will invest up to $8 million in two more tranches, raising its total equity stake in the Singapore firm to 49.91%",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     },
+     {
+      "text": "Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Subject to the completion of milestones, the company would make further investments of up to $8 million in another two tranches, taking its total paid-up equity shareholding in the Singapore-incorporated firm to 49.91 per cent, Gland Pharma said in a regulatory filing.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "JTW Therapeutics, incorporated on April 2, 2026, is focused on identifying and developing differentiated innovative medicines from China and other markets for commercialisation in India and emerging markets.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "The investment complements Gland Pharma's business development and in-licensing initiatives, supporting its expansion in India beyond generic injectables, and gives it preferential access to potential manufacturing and commercialisation opportunities in India, the filing said.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     }
+    ]
+   }
+  },
+  {
    "id": "af924d0940a8",
    "title": "Surf Air Mobility to Acquire Fintech Company Tuvoli",
    "primary_url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
@@ -209,10 +623,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-29T13:00:00Z",
-   "first_seen": "2026-12-29T04:28:00Z",
+   "first_seen": "2026-12-29T03:47:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
     "$30.7 M"
@@ -236,6 +650,15 @@
      "title": "Surf Air Mobility To Acquire Tuvoli In Deal Valued At Up To $30.7 Mln",
      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
      "published": "2026-12-29T04:28:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Surf Air Mobility to buy Tuvoli for up to ~$30.7M",
+     "url": "https://seekingalpha.com/news/4687139-surf-air-mobility-to-buy-tuvoli-for-up-to-307m",
+     "published": "2026-12-29T03:47:00Z"
     }
    ],
    "archived": false,
@@ -406,6 +829,110 @@
      {
       "source": "RTTNews",
       "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1a5355db1808",
+   "title": "Warriors acquire Anthony Davis in four-player deal with Wizards",
+   "primary_url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards",
+   "primary_source": "Los Angeles Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-29T10:52:00Z",
+   "first_seen": "2026-12-29T07:34:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Los Angeles Times",
+     "domain": "latimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Warriors acquire Anthony Davis in four-player deal with Wizards",
+     "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards",
+     "published": "2026-12-29T10:52:00Z"
+    },
+    {
+     "name": "Miami Herald",
+     "domain": "miamiherald.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Report: Warriors acquire Anthony Davis, send Draymond Green to Wizards",
+     "url": "https://www.miamiherald.com/sports/nba/article318781288.html",
+     "published": "2026-12-29T07:34:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Warriors",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Anthony Davis in four-player deal with Wizards",
+    "role": "Target / seller",
+    "description": "Davis is a 10-time All-Star and was part of the Lakers team that won the 2020 NBA title.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Warriors has agreed to acquire Anthony Davis in four-player deal with Wizards.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Washington also receives Kristaps Poringis, Moses Moody and an unprotected first-round draft pick in the deal for the 10-time All-Star and former Laker.",
+    "overview_source": "Los Angeles Times",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Davis was the centerpiece of a blockbuster deal the Warriors struck on Tuesday with the Washington Wizards, who will be getting Draymond Green, Moses Moody, Kristaps Porzingis and a first-round draft pick, according to a person familiar with the terms of the agreement.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     },
+     {
+      "text": "Davis has been fantastic for Washington this season, averaging 24.2 points and 11.3 rebounds on 53% shooting while playing nearly 35 minutes per game.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     },
+     {
+      "text": "But their contracts proved valuable to the Warriors: Green, Porzingis and Moody are making about $60 million combined this season, just shy of what Davis is making - and that's the math that made the trade work from a Golden State perspective.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     },
+     {
+      "text": "Davis has a $62.8-million player option for next season, which means it's likely that he and the Warriors will engage in extension talks.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
      }
     ]
    }
@@ -971,7 +1498,6 @@
      "published": "2026-12-29T04:05:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Enilive",
     "role": "Acquirer / buyer",
@@ -1092,156 +1618,8 @@
       "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/"
      }
     ]
-   }
-  },
-  {
-   "id": "b15b67289368",
-   "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
-   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-   "primary_source": "The Economic Times",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-29T03:41:00Z",
-   "first_seen": "2026-12-28T21:19:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$2 mn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
-     "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-     "published": "2026-12-29T03:41:00Z"
-    },
-    {
-     "name": "The Hindu BusinessLine",
-     "domain": "thehindubusinessline.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 million",
-     "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece",
-     "published": "2026-12-28T21:19:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Gland Pharma",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
    },
-   "target": {
-    "name": "JTW Therapeutics",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Singapore",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Singapore"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Gland Pharma has agreed to acquire JTW Therapeutics.",
-     "price": "Figures quoted in the sources: $2 mn. Stake covered: 19.9% stake.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-    "overview_source": "The Economic Times",
-    "stake": "19.9% stake",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$2 mn",
-      "quote": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Completion",
-      "value": "January 31, 2027",
-      "quote": "The cash transaction, routed through wholly owned subsidiary Gland Pharma International Pte Ltd, is expected to be completed on or before January 31, 2027, subject to applicable closing conditions.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "A representative image.Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "Subject to milestone completion, the company will invest up to $8 million in two more tranches, raising its total equity stake in the Singapore firm to 49.91%",
-      "source": "The Hindu BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
-     },
-     {
-      "text": "Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Subject to the completion of milestones, the company would make further investments of up to $8 million in another two tranches, taking its total paid-up equity shareholding in the Singapore-incorporated firm to 49.91 per cent, Gland Pharma said in a regulatory filing.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "JTW Therapeutics, incorporated on April 2, 2026, is focused on identifying and developing differentiated innovative medicines from China and other markets for commercialisation in India and emerging markets.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "The investment complements Gland Pharma's business development and in-licensing initiatives, supporting its expansion in India beyond generic injectables, and gives it preferential access to potential manufacturing and commercialisation opportunities in India, the filing said.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     }
-    ],
-    "next_steps": [],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "source": "The Hindu BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
-     }
-    ]
-   }
+   "archived": true
   },
   {
    "id": "179da6d94c36",
@@ -1684,177 +2062,6 @@
    "archived": false
   },
   {
-   "id": "39540e50ba01",
-   "title": "MIMEDX Completes Acquisition of Sanara MedTech",
-   "primary_url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-28T13:01:00Z",
-   "first_seen": "2026-12-27T16:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 3,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "MIMEDX GROUP, INC. (MDXG) - Form 8-K filing (Item 1.01, 1.02, 2.01, 2.03, 7.01, 8.01, 9.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
-     "published": "2026-12-28T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
-     "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html",
-     "published": "2026-12-28T10:30:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety",
-     "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety",
-     "published": "2026-12-28T13:01:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
-     "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech",
-     "published": "2026-12-27T16:00:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "MIMEDX",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Sanara MedTech",
-    "role": "Target / seller",
-    "description": "Building on the combined heritage of MIMEDX and Sanara MedTech, including more than 15 years of leadership in placental-based therapies, the Company delivers evidence-based solutions across a range of surgical subspecialties and in advanced wound care.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "MIMEDX has completed its acquisition of Sanara MedTech.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Financing",
-      "value": "Committed financing",
-      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     }
-    ],
-    "details": [
-     {
-      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "MARIETTA, Ga. and FORT WORTH, Texas, Dec. 28, 2026 (GLOBE NEWSWIRE) -- MiMedx Group, Inc. (Nasdaq: MDXG) (\"MIMEDX\" or the \"Company\") today announced that it has completed its previously announced acquisition of Sanara MedTech (\"Sanara\") (Nasdaq: SMTI).",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "c2aa1919ee9c",
    "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
    "primary_url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-completes-acquisition-ollin-130000312.html",
@@ -2167,6 +2374,168 @@
      {
       "source": "BioSpace",
       "url": "https://www.biospace.com/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+     }
+    ]
+   }
+  },
+  {
+   "id": "39540e50ba01",
+   "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+   "primary_url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-28T10:30:00Z",
+   "first_seen": "2026-12-27T16:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "MIMEDX GROUP, INC. (MDXG) - Form 8-K filing (Item 1.01, 1.02, 2.01, 2.03, 7.01, 8.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+     "published": "2026-12-28T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+     "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html",
+     "published": "2026-12-28T10:30:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+     "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech",
+     "published": "2026-12-27T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "MIMEDX",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Sanara MedTech",
+    "role": "Target / seller",
+    "description": "Building on the combined heritage of MIMEDX and Sanara MedTech, including more than 15 years of leadership in placental-based therapies, the Company delivers evidence-based solutions across a range of surgical subspecialties and in advanced wound care.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "MIMEDX has completed its acquisition of Sanara MedTech.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "MARIETTA, Ga. and FORT WORTH, Texas, Dec. 28, 2026 (GLOBE NEWSWIRE) -- MiMedx Group, Inc. (Nasdaq: MDXG) (\"MIMEDX\" or the \"Company\") today announced that it has completed its previously announced acquisition of Sanara MedTech (\"Sanara\") (Nasdaq: SMTI).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/mimedx-completes-acquisition-sanara-medtech-183000669.html"
      }
     ]
    }
@@ -3720,7 +4089,6 @@
      "published": "2026-12-25T23:38:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cred gets RBI approval",
     "role": "Acquirer / buyer",
@@ -3863,7 +4231,8 @@
       "url": "https://www.cnbctv18.com/business/rbi-approves-cred-operator-dreamplug-techs-acquisition-of-100-stake-in-newtap-fin-20060921.htm"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "58d8db7f7aa1",
@@ -5151,7 +5520,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "37c589fe6141",
@@ -5200,6 +5569,7 @@
      "published": "2026-12-23T17:32:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Cipher Pharma (CPH.TO)",
     "role": "Acquirer / buyer",
@@ -5334,8 +5704,7 @@
       "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "d58eb4a9d2d0",
@@ -5345,7 +5714,7 @@
    "status": "completed",
    "kind": "Acquisition",
    "date": "2026-12-24T11:35:00Z",
-   "first_seen": "2026-12-24T06:48:00Z",
+   "first_seen": "2026-12-23T06:30:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
    "news_count": 2,
@@ -5369,9 +5738,9 @@
      "domain": "finance.yahoo.com",
      "tier": "news",
      "label": "News",
-     "title": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-strengthens-us-portfolio-144800781.html",
-     "published": "2026-12-24T06:48:00Z"
+     "title": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html",
+     "published": "2026-12-23T06:30:00Z"
     }
    ],
    "archived": false,
@@ -8163,7 +8532,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3ed242c766b0",
@@ -8859,7 +9228,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "fd808b341345",
@@ -10508,7 +10877,6 @@
      "published": "2026-12-23T12:07:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cohere",
     "role": "Acquirer / buyer",
@@ -10616,7 +10984,8 @@
       "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b070cdaf12da",
@@ -11240,7 +11609,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "95d844be7ff5",
@@ -11800,7 +12169,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "cedb85272a09",
@@ -12743,7 +13112,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "7345b39fd647",
@@ -13238,7 +13607,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c1193adc2a74",
