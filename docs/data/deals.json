@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-31T09:00:32Z",
+ "generated_at": "2026-12-31T17:26:57Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 253,
-  "recent_deals": 43,
-  "archived_deals": 210,
-  "source_links": 637,
+  "deals": 256,
+  "recent_deals": 40,
+  "archived_deals": 216,
+  "source_links": 642,
   "outlets": 85,
-  "official_deals": 90,
+  "official_deals": 93,
   "news_only_deals": 163,
-  "leads_checked": 893,
-  "relevance_filtered": 165,
-  "queries": 146
+  "leads_checked": 915,
+  "relevance_filtered": 184,
+  "queries": 165
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 487,
+   "items": 499,
    "detail": "42/42 queries"
   },
   {
@@ -36,35 +36,433 @@
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 393,
+   "items": 453,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 102,
+   "items": 111,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 165,
-   "detail": "893 leads fetched, 165 M&A-relevant with allowed sources"
+   "items": 184,
+   "detail": "915 leads fetched, 184 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 81,
-   "detail": "checked 82 single-source leads"
+   "items": 100,
+   "detail": "checked 101 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 7,
-   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. Sixth Street and Bayview frontrunners for Aldermore acquisition)"
+   "items": 8,
+   "detail": "dropped 8 deal(s) missing a named acquirer or target (e.g. Passco Companies Closes $656 Million in Multifamily Transactions in 20)"
   }
  ],
  "deals": [
+  {
+   "id": "272b2eb8c958",
+   "title": "Intelligent Bio Solutions To Acquire SMARTOX",
+   "primary_url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx",
+   "primary_source": "RTTNews",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T05:55:00Z",
+   "first_seen": "2026-12-31T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "INTELLIGENT BIO SOLUTIONS INC. (INBS) - Form 8-K filing (Item 1.01, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+     "published": "2026-12-31T00:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Intelligent Bio Solutions To Acquire SMARTOX",
+     "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx",
+     "published": "2026-12-31T05:55:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
+     "url": "https://finance.yahoo.com/healthcare/articles/intelligent-bio-solutions-signs-definitive-133000306.html",
+     "published": "2026-12-31T05:30:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Intelligent Bio Solutions",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Smartox",
+    "role": "Target / seller",
+    "description": "SMARTOX, founded in 2012, is a U.S.-based provider of drug and alcohol testing products and services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Intelligent Bio Solutions has agreed to acquire Smartox.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Intelligent Bio Solutions (INBS) has entered into a definitive membership interest purchase agreement to acquire Smart Sales, or SMARTOX, a Texas-based drug and alcohol testing company.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The transaction is expected to close in the first calendar quarter of 2027, subject to satisfaction or waiver of closing conditions set forth in the definitive agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$2 million",
+      "quote": "Acquisition expected to increase annual revenue by more than $2 million and add 121 active U.S. accounts to INBS' base of more than 500",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Brings the Intelligent Fingerprinting Drug Testing Solution and SmarTest Patch under common U.S. ownership, addressing both short-term and extended detection needs through two complementary, non-invasive technologies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Intelligent Bio Solutions (INBS) has entered into a definitive membership interest purchase agreement to acquire Smart Sales, or SMARTOX, a Texas-based drug and alcohol testing company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Advances the Company's U.S. expansion strategy as it pursues FDA 510(k) clearance for its Intelligent Fingerprinting Drug Screening System",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Transaction brings two complementary non-invasive drug testing technologies under one U.S. commercial roof, expanding INBS' reach in the multi-billion-dollar U.S. drug testing market",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The acquisition is expected to provide immediate access to a business generating more than $2 million in annual revenue across 121 active U.S. accounts, positioning the Company for its planned expansion into the broader U.S. market.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Advances the Company's U.S. expansion strategy as it continues to pursue FDA 510(k) clearance of its Intelligent Fingerprinting Drug Screening System for the detection of the opiate codeine.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Expected to increase annual revenue by more than $2 million, or approximately 50% of the Company's revenue for the fiscal year ended June 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The Intelligent Fingerprinting Drug Screening System delivers rapid, point-of-collection results from a fingerprint sweat sample with no swabs, cups, or dedicated facilities required.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The combined business is expected to create immediate cross-selling opportunities and significant scope to grow through an expanded product portfolio.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "SMARTOX, founded in 2012, is a U.S.-based provider of drug and alcohol testing products and services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "It offers a comprehensive portfolio supporting a wide range of settings, including healthcare, justice, corporate, and education.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The company said the acquisition is expected to provide immediate access to a business generating more than $2 million in annual revenue across 121 active U.S. accounts.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "45189a97283e",
+   "title": "Form 20-F ☒ Form 40-F ☐ Enlight Announces Agreement to Acquire the South Wind Project in Romania",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T02:59:00Z",
+   "first_seen": "2026-12-31T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Form 20-F ☒ Form 40-F ☐ Enlight Announces Agreement to Acquire the South Wind Project in Romania",
+     "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+     "published": "2026-12-31T00:00:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Enlight Acquires 300 MW Wind Project in Romania from OX2",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd",
+     "published": "2026-12-31T02:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Form 20-F ☒ Form 40-F ☐ Enlight",
+    "role": "Acquirer / buyer",
+    "description": "(\"Enlight EU\"), a wholly owned subsidiary of the Company, acquired from OX2 Holding New Markets (\"OX2\"), 100% of shares of South Wind S.R.L., which owns the South Wind onshore wind project in Romania (the \"Wind Project\" or \"South Wind\") (the \"Transaction\").",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Romania",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "South Wind Project in Romania",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Romania",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Romania"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Form 20-F ☒ Form 40-F ☐ Enlight has agreed to acquire South Wind Project in Romania.",
+     "price": "Figures quoted in the sources: €585.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The total investment for the Wind Project, including the Potential BESS component, is expected to be €585-625m, the substantial part of which is expected to be deployed during the years 2028-2029. This amount includes the purchase price as well as potential earn-out payments, which are subject to certain post-closing conditions and milestones.",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "€585",
+      "quote": "The total investment for the Wind Project, including the Potential BESS component, is expected to be €585-625m, the substantial part of which is expected to be deployed during the years 2028-2029.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "This amount includes the purchase price as well as potential earn-out payments, which are subject to certain post-closing conditions and milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Earn-out",
+      "value": "Earn-out terms included",
+      "quote": "This amount includes the purchase price as well as potential earn-out payments, which are subject to certain post-closing conditions and milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€86",
+      "quote": "In its first full year of operation, the project is expected to generate revenues of €86-90 million and EBITDA of €72-76 million.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "€72",
+      "quote": "First full-year EBITDA projected at €72-76 million",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "TEL AVIV, Israel, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Enlight Renewable Energy (NASDAQ & TASE: ENLT), a leading global renewable energy developer and independent power producer, announced that it has acquired 100% ownership of the South Wind onshore wind project in Romania from OX2 Holding New Markets.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "A portion of the purchase price is contingent upon the achievement of certain post-closing milestones, and OX2 will provide development services to Enlight until the wind farm reaches commercial operation.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Total investment in the project, including the purchase price, potential earn-out payments and the battery energy storage system, is estimated at €585-625 million.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Marko Liposcak, General Manager of Enlight Europe, said: \"South Wind represents a rare opportunity to acquire a wind project of this scale and maturity in Romania, a market where we see significant long-term potential.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The remaining approximately 32% of expected generation is expected to be sold in the electricity merchant market.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "Romania's onshore wind market is entering a new phase of growth, supported by a €3 billion government-backed program designed to accelerate the development of wind and solar energy.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "The transaction reflects Enlight's strategy of diversification across technologies, geographies and stages of development.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Following our recently announced agreement to acquire EEF in Germany, this acquisition advances our strategy to accelerate growth in Europe by expanding our wind portfolio and strengthening the resilience of our business.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Other than as indicated below, the information in this Form 6-K shall not be deemed to be \"filed\" for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the \"Exchange Act\"), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The Wind Project is at ready-to-build (RTB) status, having received its principal environmental approval, most of its material building permits and the grid connection agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "The total investment for the Wind Project, including the Potential BESS component, is expected to be €585-625m, the substantial part of which is expected to be deployed during the years 2028-2029.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "Approximately 68% of the Wind Project's expected electricity generation is contracted under 15-year, state-backed, two-way contracts for difference (\"CfDs\") at a weighted average strike price of approximately €72 per MWh, providing long-term revenue visibility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "Total investment in the project estimated at €585-625 million, with the substantial part expected in 2028-2029.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Approximately 70% of South Wind's expected electricity generation is contracted under 15-year, state-backed, two-way contracts for difference (CfDs) at a weighted average strike price of approximately €72 per MWh, providing long-term revenue visibility.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Founded in 2008, Enlight Renewable Energy is a leading global renewable energy developer and independent power producer, operating in the United States, Israel, and 12 European countries.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ]
+   }
+  },
   {
    "id": "d3c2c29dc4ac",
    "title": "South Korean regulator blocks Naver's $11b purchase of crypto exchange",
@@ -294,7 +692,6 @@
      "published": "2026-12-30T11:38:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Samsung SDI",
     "role": "Acquirer / buyer",
@@ -384,7 +781,8 @@
       "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "20f916754be1",
@@ -614,6 +1012,159 @@
     ]
    },
    "archived": false
+  },
+  {
+   "id": "c36663e333eb",
+   "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+   "primary_url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+   "primary_source": "PR Newswire",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T14:45:00Z",
+   "first_seen": "2026-12-30T14:45:00Z",
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+     "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+     "published": "2026-12-30T14:45:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+     "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html",
+     "published": "2026-12-30T14:45:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Luminate Bank",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Interlinc Mortgage",
+    "role": "Target / seller",
+    "description": "Interlinc offers conventional, FHA, VA, USDA and renovation loans, plus jumbo, non-QM, DSCR and down payment assistance programs.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Luminate Bank has agreed to acquire Interlinc Mortgage.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Premium",
+      "value": "99.6%",
+      "quote": "Interlinc reports a 99.6% overall satisfaction rating across more than 40,000 five-star reviews, backed by a \"service without exception\" culture.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The transaction is expected to close in January, subject to closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "MINNEAPOLIS, Dec. 30, 2026 /PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the Houston-based national mortgage lender known for its loan originator network, high customer satisfaction and purchase-focused lending.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Luminate Bank announced today it has completed an asset purchase agreement acquiring the strategic assets of Sammamish Mortgage Company, a successful ...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This is a strong team of exceptional operators looking to expand, and we are honored that they chose to partner with us.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Bringing Interlinc into Luminate strengthens our ability to serve homebuyers, builders, and industry partners while delivering a customer experience that reflects our shared commitment to excellence,\" said Taryn Reuter, President and Co-Founder of Luminate Bank.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Together, the two organizations expect to win by combining complementary strengths: more ways to serve customers, growth for originators, shared service standards and continuity for customers and partners.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "This partnership gives our team and our customers more resources, more products and more stability, and the platform to continue delivering the service our clients know and trust.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 2004 with four employees, Interlinc has grown into a national lender having served over 77,000 homeowners.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "As a nationwide bank headquartered in Minneapolis, Minnesota, we are committed to helping our clients meet their financial goals with a blend of modern technology, traditional values, and the trusted guidance of experienced professionals.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html"
+     }
+    ]
+   }
   },
   {
    "id": "5e8bb2447e6c",
@@ -1075,10 +1626,10 @@
    "status": "announced",
    "kind": "Stake purchase",
    "date": "2026-12-30T10:01:48Z",
-   "first_seen": "2026-12-29T22:55:00Z",
+   "first_seen": "2026-12-29T23:39:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
     "₹85-crore"
@@ -1102,15 +1653,6 @@
      "title": "Mamaearth parent Honasa to acquire majority stake in Fang Oral for Rs 85 crore",
      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
      "published": "2026-12-29T23:39:00Z"
-    },
-    {
-     "name": "Business Today",
-     "domain": "businesstoday.in",
-     "tier": "news",
-     "label": "News",
-     "title": "Honasa Consumer to buy majority stake in Fang Oral for ₹85 crore; check stock reaction",
-     "url": "https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30",
-     "published": "2026-12-29T22:55:00Z"
     }
    ],
    "archived": false,
@@ -2406,10 +2948,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-30T00:00:00Z",
-   "first_seen": "2026-12-29T03:30:00Z",
+   "first_seen": "2026-12-29T03:47:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
     "$30.7 M"
@@ -2433,15 +2975,6 @@
      "title": "Surf Air Mobility To Acquire Tuvoli In Deal Valued At Up To $30.7 Mln",
      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
      "published": "2026-12-29T04:28:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Surf Air Mobility to Acquire Tuvoli, Adding Financial Technology Solutions and Accelerating Growth via Established Customer Base for SurfOS",
-     "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html",
-     "published": "2026-12-29T03:30:00Z"
     },
     {
      "name": "Seeking Alpha",
@@ -2682,7 +3215,6 @@
      "published": "2026-12-29T22:56:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Wolters Kluwer",
     "role": "Acquirer / buyer",
@@ -2802,7 +3334,8 @@
       "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "4f6e1ea4e6cc",
@@ -3104,7 +3637,6 @@
      "published": "2026-12-29T11:49:51Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Gland Pharma",
     "role": "Acquirer / buyer",
@@ -3214,7 +3746,8 @@
       "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "095cc1659a84",
@@ -3251,7 +3784,6 @@
      "published": "2026-12-29T14:33:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Company Limited",
     "role": "Acquirer / buyer",
@@ -3372,7 +3904,8 @@
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "af924d0940a8",
@@ -5971,7 +6504,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "2e06c6e611dc",
@@ -7927,7 +8460,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "3fec3c5ab030",
@@ -8061,7 +8594,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "64336060ea19",
@@ -8705,7 +9238,6 @@
      "published": "2026-12-24T06:48:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "pleased to announce that it",
     "role": "Acquirer / buyer",
@@ -8836,7 +9368,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/ssr-mining-announces-closing-roxmore-143000105.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "2be1f152e815",
@@ -9384,7 +9917,7 @@
     "details": [],
     "pages_read": []
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "6538fa8a1f3e",
@@ -10073,7 +10606,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "75fe77647635",

@@ -40298,6 +40298,652 @@
     ]
    },
    "_v": 13
+  },
+  "eb30d066eccb": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Growth",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Growth is the company at the centre of this acquisition.",
+     "price": "Figures quoted in the sources: $656 Million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Passco Companies closed $656 million in multifamily transactions in 2026, totaling approximately 2,400 apartment homes across eight properties in eight states. Acquisition volume increased nearly 25% from 2025, marking Passco's third consecutive year of growth.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$656 Million",
+      "quote": "IRVINE, Calif., Dec. 31, 2026 /PRNewswire/ -- Passco Companies closed $656 million in multifamily transactions in 2026, totaling approximately 2,400 apartment homes across eight properties in eight states.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Acquisition volume increased nearly 25% from 2025, marking Passco's third consecutive year of growth.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "Amid changing market conditions and heightened competition for high-quality multifamily assets, Passco continued to expand its national investment footprint, drawing on its extensive industry relationships and ability to identify opportunities across both established and emerging markets.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "We cast a wide net when evaluating acquisition opportunities and don't limit ourselves to a predetermined geographic footprint,\" said Colin Gillis, Chief Investment Officer of Passco Companies.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "We enjoy digging into new markets, understanding their fundamentals and identifying opportunities that others may overlook.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "IRVINE, Calif., Dec. 31, 2026 /PRNewswire/ -- Passco Companies closed $656 million in multifamily transactions in 2026, totaling approximately 2,400 apartment homes across eight properties in eight states.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "The firm completed five acquisitions totaling $423 million and nearly 1,400 units, closing out the year with its first acquisition in New York and its fourth in the Northeast over the past two years.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "Passco also completed three dispositions totaling $233 million and nearly 1,000 units.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "With approximately $4.6 billion in assets under management across 16 states, Passco is dedicated to delivering strong, risk-adjusted returns through disciplined investment strategies and operational excellence.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "Passco Companies Closes Over $300 Million in Q1 2026 Transactions, Expands Multifamily Portfolio with Strategic Acquisitions",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "text": "Passco Companies, a leading real estate investment firm focused on multifamily and commercial assets, announced the successful closing of over $300...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/passco-companies-closes-656-million-in-multifamily-transactions-in-2026-marks-third-consecutive-year-of-acquisition-growth-302976745.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/passco-companies-closes-656-million-143000383.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "45189a97283e": {
+   "acquirer": {
+    "name": "Form 20-F ☒ Form 40-F ☐ Enlight",
+    "role": "Acquirer / buyer",
+    "description": "(\"Enlight EU\"), a wholly owned subsidiary of the Company, acquired from OX2 Holding New Markets (\"OX2\"), 100% of shares of South Wind S.R.L., which owns the South Wind onshore wind project in Romania (the \"Wind Project\" or \"South Wind\") (the \"Transaction\").",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Romania",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "South Wind Project in Romania",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Romania",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Romania"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Form 20-F ☒ Form 40-F ☐ Enlight has agreed to acquire South Wind Project in Romania.",
+     "price": "Figures quoted in the sources: €585.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The total investment for the Wind Project, including the Potential BESS component, is expected to be €585-625m, the substantial part of which is expected to be deployed during the years 2028-2029. This amount includes the purchase price as well as potential earn-out payments, which are subject to certain post-closing conditions and milestones.",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "€585",
+      "quote": "The total investment for the Wind Project, including the Potential BESS component, is expected to be €585-625m, the substantial part of which is expected to be deployed during the years 2028-2029.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "This amount includes the purchase price as well as potential earn-out payments, which are subject to certain post-closing conditions and milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Earn-out",
+      "value": "Earn-out terms included",
+      "quote": "This amount includes the purchase price as well as potential earn-out payments, which are subject to certain post-closing conditions and milestones.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€86",
+      "quote": "In its first full year of operation, the project is expected to generate revenues of €86-90 million and EBITDA of €72-76 million.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "EBITDA mentioned",
+      "value": "€72",
+      "quote": "First full-year EBITDA projected at €72-76 million",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "TEL AVIV, Israel, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Enlight Renewable Energy (NASDAQ & TASE: ENLT), a leading global renewable energy developer and independent power producer, announced that it has acquired 100% ownership of the South Wind onshore wind project in Romania from OX2 Holding New Markets.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "A portion of the purchase price is contingent upon the achievement of certain post-closing milestones, and OX2 will provide development services to Enlight until the wind farm reaches commercial operation.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Total investment in the project, including the purchase price, potential earn-out payments and the battery energy storage system, is estimated at €585-625 million.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Marko Liposcak, General Manager of Enlight Europe, said: \"South Wind represents a rare opportunity to acquire a wind project of this scale and maturity in Romania, a market where we see significant long-term potential.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The remaining approximately 32% of expected generation is expected to be sold in the electricity merchant market.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "Romania's onshore wind market is entering a new phase of growth, supported by a €3 billion government-backed program designed to accelerate the development of wind and solar energy.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "The transaction reflects Enlight's strategy of diversification across technologies, geographies and stages of development.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Following our recently announced agreement to acquire EEF in Germany, this acquisition advances our strategy to accelerate growth in Europe by expanding our wind portfolio and strengthening the resilience of our business.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Other than as indicated below, the information in this Form 6-K shall not be deemed to be \"filed\" for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the \"Exchange Act\"), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The Wind Project is at ready-to-build (RTB) status, having received its principal environmental approval, most of its material building permits and the grid connection agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "The total investment for the Wind Project, including the Potential BESS component, is expected to be €585-625m, the substantial part of which is expected to be deployed during the years 2028-2029.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "Approximately 68% of the Wind Project's expected electricity generation is contracted under 15-year, state-backed, two-way contracts for difference (\"CfDs\") at a weighted average strike price of approximately €72 per MWh, providing long-term revenue visibility.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "text": "Total investment in the project estimated at €585-625 million, with the substantial part expected in 2028-2029.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Approximately 70% of South Wind's expected electricity generation is contracted under 15-year, state-backed, two-way contracts for difference (CfDs) at a weighted average strike price of approximately €72 per MWh, providing long-term revenue visibility.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     },
+     {
+      "text": "Founded in 2008, Enlight Renewable Energy is a leading global renewable energy developer and independent power producer, operating in the United States, Israel, and 12 European countries.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005948/zk2636744.htm"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "7bfcda907f6c": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Nasdaq Approves Listing of Combined ClearOne - Cortigent Company",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "Completion of the merger remains subject to the satisfaction or waiver of customary closing conditions set forth in the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Under the merger agreement signed on July 1, 2026, Cortigent is expected to become a wholly owned subsidiary of ClearOne.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726131/clearone-clro-vivani-medical-vani-extend-cortigent-merger-deadline-to-january-27.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Following the closing of the merger, the combined company's common stock is expected to trade on The Nasdaq Capital Market (\"Nasdaq\") under the ticker symbol \"CRGT.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The transaction remains subject to regulatory and other closing conditions, including effectiveness of the registration statement, completion of related financing and approval of Nasdaq's initial listing application.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726131/clearone-clro-vivani-medical-vani-extend-cortigent-merger-deadline-to-january-27.aspx"
+     }
+    ],
+    "details": [
+     {
+      "text": "With Staff's approval on December 30, 2026, the Company has satisfied the terms of the Panel's decision and the Company's shares will continue trading on Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726131/clearone-clro-vivani-medical-vani-extend-cortigent-merger-deadline-to-january-27.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "272b2eb8c958": {
+   "acquirer": {
+    "name": "Intelligent Bio Solutions",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Smartox",
+    "role": "Target / seller",
+    "description": "SMARTOX, founded in 2012, is a U.S.-based provider of drug and alcohol testing products and services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Intelligent Bio Solutions has agreed to acquire Smartox.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Intelligent Bio Solutions (INBS) has entered into a definitive membership interest purchase agreement to acquire Smart Sales, or SMARTOX, a Texas-based drug and alcohol testing company.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The transaction is expected to close in the first calendar quarter of 2027, subject to satisfaction or waiver of closing conditions set forth in the definitive agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$2 million",
+      "quote": "Acquisition expected to increase annual revenue by more than $2 million and add 121 active U.S. accounts to INBS' base of more than 500",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Brings the Intelligent Fingerprinting Drug Testing Solution and SmarTest Patch under common U.S. ownership, addressing both short-term and extended detection needs through two complementary, non-invasive technologies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Intelligent Bio Solutions (INBS) has entered into a definitive membership interest purchase agreement to acquire Smart Sales, or SMARTOX, a Texas-based drug and alcohol testing company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Advances the Company's U.S. expansion strategy as it pursues FDA 510(k) clearance for its Intelligent Fingerprinting Drug Screening System",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Transaction brings two complementary non-invasive drug testing technologies under one U.S. commercial roof, expanding INBS' reach in the multi-billion-dollar U.S. drug testing market",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The acquisition is expected to provide immediate access to a business generating more than $2 million in annual revenue across 121 active U.S. accounts, positioning the Company for its planned expansion into the broader U.S. market.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Advances the Company's U.S. expansion strategy as it continues to pursue FDA 510(k) clearance of its Intelligent Fingerprinting Drug Screening System for the detection of the opiate codeine.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Expected to increase annual revenue by more than $2 million, or approximately 50% of the Company's revenue for the fiscal year ended June 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The Intelligent Fingerprinting Drug Screening System delivers rapid, point-of-collection results from a fingerprint sweat sample with no swabs, cups, or dedicated facilities required.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The combined business is expected to create immediate cross-selling opportunities and significant scope to grow through an expanded product portfolio.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "SMARTOX, founded in 2012, is a U.S.-based provider of drug and alcohol testing products and services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "It offers a comprehensive portfolio supporting a wide range of settings, including healthcare, justice, corporate, and education.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The company said the acquisition is expected to provide immediate access to a business generating more than $2 million in annual revenue across 121 active U.S. accounts.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "c36663e333eb": {
+   "acquirer": {
+    "name": "Luminate Bank",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Interlinc Mortgage",
+    "role": "Target / seller",
+    "description": "Interlinc offers conventional, FHA, VA, USDA and renovation loans, plus jumbo, non-QM, DSCR and down payment assistance programs.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Luminate Bank has agreed to acquire Interlinc Mortgage.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Premium",
+      "value": "99.6%",
+      "quote": "Interlinc reports a 99.6% overall satisfaction rating across more than 40,000 five-star reviews, backed by a \"service without exception\" culture.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The transaction is expected to close in January, subject to closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "MINNEAPOLIS, Dec. 30, 2026 /PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the Houston-based national mortgage lender known for its loan originator network, high customer satisfaction and purchase-focused lending.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Luminate Bank announced today it has completed an asset purchase agreement acquiring the strategic assets of Sammamish Mortgage Company, a successful ...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This is a strong team of exceptional operators looking to expand, and we are honored that they chose to partner with us.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Bringing Interlinc into Luminate strengthens our ability to serve homebuyers, builders, and industry partners while delivering a customer experience that reflects our shared commitment to excellence,\" said Taryn Reuter, President and Co-Founder of Luminate Bank.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Together, the two organizations expect to win by combining complementary strengths: more ways to serve customers, growth for originators, shared service standards and continuity for customers and partners.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "This partnership gives our team and our customers more resources, more products and more stability, and the platform to continue delivering the service our clients know and trust.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 2004 with four employees, Interlinc has grown into a national lender having served over 77,000 homeowners.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "As a nationwide bank headquartered in Minneapolis, Minnesota, we are committed to helping our clients meet their financial goals with a blend of modern technology, traditional values, and the trusted guidance of experienced professionals.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
