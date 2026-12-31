@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-30T21:13:48Z",
+ "generated_at": "2026-12-31T01:51:25Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 249,
-  "recent_deals": 55,
-  "archived_deals": 194,
-  "source_links": 627,
+  "deals": 252,
+  "recent_deals": 53,
+  "archived_deals": 199,
+  "source_links": 635,
   "outlets": 85,
-  "official_deals": 88,
-  "news_only_deals": 161,
-  "leads_checked": 867,
-  "relevance_filtered": 138,
-  "queries": 139
+  "official_deals": 89,
+  "news_only_deals": 163,
+  "leads_checked": 904,
+  "relevance_filtered": 176,
+  "queries": 157
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 498,
+   "items": 497,
    "detail": "42/42 queries"
   },
   {
@@ -36,32 +36,32 @@
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 458,
+   "items": 393,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 70,
+   "items": 102,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 138,
-   "detail": "867 leads fetched, 138 M&A-relevant with allowed sources"
+   "items": 176,
+   "detail": "904 leads fetched, 176 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 74,
-   "detail": "checked 75 single-source leads"
+   "items": 92,
+   "detail": "checked 93 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 4,
-   "detail": "dropped 4 deal(s) missing a named acquirer or target (e.g. SK Minerals' UAE acquisition to expand India's chemical sector's inter)"
+   "items": 6,
+   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. South Korea blocks Naver Financial-Dunamu merger)"
   }
  ],
  "deals": [
@@ -112,7 +112,6 @@
      "published": "2026-12-30T06:02:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "South Korean regulator blocks Naver's $11b",
     "role": "Acquirer / buyer",
@@ -246,6 +245,236 @@
       "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "20f916754be1",
+   "title": "Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record",
+   "primary_url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T16:00:00Z",
+   "first_seen": "2026-12-30T02:29:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "₹53,180-crore",
+    "₹53,180 cr"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+     "published": "2026-12-30T16:00:00Z"
+    },
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%",
+     "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+     "published": "2026-12-30T02:29:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Japan's SMBC",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Yes Bank with ₹53",
+    "role": "Target / seller",
+    "description": "The deal is the culmination of a years-long process that began with the 2020 Reserve Bank of India-directed rescue of Yes Bank, led by State Bank of India, followed by the cleaning up of its balance sheet and a turnaround.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Japan's SMBC has agreed to acquire Yes Bank with ₹53.",
+     "price": "Figures quoted in the sources: ₹53,180-crore · ₹53,180 cr. Stake covered: 62% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Yes Bank's board approved a proposed amalgamation with Japan's SMBC. The deal could see SMBC invest up to ₹53,180 crore, raise its stake to 62%, and merge four Indian branches with Yes Bank, subject to regulatory approvals. Yes Bank shares gained in late trading.",
+    "overview_source": "Mint",
+    "stake": "62% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹53,180-crore",
+      "quote": "SMBC's proposed investment marks a major shift for Yes Bank: the ₹53,180-crore transaction would take its holding to 62%.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹53,180 cr",
+      "quote": "ETMarkets.comSMBC to invest ₹53,180 crore in Yes Bank, raise stake to 62% in record FDI deal",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹21.71 per share",
+      "quote": "Shares of Yes Bank closed 2.40% at ₹21.71 per share with a market capitalisation of ₹68,151.07 crore on Wednesday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "21.71 shares",
+      "quote": "Shares of Yes Bank closed 2.40% at ₹21.71 per share with a market capitalisation of ₹68,151.07 crore on Wednesday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "62% stake",
+      "quote": "ETMarkets.comSMBC to invest ₹53,180 crore in Yes Bank, raise stake to 62% in record FDI deal",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "All three components are expected to be completed simultaneously, subject to regulatory and shareholder approvals, SMBC and Yes Bank announced on Wednesday.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Mumbai: Yes Bank's board approved a fresh equity investment of ₹53,180 crore by Japan's Sumitomo Mitsui Banking Corp (SMBC), paving the way for the Japanese lender to raise its stake from 24.9% to 62% and assume promoter status.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "SMBC's four India branches will also be merged with Yes Bank.This will be the largest foreign direct investment (FDI) in the country's banking sector, overtaking Emirates NBD's ₹26,000-crore acquisition of a 60% stake in RBL Bank earlier this year.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "SMBC acquisition of Yes Bankyes bankSMBC Yes Bank 62% stake₹53,180 crore investment in Yes BankYes Bank foreign direct investment recordSMBC open offer for Yes Bank sharesSMBC India branches merger with Yes BankYes Bank acquisition deal valuationYes BankSumitomo Mitsui Banking Corporation (SMBC)state bank of indiarbl bankidbi bank",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "The deal could see SMBC invest up to ₹53,180 crore, raise its stake to 62%, and merge four Indian branches with Yes Bank, subject to regulatory approvals.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Bank locker theft: Thieves dug a tunnel for 5 months to steal gold, silver and cash from more than 30 bank lockers; NCDRC orders Rs 70 lakh compensation for customers",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "The approval was followed by a sharp recovery in Yes Bank shares, which surged nearly 1.5% in the last 30 minutes before the stock market close.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "The scheme consists of three major components: a minimum capital infusion, the amalgamation of SMBC's onshore branches, and a mandatory open offer by the Japanese lender to eligible public shareholders for 26% of the expanded Yes Bank capital.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "It will boost the bank's net worth from ₹53,268 crore to ₹1.2 lakh crore and position it as India's fifth-largest private sector bank by total assets upon completion, Yes Bank said.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Regulatory and shareholder clearances remain necessary, with all elements expected to finish together.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     }
+    ],
+    "details": [
+     {
+      "text": "SMBC's proposed investment marks a major shift for Yes Bank: the ₹53,180-crore transaction would take its holding to 62%.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "Yes Bank's net worth may reach ₹1.2 lakh crore; its ₹22.10 offer price came as shares rose 3.8% Wednesday.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "Yes Bank shares surged 3.8% to close at a three-month high of ₹22, taking weekly gains to 12%, the most in eight weeks.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "The stock has surged 23% in December, its best monthly performance since April 2020.Under the plan, SMBC's four branches in Mumbai, New Delhi, Chennai and Bengaluru will merge with Yes Bank.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "ET AwardsAbout UsET Product AwardsArchiveTerms of Use & Grievance RedressalEconomic Times ePaperGrow FastTimes Health+Times Creators ClubPrivacy policyCreate Your Own AdAdvertise with UsSubscribe to ET PrimeContact UsRSSDNPA Code of EthicsCareers",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "text": "Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026!",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ]
    }
   },
   {
@@ -256,15 +485,16 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-30T13:18:39Z",
-   "first_seen": "2026-12-30T10:18:00Z",
+   "first_seen": "2026-12-29T14:59:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [
-    "$15.7 billion"
+    "$15.7 billion",
+    "$16 billion"
    ],
-   "figure_conflict": false,
+   "figure_conflict": true,
    "sources": [
     {
      "name": "Mint",
@@ -283,6 +513,15 @@
      "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom's Own Chips",
      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-lend-oracle-15-7-181905362.html",
      "published": "2026-12-30T10:18:00Z"
+    },
+    {
+     "name": "The Charlotte Observer",
+     "domain": "charlotteobserver.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+     "url": "https://www.charlotteobserver.com/news/business/article318787985.html",
+     "published": "2026-12-29T14:59:00Z"
     }
    ],
    "archived": false,
@@ -404,6 +643,187 @@
      {
       "source": "CNA",
       "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a7f3e64ac55e",
+   "title": "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN ...",
+   "primary_url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html",
+   "primary_source": "Toronto Star",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T12:00:00Z",
+   "first_seen": "2026-12-30T12:00:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Toronto Star",
+     "domain": "thestar.com",
+     "tier": "news",
+     "label": "News",
+     "title": "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN ...",
+     "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html",
+     "published": "2026-12-30T12:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN ...",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/triple-one-metals-signs-definitive-200000641.html",
+     "published": "2026-12-30T12:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Triple One Metals",
+    "role": "Acquirer / buyer",
+    "description": "Triple One Metals Inc. is a Canadian mineral exploration company focused on the acquisition, exploration and advancement of gold, base metal and critical mineral projects in prospective Canadian mining districts. The Company's strategy is to identify and advance mineral properties with strong geological merit, favourable exploration characteristics and meaningful discovery potential.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Canada",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "target": {
+    "name": "300 Mineral Claims Covering 7",
+    "role": "Target / seller",
+    "description": "Enhanced exploration opportunity: The expanded land position provides additional ground for evaluating regional geological structures, intrusive systems, alteration zones and potential copper-gold mineralization.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Materials & Mining"
+    ]
+   },
+   "countries": [
+    "Canada",
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Materials & Mining"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Triple One Metals has agreed to acquire 300 Mineral Claims Covering 7.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 100% interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Vancouver, British Columbia, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Triple One Metals Inc. (CSE: TONE) (\"Triple One\" or the \"Company\") is pleased to announce that it has entered into a",
+    "overview_source": "Toronto Star",
+    "stake": "100% interest",
+    "numbers": [
+     {
+      "label": "Cash portion",
+      "value": "$500,000,",
+      "quote": "Under the definitive agreement signed December 29th, Triple One has the right to acquire a 100% interest in the 300 mineral claims comprising Caledonia Brook 3 for total cash consideration of $500,000, subject to a 1.5% net smelter returns royalty (NSR).",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Under the definitive agreement signed December 29th, Triple One has the right to acquire a 100% interest in the 300 mineral claims comprising Caledonia Brook 3 for total cash consideration of $500,000, subject to a 1.5% net smelter returns royalty (NSR).",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "100% interest",
+      "quote": "Vancouver, British Columbia, Dec. 30, 2026 (GLOBE NEWSWIRE) - Triple One Metals Inc. (CSE: TONE) (\"Triple One\" or the \"Company\") is pleased to announce that it has entered into a definitive agreement to acquire a 100% interest in 300 mineral claims covering approximately 7,500 hectares in central Newfoundland, southwest of Grand Falls-Windsor.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "Closed",
+      "quote": "Such risks include, among others, the possibility that the acquisition may not be completed on the terms described or at all, delays in obtaining regulatory approvals, financing and liquidity risks, fluctuations in commodity prices, changes in market conditions, geological uncertainties, exploration risks and other risks associated with mineral exploration and development.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "2 properties",
+      "quote": "Prior to the proposed acquisition, Triple One held approximately 6,850 hectares comprising its Caledonia Brook 1 and Caledonia Brook 2 properties.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Triple One Metals' Caledonia Brook gold property is strategically located within the emerging Crippleback - Moby Dick copper-gold district highlighted by Pirate Gold's recent drill results",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     },
+     {
+      "text": "The acquisition represents a significant expansion of Triple One's Caledonia Brook Project, increasing its total land position from approximately 6,850 hectares to 14,350 hectares, subject to completion of the transaction.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     },
+     {
+      "text": "The expansion strengthens Triple One's position within the broader Crippleback - Moosehead mineralized corridor, an area attracting increased exploration attention following the discovery of copper-gold mineralization by neighbouring Pirate Gold Corp. (TSXV: YARR).",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     },
+     {
+      "text": "More than doubles the Company's land position: The combined Caledonia Brook property will encompass approximately 14,350 hectares upon completion.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The transaction will be arm's length and will be subject to the necessary regulatory approvals, including final acceptance from the Canadian Securities Exchange (CSE).",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     },
+     {
+      "text": "The transaction is an arm's-length transaction and remains subject to applicable regulatory approvals, including final acceptance by the Canadian Securities Exchange.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Triple One will also have the right to purchase 1.0% of the NSR for $250,000, which would reduce the remaining royalty to 0.5% if exercised.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     },
+     {
+      "text": "Its Caledonia Brook Project in central Newfoundland represents an important component of the Company's exploration portfolio.",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/globenewswire/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares/article_4b3a789c-1d86-57e5-ad53-ca1beed2c97a.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/triple-one-metals-signs-definitive-200000641.html"
      }
     ]
    }
@@ -1099,7 +1519,6 @@
      "published": "2026-12-30T06:25:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Entrust",
     "role": "Acquirer / buyer",
@@ -1280,7 +1699,8 @@
       "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "71aec790e023",
@@ -2133,6 +2553,246 @@
      {
       "source": "The Economic Times",
       "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/physicswallah-to-acquire-26-pc-stake-in-smartschool-valued-at-rs-169-cr/137161924"
+     }
+    ]
+   }
+  },
+  {
+   "id": "7d948789196b",
+   "title": "Surf Air Mobility to Acquire Tuvoli, Adding Financial Technology Solutions and Accelerating Growth via Established Customer Base for SurfOS",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-12-29T03:47:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [
+    "$30.7 M"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Surf Air Mobility to Acquire Tuvoli, Adding Financial Technology Solutions and Accelerating Growth via Established Customer Base for SurfOS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+     "published": "2026-12-30T00:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Surf Air Mobility To Acquire Tuvoli In Deal Valued At Up To $30.7 Mln",
+     "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
+     "published": "2026-12-29T04:28:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Surf Air Mobility to buy Tuvoli for up to ~$30.7M",
+     "url": "https://seekingalpha.com/news/4687139-surf-air-mobility-to-buy-tuvoli-for-up-to-307m",
+     "published": "2026-12-29T03:47:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Surf Air Mobility",
+    "role": "Acquirer / buyer",
+    "description": "Surf Air Mobility is a Los Angeles-based air mobility platform.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Tuvoli",
+    "role": "Target / seller",
+    "description": "Tuvoli provides integrated software products for charter operators and brokers to quote trips, check out, and submit payments.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Surf Air Mobility has agreed to acquire Tuvoli.",
+     "price": "Figures quoted in the sources: $30.7 M.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Aviation technology company Surf Air Mobility Inc. (SRFM) announced on Tuesday that it has signed a binding agreement to acquire private aviation commerce and payments platform Tuvoli Holdings in a cash-and-stock transaction valued at up to approximately $30.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$30.7 million",
+      "quote": "Under the terms of the agreement, Surf Air Mobility will acquire Tuvoli in a cash and stock transaction valued at up to approximately $30.7 million, including shares of Surf Air Mobility common stock (before its previously announced reverse stock split) representing approximately 9.99% of its outstanding shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "35%",
+      "quote": "Based on unaudited information provided by Tuvoli management, Tuvoli expects 2026 revenue of approximately $9.3 million, up approximately 35% over 2025.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "Cash and stock",
+      "quote": "Under the terms of the agreement, Surf Air Mobility will acquire Tuvoli in a cash and stock transaction valued at up to approximately $30.7 million, including shares of Surf Air Mobility common stock (before its previously announced reverse stock split) representing approximately 9.99% of its outstanding shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is expected to close in the first quarter of 2027, subject to customary closing conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Earn-out",
+      "value": "Earn-out terms included",
+      "quote": "Surf Air Mobility will acquire Tuvoli for up to approximately $30.7 million in cash, stock, and earn-out payments.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$9.3 million",
+      "quote": "Based on unaudited information provided by Tuvoli management, Tuvoli expects 2026 revenue of approximately $9.3 million, up approximately 35% over 2025.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "280 customers",
+      "quote": "Tuvoli brings an established network of more than 280 customers, including more than 110 operators and brokers that transact through the platform.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "LOS ANGELES, CA - December 29, 2026 - Surf Air Mobility Inc. (NYSE: SRFM) (\"Surf Air Mobility\") today announced that it has entered a binding agreement to acquire Tuvoli Holdings LLC (\"Tuvoli\"), an established private aviation commerce and payments platform.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "Aviation technology company Surf Air Mobility Inc. (SRFM) announced on Tuesday that it has signed a binding agreement to acquire private aviation commerce and payments platform Tuvoli Holdings in a cash-and-stock transaction valued at up to approximately $30.7 million.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Acquisition of Tuvoli will introduce a new financial technology solution that establishes a transaction-based revenue stream embedded within the SurfOS ecosystem, in addition to the ability to distribute additional SurfOS products across an industry-leading installed base.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "Tuvoli's commerce platform has facilitated more than $4 billion in gross platform volume since inception through its financial technology solutions demonstrating its established presence in private aviation commerce.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "The acquisition is expected to accelerate the growth of SurfOS, Surf Air Mobility's AI-enabled operating system powered by Palantir Technologies (NASDAQ: PLTR) (\"Palantir\") by expanding SurfOS's financial technology capabilities, introducing transaction-based revenue opportunities, and adding an established customer network.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "It has facilitated more than $4 billion in gross platform volume since inception through its financial technology solutions and currently serves more than 280 customers, including more than 110 operators and brokers that transact through the platform.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "As such, they are subject to risks and uncertainties that could cause actual results or events to differ materially from those expressed or implied by such forward-looking statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "The acquisition is expected to close in the first quarter of 2027.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ],
+    "details": [
+     {
+      "text": "Surf Air Mobility expects the SurfOS software business to generate more than $25 million for the full year 2027.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "Surf Air Mobility expects total SurfOS software revenue to exceed $25 million in 2027, including Tuvoli.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "Surf Air Mobility currently operates one of the largest commuter airlines in the United States by scheduled departures and provides private charter services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "Tuvoli also operates the FlyEasy marketplace and API suite.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "text": "The transaction includes shares of Surf Air Mobility common stock representing approximately 9.99% of its outstanding shares before its previously announced reverse stock split.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     },
+     {
+      "text": "Tuvoli currently serves more than 280 customers and has facilitated over $4 billion in gross platform volume since its inception, the company said.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/srfm-ex99_1.htm"
+     },
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
      }
     ]
    }
@@ -3415,7 +4075,6 @@
      "published": "2026-12-29T03:47:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Surf Air Mobility",
     "role": "Acquirer / buyer",
@@ -3605,7 +4264,8 @@
       "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "6932087768f3",
@@ -3800,7 +4460,6 @@
      "published": "2026-12-29T01:12:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ambros",
     "role": "Acquirer / buyer",
@@ -3917,7 +4576,8 @@
       "url": "https://www.rttnews.com/3725805/ambros-completes-merger-with-werewolf-to-debut-on-nasdaq-under-ticker-ambx-on-dec-29.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "9326886c4e1b",
@@ -5541,6 +6201,7 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -5678,8 +6339,7 @@
       "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "a2e03f41b197",
@@ -7714,7 +8374,6 @@
      "published": "2026-12-23T17:32:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Cipher Pharma (CPH.TO)",
     "role": "Acquirer / buyer",
@@ -7849,7 +8508,8 @@
       "url": "https://www.rttnews.com/3725363/cipher-pharma-cph-to-acquires-u-s-rights-to-acne-drug-azelex-from-almirall-for-30-million.aspx"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "d58eb4a9d2d0",
@@ -8343,7 +9003,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "9f03ac341526",
@@ -8482,7 +9142,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "30af190cbe4d",
@@ -10469,7 +11129,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "41de5c870881",
@@ -11013,7 +11673,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "017be4e204a5",
