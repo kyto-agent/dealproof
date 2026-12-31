@@ -40944,6 +40944,680 @@
     ]
    },
    "_v": 13
+  },
+  "bcaa913a98b4": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: American Water Works-Essential Utilities Merger Approved By North Carolina Regulators",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Consideration",
+      "value": "All stock",
+      "quote": "The all-stock merger, announced October 27, 2025, will create a combined company serving more than 4.7 million water and wastewater customer connections and more than 740,000 natural gas customer connections.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The merger is expected to close by the end of the first quarter of 2027, but remains subject to customary closing conditions, including, among others, required regulatory approvals, including approval from the remaining applicable public utility commissions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Regulatory approval (step cleared)",
+      "quote": "The companies previously received approval of the merger from the following regulatory commissions:",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The combined company will operate under the American Water name and be headquartered in Camden, New Jersey.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm"
+     },
+     {
+      "text": "American Water's approximately 7,000 talented professionals leverage their significant expertise and the company's national size and scale to achieve excellent outcomes for the benefit of customers, employees, investors and other stakeholders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm"
+     },
+     {
+      "text": "With a focus on water, wastewater, and natural gas, Essential is committed to sustainable growth, operational excellence, a superior customer experience, and premier employer status.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm"
+     },
+     {
+      "text": "Urban League of Union County Receives $20,000 Grant to Expand Employment Opportunities",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Each agreement remains subject to review and approval by the applicable public utility commission.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm"
+     },
+     {
+      "text": "The forward-looking statements are subject to a number of estimates and assumptions, and known and unknown risks, uncertainties and other factors.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Providing further momentum, settlement agreements in the merger approval proceedings have been reached in Pennsylvania and Texas.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm"
+     },
+     {
+      "text": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Maryland Totaling $50,000",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/78128/000119312526516418/d78903d425.htm"
+     },
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "0565b32c96da": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "proposals",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "proposals is the company at the centre of this merger.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "Amendment No. 5 to Revolving Credit Agreement",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Entry into a Material Definitive Agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "The Gordon Brothers Fee Letters also prohibit the Company from agreeing to any amendment, modification or waiver of the provisions of the Merger Agreement relating to Parent's obligation to provide such funds or cause such repayment and prohibit Parent from electing to assume the obligations under the Revolving Credit Agreement, in each case without the prior written consent of the Gordon Brothers affiliate.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "The success fee remains subject to acceleration upon certain events and may be reduced if, prior to the applicable payment dates, the amounts outstanding under the Revolving Credit Agreement are repaid in full or Wells Fargo assigns all of its loans and commitments under the Revolving Credit Agreement and resigns as RCF Agent.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The Wells Fargo Amendment provides that, subject to the terms and conditions of the Revolving Credit Agreement, the Revolving Lenders will make revolving loans to the Company in an aggregate amount outstanding at any one time of up to the lesser of (i) $50.0 million and (ii) the borrowing base, in each case less outstanding letter of credit usage and swing loans, subject to customary conditions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "The GSA Amendment requires the Company, unless otherwise agreed by the RCF Agent, to maintain its existing securities account with the RCF Agent, which account must remain subject to a control agreement in favor of the RCF Agent and have a balance of at least $17.5 million at all times.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "These forward-looking statements are subject to risks, uncertainties, and assumptions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Prior to the Wells Fargo Amendment, any further extensions of credit (other than continuations of existing loans) under the Revolving Credit Agreement were made at the discretion of the Revolving Lenders.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "The Wells Fargo Amendment also increases the unused line fee to 0.50% per annum.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "The Wells Fargo Amendment adds to the borrowing base an amount equal to the lesser of (i) $35.0 million and (ii) 100% of the net orderly liquidation value of the Company's eligible intellectual property, which amount will be fixed at $35.0 million until the later of March 31, 2027 and the receipt of a third-party appraisal of such intellectual property.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "The Wells Fargo Amendment also eliminates the minimum liquidity covenant and the cap on revolver usage under the Revolving Credit Agreement and reduces the minimum availability the Company is required to maintain under the Revolving Credit Agreement from $10.0 million to $8.0 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "In connection with the Wells Fargo Amendment, an affiliate of Gordon Brothers purchased a participation interest in the loans and commitments under the Revolving Credit Agreement from Wells Fargo.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     },
+     {
+      "text": "Also in connection with the Wells Fargo Amendment, on December 31, 2026, the Company and certain of its subsidiaries entered into Amendment No. 2 to Amended and Restated Guaranty and Security Agreement (the \"GSA Amendment\") with the RCF Agent, which amends the Amended and Restated Guaranty and Security Agreement, dated as of August 4, 2025, by and among the Company, certain of its subsidiaries and the RCF Agent.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "1e01436e05e7": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: ClearOne, Vivani Secure Nasdaq Listing Approval For Combined Company",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "An approval step has passed (shareholders or regulators), but the sources have not said the deal is closed. Closing can still take time.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "The transaction remains subject to customary closing conditions, with ClearOne expected to announce the anticipated closing date and first trading date later.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726343/clearone-vivani-secure-nasdaq-listing-approval-for-combined-company.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Completion of the merger remains subject to the satisfaction or waiver of customary closing conditions set forth in the merger agreement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The companies said the approval was granted on December 30, 2026, and the combined company's common shares are expected to trade on the Nasdaq Capital Market under the ticker symbol 'CRGT' following completion of the merger.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726343/clearone-vivani-secure-nasdaq-listing-approval-for-combined-company.aspx"
+     },
+     {
+      "text": "ClearOne said the approval also satisfies the terms of an exception granted by the Nasdaq Hearings Panel, which had given the company until December 31, 2026, to secure approval of the combined company's initial listing application.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726343/clearone-vivani-secure-nasdaq-listing-approval-for-combined-company.aspx"
+     },
+     {
+      "text": "Following the closing of the merger, the combined company's common stock is expected to trade on The Nasdaq Capital Market (\"Nasdaq\") under the ticker symbol \"CRGT.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "With Staff's approval on December 30, 2026, the Company has satisfied the terms of the Panel's decision and the Company's shares will continue trading on Nasdaq.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726343/clearone-vivani-secure-nasdaq-listing-approval-for-combined-company.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "8e7a515301b9": {
+   "acquirer": {
+    "name": "Oracle to Borrow 22 Trillion",
+    "role": "Acquirer / buyer",
+    "description": "OpenAI is involved in designing the chips, while Broadcom supplies them and provides Oracle with funds to buy them.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "OpenAI Chips as Circular Financing Spreads Across the AI Industry [Global AI Briefing]",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Oracle to Borrow 22 Trillion has agreed to acquire OpenAI Chips as Circular Financing Spreads Across the AI Industry [Global AI Briefing].",
+     "price": "Figures quoted in the sources: $15.7 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "[Financial News] Oracle has decided to borrow up to $15.7 billion (about 22 trillion won) from Broadcom to buy custom AI chips jointly developed by Broadcom and OpenAI.Following Nvidia, Broadcom is also aggressively supplying what is known as \"circ",
+    "overview_source": "The Financial News",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$15.7 billion",
+      "quote": "[Financial News] Oracle has decided to borrow up to $15.7 billion (about 22 trillion won) from Broadcom to buy custom AI chips jointly developed by Broadcom and OpenAI.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Following Nvidia, Broadcom is also aggressively supplying what is known as \"circular financing\" for AI semiconductors and infrastructure, as competition in the AI industry appears to be expanding into a race to secure funding.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "OpenAI is pursuing a strategy of using its own chips to reduce its reliance on Nvidia graphics processing units, lower inference costs and improve power efficiency.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "With huge sums needed to build AI infrastructure and buy semiconductors, AI industry giants also appear to be stepping up a race to strengthen their positions through financial support.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "Nvidia has expanded the financing ecosystem needed to build AI data centers through investment, guarantees and links with financial institutions; Broadcom is now joining the effort in earnest.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The Information, an IT publication, reported on the 30th, local time, that Oracle had signed an agreement to borrow up to $15.7 billion from Broadcom.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "Oracle has decided to borrow up to $15.7 billion (about 22 trillion won) from Broadcom to buy custom AI chips jointly developed by Broadcom and OpenAI.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "But concerns are also growing that circular financing in the AI industry - where suppliers' financial support leads to purchases of their own products - could inflate a bubble in the AI market.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "Oracle could borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips and lease them back to the ChatGPT maker.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "Oracle's proposed $15.7 billion Broadcom financing deal could help it purchase OpenAI's Jalapeño chips as its $300 billion computing partnership expands.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "Oracle has lined up a financing arrangement worth up to $15.7 billion from Broadcom to purchase OpenAI's custom-made AI chips, in a deal that could see the cloud computing giant buy the hardware and then lease it back to the ChatGPT maker.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "43bebb5d4456": {
+   "acquirer": {
+    "name": "Indie Film Studio A24",
+    "role": "Acquirer / buyer",
+    "description": "A24 is the latest studio to acquire an aging Hollywood landmark.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Los Feliz 3 Theatre in Los Angeles",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Indie Film Studio A24 has agreed to acquire Los Feliz 3 Theatre in Los Angeles.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.",
+    "overview_source": "Mint",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$11 million",
+      "quote": "The sale was valued at $11 million, according to the Los Angeles Times.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "A24 is the latest studio to acquire an aging Hollywood landmark.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html"
+     },
+     {
+      "text": "A purchase price for the Los Feliz was not disclosed.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In a statement today, A24 said it \"hopes to honor the legacy they built while creating a new space for artists and audiences to come together.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Filmmakers also have gotten into the preservation act, with Jason Reitman and a coalition of 30 A-list directors acquiring the Fox Westwood Village Theatre, while Quentin Tarantino owns the New Beverly Cinema and the Vista Theatre.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html"
+     },
+     {
+      "text": "A24 Buys Historic Off Broadway Cherry Lane Theatre For $10M",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     },
+     {
+      "text": "In it's own statement, American Cinematheque said, \"Until two weeks ago, when the building was already in escrow, the American Cinematheque was unaware that the Los Feliz 3 Theatre was for sale.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     },
+     {
+      "text": "In 2023, A24 acquired the venerable Off Broadway venue Cherry Lane for $10 million, renovating and reopening in 2025, with programming spanning theater, comedy, music and film.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html"
+     },
+     {
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "3a23396778f5": {
+   "acquirer": {
+    "name": "CCI clears Blackstone-backed ASK Group",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "SageOne Investment Managers",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CCI clears Blackstone-backed ASK Group has agreed to acquire SageOne Investment Managers.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CCI approves ASK Group's acquisition of SageOne, uniting institutional distribution with a research-led approach under new leadership.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "The deal, which moves ASK towards 100 per cent ownership of SageOne, now requires approval from the Securities and Exchange Board of India (SEBI).",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "The CCI clearance follows ASK's announcement on September 30 that it had signed definitive agreements to acquire SageOne.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The proposed combination will bring together institutional distribution and a research-led investment approach, with leadership roles outlined for the combined platform",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "According to the company, the combination will unite ASK's institutional scale and distribution with SageOne's research-led investment approach, offering clients a broader range of investment solutions.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "Upon completion, SageOne founder Samit Vartak is expected to become Chief Investment Officer (Equities) of the combined asset management platform and guide the investment ideology of both firms.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Blackstone remains its majority shareholder.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "Blackstone-backed ASK Group has received Competition Commission of India approval for its proposed acquisition of SageOne Investment Managers.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "Founded in 2012, SageOne managed about ₹9,250 crore across portfolio management services and alternative investment funds as of November 2026.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "ASK Group managed assets of about ₹85,000 crore as of November.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-31T17:26:57Z",
+ "generated_at": "2026-12-31T22:48:08Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 256,
-  "recent_deals": 40,
-  "archived_deals": 216,
-  "source_links": 642,
-  "outlets": 85,
+  "deals": 259,
+  "recent_deals": 44,
+  "archived_deals": 215,
+  "source_links": 649,
+  "outlets": 86,
   "official_deals": 93,
-  "news_only_deals": 163,
-  "leads_checked": 915,
-  "relevance_filtered": 184,
-  "queries": 165
+  "news_only_deals": 166,
+  "leads_checked": 932,
+  "relevance_filtered": 199,
+  "queries": 163
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 499,
+   "items": 501,
    "detail": "42/42 queries"
   },
   {
@@ -30,41 +30,479 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 511,
+   "items": 509,
    "detail": "15/16 feeds"
   },
   {
    "source": "SEC EDGAR search",
    "ok": true,
-   "items": 453,
+   "items": 482,
    "detail": "7/7 queries over 7d"
   },
   {
    "source": "SEC EDGAR filings",
    "ok": true,
-   "items": 111,
+   "items": 130,
    "detail": "primary documents parsed"
   },
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 184,
-   "detail": "915 leads fetched, 184 M&A-relevant with allowed sources"
+   "items": 199,
+   "detail": "932 leads fetched, 199 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 100,
-   "detail": "checked 101 single-source leads"
+   "items": 98,
+   "detail": "checked 99 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
    "items": 8,
-   "detail": "dropped 8 deal(s) missing a named acquirer or target (e.g. Passco Companies Closes $656 Million in Multifamily Transactions in 20)"
+   "detail": "dropped 8 deal(s) missing a named acquirer or target (e.g. American Water Works-Essential Utilities Merger Approved By North Caro)"
   }
  ],
  "deals": [
+  {
+   "id": "43bebb5d4456",
+   "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
+   "primary_url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html",
+   "primary_source": "Mint",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T18:48:46Z",
+   "first_seen": "2026-12-31T01:58:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
+     "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html",
+     "published": "2026-12-31T18:48:46Z"
+    },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "A24 Acquires L.A.'s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
+     "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
+     "published": "2026-12-31T01:58:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Indie Film Studio A24",
+    "role": "Acquirer / buyer",
+    "description": "A24 is the latest studio to acquire an aging Hollywood landmark.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "target": {
+    "name": "Los Feliz 3 Theatre in Los Angeles",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Media & Telecom"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Media & Telecom"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Indie Film Studio A24 has agreed to acquire Los Feliz 3 Theatre in Los Angeles.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.",
+    "overview_source": "Mint",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$11 million",
+      "quote": "The sale was valued at $11 million, according to the Los Angeles Times.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "A24 is the latest studio to acquire an aging Hollywood landmark.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html"
+     },
+     {
+      "text": "A purchase price for the Los Feliz was not disclosed.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In a statement today, A24 said it \"hopes to honor the legacy they built while creating a new space for artists and audiences to come together.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Filmmakers also have gotten into the preservation act, with Jason Reitman and a coalition of 30 A-list directors acquiring the Fox Westwood Village Theatre, while Quentin Tarantino owns the New Beverly Cinema and the Vista Theatre.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html"
+     },
+     {
+      "text": "A24 Buys Historic Off Broadway Cherry Lane Theatre For $10M",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     },
+     {
+      "text": "In it's own statement, American Cinematheque said, \"Until two weeks ago, when the building was already in escrow, the American Cinematheque was unaware that the Los Feliz 3 Theatre was for sale.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     },
+     {
+      "text": "In 2023, A24 acquired the venerable Off Broadway venue Cherry Lane for $10 million, renovating and reopening in 2025, with programming spanning theater, comedy, music and film.",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html"
+     },
+     {
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c36663e333eb",
+   "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+   "primary_url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T14:11:00Z",
+   "first_seen": "2026-12-30T14:45:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+     "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html",
+     "published": "2026-12-30T14:45:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Luminate Bank snags Houston mortgage lender as two-year acquisition run continues",
+     "url": "https://www.bizjournals.com/twincities/news/2026/12/31/luminate-bank-acquires-houston-mortgage-lender.html",
+     "published": "2026-12-31T14:11:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Luminate Bank",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "Interlinc Mortgage",
+    "role": "Target / seller",
+    "description": "Interlinc offers conventional, FHA, VA, USDA and renovation loans, plus jumbo, non-QM, DSCR and down payment assistance programs.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Luminate Bank has agreed to acquire Interlinc Mortgage.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "/PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the...",
+    "overview_source": "PR Newswire",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Premium",
+      "value": "99.6%",
+      "quote": "Interlinc reports a 99.6% overall satisfaction rating across more than 40,000 five-star reviews, backed by a \"service without exception\" culture.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "Timing in source",
+      "quote": "The transaction is expected to close in January, subject to closing conditions.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "MINNEAPOLIS, Dec. 30, 2026 /PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the Houston-based national mortgage lender known for its loan originator network, high customer satisfaction and purchase-focused lending.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Luminate Bank announced today it has completed an asset purchase agreement acquiring the strategic assets of Sammamish Mortgage Company, a successful ...",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This is a strong team of exceptional operators looking to expand, and we are honored that they chose to partner with us.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Bringing Interlinc into Luminate strengthens our ability to serve homebuyers, builders, and industry partners while delivering a customer experience that reflects our shared commitment to excellence,\" said Taryn Reuter, President and Co-Founder of Luminate Bank.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "Together, the two organizations expect to win by combining complementary strengths: more ways to serve customers, growth for originators, shared service standards and continuity for customers and partners.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "This partnership gives our team and our customers more resources, more products and more stability, and the platform to continue delivering the service our clients know and trust.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Founded in 2004 with four employees, Interlinc has grown into a national lender having served over 77,000 homeowners.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "text": "As a nationwide bank headquartered in Minneapolis, Minnesota, we are committed to helping our clients meet their financial goals with a blend of modern technology, traditional values, and the trusted guidance of experienced professionals.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6bc561e59dc",
+   "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-31T07:48:00Z",
+   "first_seen": "2026-12-28T03:53:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 2,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+     "url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/ex99-1.htm",
+     "published": "2026-12-31T00:00:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Eos SENOLYTIX To Debut On Nasdaq Under 'MTXL' Ticker Following Merger; Plans PTC-2105 Trial In '27",
+     "url": "https://www.rttnews.com/3725640/eos-senolytix-to-debut-on-nasdaq-under-mtxl-ticker-following-merger-plans-ptc-2105-trial-in-27.aspx",
+     "published": "2026-12-28T03:53:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Longevity biotech Eos Senolytix completes reverse merger to start trading on Nasdaq",
+     "url": "https://www.bizjournals.com/houston/news/2026/12/31/longevity-co-eos-senolytix-merger-trading-nasdaq.html",
+     "published": "2026-12-31T07:48:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Eos SENOLYTIX",
+    "role": "Acquirer / buyer",
+    "description": "Eos SENOLYTIX, based in Houston, Texas, is a longevity biotechnology company developing novel gerotherapeutics that target the fundamental mechanisms of aging.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Pulmatrix and Receives Nasdaq Initial Listing Approval",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Eos SENOLYTIX has completed its acquisition of Pulmatrix and Receives Nasdaq Initial Listing Approval.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Approvals",
+      "value": "Approvals / closing conditions",
+      "quote": "As a closing condition of the merger, the Company had previously raised $18 million in financing, with an additional $1 million invested by certain Eos investors directly into Pulmatrix to facilitate the closing of the merger.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Palladium Capital Group, LLC acted as the financial advisor for the merger and the placement agent for the concurrent financing.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The combined company will operate under the name Eos SENOLYTIX, Inc. (the \"Combined Company\"), and its common stock will begin trading on Nasdaq on December 28, 2026.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "In connection with the reverse stock split and closing the merger, on Monday, December 28, 2026, the Combined Company's shares of common stock will trade on Nasdaq under the new ticker symbol \"MTXL\" and the new CUSIP number 74584P509.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "The Combined Company's cash and cash equivalents balance at closing, including the funds from the private placement financing, is anticipated to provide runway through key milestones for Eos' lead product candidate, PTC-2105, as it advances toward the clinic.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "text": "Following the completion of the merger (inclusive of the reverse stock split), the Combined Company will have approximately 5.4 million shares outstanding (excluding options, warrants, and RSUs).",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Eos expects to begin first-in-human single and multiple ascending dose (SAD/MAD) studies of PTC-2105 in Australia in late 2027, followed by a Phase 1b/2a study in participants aged 60 or older with sarcopenia in late 2028, subject to Investigational New Drug (IND) application submission and allowance.",
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     }
+    ],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Business Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
+     }
+    ]
+   }
+  },
   {
    "id": "272b2eb8c958",
    "title": "Intelligent Bio Solutions To Acquire SMARTOX",
@@ -109,7 +547,6 @@
      "published": "2026-12-31T05:30:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Intelligent Bio Solutions",
     "role": "Acquirer / buyer",
@@ -245,6 +682,139 @@
       "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
      }
     ]
+   },
+   "archived": false
+  },
+  {
+   "id": "3a23396778f5",
+   "title": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers",
+   "primary_url": "https://www.moneycontrol.com/news/business/cci-clears-blackstone-backed-ask-group-s-acquisition-of-sageone-investment-managers-14114662.html",
+   "primary_source": "Moneycontrol",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T04:30:00Z",
+   "first_seen": "2026-12-30T18:57:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers",
+     "url": "https://www.moneycontrol.com/news/business/cci-clears-blackstone-backed-ask-group-s-acquisition-of-sageone-investment-managers-14114662.html",
+     "published": "2026-12-31T04:30:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers",
+     "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece",
+     "published": "2026-12-30T18:57:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "CCI clears Blackstone-backed ASK Group",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "SageOne Investment Managers",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "CCI clears Blackstone-backed ASK Group has agreed to acquire SageOne Investment Managers.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "CCI approves ASK Group's acquisition of SageOne, uniting institutional distribution with a research-led approach under new leadership.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "",
+    "numbers": [],
+    "terms": [
+     {
+      "text": "The deal, which moves ASK towards 100 per cent ownership of SageOne, now requires approval from the Securities and Exchange Board of India (SEBI).",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "The CCI clearance follows ASK's announcement on September 30 that it had signed definitive agreements to acquire SageOne.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The proposed combination will bring together institutional distribution and a research-led investment approach, with leadership roles outlined for the combined platform",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "According to the company, the combination will unite ASK's institutional scale and distribution with SageOne's research-led investment approach, offering clients a broader range of investment solutions.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "Upon completion, SageOne founder Samit Vartak is expected to become Chief Investment Officer (Equities) of the combined asset management platform and guide the investment ideology of both firms.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Blackstone remains its majority shareholder.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "details": [
+     {
+      "text": "Blackstone-backed ASK Group has received Competition Commission of India approval for its proposed acquisition of SageOne Investment Managers.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "Founded in 2012, SageOne managed about ₹9,250 crore across portfolio management services and alternative investment funds as of November 2026.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     },
+     {
+      "text": "ASK Group managed assets of about ₹85,000 crore as of November.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
+     }
+    ]
    }
   },
   {
@@ -282,7 +852,6 @@
      "published": "2026-12-31T02:59:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Form 20-F ☒ Form 40-F ☐ Enlight",
     "role": "Acquirer / buyer",
@@ -459,6 +1028,158 @@
      {
       "source": "Business Insider",
       "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "8e7a515301b9",
+   "title": "Oracle to Borrow 22 Trillion Won to Buy OpenAI Chips as Circular Financing Spreads Across the AI Industry [Global AI Briefing]",
+   "primary_url": "https://en.fnnews.com/news/202612310802257896",
+   "primary_source": "The Financial News",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T01:05:00Z",
+   "first_seen": "2026-12-30T13:18:39Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$15.7 billion"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Financial News",
+     "domain": "en.fnnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Oracle to Borrow 22 Trillion Won to Buy OpenAI Chips as Circular Financing Spreads Across the AI Industry [Global AI Briefing]",
+     "url": "https://en.fnnews.com/news/202612310802257896",
+     "published": "2026-12-31T01:05:00Z"
+    },
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Borrow from Broadcom, lease to OpenAI: Oracle's up to $15.7 billion loop to buy the ChatGPT maker's own chips",
+     "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html",
+     "published": "2026-12-30T13:18:39Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Oracle to Borrow 22 Trillion",
+    "role": "Acquirer / buyer",
+    "description": "OpenAI is involved in designing the chips, while Broadcom supplies them and provides Oracle with funds to buy them.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "OpenAI Chips as Circular Financing Spreads Across the AI Industry [Global AI Briefing]",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Oracle to Borrow 22 Trillion has agreed to acquire OpenAI Chips as Circular Financing Spreads Across the AI Industry [Global AI Briefing].",
+     "price": "Figures quoted in the sources: $15.7 billion.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "[Financial News] Oracle has decided to borrow up to $15.7 billion (about 22 trillion won) from Broadcom to buy custom AI chips jointly developed by Broadcom and OpenAI.Following Nvidia, Broadcom is also aggressively supplying what is known as \"circ",
+    "overview_source": "The Financial News",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$15.7 billion",
+      "quote": "[Financial News] Oracle has decided to borrow up to $15.7 billion (about 22 trillion won) from Broadcom to buy custom AI chips jointly developed by Broadcom and OpenAI.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "Following Nvidia, Broadcom is also aggressively supplying what is known as \"circular financing\" for AI semiconductors and infrastructure, as competition in the AI industry appears to be expanding into a race to secure funding.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "OpenAI is pursuing a strategy of using its own chips to reduce its reliance on Nvidia graphics processing units, lower inference costs and improve power efficiency.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "With huge sums needed to build AI infrastructure and buy semiconductors, AI industry giants also appear to be stepping up a race to strengthen their positions through financial support.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "Nvidia has expanded the financing ecosystem needed to build AI data centers through investment, guarantees and links with financial institutions; Broadcom is now joining the effort in earnest.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The Information, an IT publication, reported on the 30th, local time, that Oracle had signed an agreement to borrow up to $15.7 billion from Broadcom.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "Oracle has decided to borrow up to $15.7 billion (about 22 trillion won) from Broadcom to buy custom AI chips jointly developed by Broadcom and OpenAI.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "But concerns are also growing that circular financing in the AI industry - where suppliers' financial support leads to purchases of their own products - could inflate a bubble in the AI market.",
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "text": "Oracle could borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips and lease them back to the ChatGPT maker.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "Oracle's proposed $15.7 billion Broadcom financing deal could help it purchase OpenAI's Jalapeño chips as its $300 billion computing partnership expands.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     },
+     {
+      "text": "Oracle has lined up a financing arrangement worth up to $15.7 billion from Broadcom to purchase OpenAI's custom-made AI chips, in a deal that could see the cloud computing giant buy the hardware and then lease it back to the ChatGPT maker.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612310802257896"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
      }
     ]
    }
@@ -1014,159 +1735,6 @@
    "archived": false
   },
   {
-   "id": "c36663e333eb",
-   "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
-   "primary_url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
-   "primary_source": "PR Newswire",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-30T14:45:00Z",
-   "first_seen": "2026-12-30T14:45:00Z",
-   "verification": "Company release + news",
-   "official_count": 1,
-   "news_count": 1,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "PR Newswire",
-     "domain": "prnewswire.com",
-     "tier": "official",
-     "label": "Company release",
-     "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
-     "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
-     "published": "2026-12-30T14:45:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
-     "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html",
-     "published": "2026-12-30T14:45:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Luminate Bank",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "target": {
-    "name": "Interlinc Mortgage",
-    "role": "Target / seller",
-    "description": "Interlinc offers conventional, FHA, VA, USDA and renovation loans, plus jumbo, non-QM, DSCR and down payment assistance programs.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Financial Services"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Luminate Bank has agreed to acquire Interlinc Mortgage.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "/PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the...",
-    "overview_source": "PR Newswire",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Premium",
-      "value": "99.6%",
-      "quote": "Interlinc reports a 99.6% overall satisfaction rating across more than 40,000 five-star reviews, backed by a \"service without exception\" culture.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Expected close",
-      "value": "Timing in source",
-      "quote": "The transaction is expected to close in January, subject to closing conditions.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "MINNEAPOLIS, Dec. 30, 2026 /PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the Houston-based national mortgage lender known for its loan originator network, high customer satisfaction and purchase-focused lending.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     },
-     {
-      "text": "Luminate Bank announced today it has completed an asset purchase agreement acquiring the strategic assets of Sammamish Mortgage Company, a successful ...",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "This is a strong team of exceptional operators looking to expand, and we are honored that they chose to partner with us.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     },
-     {
-      "text": "Bringing Interlinc into Luminate strengthens our ability to serve homebuyers, builders, and industry partners while delivering a customer experience that reflects our shared commitment to excellence,\" said Taryn Reuter, President and Co-Founder of Luminate Bank.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     },
-     {
-      "text": "Together, the two organizations expect to win by combining complementary strengths: more ways to serve customers, growth for originators, shared service standards and continuity for customers and partners.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     },
-     {
-      "text": "This partnership gives our team and our customers more resources, more products and more stability, and the platform to continue delivering the service our clients know and trust.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Founded in 2004 with four employees, Interlinc has grown into a national lender having served over 77,000 homeowners.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     },
-     {
-      "text": "As a nationwide bank headquartered in Minneapolis, Minnesota, we are committed to helping our clients meet their financial goals with a blend of modern technology, traditional values, and the trusted guidance of experienced professionals.",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "5e8bb2447e6c",
    "title": "Borrow from Broadcom, lease to OpenAI: Oracle's up to $15.7 billion loop to buy the ChatGPT maker's own chips",
    "primary_url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html",
@@ -1203,7 +1771,6 @@
      "published": "2026-12-30T10:18:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Borrow from Broadcom, lease to OpenAI: Oracle's up to",
     "role": "Acquirer / buyer",
@@ -1324,7 +1891,8 @@
       "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "a7f3e64ac55e",
@@ -6368,143 +6936,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "b6bc561e59dc",
-   "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
-   "primary_url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-28T03:53:00Z",
-   "first_seen": "2026-12-24T10:31:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Eos SENOLYTIX To Debut On Nasdaq Under 'MTXL' Ticker Following Merger; Plans PTC-2105 Trial In '27",
-     "url": "https://www.rttnews.com/3725640/eos-senolytix-to-debut-on-nasdaq-under-mtxl-ticker-following-merger-plans-ptc-2105-trial-in-27.aspx",
-     "published": "2026-12-28T03:53:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
-     "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html",
-     "published": "2026-12-24T10:31:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Eos SENOLYTIX",
-    "role": "Acquirer / buyer",
-    "description": "Eos SENOLYTIX, based in Houston, Texas, is a longevity biotechnology company developing novel gerotherapeutics that target the fundamental mechanisms of aging.",
-    "description_source": "Linked sources",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "Pulmatrix and Receives Nasdaq Initial Listing Approval",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "United States"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Eos SENOLYTIX has completed its acquisition of Pulmatrix and Receives Nasdaq Initial Listing Approval.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "",
-    "overview_source": "",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Approvals",
-      "value": "Approvals / closing conditions",
-      "quote": "As a closing condition of the merger, the Company had previously raised $18 million in financing, with an additional $1 million invested by certain Eos investors directly into Pulmatrix to facilitate the closing of the merger.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Palladium Capital Group, LLC acted as the financial advisor for the merger and the placement agent for the concurrent financing.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "The combined company will operate under the name Eos SENOLYTIX, Inc. (the \"Combined Company\"), and its common stock will begin trading on Nasdaq on December 28, 2026.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "text": "In connection with the reverse stock split and closing the merger, on Monday, December 28, 2026, the Combined Company's shares of common stock will trade on Nasdaq under the new ticker symbol \"MTXL\" and the new CUSIP number 74584P509.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "text": "The Combined Company's cash and cash equivalents balance at closing, including the funds from the private placement financing, is anticipated to provide runway through key milestones for Eos' lead product candidate, PTC-2105, as it advances toward the clinic.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "text": "Following the completion of the merger (inclusive of the reverse stock split), the Combined Company will have approximately 5.4 million shares outstanding (excluding options, warrants, and RSUs).",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     }
-    ],
-    "next_steps": [
-     {
-      "text": "Eos expects to begin first-in-human single and multiple ascending dose (SAD/MAD) studies of PTC-2105 in Australia in late 2027, followed by a Phase 1b/2a study in participants aged 60 or older with sarcopenia in late 2028, subject to Investigational New Drug (IND) application submission and allowance.",
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     }
-    ],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "Business Insider",
-      "url": "https://markets.businessinsider.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval-rxzjrw"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/eos-senolytix-completes-merger-pulmatrix-183000123.html"
-     }
-    ]
-   },
-   "archived": true
   },
   {
    "id": "2e06c6e611dc",
