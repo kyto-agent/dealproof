@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-31T01:51:25Z",
+ "generated_at": "2026-12-31T09:00:32Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 252,
-  "recent_deals": 53,
-  "archived_deals": 199,
-  "source_links": 635,
+  "deals": 253,
+  "recent_deals": 43,
+  "archived_deals": 210,
+  "source_links": 637,
   "outlets": 85,
-  "official_deals": 89,
+  "official_deals": 90,
   "news_only_deals": 163,
-  "leads_checked": 904,
-  "relevance_filtered": 176,
-  "queries": 157
+  "leads_checked": 893,
+  "relevance_filtered": 165,
+  "queries": 146
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 497,
+   "items": 487,
    "detail": "42/42 queries"
   },
   {
@@ -30,7 +30,7 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 509,
+   "items": 511,
    "detail": "15/16 feeds"
   },
   {
@@ -48,20 +48,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 176,
-   "detail": "904 leads fetched, 176 M&A-relevant with allowed sources"
+   "items": 165,
+   "detail": "893 leads fetched, 165 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 92,
-   "detail": "checked 93 single-source leads"
+   "items": 81,
+   "detail": "checked 82 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 6,
-   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. South Korea blocks Naver Financial-Dunamu merger)"
+   "items": 7,
+   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. Sixth Street and Bayview frontrunners for Aldermore acquisition)"
   }
  ],
  "deals": [
@@ -249,6 +249,144 @@
    "archived": false
   },
   {
+   "id": "6d47b3c837c6",
+   "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
+   "primary_url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
+   "primary_source": "MarketWatch",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T16:00:00Z",
+   "first_seen": "2026-12-30T03:45:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [
+    "$811.9M"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
+     "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
+     "published": "2026-12-30T03:45:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Samsung SDI to acquire Stellantis' 49% stake in battery manufacturing JV",
+     "url": "https://auto.economictimes.indiatimes.com/news/auto-components/samsung-sdi-to-acquire-stellantis-49-stake-in-battery-manufacturing-jv/137189178",
+     "published": "2026-12-30T16:00:00Z"
+    },
+    {
+     "name": "Renewables Now",
+     "domain": "renewablesnow.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Samsung SDI inks USD 812m buyout of US battery JV with Stellantis",
+     "url": "https://renewablesnow.com/news/samsung-sdi-inks-usd-812m-buyout-of-us-battery-jv-with-stellantis-1307657/",
+     "published": "2026-12-30T11:38:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Samsung SDI",
+    "role": "Acquirer / buyer",
+    "description": "Samsung SDI Co., Ltd. is a battery and electronic materials manufacturer headquartered in Yongin, Gyeonggi-do, South Korea.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Samsung_SDI",
+    "country": "South Korea",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "South Korea",
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Samsung SDI has agreed to acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture.",
+     "price": "Figures quoted in the sources: $811.9M. Stake covered: 49% equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA, 8TI.DE, STLAP.PA, STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
+    "overview_source": "RTTNews",
+    "stake": "49% equity",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$811.9M",
+      "quote": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "49% equity",
+      "quote": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA,8TI.DE,STLAP.PA,STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "SAMSUNG SDI noted that, once finalized, StarPlus Energy will become the company's second wholly owned battery manufacturing base in North America, following Synergy Cells.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     },
+     {
+      "text": "SAMSUNG SDI and Stellantis will maintain their strategic partnership, continuing to explore opportunities to work together on battery supply and technical collaboration.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "SAMSUNG SDI shares are trading at 4,73,500 won on Korea Exchange, up 0.64%.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ]
+   }
+  },
+  {
    "id": "20f916754be1",
    "title": "Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record",
    "primary_url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
@@ -286,7 +424,6 @@
      "published": "2026-12-30T02:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Japan's SMBC",
     "role": "Acquirer / buyer",
@@ -475,7 +612,8 @@
       "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "5e8bb2447e6c",
@@ -485,16 +623,15 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-30T13:18:39Z",
-   "first_seen": "2026-12-29T14:59:00Z",
+   "first_seen": "2026-12-30T10:18:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [
-    "$15.7 billion",
-    "$16 billion"
+    "$15.7 billion"
    ],
-   "figure_conflict": true,
+   "figure_conflict": false,
    "sources": [
     {
      "name": "Mint",
@@ -513,15 +650,6 @@
      "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom's Own Chips",
      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-lend-oracle-15-7-181905362.html",
      "published": "2026-12-30T10:18:00Z"
-    },
-    {
-     "name": "The Charlotte Observer",
-     "domain": "charlotteobserver.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-     "url": "https://www.charlotteobserver.com/news/business/article318787985.html",
-     "published": "2026-12-29T14:59:00Z"
     }
    ],
    "archived": false,
@@ -836,10 +964,10 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-30T10:50:51Z",
-   "first_seen": "2026-12-29T21:21:00Z",
+   "first_seen": "2026-12-29T22:48:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -870,15 +998,6 @@
      "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
      "published": "2026-12-29T22:48:00Z"
-    },
-    {
-     "name": "Business Standard",
-     "domain": "business-standard.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
-     "url": "https://www.business-standard.com/companies/news/ashok-leyland-hinduja-leyland-finance-ndl-ventures-merger-nclt-126123000250_1.html",
-     "published": "2026-12-29T21:21:00Z"
     }
    ],
    "archived": false,
@@ -1142,155 +1261,6 @@
      {
       "source": "Moneycontrol",
       "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
-     }
-    ]
-   }
-  },
-  {
-   "id": "b15b67289368",
-   "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
-   "primary_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
-   "primary_source": "The Economic Times",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-30T07:31:00Z",
-   "first_seen": "2026-12-29T11:49:51Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$2 mn"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
-     "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703",
-     "published": "2026-12-30T07:31:00Z"
-    },
-    {
-     "name": "The Hindu BusinessLine",
-     "domain": "thehindubusinessline.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 million",
-     "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece",
-     "published": "2026-12-29T11:49:51Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Gland Pharma",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "JTW Therapeutics",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "Singapore",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Singapore"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Gland Pharma has agreed to acquire JTW Therapeutics.",
-     "price": "Figures quoted in the sources: $2 mn. Stake covered: 19.9% stake.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-    "overview_source": "The Economic Times",
-    "stake": "19.9% stake",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$2 mn",
-      "quote": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Completion",
-      "value": "January 31, 2027",
-      "quote": "The cash transaction, routed through wholly owned subsidiary Gland Pharma International Pte Ltd, is expected to be completed on or before January 31, 2027, subject to applicable closing conditions.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [
-     {
-      "text": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "A representative image.Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "Subject to milestone completion, the company will invest up to $8 million in two more tranches, raising its total equity stake in the Singapore firm to 49.91%",
-      "source": "The Hindu BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
-     },
-     {
-      "text": "Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     }
-    ],
-    "rationale": [
-     {
-      "text": "Subject to the completion of milestones, the company would make further investments of up to $8 million in another two tranches, taking its total paid-up equity shareholding in the Singapore-incorporated firm to 49.91 per cent, Gland Pharma said in a regulatory filing.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "JTW Therapeutics, incorporated on April 2, 2026, is focused on identifying and developing differentiated innovative medicines from China and other markets for commercialisation in India and emerging markets.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "text": "The investment complements Gland Pharma's business development and in-licensing initiatives, supporting its expansion in India beyond generic injectables, and gives it preferential access to potential manufacturing and commercialisation opportunities in India, the filing said.",
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     }
-    ],
-    "next_steps": [],
-    "details": [],
-    "pages_read": [
-     {
-      "source": "The Economic Times",
-      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
-     },
-     {
-      "source": "The Hindu BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
      }
     ]
    }
@@ -2125,135 +2095,6 @@
    "archived": false
   },
   {
-   "id": "6d47b3c837c6",
-   "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
-   "primary_url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
-   "primary_source": "MarketWatch",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-30T03:45:00Z",
-   "first_seen": "2026-12-30T00:29:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
-   "has_sec": false,
-   "figures": [
-    "$811.9M"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
-     "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
-     "published": "2026-12-30T03:45:00Z"
-    },
-    {
-     "name": "RTTNews",
-     "domain": "rttnews.com",
-     "tier": "news",
-     "label": "News",
-     "title": "SAMSUNG SDI Acquires Full Ownership Of StarPlus Energy",
-     "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx",
-     "published": "2026-12-30T00:29:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Samsung SDI",
-    "role": "Acquirer / buyer",
-    "description": "Samsung SDI Co., Ltd. is a battery and electronic materials manufacturer headquartered in Yongin, Gyeonggi-do, South Korea.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Samsung_SDI",
-    "country": "South Korea",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "South Korea",
-    "United States"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing",
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Samsung SDI has agreed to acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture.",
-     "price": "Figures quoted in the sources: $811.9M. Stake covered: 49% equity.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA, 8TI.DE, STLAP.PA, STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
-    "overview_source": "RTTNews",
-    "stake": "49% equity",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$811.9M",
-      "quote": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Stake acquired",
-      "value": "49% equity",
-      "quote": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA,8TI.DE,STLAP.PA,STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "SAMSUNG SDI noted that, once finalized, StarPlus Energy will become the company's second wholly owned battery manufacturing base in North America, following Synergy Cells.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
-     },
-     {
-      "text": "SAMSUNG SDI and Stellantis will maintain their strategic partnership, continuing to explore opportunities to work together on battery supply and technical collaboration.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "SAMSUNG SDI shares are trading at 4,73,500 won on Korea Exchange, up 0.64%.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
    "id": "2ce0ea16e7c9",
    "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
    "primary_url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
@@ -2429,7 +2270,6 @@
      "published": "2026-12-30T00:15:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Physicswallah",
     "role": "Acquirer / buyer",
@@ -2555,7 +2395,8 @@
       "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/physicswallah-to-acquire-26-pc-stake-in-smartschool-valued-at-rs-169-cr/137161924"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "7d948789196b",
@@ -2565,10 +2406,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-30T00:00:00Z",
-   "first_seen": "2026-12-29T03:47:00Z",
+   "first_seen": "2026-12-29T03:30:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": true,
    "figures": [
     "$30.7 M"
@@ -2592,6 +2433,15 @@
      "title": "Surf Air Mobility To Acquire Tuvoli In Deal Valued At Up To $30.7 Mln",
      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
      "published": "2026-12-29T04:28:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Surf Air Mobility to Acquire Tuvoli, Adding Financial Technology Solutions and Accelerating Growth via Established Customer Base for SurfOS",
+     "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-acquire-tuvoli-113000289.html",
+     "published": "2026-12-29T03:30:00Z"
     },
     {
      "name": "Seeking Alpha",
@@ -3218,6 +3068,313 @@
    "archived": false
   },
   {
+   "id": "b15b67289368",
+   "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+   "primary_url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+   "primary_source": "The Economic Times",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-29T17:41:00Z",
+   "first_seen": "2026-12-29T11:49:51Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$2 mn"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+     "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+     "published": "2026-12-29T17:41:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 million",
+     "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece",
+     "published": "2026-12-29T11:49:51Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Gland Pharma",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "JTW Therapeutics",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "Singapore",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Gland Pharma has agreed to acquire JTW Therapeutics.",
+     "price": "Figures quoted in the sources: $2 mn. Stake covered: 19.9% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+    "overview_source": "The Economic Times",
+    "stake": "19.9% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$2 mn",
+      "quote": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "January 31, 2027",
+      "quote": "The cash transaction, routed through wholly owned subsidiary Gland Pharma International Pte Ltd, is expected to be completed on or before January 31, 2027, subject to applicable closing conditions.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Gland Pharma approved a $2 million investment for a 19.9% stake in Singapore-based JTW Therapeutics, with a possible additional $8 million across two milestone-linked tranches that could lift ownership to 49.91%.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "A representative image.Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "Subject to milestone completion, the company will invest up to $8 million in two more tranches, raising its total equity stake in the Singapore firm to 49.91%",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     },
+     {
+      "text": "Gland Pharma Ltd on Tuesday said its board has approved an investment of $2 million through its Singapore-based subsidiary to acquire a 19.9 per cent stake in JTW Therapeutics Pte.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Subject to the completion of milestones, the company would make further investments of up to $8 million in another two tranches, taking its total paid-up equity shareholding in the Singapore-incorporated firm to 49.91 per cent, Gland Pharma said in a regulatory filing.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "JTW Therapeutics, incorporated on April 2, 2026, is focused on identifying and developing differentiated innovative medicines from China and other markets for commercialisation in India and emerging markets.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "text": "The investment complements Gland Pharma's business development and in-licensing initiatives, supporting its expansion in India beyond generic injectables, and gives it preferential access to potential manufacturing and commercialisation opportunities in India, the filing said.",
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "The Economic Times",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137139767"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece"
+     }
+    ]
+   }
+  },
+  {
+   "id": "095cc1659a84",
+   "title": "Company Limited, completed the acquisition of certain bromine and crude salt production assets in Shouguang City, China, from the collective",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-29T14:33:00Z",
+   "first_seen": "2026-12-28T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Company Limited, completed the acquisition of certain bromine and crude salt production assets in Shouguang City, China, from the collective",
+     "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm",
+     "published": "2026-12-28T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Gulf Resources Completes Acquisition of Bromine and Salt Assets",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/",
+     "published": "2026-12-29T14:33:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Company Limited",
+    "role": "Acquirer / buyer",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Chemicals"
+    ]
+   },
+   "target": {
+    "name": "certain bromine and crude salt production assets in Shouguang City",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "China",
+    "sectors": [
+     "Chemicals"
+    ]
+   },
+   "countries": [
+    "China"
+   ],
+   "sectors": [
+    "Chemicals"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Company Limited has completed its acquisition of certain bromine and crude salt production assets in Shouguang City.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "English translation of the Asset Purchase Agreement, dated November 24, 2026, among Gulf Resources, Inc., Shouguang City Haoyuan Chemical Company Limited and the collective economic organization of Caiyangzi Village, Yangkou Town, Shouguang City (incorporated by reference to Exhibit 2.1 to the Company's Current Report on Form 8-K filed on November 27, 2026 (File No. 001-34499)).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "US$3.50 per share",
+      "quote": "The parties valued the Shares at US$3.50 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "3.50 shares",
+      "quote": "The parties valued the Shares at US$3.50 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Asset Purchase Agreement was previously filed as Exhibit 2.1 to the Company's Current Report on Form 8-K filed on November 27, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "Prior to closing, the Company issued 355,000 restricted shares of its common stock (the \"Shares\") to six individuals designated by the Seller as partial consideration for the acquisition described in Item 2.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "English translation of the Asset Purchase Agreement, dated November 24, 2026, among Gulf Resources, Inc., Shouguang City Haoyuan Chemical Company Limited and the collective economic organization of Caiyangzi Village, Yangkou Town, Shouguang City (incorporated by reference to Exhibit 2.1 to the Company's Current Report on Form 8-K filed on November 27, 2026 (File No. 001-34499)).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "The acquisition followed an Asset Purchase Agreement dated November 24, 2026.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The Agreement provides for an offshore offer and sale to non-U.S. persons without directed selling efforts in the United States and restricts transfers of the Shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "Before closing, Gulf Resources issued 355,000 restricted common shares to six individuals designated by the Seller as partial consideration, with the shares valued at US$3.50 per share.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     },
+     {
+      "text": "Corporate events provide some upside (production restart approval and regained Nasdaq compliance), but they do not outweigh the current earnings/cash flow deficits and recent compliance-related risk.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     }
+    ]
+   }
+  },
+  {
    "id": "af924d0940a8",
    "title": "Surf Air Mobility to Acquire Fintech Company Tuvoli",
    "primary_url": "https://finance.yahoo.com/technology/ai/articles/surf-air-mobility-acquire-fintech-210000035.html",
@@ -3592,7 +3749,6 @@
      "published": "2026-12-27T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Insider",
     "role": "Acquirer / buyer",
@@ -3748,7 +3904,8 @@
       "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "bf46b4dcb683",
@@ -6047,7 +6204,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "273d87de3ee3",
@@ -6201,7 +6358,6 @@
      "published": "2026-12-23T22:43:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "EssilorLuxottica",
     "role": "Acquirer / buyer",
@@ -6339,7 +6495,8 @@
       "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "a2e03f41b197",
@@ -7237,7 +7394,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "8a3b0312b578",
@@ -7628,7 +7785,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "32818a0f3875",
@@ -8514,7 +8671,7 @@
   {
    "id": "d58eb4a9d2d0",
    "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
    "primary_source": "The Globe and Mail",
    "status": "completed",
    "kind": "Acquisition",
@@ -8535,7 +8692,7 @@
      "tier": "news",
      "label": "News",
      "title": "SSR Mining Announces Closing of Roxmore Resources Acquisition for C$6.75 Cash and SpinCo Shares",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c675-cash-and-spinco-shares/",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SSRM-Q/pressreleases/9431522/ssr-mining-announces-closing-of-roxmore-resources-acquisition-for-c6-75-cash-and-spinco-shares/",
      "published": "2026-12-24T11:35:00Z"
     },
     {
@@ -9405,7 +9562,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "c7b8fe585a9a",
@@ -9609,7 +9766,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "cdb868e5cfad",
@@ -10112,7 +10269,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "16e6748ae8fe",
@@ -10292,7 +10449,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "a165ad8ec7c7",
@@ -10520,7 +10677,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "65301f586095",
@@ -10787,7 +10944,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "d56dcc08161b",
@@ -11710,7 +11867,6 @@
      "published": "2026-12-23T20:44:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Boroo",
     "role": "Acquirer / buyer",
@@ -11862,7 +12018,8 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html"
      }
     ]
-   }
+   },
+   "archived": true
   },
   {
    "id": "d96b33b911ad",

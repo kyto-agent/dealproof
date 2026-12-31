@@ -39888,6 +39888,416 @@
     ]
    },
    "_v": 13
+  },
+  "a0f3a9237ccf": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Corp",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Corp is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "$0.0001 per share",
+      "quote": "Class A ordinary shares, par value $0.0001 per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "0.0001 shares",
+      "quote": "Class A ordinary shares, par value $0.0001 per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     },
+     {
+      "text": "To the extent that holdings of the Company's securities have changed from the amounts reported in the Proxy Statement/Prospectus, such changes have been or will be reflected on Statements of Change in Ownership on Form 4 filed with the SEC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     },
+     {
+      "text": "If at any time during this period the Company's market value of listed securities closes at $50,000,000 or more for a minimum of ten consecutive business days, Nasdaq will provide the Company with written confirmation of compliance.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     },
+     {
+      "text": "As previously reported on Current Reports on Form 8-K filed by the Company, the Company is in the process of completing a business combination (the \"Business Combination\") with Fort Robotics, Inc. (\"Fort Robotics\") and expects that upon closing, the combined company will meet the initial listing requirements of Nasdaq.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "However, in the event that the Company does not regain compliance with the MVLS Rule prior to the expiration of this period, the Company will receive written notification that its securities are subject to delisting.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     },
+     {
+      "text": "These forward-looking statements are subject to known and unknown risks, uncertainties and assumptions that may cause Fort Robotics' or the Company's actual results, levels of activity, performance or achievements to be materially different from any future results, levels of activity, performance or achievements expressed or implied by such statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The Company, Fort Robotics, and their respective directors, executive officers and other members of their management and employees, under SEC rules, may be deemed to be participants in the solicitation of proxies of the Company's shareholders in connection with the Business Combination.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     },
+     {
+      "text": "This Current Report does not constitute an offer to sell or a solicitation of an offer to buy any securities, or a solicitation of any vote or approval, nor shall there be any sale of securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006256/ntwo28k425122326.htm"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "095cc1659a84": {
+   "acquirer": {
+    "name": "Company Limited",
+    "role": "Acquirer / buyer",
+    "description": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Chemicals"
+    ]
+   },
+   "target": {
+    "name": "certain bromine and crude salt production assets in Shouguang City",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "China",
+    "sectors": [
+     "Chemicals"
+    ]
+   },
+   "countries": [
+    "China"
+   ],
+   "sectors": [
+    "Chemicals"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Company Limited has completed its acquisition of certain bromine and crude salt production assets in Shouguang City.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "English translation of the Asset Purchase Agreement, dated November 24, 2026, among Gulf Resources, Inc., Shouguang City Haoyuan Chemical Company Limited and the collective economic organization of Caiyangzi Village, Yangkou Town, Shouguang City (incorporated by reference to Exhibit 2.1 to the Company's Current Report on Form 8-K filed on November 27, 2026 (File No. 001-34499)).",
+    "overview_source": "SEC EDGAR",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Per share",
+      "value": "US$3.50 per share",
+      "quote": "The parties valued the Shares at US$3.50 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "3.50 shares",
+      "quote": "The parties valued the Shares at US$3.50 per share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The Asset Purchase Agreement was previously filed as Exhibit 2.1 to the Company's Current Report on Form 8-K filed on November 27, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "Prior to closing, the Company issued 355,000 restricted shares of its common stock (the \"Shares\") to six individuals designated by the Seller as partial consideration for the acquisition described in Item 2.01.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "English translation of the Asset Purchase Agreement, dated November 24, 2026, among Gulf Resources, Inc., Shouguang City Haoyuan Chemical Company Limited and the collective economic organization of Caiyangzi Village, Yangkou Town, Shouguang City (incorporated by reference to Exhibit 2.1 to the Company's Current Report on Form 8-K filed on November 27, 2026 (File No. 001-34499)).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "The acquisition followed an Asset Purchase Agreement dated November 24, 2026.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "The Agreement provides for an offshore offer and sale to non-U.S. persons without directed selling efforts in the United States and restricts transfers of the Shares.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "text": "Before closing, Gulf Resources issued 355,000 restricted common shares to six individuals designated by the Seller as partial consideration, with the shares valued at US$3.50 per share.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     },
+     {
+      "text": "Corporate events provide some upside (production restart approval and regained Nasdaq compliance), but they do not outweigh the current earnings/cash flow deficits and recent compliance-related risk.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/GURE/pressreleases/9471644/gulf-resources-completes-acquisition-of-bromine-and-salt-assets/"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "2b5902874cb6": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "AGREEMENT",
+    "role": "Target / seller",
+    "description": "This Agreement and the instruments referenced herein contain the entire understanding of the parties with respect to the matters covered herein and therein and, except as specifically set forth herein or therein, neither the Company nor the Lender makes any representation, warranty, covenant or undertaking with respect to such matters.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "South Korea"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "AGREEMENT is the company at the centre of this takeover bid.",
+     "price": "Figures quoted in the sources: $11 billion · US$11 billion.",
+     "status_plain": "A rejected bid means the offer was turned down. These sources do not describe a completed deal.",
+     "kind_plain": "This is recorded as a takeover bid."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$11 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Figure quoted in headlines",
+      "value": "US$11 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "The Lender agrees to sell all Securities, including those represented by a certificate(s) from which the legend has been removed, in compliance with applicable prospectus delivery requirements, if any.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "This SECURITIES PURCHASE AGREEMENT (the \"Agreement\"), dated as of [●], by and between INNOVATION BEVERAGE GROUP LIMITED, a public company incorporated under the laws of Australia, with its address at 47 Holbeche Road, ARNDELL PARK NSW 2148, Australia (the \"Company\"), and Vanquish Funding Group Inc., a Virginia corporation, with its address at 1800 Diagonal Road, Suite 623, Alexandria VA 22314 (the \"Lender\").",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "Subsidiaries\" means any corporation or other organization, whether incorporated or unincorporated, in which the Company owns, directly or indirectly, any equity or other ownership interest.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "The Lender shall have delivered the Purchase Price in accordance with Section 1(b) above.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The Company's Common Stock is listed on The Nasdaq Stock Market LLC (Nasdaq Global Select, Global, or Capital Market).",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "Neither the Lender nor its affiliates has an open short position in the Common Stock of the Company and the Lender agrees that it shall not, and that it will cause its affiliates not to, engage in any short sales of or hedging transactions with respect to the Common Stock of the Company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Subject to the satisfaction (or written waiver) of the conditions thereto set forth in Section 6 and Section 7 below, the date and time of the issuance and sale of the Securities pursuant to this Agreement (the \"Closing Date\") shall be 12:00 noon, Eastern Time on or about [●], or such other mutually agreed upon time.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "The Securities are duly authorized and reserved for issuance in accordance with their respective terms, will be validly issued, fully paid and non-assessable, and free from all taxes, liens, claims and encumbrances with respect to the issue thereof and shall not be subject to preemptive rights or other similar rights of shareholders of the Company and will not impose personal liability upon the Lender thereof.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "The Company is subject to the reporting requirements of the Exchange Act.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "The issuance of the Securities to the Lender will not be integrated with any other issuance of the Company's securities (past, current or future) for purposes of any shareholder approval provisions applicable to the Company or its securities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "The Company and the Lender are executing and delivering this Agreement in reliance upon the exemption from securities registration afforded by the rules and regulations as promulgated by the United States Securities and Exchange Commission (the \"SEC\") under the Securities Act of 1933, as amended (the \"1933 Act\"); and",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "The closing of the transactions contemplated by this Agreement (the \"Closing\") shall occur on the Closing Date at such location as may be agreed to by the parties.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "This Agreement has been duly and validly authorized.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "This Agreement has been duly executed and delivered on behalf of the Lender, and this Agreement constitutes a valid and binding agreement of the Lender enforceable in accordance with its terms.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "The Company and each of its Subsidiaries (as defined below), if any, is a corporation duly organized, validly existing and in good standing under the laws of the jurisdiction in which it is incorporated, with full power and authority (corporate and other) to own, lease, use and operate its properties and to carry on its business as and where now owned, leased, used, operated and conducted.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "text": "The businesses of the Company and its Subsidiaries, if any, are not being conducted, and shall not be conducted so long as the Lender owns any of the Securities, in violation of any law, ordinance or regulation of any governmental entity.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924482/000173112226001577/e8151_ex99-1.htm"
+     },
+     {
+      "source": "The Financial News",
+      "url": "https://en.fnnews.com/news/202612311033330230"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
