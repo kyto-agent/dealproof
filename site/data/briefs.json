@@ -41618,6 +41618,318 @@
     ]
    },
    "_v": 13
+  },
+  "e4732e1c0f1d": {
+   "acquirer": {
+    "name": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation",
+    "role": "Acquirer / buyer",
+    "description": "A concept image of a man holding a box of office supplies after losing his job by chayanuphol via Shutterstock",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "Air Taxi Startup",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation has agreed to acquire Air Taxi Startup.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Archer Aviation stock in focus as the company's subsidiary Wisk Aero announces plans to lower its headcount by about 75%. Here's what it really means for ACHR shares.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Premium",
+      "value": "15%",
+      "quote": "San José-based Archer shares have fallen about 15% over the past month.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "Closed",
+      "quote": "Archer's acquisition of Wisk, which was announced in August, was closed on Dec. 2.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "306 employees",
+      "quote": "Wisk filed a Worker Adjustment and Retraining Notification with California's Employment Development Department on Dec. 3, saying it will permanently lay off 306 employees on Feb. 2.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Archer Aviation to acquire Boeing's automated air taxi effort",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Archer Aviation (ACHR) is wasting little time trimming its newly expanded workforce after acquiring three aerospace businesses from Boeing (BA).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Archer itself is eliminating another 126 positions, bringing the combined headcount reduction to 432.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "This was a difficult but necessary decision aimed at setting Archer up to deliver across our expanded product portfolio.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     },
+     {
+      "text": "The positions cut at Wisk include dozens of engineers and technicians, as well as executives and the company's general counsel.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "All in all, Archer Aviation remains a speculative pick for 2027, suitable only for investors willing to stomach potential shareholder dilution and regulatory delays.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Boeing is now Archer's largest shareholder, under the terms of the deal.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ],
+    "details": [
+     {
+      "text": "Wisk Aero, the autonomous air taxi startup at the center of that transaction, is preparing to cut 306 jobs in February, representing about 75% of its overall workforce.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "As of writing, Archer Aviation stock is down 65% versus its year-to-date high.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Management expects the restructuring to cost about $25 million as it consolidates overlapping roles following the acquisition of Wisk, drone maker Insitu, and aviation software specialist SkyGrid.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "The risk, however, is that losing experienced engineers could complicate Archer Aviation's efforts to incorporate Wisk's autonomous flight technology into its own aircraft development programs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Its newly acquired defense business, Insitu, is already profitable and generates over $200 million in annual revenue, giving Archer a meaningful source of sales while its Midnight aircraft advances toward commercialization.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Archer Aviation lost $274.6 million in its third quarter, ending September with about $1.35 billion in cash, cash equivalents, and short-term investments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "6bf6a8651183": {
+   "acquirer": {
+    "name": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "Yuma",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Real Estate & Construction"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC has agreed to acquire Yuma.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 50% Interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "50% Interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$2.1 million",
+      "quote": "The purchase price was paid through the Company's redemption of all 9,300 outstanding shares of its Series B-2 Preferred Stock held by WPI, and an estimated tax reimbursement of approximately $2.1 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "50% Interest",
+      "quote": "ACP retains the remaining 50% undivided interest in the property, which ACP and WPI will own as tenants in common.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "December 30, 2026",
+      "quote": "The transaction, completed on December 30, 2026, eliminates the Series B-2 Preferred Stock and is expected to eliminate the Company's annual preferred dividend obligations by approximately $370,000.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$4.2 million",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": true,
+      "note": "DealProof calculation: $2.1 million quoted for a 50% stake, divided by 50% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "In 2014, WPI invested $9.3 million in the Company's Series B-2 Preferred Stock, and ACP granted Farm AZ an option to acquire a 50% undivided interest in the ACP property, with the purchase price payable through the redemption of the Series B-2 Preferred Stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This transaction simplifies our capital structure, eliminates a recurring preferred dividend obligation and provides for reimbursement of certain costs incurred in fiscal year 2026, while we retain a 50% interest in an asset whose Colorado River water rights we believe are central to our monetization strategy,\" said Harold Edwards, President and Chief Executive Officer of Limoneira Company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The Company is preparing the property for crops that require less water, consistent with its strategy to monetize its Colorado River water rights by making conserved water available for higher priority uses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The Company is a leading producer of lemons and avocados that are enjoyed throughout the world.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "WPI has also agreed to reimburse ACP $2.5 million, subject to a credit for accrued and unpaid Series B-2 dividends and other adjustments, for expected net reimbursements of approximately $4.0 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The estimated tax reimbursement of $2.1 million less certain adjustments relates to taxes associated with the transaction and is subject to a cap of approximately $3.1 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Redemption is Expected to Eliminate Annual Preferred Dividend Payments by Approximately $370,000",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "Limoneira to Receive Approximately $4 Million in Net Reimbursements from WPI-ACP Holdings, LLC's Share of Future Water and Land Proceeds",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "Limoneira Subsidiary Retains a 50% Interest in the Yuma, Arizona Property, its Class 3 Colorado River Water Rights and Future Water and Land Sales Proceeds",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "Limoneira Expected to Record a Gain of Approximately $9 Million on the Transaction in Fiscal Year 2027",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The $2.5 million reimbursement covers a portion of that loss, together with out-of-pocket tree-removal costs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The expected pre-tax gain of approximately $9.0 million, to be recorded in fiscal year 2027, is a result of an increase in fair value of the real property compared to its carrying value, plus the $2.5 million expense reimbursement to be received.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/limoneira-redeems-outstanding-series-b-233500124.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

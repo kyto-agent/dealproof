@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-31T22:48:08Z",
+ "generated_at": "2027-01-01T03:34:26Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 259,
-  "recent_deals": 44,
+  "deals": 261,
+  "recent_deals": 46,
   "archived_deals": 215,
-  "source_links": 649,
-  "outlets": 86,
-  "official_deals": 93,
-  "news_only_deals": 166,
-  "leads_checked": 932,
-  "relevance_filtered": 199,
-  "queries": 163
+  "source_links": 654,
+  "outlets": 85,
+  "official_deals": 94,
+  "news_only_deals": 167,
+  "leads_checked": 929,
+  "relevance_filtered": 200,
+  "queries": 168
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 501,
+   "items": 500,
    "detail": "42/42 queries"
   },
   {
@@ -30,7 +30,7 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 509,
+   "items": 511,
    "detail": "15/16 feeds"
   },
   {
@@ -48,20 +48,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 199,
-   "detail": "932 leads fetched, 199 M&A-relevant with allowed sources"
+   "items": 200,
+   "detail": "929 leads fetched, 200 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 98,
-   "detail": "checked 99 single-source leads"
+   "items": 103,
+   "detail": "checked 104 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 8,
-   "detail": "dropped 8 deal(s) missing a named acquirer or target (e.g. American Water Works-Essential Utilities Merger Approved By North Caro)"
+   "items": 7,
+   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. GoPro Postpones Meeting to Vote on Starman Optical Merger)"
   }
  ],
  "deals": [
@@ -73,10 +73,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T18:48:46Z",
-   "first_seen": "2026-12-31T01:58:00Z",
+   "first_seen": "2026-12-31T01:34:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -91,13 +91,22 @@
      "published": "2026-12-31T18:48:46Z"
     },
     {
-     "name": "Deadline",
-     "domain": "deadline.com",
+     "name": "Los Angeles Times",
+     "domain": "latimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre",
+     "published": "2026-12-31T09:00:00Z"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "A24 Acquires L.A.'s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
-     "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
-     "published": "2026-12-31T01:58:00Z"
+     "title": "A24 Buys Movie Theater in Los Angeles",
+     "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/",
+     "published": "2026-12-31T01:34:00Z"
     }
    ],
    "archived": false,
@@ -200,6 +209,226 @@
      {
       "source": "Deadline",
       "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "70c3c84760da",
+   "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-31T15:47:00Z",
+   "first_seen": "2026-12-28T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 4,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "MIMEDX GROUP, INC. (MDXG) - Form 8-K filing (Item 1.01, 1.02, 2.01, 2.03, 7.01, 8.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+     "published": "2026-12-28T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+     "published": "2026-12-29T08:36:00Z"
+    },
+    {
+     "name": "American City Business Journals",
+     "domain": "bizjournals.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Fort Worth loses public co. with Sanara MedTech buyout",
+     "url": "https://www.bizjournals.com/fortworth/news/2026/12/31/sanara-medtech-buyout-mimedx-closes.html",
+     "published": "2026-12-31T15:47:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+     "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech",
+     "published": "2026-12-28T16:19:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety",
+     "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety",
+     "published": "2026-12-28T13:01:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Insider",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "lifts MiMedx stock 3% a day after closing Sanara acquisition",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Insider has completed its acquisition of lifts MiMedx stock 3% a day after closing Sanara acquisition.",
+     "price": "Figures quoted in the sources: $1 million.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H. Capper purchased nearly $1 million of company stock in the open market. The insider buy immediately followed the regenerative medicine company's announcement on Monday that it had closed its acquisition of Sanara MedTech.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$1 million",
+      "quote": "Capper purchased nearly $1 million of company stock in the open market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$3.3451 per share",
+      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "500 shares",
+      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Capper purchased nearly $1 million of company stock in the open market.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "text": "Under the terms of the agreement, Sanara shareholders received $33.00 in cash alongside 0.4735 shares of MiMedx common stock for each share held.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
      }
     ]
    }
@@ -358,6 +587,194 @@
    }
   },
   {
+   "id": "e4732e1c0f1d",
+   "title": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation Acquired the Air Taxi Startup",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html",
+   "primary_source": "Yahoo Finance",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T11:07:00Z",
+   "first_seen": "2026-12-29T11:12:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation Acquired the Air Taxi Startup",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html",
+     "published": "2026-12-31T11:07:00Z"
+    },
+    {
+     "name": "Los Angeles Times",
+     "domain": "latimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover",
+     "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+     "published": "2026-12-29T11:12:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation",
+    "role": "Acquirer / buyer",
+    "description": "A concept image of a man holding a box of office supplies after losing his job by chayanuphol via Shutterstock",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "target": {
+    "name": "Air Taxi Startup",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Transport & Logistics"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Transport & Logistics"
+   ],
+   "brief": {
+    "plain": {
+     "what": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation has agreed to acquire Air Taxi Startup.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Archer Aviation stock in focus as the company's subsidiary Wisk Aero announces plans to lower its headcount by about 75%. Here's what it really means for ACHR shares.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Premium",
+      "value": "15%",
+      "quote": "San José-based Archer shares have fallen about 15% over the past month.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "Closed",
+      "quote": "Archer's acquisition of Wisk, which was announced in August, was closed on Dec. 2.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "306 employees",
+      "quote": "Wisk filed a Worker Adjustment and Retraining Notification with California's Employment Development Department on Dec. 3, saying it will permanently lay off 306 employees on Feb. 2.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Archer Aviation to acquire Boeing's automated air taxi effort",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Archer Aviation (ACHR) is wasting little time trimming its newly expanded workforce after acquiring three aerospace businesses from Boeing (BA).",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Archer itself is eliminating another 126 positions, bringing the combined headcount reduction to 432.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "This was a difficult but necessary decision aimed at setting Archer up to deliver across our expanded product portfolio.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     },
+     {
+      "text": "The positions cut at Wisk include dozens of engineers and technicians, as well as executives and the company's general counsel.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "All in all, Archer Aviation remains a speculative pick for 2027, suitable only for investors willing to stomach potential shareholder dilution and regulatory delays.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Boeing is now Archer's largest shareholder, under the terms of the deal.",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ],
+    "details": [
+     {
+      "text": "Wisk Aero, the autonomous air taxi startup at the center of that transaction, is preparing to cut 306 jobs in February, representing about 75% of its overall workforce.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "As of writing, Archer Aviation stock is down 65% versus its year-to-date high.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Management expects the restructuring to cost about $25 million as it consolidates overlapping roles following the acquisition of Wisk, drone maker Insitu, and aviation software specialist SkyGrid.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "The risk, however, is that losing experienced engineers could complicate Archer Aviation's efforts to incorporate Wisk's autonomous flight technology into its own aircraft development programs.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Its newly acquired defense business, Insitu, is already profitable and generates over $200 million in annual revenue, giving Archer a meaningful source of sales while its Midnight aircraft advances toward commercialization.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "text": "Archer Aviation lost $274.6 million in its third quarter, ending September with about $1.35 billion in cash, cash equivalents, and short-term investments.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/achr-stock-alert-wisk-aero-190725857.html"
+     },
+     {
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
+     }
+    ]
+   }
+  },
+  {
    "id": "b6bc561e59dc",
    "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
    "primary_url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/ex99-1.htm",
@@ -511,7 +928,7 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T05:55:00Z",
-   "first_seen": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-30T16:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
    "news_count": 2,
@@ -538,15 +955,16 @@
      "published": "2026-12-31T05:55:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "BioSpace",
+     "domain": "biospace.com",
      "tier": "news",
-     "label": "News",
+     "label": "Trade press",
      "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
-     "url": "https://finance.yahoo.com/healthcare/articles/intelligent-bio-solutions-signs-definitive-133000306.html",
-     "published": "2026-12-31T05:30:00Z"
+     "url": "https://www.biospace.com/press-releases/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing",
+     "published": "2026-12-30T16:00:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Intelligent Bio Solutions",
     "role": "Acquirer / buyer",
@@ -682,8 +1100,7 @@
       "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "3a23396778f5",
@@ -720,7 +1137,6 @@
      "published": "2026-12-30T18:57:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "CCI clears Blackstone-backed ASK Group",
     "role": "Acquirer / buyer",
@@ -815,7 +1231,8 @@
       "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "45189a97283e",
@@ -1070,7 +1487,6 @@
      "published": "2026-12-30T13:18:39Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Oracle to Borrow 22 Trillion",
     "role": "Acquirer / buyer",
@@ -1180,6 +1596,199 @@
      {
       "source": "Mint",
       "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "6bf6a8651183",
+   "title": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC Acquires 50% Interest in Yuma, Arizona Property",
+   "primary_url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+   "primary_source": "SEC EDGAR",
+   "status": "announced",
+   "kind": "Stake purchase",
+   "date": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-30T15:35:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC Acquires 50% Interest in Yuma, Arizona Property",
+     "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+     "published": "2026-12-31T00:00:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC Acquires 50% Interest in Yuma, Arizona Property",
+     "url": "https://finance.yahoo.com/real-estate/articles/limoneira-redeems-outstanding-series-b-233500124.html",
+     "published": "2026-12-30T15:35:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "target": {
+    "name": "Yuma",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Real Estate & Construction"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Real Estate & Construction"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC has agreed to acquire Yuma.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 50% Interest.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a stake purchase."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "50% Interest",
+    "numbers": [
+     {
+      "label": "Purchase price",
+      "value": "$2.1 million",
+      "quote": "The purchase price was paid through the Company's redemption of all 9,300 outstanding shares of its Series B-2 Preferred Stock held by WPI, and an estimated tax reimbursement of approximately $2.1 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "50% Interest",
+      "quote": "ACP retains the remaining 50% undivided interest in the property, which ACP and WPI will own as tenants in common.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "December 30, 2026",
+      "quote": "The transaction, completed on December 30, 2026, eliminates the Series B-2 Preferred Stock and is expected to eliminate the Company's annual preferred dividend obligations by approximately $370,000.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$4.2 million",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm",
+      "computed": true,
+      "note": "DealProof calculation: $2.1 million quoted for a 50% stake, divided by 50% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "In 2014, WPI invested $9.3 million in the Company's Series B-2 Preferred Stock, and ACP granted Farm AZ an option to acquire a 50% undivided interest in the ACP property, with the purchase price payable through the redemption of the Series B-2 Preferred Stock.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "This transaction simplifies our capital structure, eliminates a recurring preferred dividend obligation and provides for reimbursement of certain costs incurred in fiscal year 2026, while we retain a 50% interest in an asset whose Colorado River water rights we believe are central to our monetization strategy,\" said Harold Edwards, President and Chief Executive Officer of Limoneira Company.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The Company is preparing the property for crops that require less water, consistent with its strategy to monetize its Colorado River water rights by making conserved water available for higher priority uses.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The Company is a leading producer of lemons and avocados that are enjoyed throughout the world.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "WPI has also agreed to reimburse ACP $2.5 million, subject to a credit for accrued and unpaid Series B-2 dividends and other adjustments, for expected net reimbursements of approximately $4.0 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The estimated tax reimbursement of $2.1 million less certain adjustments relates to taxes associated with the transaction and is subject to a cap of approximately $3.1 million.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "Redemption is Expected to Eliminate Annual Preferred Dividend Payments by Approximately $370,000",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "Limoneira to Receive Approximately $4 Million in Net Reimbursements from WPI-ACP Holdings, LLC's Share of Future Water and Land Proceeds",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "Limoneira Subsidiary Retains a 50% Interest in the Yuma, Arizona Property, its Class 3 Colorado River Water Rights and Future Water and Land Sales Proceeds",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "Limoneira Expected to Record a Gain of Approximately $9 Million on the Transaction in Fiscal Year 2027",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The $2.5 million reimbursement covers a portion of that loss, together with out-of-pocket tree-removal costs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "text": "The expected pre-tax gain of approximately $9.0 million, to be recorded in fiscal year 2027, is a result of an increase in fair value of the real property compared to its carrying value, plus the $2.5 million expense reimbursement to be received.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000110465926141959/tm2632874d1_ex99-1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/limoneira-redeems-outstanding-series-b-233500124.html"
      }
     ]
    }
@@ -2083,10 +2692,10 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-30T10:50:51Z",
-   "first_seen": "2026-12-29T22:48:00Z",
+   "first_seen": "2026-12-30T04:20:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -2108,15 +2717,6 @@
      "title": "Ashok Leyland completes merger of Hinduja Leyland Finance and NDL Ventures",
      "url": "https://www.financialexpress.com/business/news/ashok-leyland-completes-merger-of-hinduja-leyland-finance-and-ndl-ventures/4422360/",
      "published": "2026-12-30T04:20:00Z"
-    },
-    {
-     "name": "Mint",
-     "domain": "livemint.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
-     "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
-     "published": "2026-12-29T22:48:00Z"
     }
    ],
    "archived": false,
@@ -3783,6 +4383,7 @@
      "published": "2026-12-29T22:56:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Wolters Kluwer",
     "role": "Acquirer / buyer",
@@ -3902,8 +4503,7 @@
       "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "4f6e1ea4e6cc",
@@ -4792,217 +5392,6 @@
      {
       "source": "Los Angeles Times",
       "url": "https://www.latimes.com/sports/story/2026-12-29/warriors-acquire-anthony-davis-in-four-player-deal-with-wizards"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
-   "id": "70c3c84760da",
-   "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
-   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
-   "primary_source": "Yahoo Finance",
-   "status": "completed",
-   "kind": "Acquisition",
-   "date": "2026-12-29T08:36:00Z",
-   "first_seen": "2026-12-27T16:00:00Z",
-   "verification": "SEC filing + news",
-   "official_count": 1,
-   "news_count": 3,
-   "has_sec": true,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "SEC EDGAR",
-     "domain": "sec.gov",
-     "tier": "official",
-     "label": "Regulatory filing",
-     "title": "MIMEDX GROUP, INC. (MDXG) - Form 8-K filing (Item 1.01, 1.02, 2.01, 2.03, 7.01, 8.01, 9.01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
-     "published": "2026-12-28T00:00:00Z"
-    },
-    {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
-     "published": "2026-12-29T08:36:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety",
-     "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety",
-     "published": "2026-12-28T13:01:00Z"
-    },
-    {
-     "name": "BioSpace",
-     "domain": "biospace.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "MIMEDX Completes Acquisition of Sanara MedTech",
-     "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech",
-     "published": "2026-12-27T16:00:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Insider",
-    "role": "Acquirer / buyer",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "target": {
-    "name": "lifts MiMedx stock 3% a day after closing Sanara acquisition",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Healthcare & Pharma"
-    ]
-   },
-   "countries": [
-    "Global / not stated"
-   ],
-   "sectors": [
-    "Healthcare & Pharma"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Insider has completed its acquisition of lifts MiMedx stock 3% a day after closing Sanara acquisition.",
-     "price": "Figures quoted in the sources: $1 million.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H. Capper purchased nearly $1 million of company stock in the open market. The insider buy immediately followed the regenerative medicine company's announcement on Monday that it had closed its acquisition of Sanara MedTech.",
-    "overview_source": "Yahoo Finance",
-    "stake": "",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$1 million",
-      "quote": "Capper purchased nearly $1 million of company stock in the open market.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Per share",
-      "value": "$3.3451 per share",
-      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Exchange ratio",
-      "value": "500 shares",
-      "quote": "According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Financing",
-      "value": "Committed financing",
-      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Advisers",
-      "value": "Named in source quote",
-      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "text": "Investing.com -- Shares of MiMedx Group Inc (NASDAQ:MDXG) rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
-     },
-     {
-      "text": "Capper purchased nearly $1 million of company stock in the open market.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
-     },
-     {
-      "text": "Our AI stock portfolio is beating the S&P 500 by 118%.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
-     },
-     {
-      "text": "Under the terms of the agreement, Sanara shareholders received $33.00 in cash alongside 0.4735 shares of MiMedx common stock for each share held.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
-     },
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html"
-     },
-     {
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
      }
     ]
    },
