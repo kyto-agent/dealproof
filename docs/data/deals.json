@@ -1,25 +1,25 @@
 {
- "generated_at": "2027-01-01T03:34:26Z",
+ "generated_at": "2027-01-01T12:16:03Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 261,
-  "recent_deals": 46,
+  "deals": 266,
+  "recent_deals": 51,
   "archived_deals": 215,
-  "source_links": 654,
-  "outlets": 85,
-  "official_deals": 94,
-  "news_only_deals": 167,
-  "leads_checked": 929,
-  "relevance_filtered": 200,
-  "queries": 168
+  "source_links": 666,
+  "outlets": 86,
+  "official_deals": 96,
+  "news_only_deals": 170,
+  "leads_checked": 925,
+  "relevance_filtered": 192,
+  "queries": 164
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 500,
+   "items": 499,
    "detail": "42/42 queries"
   },
   {
@@ -30,7 +30,7 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 511,
+   "items": 504,
    "detail": "15/16 feeds"
   },
   {
@@ -48,23 +48,406 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 200,
-   "detail": "929 leads fetched, 200 M&A-relevant with allowed sources"
+   "items": 192,
+   "detail": "925 leads fetched, 192 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 103,
-   "detail": "checked 104 single-source leads"
+   "items": 99,
+   "detail": "checked 100 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
    "items": 7,
-   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. GoPro Postpones Meeting to Vote on Starman Optical Merger)"
+   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. American Water Works-Essential Utilities Merger Approved By North Caro)"
   }
  ],
  "deals": [
+  {
+   "id": "738886e06b33",
+   "title": "ACC merges with Ambuja Cements in 328:100 share-swap ratio",
+   "primary_url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece",
+   "primary_source": "The Hindu BusinessLine",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2027-01-01T08:48:04Z",
+   "first_seen": "2026-12-31T18:19:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 4,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "ACC merges with Ambuja Cements in 328:100 share-swap ratio",
+     "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece",
+     "published": "2027-01-01T08:48:04Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "ACC merges with Ambuja Cements as Adani Group consolidates cement business",
+     "url": "https://www.business-standard.com/companies/news/acc-merges-with-ambuja-cements-as-adani-group-consolidates-cement-business-127010100454_1.html",
+     "published": "2027-01-01T02:15:00Z"
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "economictimes.indiatimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ambuja Cements shares in focus after announcing record date for ACC and Orient Cement merger. All you need to know",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/ambuja-cements-shares-in-focus-after-announcing-record-date-for-acc-and-orient-cement-merger-all-you-need-to-know/articleshow/137215119.cms",
+     "published": "2026-12-31T19:48:00Z"
+    },
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ambuja Cements announces record dates for ACC, Orient Cement merger - What shareholders need to know",
+     "url": "https://www.cnbctv18.com/market/ambuja-cements-share-price-record-date-for-orient-cement-acc-merger-announced-details-shareholders-retail-eligibility-returns-20063790.htm",
+     "published": "2026-12-31T18:19:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "ACC",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Ambuja Cements in 328",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "ACC has agreed to acquire Ambuja Cements in 328.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: controlling stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The merger scheme became effective on January 1, 2027, bringing ACC under Ambuja Cements as part of the Adani Group's 'One Cement Platform' strategy.",
+    "overview_source": "The Hindu BusinessLine",
+    "stake": "controlling stake",
+    "numbers": [
+     {
+      "label": "Exchange ratio",
+      "value": "100 shares",
+      "quote": "Under the share-swap arrangement, ACC shareholders will receive 328 fully paid-up equity shares of Ambuja Cements, having a face value of ₹2 each, for every 100 equity shares of ACC with a face value of ₹10 each.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Ambuja Cements Ltd, the flagship holding company of Adani's cement empire held a 50.05 per cent stake in ACC before the merger, while Adani Group entities directly held another 6.64 per cent.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The merger scheme became effective on January 1, 2027, bringing ACC under Ambuja Cements as part of the Adani Group's 'One Cement Platform' strategy.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece"
+     },
+     {
+      "text": "The merger of ACC with Ambuja Cements is part of the Adani Group's strategy to bring its cement operations under a unified 'One Cement Platform'.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece"
+     },
+     {
+      "text": "It has been pursuing consolidation of its cement business under Ambuja Cements, which will provide a more integrated operation, synergies in procurement, logistics, manufacturing and distribution.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Adani Group entered into the Cement sector in September 2022, after acquiring controlling stakes in Ambuja Cement from Swiss firm Holcim for cash proceeds of $6.4 billion (about ₹51,000 crore).",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece"
+     },
+     {
+      "text": "This followed the filing of certified copies of the respective National Company Law Tribunal (NCLT) orders with the Registrar of Companies in Ahmedabad, Gujarat.Under the ACC merger arrangement, shareholders will be allotted 328 fully paid-up equity shares of Ambuja Cements for every 100 shares of ACC they own.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ambuja-cements-shares-in-focus-after-announcing-record-date-for-acc-and-orient-cement-merger-all-you-need-to-know/articleshow/137215119.cms"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ambuja-cements-shares-in-focus-after-announcing-record-date-for-acc-and-orient-cement-merger-all-you-need-to-know/articleshow/137215119.cms"
+     }
+    ]
+   }
+  },
+  {
+   "id": "4a7d3012c923",
+   "title": "Liberty Energy: I'll Buy The Power Story When Someone Pays The Bill",
+   "primary_url": "https://seekingalpha.com/article/4981419-liberty-energy-ill-buy-the-power-story-when-someone-pays-the-bill",
+   "primary_source": "Seeking Alpha",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2027-01-01T02:53:00Z",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Liberty Global Ltd. - Form 425 filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm",
+     "published": "2026-12-29T00:00:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Liberty Energy: I'll Buy The Power Story When Someone Pays The Bill",
+     "url": "https://seekingalpha.com/article/4981419-liberty-energy-ill-buy-the-power-story-when-someone-pays-the-bill",
+     "published": "2027-01-01T02:53:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Liberty Energy: I'll",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Power Story When Someone Pays The Bill",
+    "role": "Target / seller",
+    "description": "Liberty Telecom is a world leader in converged broadband, video and mobile communications, providing approximately 80 million fixed and mobile connections across Europe through advanced fiber and 5G networks that empower customers and strengthen national economies.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Liberty Energy: I'll has agreed to acquire Power Story When Someone Pays The Bill.",
+     "price": "The verified sources do not quote a deal price yet. Stake covered: 56.8% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Liberty Energy's 600-megawatt power agreements await construction go-aheads; financing, customer prepayments and project timing will shape returns.",
+    "overview_source": "Seeking Alpha",
+    "stake": "56.8% stake",
+    "numbers": [
+     {
+      "label": "Deal value",
+      "value": "$3.4 billion",
+      "quote": "Liberty Growth invests in scalable businesses across the technology, media, sports and infrastructure sectors, with a portfolio of roughly 70 companies and funds valued at $3.4 billion.**",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "mid-2027",
+      "quote": "The deal is expected to be completed in mid-2027, whereupon Ardian will own 56.8% of Wyre, Fluvius will own 33.2% and Liberty Global is expected to retain a 10% share.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$22 billion",
+      "quote": "The business generates aggregate revenue of $22 billion, including approximately $13 billion from the nonconsolidated VMO2 joint venture and $9 billion* from consolidated operations.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "22 offices",
+      "quote": "As a global, diversified private markets firm with 22 offices and more than 380 investment",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Customers mentioned",
+      "value": "1,920 clients",
+      "quote": "Ardian currently manages or advises $200 billion for more than 1,920 clients worldwide across Private Equity, Real Assets, and Credit.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$5.99 billion",
+      "quote": "",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm",
+      "computed": true,
+      "note": "DealProof calculation: $3.4 billion quoted for a 56.8% stake, divided by 56.8% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Liberty Global Ltd. (Nasdaq: LBTYA, LBTYB, LBTYK) today announced that it has agreed to sell a 56.8% stake in its Flanders network joint venture, Wyre, to Ardian for €711m.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "The 56.8% stake is expected to comprise 33.4% owned by Telenet, and 23.4% owned by Liberty Global.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "Liberty Global is expected to receive €293 million gross proceeds for the partial sale of its stake, which will be used to repay the €300 million asset-backed loan which was secured against the Wyre stake in Q2 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "Following the Wyre stake sale, and including the sale of VodafoneZiggo's Dutch towers announced in Q3 2026, total proceeds of €1.1 billion will have been generated for the benefit of deleveraging at Ziggo Group.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "In connection with the planned spin-off and listings, Ziggo Group confidentially submitted a registration statement on Form F-4 with the U.S. Securities and Exchange Commission and a draft prospectus with the Dutch Authority for the Financial Markets on December 21, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "Liberty Global Ltd. (Nasdaq: LBTYA, LBTYB, LBTYK) delivers long-term shareholder value through the strategic management of two complementary platforms: Liberty Telecom and Liberty Growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "Liberty Telecom is a world leader in converged broadband, video and mobile communications, providing approximately 80 million fixed and mobile connections across Europe through advanced fiber and 5G networks that empower customers and strengthen national economies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "Together, these platforms reflect Liberty Global's focus on operating, enabling and investing in businesses with strong strategic fit and the potential to deliver sustainable long-term returns.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "A copy of any prospectus published by Ziggo Group will, if approved and published, be made available for inspection on Ziggo Group's website at www.ziggogroup.com subject to certain access restrictions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "These forward-looking statements are subject to certain risks and uncertainties, some of which are beyond our control, that could cause actual results to differ materially from those expressed or implied by these statements.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "LBRT's 600-megawatt agreements still need construction go-aheads; financing terms, customer prepayments, and project timing will determine shareholder returns.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981419-liberty-energy-ill-buy-the-power-story-when-someone-pays-the-bill"
+     }
+    ],
+    "details": [
+     {
+      "text": "Telenet is expected to receive gross proceeds of €418 million, which will be used for deleveraging at Telenet.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "Upon acquisition of Vodafone's 50% interest, Liberty Global began consolidating VodafoneZiggo in July 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "With 13 million customers and €6.6 billion in revenue, Ziggo Group combines strong national businesses in the Netherlands, Belgium and Luxembourg with greater scale at Group level.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "The Group develops the shared strengths in technology, innovation and capital that multiply what each business can achieve on its own.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "This enables VodafoneZiggo and Telenet to invest more, move faster and grow in their own markets, where they remain fully responsible for their customers, people, culture and performance.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "text": "This communication does not constitute an offer to sell or the solicitation of an offer to buy any securities or a solicitation of any vote or approval, nor shall there be any sale of securities in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such jurisdiction.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000178/ex991libertyglobalannounce.htm"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981419-liberty-energy-ill-buy-the-power-story-when-someone-pays-the-bill"
+     }
+    ]
+   }
+  },
   {
    "id": "43bebb5d4456",
    "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
@@ -73,10 +456,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T18:48:46Z",
-   "first_seen": "2026-12-31T01:34:00Z",
+   "first_seen": "2026-12-31T01:58:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -91,22 +474,13 @@
      "published": "2026-12-31T18:48:46Z"
     },
     {
-     "name": "Los Angeles Times",
-     "domain": "latimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
-     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre",
-     "published": "2026-12-31T09:00:00Z"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
+     "name": "Deadline",
+     "domain": "deadline.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "A24 Buys Movie Theater in Los Angeles",
-     "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/",
-     "published": "2026-12-31T01:34:00Z"
+     "title": "A24 Acquires L.A.'s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
+     "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
+     "published": "2026-12-31T01:58:00Z"
     }
    ],
    "archived": false,
@@ -275,7 +649,6 @@
      "published": "2026-12-28T13:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Insider",
     "role": "Acquirer / buyer",
@@ -431,31 +804,32 @@
       "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "c36663e333eb",
    "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
-   "primary_url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html",
-   "primary_source": "Yahoo Finance",
+   "primary_url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+   "primary_source": "PR Newswire",
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T14:11:00Z",
    "first_seen": "2026-12-30T14:45:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 2,
+   "verification": "Company release + news",
+   "official_count": 1,
+   "news_count": 1,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
    "sources": [
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
-     "tier": "news",
-     "label": "News",
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
      "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
-     "url": "https://finance.yahoo.com/real-estate/articles/luminate-bank-acquire-interlinc-mortgage-224500947.html",
+     "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
      "published": "2026-12-30T14:45:00Z"
     },
     {
@@ -621,7 +995,6 @@
      "published": "2026-12-29T11:12:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation",
     "role": "Acquirer / buyer",
@@ -772,7 +1145,8 @@
       "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "b6bc561e59dc",
@@ -931,7 +1305,7 @@
    "first_seen": "2026-12-30T16:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -953,6 +1327,15 @@
      "title": "Intelligent Bio Solutions To Acquire SMARTOX",
      "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx",
      "published": "2026-12-31T05:55:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
+     "url": "https://finance.yahoo.com/healthcare/articles/intelligent-bio-solutions-signs-definitive-133000306.html",
+     "published": "2026-12-31T05:30:00Z"
     },
     {
      "name": "BioSpace",
@@ -2719,7 +3102,6 @@
      "published": "2026-12-30T04:20:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ashok Leyland",
     "role": "Acquirer / buyer",
@@ -2784,7 +3166,8 @@
       "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "83a5eaae54b6",
@@ -2823,7 +3206,6 @@
      "published": "2026-12-29T23:39:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Mamaearth parent Honasa",
     "role": "Acquirer / buyer",
@@ -2973,7 +3355,8 @@
       "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "90b534d2b601",
@@ -3805,6 +4188,300 @@
    "archived": false
   },
   {
+   "id": "bbc972d03081",
+   "title": "Ashok Leyland completes merger of Hinduja Leyland Finance and NDL Ventures",
+   "primary_url": "https://www.financialexpress.com/business/news/ashok-leyland-completes-merger-of-hinduja-leyland-finance-and-ndl-ventures/4422360/",
+   "primary_source": "Financial Express",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2026-12-30T04:20:00Z",
+   "first_seen": "2026-12-29T22:48:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance and NDL Ventures",
+     "url": "https://www.financialexpress.com/business/news/ashok-leyland-completes-merger-of-hinduja-leyland-finance-and-ndl-ventures/4422360/",
+     "published": "2026-12-30T04:20:00Z"
+    },
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
+     "published": "2026-12-29T22:48:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ashok Leyland",
+    "role": "Acquirer / buyer",
+    "description": "Ashok Leyland Limited is an Indian multinational automotive manufacturer headquartered in Chennai and owned by the Hinduja Group. Founded in 1948 as Ashok Motors, it was renamed Ashok Leyland in 1955 following a collaboration with British Leyland.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Ashok_Leyland",
+    "country": "India",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "Hinduja Leyland Finance and NDL Ventures",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Automotive"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ashok Leyland has completed its acquisition of Hinduja Leyland Finance and NDL Ventures.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited. Consequently, HLFL stands dissolved without winding up.",
+    "overview_source": "Mint",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "text": "In an exchange filing dated December 30, Ashok Leyland said that it has completed the merger of its material subsidiary, Hinduja Leyland Finance Limited, with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "97925348c768",
+   "title": "Honasa Consumer to acquire majority stake in Fang Oral for Rs 85 crore",
+   "primary_url": "https://www.financialexpress.com/business/news/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore/4422337/",
+   "primary_source": "Financial Express",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-30T03:56:00Z",
+   "first_seen": "2026-12-29T23:39:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "Rs 85 crore"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Honasa Consumer to acquire majority stake in Fang Oral for Rs 85 crore",
+     "url": "https://www.financialexpress.com/business/news/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore/4422337/",
+     "published": "2026-12-30T03:56:00Z"
+    },
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Mamaearth parent Honasa to acquire majority stake in Fang Oral for Rs 85 crore",
+     "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+     "published": "2026-12-29T23:39:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Honasa Consumer",
+    "role": "Acquirer / buyer",
+    "description": "Its over 10x growth since our initial investment is a strong validation of that belief,\" said Varun Alagh, chairman, CEO and co-founder of Honasa Consumer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Fang Oral",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Honasa Consumer has agreed to acquire Fang Oral.",
+     "price": "Figures quoted in the sources: Rs 85 crore. Stake covered: majority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Honasa Consumer will increase its stake in the premium oral care startup from 25 percent to 51 percent through a secondary purchase from existing founders, who will continue to lead the business.",
+    "overview_source": "Moneycontrol",
+    "stake": "majority stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 85 crore",
+      "quote": "Honasa to buy 26% more in Fang Oral for Rs 85 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "Rs 16,000 crore",
+      "quote": "Honasa said the Indian oral care market was valued at over Rs 16,000 crore in calendar year 2025, with growing demand for specialised and science-backed products creating opportunities for newer brands.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "Rs 85 crore",
+      "quote": "Since then, the oral care brand has grown more than 10-fold, achieving an annual revenue run rate (ARR) of approximately Rs 85 crore in FY27, according to the company.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Honasa Consumer will increase its stake in the premium oral care startup from 25 percent to 51 percent through a secondary purchase from existing founders, who will continue to lead the business.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Fang will become a subsidiary with 51% total stake.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Honasa Consumer, the parent company of Mamaearth, will acquire an additional 26 percent stake in premium oral care startup Fang Oral for Rs 85 crore, taking its shareholding in the company to 51 percent.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The latest transaction marks a step-up in Honasa's ownership of the brand as it looks to expand beyond its existing beauty and personal care portfolio into adjacent consumer categories.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Fang is positioning itself in the premium oral care segment, with a focus on science-led formulations and ingredient-conscious products.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The company's initial investment in Fang was aimed at expanding its total addressable market through partnerships with emerging consumer brands, while leveraging its existing capabilities in brand building, distribution and consumer acquisition.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Its over 10x growth since our initial investment is a strong validation of that belief,\" said Varun Alagh, chairman, CEO and co-founder of Honasa Consumer.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Our partnership with Honasa has played an important role in accelerating our growth, giving us access to established playbooks and capabilities while allowing us to retain our entrepreneurial independence.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Following the transaction, Fang Oral will become a subsidiary of Honasa Consumer, subject to completion of the deal, as per exchange filings.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Honasa to buy 26% more in Fang Oral for Rs 85 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The acquisition, approved by Honasa's board, will be completed through a secondary transaction with Fang's existing founders.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Sequoia Capital, Peak XV Partners offload 9.8% stake in Honasa Consumer; Motilal Oswal picks up 4.49...",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Going forward, Fang will focus on strengthening its product portfolio and expanding its presence across ecommerce and quick commerce platforms, leveraging Honasa's distribution and operating ecosystem.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Honasa Consumer's portfolio includes Mamaearth, The Derma Co, Aqualogica, Dr Sheth's, BBlunt, Staze Beauty, Lumineve and Reginald Men.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The company has been expanding its portfolio through a combination of in-house brand building and investments in emerging consumer businesses.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "2ce0ea16e7c9",
    "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
    "primary_url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
@@ -4383,7 +5060,6 @@
      "published": "2026-12-29T22:56:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Wolters Kluwer",
     "role": "Acquirer / buyer",
@@ -4501,6 +5177,164 @@
      {
       "source": "RTTNews",
       "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     }
+    ]
+   },
+   "archived": false
+  },
+  {
+   "id": "ab8c18858989",
+   "title": "Wolters Kluwer Completes Acquisition Of AI Healthcare Tech Company AgileMD",
+   "primary_url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx",
+   "primary_source": "RTTNews",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2026-12-29T22:56:00Z",
+   "first_seen": "2026-12-29T09:59:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Wolters Kluwer Completes Acquisition Of AI Healthcare Tech Company AgileMD",
+     "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx",
+     "published": "2026-12-29T22:56:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Wolters Kluwer completes acquisition of clinical decision support platform AgileMD",
+     "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html",
+     "published": "2026-12-29T09:59:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Wolters Kluwer",
+    "role": "Acquirer / buyer",
+    "description": "Wolters Kluwer (EURONEXT: WKL) is a global leader in information solutions, software and services for professionals in healthcare; tax and accounting; financial and corporate compliance; legal and regulatory; corporate performance and ESG.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Netherlands",
+    "sectors": [
+     "Technology",
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Tech Company AgileMD",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Technology",
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "Netherlands",
+    "United States"
+   ],
+   "sectors": [
+    "Technology",
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Wolters Kluwer has completed its acquisition of Tech Company AgileMD.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Wolters Kluwer Health (WTKWY.PK, WKL.AS, WOSB.DE) Tuesday said that it has completed the earlier announced takeover of AgileMD, a San Francisco-based AI healthcare technology company.",
+    "overview_source": "RTTNews",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Expected close",
+      "value": "first quarter of 2027",
+      "quote": "The transaction is subject to customary closing conditions and relevant governmental approvals and is expected to close in the first quarter of 2027 or earlier.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "€6.1 billion",
+      "quote": "Wolters Kluwer reported 2025 annual revenues of €6.1 billion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "In November 2026, Wolters Kluwer Health had signed an agreement to acquire AgileMD for a total of up to $100 million, including an upfront payment of $40 million and deferred consideration contingent on certain performance targets being met.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "We help our customers make critical decisions every day by providing expert solutions that combine deep domain knowledge with technology and services.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html"
+     },
+     {
+      "text": "2026.12.29 Wolters Kluwer completes acquisition of AI-powered clinical decision support platform AgileMD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Wolters Kluwer Health (WTKWY.PK,WKL.AS,WOSB.DE) Tuesday said that it has completed the earlier announced takeover of AgileMD, a San Francisco-based AI healthcare technology company.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     },
+     {
+      "text": "Wolters Kluwer Acquires Zeno For Up To €30 Mln",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     },
+     {
+      "text": "Wolters Kluwer Agrees To Divest German Consumer Tax Business For €40 Mln",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     },
+     {
+      "text": "Alphen aan den Rijn, NL - December 29, 2026 - Wolters Kluwer Health has today completed the previously announced acquisition of AgileMD, a San Francisco-based AI healthcare technology company.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html"
+     },
+     {
+      "text": "The company is headquartered in Alphen aan den Rijn, the Netherlands.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html"
      }
     ]
    }
