@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:16:03Z",
+ "generated_at": "2027-01-01T20:16:50Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
@@ -7,19 +7,19 @@
   "deals": 266,
   "recent_deals": 51,
   "archived_deals": 215,
-  "source_links": 666,
-  "outlets": 86,
+  "source_links": 668,
+  "outlets": 85,
   "official_deals": 96,
   "news_only_deals": 170,
-  "leads_checked": 925,
-  "relevance_filtered": 192,
-  "queries": 164
+  "leads_checked": 932,
+  "relevance_filtered": 188,
+  "queries": 166
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 499,
+   "items": 497,
    "detail": "42/42 queries"
   },
   {
@@ -30,7 +30,7 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 504,
+   "items": 503,
    "detail": "15/16 feeds"
   },
   {
@@ -48,20 +48,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 192,
-   "detail": "925 leads fetched, 192 M&A-relevant with allowed sources"
+   "items": 188,
+   "detail": "932 leads fetched, 188 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 99,
-   "detail": "checked 100 single-source leads"
+   "items": 101,
+   "detail": "checked 102 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 7,
-   "detail": "dropped 7 deal(s) missing a named acquirer or target (e.g. American Water Works-Essential Utilities Merger Approved By North Caro)"
+   "items": 5,
+   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. RxWellness Spine & Health Begins National Expansion With Acquisition o)"
   }
  ],
  "deals": [
@@ -73,10 +73,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2027-01-01T08:48:04Z",
-   "first_seen": "2026-12-31T18:19:00Z",
+   "first_seen": "2026-12-31T19:48:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 4,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -107,15 +107,6 @@
      "title": "Ambuja Cements shares in focus after announcing record date for ACC and Orient Cement merger. All you need to know",
      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ambuja-cements-shares-in-focus-after-announcing-record-date-for-acc-and-orient-cement-merger-all-you-need-to-know/articleshow/137215119.cms",
      "published": "2026-12-31T19:48:00Z"
-    },
-    {
-     "name": "CNBC-TV18",
-     "domain": "cnbctv18.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Ambuja Cements announces record dates for ACC, Orient Cement merger - What shareholders need to know",
-     "url": "https://www.cnbctv18.com/market/ambuja-cements-share-price-record-date-for-orient-cement-acc-merger-announced-details-shareholders-retail-eligibility-returns-20063790.htm",
-     "published": "2026-12-31T18:19:00Z"
     }
    ],
    "archived": false,
@@ -456,10 +447,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T18:48:46Z",
-   "first_seen": "2026-12-31T01:58:00Z",
+   "first_seen": "2026-12-31T01:34:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -474,13 +465,22 @@
      "published": "2026-12-31T18:48:46Z"
     },
     {
-     "name": "Deadline",
-     "domain": "deadline.com",
+     "name": "Los Angeles Times",
+     "domain": "latimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre",
+     "published": "2026-12-31T09:00:00Z"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "A24 Acquires L.A.'s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
-     "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
-     "published": "2026-12-31T01:58:00Z"
+     "title": "A24 Buys Movie Theater in Los Angeles",
+     "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/",
+     "published": "2026-12-31T01:34:00Z"
     }
    ],
    "archived": false,
@@ -598,7 +598,7 @@
    "first_seen": "2026-12-28T00:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 4,
+   "news_count": 5,
    "has_sec": true,
    "figures": [],
    "figure_conflict": false,
@@ -620,6 +620,15 @@
      "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
      "url": "https://finance.yahoo.com/markets/stocks/articles/insider-buy-lifts-mimedx-stock-163610222.html",
      "published": "2026-12-29T08:36:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "MiMedx Completes Sanara MedTech Acquisition, Expanding Surgical Portfolio",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/MDXG/pressreleases/9469181/mimedx-completes-sanara-medtech-acquisition-expanding-surgical-portfolio/",
+     "published": "2026-12-28T15:59:00Z"
     },
     {
      "name": "American City Business Journals",
@@ -649,6 +658,7 @@
      "published": "2026-12-28T13:01:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Insider",
     "role": "Acquirer / buyer",
@@ -804,8 +814,7 @@
       "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "c36663e333eb",
@@ -1302,12 +1311,14 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T05:55:00Z",
-   "first_seen": "2026-12-30T16:00:00Z",
+   "first_seen": "2026-12-29T16:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
    "news_count": 3,
    "has_sec": true,
-   "figures": [],
+   "figures": [
+    "$800,000"
+   ],
    "figure_conflict": false,
    "sources": [
     {
@@ -1329,13 +1340,13 @@
      "published": "2026-12-31T05:55:00Z"
     },
     {
-     "name": "Yahoo Finance",
-     "domain": "finance.yahoo.com",
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
      "tier": "news",
      "label": "News",
-     "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
-     "url": "https://finance.yahoo.com/healthcare/articles/intelligent-bio-solutions-signs-definitive-133000306.html",
-     "published": "2026-12-31T05:30:00Z"
+     "title": "Intelligent Bio Solutions Announces $800,000 Smartox Acquisition",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/",
+     "published": "2026-12-29T16:00:00Z"
     },
     {
      "name": "BioSpace",
@@ -1652,6 +1663,7 @@
      "published": "2026-12-31T02:59:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Form 20-F ☒ Form 40-F ☐ Enlight",
     "role": "Acquirer / buyer",
@@ -1830,8 +1842,7 @@
       "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "8e7a515301b9",
@@ -4195,10 +4206,10 @@
    "status": "completed",
    "kind": "Merger",
    "date": "2026-12-30T04:20:00Z",
-   "first_seen": "2026-12-29T22:48:00Z",
+   "first_seen": "2026-12-29T21:21:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -4220,6 +4231,15 @@
      "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
      "published": "2026-12-29T22:48:00Z"
+    },
+    {
+     "name": "Business Standard",
+     "domain": "business-standard.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.business-standard.com/companies/news/ashok-leyland-hinduja-leyland-finance-ndl-ventures-merger-nclt-126123000250_1.html",
+     "published": "2026-12-29T21:21:00Z"
     }
    ],
    "archived": false,

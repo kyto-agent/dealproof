@@ -42691,6 +42691,61 @@
     ]
    },
    "_v": 13
+  },
+  "023481a7a05b": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "Olympia Chiropractic & Physical Therapy",
+    "role": "Target / seller",
+    "description": "RxWellness Spine & Health is a multidisciplinary chiropractic and wellness organization led by Founder and CEO Dr. Philip Golinsky, DC, President and COO Phoebe Casey.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Olympia Chiropractic & Physical Therapy is the company at the centre of this acquisition.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "RxWellness leaders plan to keep the identity, culture and community relationships Olympia's team has built, while giving that team RxWellness's support in marketing, recruiting, operations and infrastructure, plus the expertise of the wider network.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/rxwellness-spine-health-begins-national-200000952.html"
+     }
+    ],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/rxwellness-spine-health-begins-national-200000952.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
