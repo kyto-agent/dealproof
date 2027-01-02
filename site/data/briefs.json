@@ -43934,6 +43934,59 @@
     ]
    },
    "_v": 13
+  },
+  "a166fde7fb95": {
+   "acquirer": {
+    "name": "",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "target": {
+    "name": "",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": []
+   },
+   "countries": [
+    "United Kingdom"
+   ],
+   "sectors": [
+    "Other / not stated"
+   ],
+   "brief": {
+    "plain": {
+     "what": "The verified sources describe this deal as: Foreign buyers behind majority of UK takeovers for first time",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Two of the FTSE 100 largest companies, Melrose Industries and Imperial Brands, last month received takeover approaches from foreign buyers which would see control handed to overseas entities.",
+    "overview_source": "The Telegraph",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [],
+    "pages_read": [
+     {
+      "source": "The Telegraph",
+      "url": "https://www.telegraph.co.uk/business/2027/01/02/foreign-buyers-behind-majority-of-uk-takeovers-for-first-ti/"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/foreign-buyers-behind-majority-uk-070000088.html"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }

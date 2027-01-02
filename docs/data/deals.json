@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:40:14Z",
+ "generated_at": "2027-01-02T20:33:06Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
@@ -11,9 +11,9 @@
   "outlets": 85,
   "official_deals": 99,
   "news_only_deals": 174,
-  "leads_checked": 920,
-  "relevance_filtered": 192,
-  "queries": 160
+  "leads_checked": 919,
+  "relevance_filtered": 195,
+  "queries": 163
  },
  "health": [
   {
@@ -30,7 +30,7 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 493,
+   "items": 489,
    "detail": "15/16 feeds"
   },
   {
@@ -48,20 +48,20 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 192,
-   "detail": "920 leads fetched, 192 M&A-relevant with allowed sources"
+   "items": 195,
+   "detail": "919 leads fetched, 195 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 95,
-   "detail": "checked 96 single-source leads"
+   "items": 98,
+   "detail": "checked 99 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
    "items": 5,
-   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. RxWellness Spine & Health Begins National Expansion With Acquisition o)"
+   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. Foreign buyers behind majority of UK takeovers for first time)"
   }
  ],
  "deals": [
@@ -105,8 +105,8 @@
      "tier": "news",
      "label": "News",
      "title": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10 ...",
-     "url": "https://finance.yahoo.com/energy/articles/nextchem-maire-completes-acquisition-chart-121800198.html",
-     "published": "2027-01-02T04:18:00Z"
+     "url": "https://finance.yahoo.com/energy/articles/nextchem-maire-completes-acquisition-chart-181600472.html",
+     "published": "2027-01-02T10:16:00Z"
     }
    ],
    "archived": false,
@@ -332,6 +332,7 @@
      "published": "2026-12-30T02:29:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "YES Bank EGM on January 23:",
     "role": "Acquirer / buyer",
@@ -517,8 +518,7 @@
       "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "bbc972d03081",
@@ -1017,7 +1017,6 @@
      "published": "2026-12-31T07:27:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Billionaire George Soros' Fund",
     "role": "Acquirer / buyer",
@@ -1214,7 +1213,8 @@
       "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "4a7d3012c923",
@@ -1251,6 +1251,7 @@
      "published": "2027-01-01T02:53:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Liberty Energy: I'll",
     "role": "Acquirer / buyer",
@@ -1448,8 +1449,7 @@
       "url": "https://seekingalpha.com/article/4981419-liberty-energy-ill-buy-the-power-story-when-someone-pays-the-bill"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "43bebb5d4456",
@@ -2224,6 +2224,7 @@
      "published": "2026-12-29T11:12:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation",
     "role": "Acquirer / buyer",
@@ -2374,8 +2375,7 @@
       "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "b6bc561e59dc",
