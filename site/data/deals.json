@@ -1,25 +1,25 @@
 {
- "generated_at": "2027-01-02T08:19:58Z",
+ "generated_at": "2027-01-02T15:40:14Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 270,
-  "recent_deals": 53,
+  "deals": 273,
+  "recent_deals": 56,
   "archived_deals": 217,
-  "source_links": 676,
-  "outlets": 86,
-  "official_deals": 97,
-  "news_only_deals": 173,
-  "leads_checked": 939,
-  "relevance_filtered": 194,
-  "queries": 164
+  "source_links": 688,
+  "outlets": 85,
+  "official_deals": 99,
+  "news_only_deals": 174,
+  "leads_checked": 920,
+  "relevance_filtered": 192,
+  "queries": 160
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 499,
+   "items": 500,
    "detail": "42/42 queries"
   },
   {
@@ -30,7 +30,7 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 499,
+   "items": 493,
    "detail": "15/16 feeds"
   },
   {
@@ -48,23 +48,253 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 194,
-   "detail": "939 leads fetched, 194 M&A-relevant with allowed sources"
+   "items": 192,
+   "detail": "920 leads fetched, 192 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 99,
-   "detail": "checked 100 single-source leads"
+   "items": 95,
+   "detail": "checked 96 single-source leads"
   },
   {
    "source": "Party completeness",
    "ok": true,
-   "items": 6,
-   "detail": "dropped 6 deal(s) missing a named acquirer or target (e.g. RxWellness Spine & Health Begins National Expansion With Acquisition o)"
+   "items": 5,
+   "detail": "dropped 5 deal(s) missing a named acquirer or target (e.g. RxWellness Spine & Health Begins National Expansion With Acquisition o)"
   }
  ],
  "deals": [
+  {
+   "id": "486e98d142d3",
+   "title": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10-YEAR COLD BOX SUPPLY AGREEMENT, MARKING ITS ENTRY AS LICENSOR INTO THE LNG MARKET",
+   "primary_url": "https://www.prnewswire.com/news-releases/nextchem-maire-completes-the-acquisition-of-chart-industries-lng-process-technologies-including-over-90-patents-proprietary-know-how-and-a-10-year-cold-box-supply-agreement-marking-its-entry-as-licensor-into-the-lng-market-302977287.html",
+   "primary_source": "PR Newswire",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2027-01-02T12:28:00Z",
+   "first_seen": "2026-12-31T00:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 2,
+   "news_count": 1,
+   "has_sec": true,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "Medirom Healthcare Technologies Inc. (MRM) - Form 6-K filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm",
+     "published": "2026-12-31T00:00:00Z"
+    },
+    {
+     "name": "PR Newswire",
+     "domain": "prnewswire.com",
+     "tier": "official",
+     "label": "Company release",
+     "title": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10-YEAR COLD BOX SUPPLY AGREEMENT, MARKING ITS ENTRY AS LICENSOR INTO THE LNG MARKET",
+     "url": "https://www.prnewswire.com/news-releases/nextchem-maire-completes-the-acquisition-of-chart-industries-lng-process-technologies-including-over-90-patents-proprietary-know-how-and-a-10-year-cold-box-supply-agreement-marking-its-entry-as-licensor-into-the-lng-market-302977287.html",
+     "published": "2027-01-02T12:28:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10 ...",
+     "url": "https://finance.yahoo.com/energy/articles/nextchem-maire-completes-acquisition-chart-121800198.html",
+     "published": "2027-01-02T04:18:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "NEXTCHEM",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Chart Industries' Lng Process Technologies Including Over 90 Patents",
+    "role": "Target / seller",
+    "description": "MEDIROM operates 282 (as of June 30, 2026) relaxation salons primarily under the \"Re.Ra.Ku®\" brand nationwide. Since 2015, we have expanded into HealthTech, offering on-demand training apps like Lav® for specific health guidance and lifestyle improvement programs. In 2020, we started manufacturing the battery-free smart tracker \"MOTHER Bracelet®,\" which is now used in REMONY, our remote monitoring system for various industries including caregiving, transportation, construction, and manufacturing. URL ： https://medirom.co.jp/en",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "NEXTCHEM has completed its acquisition of Chart Industries' Lng Process Technologies Including Over 90 Patents.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "MAIRE (MAIRE.MI) announces that Nextchem, through its subsidiary Nextchem USA Inc., has completed the acquisition of Chart Industries' mid-scale Integrated Pre-Cooled Single Mixed Refrigerant (\"IPSMR®\") and small-scale LNG process technologies, with effect from 1 January 2027. Chart Industries is a fully owned subsidiary of Baker Hughes (NASDAQ: BKR).",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Consideration",
+      "value": "Cash",
+      "quote": "Closing effective from 1st January 2027, while the $220 million cash consideration will be settled on 4 January 2027",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/nextchem-maire-completes-acquisition-chart-121800198.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Financing details in quote",
+      "quote": "The purpose of our 2023 reorganization and the transfer of MML shares was to make quicker decisions and seek external equity financing of MML as a spun-off startup to accelerate its growth.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "¥2,902,972",
+      "quote": "The Relaxation Salon Segment is our core business and accounted for ¥2,582,154 thousand (US$15,879 thousand), or 89.1% of our total revenue for the six months ended June 30, 2026, and ¥2,902,972 thousand (US$17,852 thousand), or 89.5% for the same period of 2025.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Employees mentioned",
+      "value": "11,500 people",
+      "quote": "With operations in around 50 countries, MAIRE employs over 11,500 people.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/nextchem-maire-completes-acquisition-chart-121800198.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Footprint mentioned",
+      "value": "282 locations",
+      "quote": "As of June 30, 2026, the Relaxation Salon Segment had 282 locations across Japan, located within the country's major cities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "In October 2021, we acquired 60% of the ownership interest in ZACC Kabushiki Kaisha (\"ZACC\"), a high-end hair salon company, and acquired the remaining 40% of the ownership interest in ZACC in January 2022.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "On June 30, 2024, we entered into a share transfer agreement to acquire 70% of the issued and outstanding common shares of Japan Gene Medicine Corporation (\"JGMC\") for JPY2,000,000 thousand, together with a binding memorandum of understanding granting us an option to acquire the remaining 30% of the issued and outstanding shares of JGMC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "On October 31, 2026, we and the seller entered into a termination agreement, pursuant to which the share transfer agreement and the memorandum of understanding were terminated by mutual agreement of the parties, and we no longer intend to acquire any equity interest in JGMC.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "We did not pay any portion of the purchase price, and we did not recognize any gain or loss in connection with the termination.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "New York - December 30, 2026 - MEDIROM Healthcare Technologies Inc. (NasdaqCM: MRM) (\"MEDIROM\" or the \"Company\"), a leading holistic health services provider in Japan, today announced its interim financial results for the six months ended June 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "Since 2015, we have expanded into HealthTech, offering on-demand training apps like Lav® for specific health guidance and lifestyle improvement programs.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "These forward-looking statements may include projections and estimates concerning our possible or assumed future results of operations, financial condition, business strategies and plans, market opportunity, competitive position, industry environment, and potential growth opportunities.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "You can also identify forward-looking statements by discussions of strategy, plans or intentions.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "While our management considers these expectations and assumptions to be reasonable, because forward-looking statements relate to matters that have not yet occurred, they are inherently subject to significant business, competitive, economic, regulatory and other risks, contingencies and uncertainties, most of which are difficult to predict and many of which are beyond our control.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "We intend to maintain our status as the controlling shareholder of MML.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "MEDIROM operates 282 (as of June 30, 2026) relaxation salons primarily under the \"Re.Ra.Ku®\" brand nationwide.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "The terms \"dollar,\" \"USD,\" \"US$\" or \"$\" refer to U.S. dollars, the legal currency of the United States.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "Convenience translations included in this interim report of Japanese yen into U.S. dollars have been made at the exchange rate of ¥162.610 = US$1.00, which was the foreign exchange rate on June 30, 2026 as reported by the Board of Governors of the Federal Reserve System (which we refer to as the \"U.S. Federal Reserve\") in its H.10 weekly release.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "As a result of the merger between DW and BEW, BEW (currently known as Wing Inc.) now operates the salons previously owned by DW.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "Since July 1, 2021, Wing Inc. has been managing the business operations of the majority of our relaxation salons, excluding those located in spa facilities or under \"Ruam Ruam\" brand.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "text": "Separately, on January 1, 2025, the Company entered into a share transfer agreement with a third party and sold all of its shares of its wholly owned subsidiary, JOYHANDS WELLNESS Inc. As a result of the share transfer, the Company deconsolidated JOYHANDS WELLNESS Inc. as of January 1, 2025.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/mrm-ex99_1.htm"
+     },
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/nextchem-maire-completes-acquisition-chart-121800198.html"
+     }
+    ]
+   }
+  },
   {
    "id": "5edb4a9c2ad8",
    "title": "YES Bank EGM on January 23: Merger with SMBC, capital infusion among key agenda items",
@@ -102,7 +332,6 @@
      "published": "2026-12-30T02:29:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "YES Bank EGM on January 23:",
     "role": "Acquirer / buyer",
@@ -288,7 +517,8 @@
       "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "bbc972d03081",
@@ -528,6 +758,465 @@
    "archived": false
   },
   {
+   "id": "b96988ea0980",
+   "title": "Intelligent Bio Solutions Announces $800,000 Smartox Acquisition",
+   "primary_url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/",
+   "primary_source": "The Globe and Mail",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2027-01-01T06:34:00Z",
+   "first_seen": "2026-12-30T16:00:00Z",
+   "verification": "SEC filing + news",
+   "official_count": 1,
+   "news_count": 4,
+   "has_sec": true,
+   "figures": [
+    "$800,000"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "SEC EDGAR",
+     "domain": "sec.gov",
+     "tier": "official",
+     "label": "Regulatory filing",
+     "title": "INTELLIGENT BIO SOLUTIONS INC. (INBS) - Form 8-K filing (Item 1.01, 7.01, 9.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+     "published": "2026-12-31T00:00:00Z"
+    },
+    {
+     "name": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Intelligent Bio Solutions Announces $800,000 Smartox Acquisition",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/",
+     "published": "2027-01-01T06:34:00Z"
+    },
+    {
+     "name": "RTTNews",
+     "domain": "rttnews.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Intelligent Bio Solutions To Acquire SMARTOX",
+     "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx",
+     "published": "2026-12-31T05:55:00Z"
+    },
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing-qg1rw0",
+     "published": "2026-12-31T05:30:00Z"
+    },
+    {
+     "name": "BioSpace",
+     "domain": "biospace.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
+     "url": "https://www.biospace.com/press-releases/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing",
+     "published": "2026-12-30T16:00:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Intelligent Bio Solutions",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Smartox",
+    "role": "Target / seller",
+    "description": "SMARTOX, founded in 2012, is a U.S.-based provider of drug and alcohol testing products and services.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Intelligent Bio Solutions has agreed to acquire Smartox.",
+     "price": "Figures quoted in the sources: $800,000.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$800,000",
+      "quote": "Intelligent Bio Solutions agreed on Dec. 30, 2026, to acquire Smart Sales, LLC, doing business as Smartox, for $800,000 in cash.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Expected close",
+      "value": "2027",
+      "quote": "The transaction is expected to close in the first calendar quarter of 2027, subject to satisfaction or waiver of closing conditions set forth in the definitive agreement.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$2 million",
+      "quote": "Acquisition expected to increase annual revenue by more than $2 million and add 121 active U.S. accounts to INBS' base of more than 500",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Brings the Intelligent Fingerprinting Drug Testing Solution and SmarTest Patch under common U.S. ownership, addressing both short-term and extended detection needs through two complementary, non-invasive technologies.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Intelligent Bio Solutions agreed on Dec. 30, 2026, to acquire Smart Sales, LLC, doing business as Smartox, for $800,000 in cash.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/"
+     },
+     {
+      "text": "The purchase price is payable on a cash-free, debt-free basis and is subject to customary adjustments, with any upward adjustment capped at $20,000; $80,000 will be held in escrow for 18 months after closing.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Advances the Company's U.S. expansion strategy as it pursues FDA 510(k) clearance for its Intelligent Fingerprinting Drug Screening System",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Transaction brings two complementary non-invasive drug testing technologies under one U.S. commercial roof, expanding INBS' reach in the multi-billion-dollar U.S. drug testing market",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The acquisition is expected to provide immediate access to a business generating more than $2 million in annual revenue across 121 active U.S. accounts, positioning the Company for its planned expansion into the broader U.S. market.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "Advances the Company's U.S. expansion strategy as it continues to pursue FDA 510(k) clearance of its Intelligent Fingerprinting Drug Screening System for the detection of the opiate codeine.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Upon closing, Smartox would become a wholly owned subsidiary, with completion subject to customary conditions, required third-party consents, specified permits, key-employee retention and the continuation of laboratory and supply arrangements.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/"
+     }
+    ],
+    "details": [
+     {
+      "text": "Expected to increase annual revenue by more than $2 million, or approximately 50% of the Company's revenue for the fiscal year ended June 30, 2026.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The Intelligent Fingerprinting Drug Screening System delivers rapid, point-of-collection results from a fingerprint sweat sample with no swabs, cups, or dedicated facilities required.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The combined business is expected to create immediate cross-selling opportunities and significant scope to grow through an expanded product portfolio.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "SMARTOX, founded in 2012, is a U.S.-based provider of drug and alcohol testing products and services.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "It offers a comprehensive portfolio supporting a wide range of settings, including healthcare, justice, corporate, and education.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "text": "The Company announced the agreement on Dec. 31, 2026.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/ex99-1.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "39c2ac1891a0",
+   "title": "Billionaire George Soros' Fund Bought 3.6 Million Shares of a Power Company Just Months Before a $10.7 Billion Buyout Closed",
+   "primary_url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html",
+   "primary_source": "Yahoo Finance",
+   "status": "completed",
+   "kind": "Acquisition",
+   "date": "2027-01-01T04:41:00Z",
+   "first_seen": "2026-12-31T07:27:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "rs 2027",
+    "$10.7 Billion"
+   ],
+   "figure_conflict": true,
+   "sources": [
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "tier": "news",
+     "label": "News",
+     "title": "94-year-old billionaire from tiny African kingdom enters 2027 worth more than Warner Music, richer than Richard Branson and George Soros combined",
+     "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg",
+     "published": "2027-01-01T04:41:00Z"
+    },
+    {
+     "name": "Yahoo Finance",
+     "domain": "finance.yahoo.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Billionaire George Soros' Fund Bought 3.6 Million Shares of a Power Company Just Months Before a $10.7 Billion Buyout Closed",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html",
+     "published": "2026-12-31T07:27:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Billionaire George Soros' Fund",
+    "role": "Acquirer / buyer",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "target": {
+    "name": "Million Shares of a Power Company Just Months Before a $10.7 Billion Buyout Closed",
+    "role": "Target / seller",
+    "description": "Olamilekan Okebiorun Olamilekan is a business and geopolitics journalist covering markets, technology, investment, defence, billionaires, entrepreneurs and Africa's growing relationship with the rest of the world.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Technology"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Billionaire George Soros' Fund has completed its acquisition of Million Shares of a Power Company Just Months Before a $10.7 Billion Buyout Closed.",
+     "price": "Figures quoted in the sources: rs 2027 · $10.7 Billion. Stake covered: 70% stake.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Soros Fund Management piled into a power company after its buyout price was already public. The upside was capped, the filing arrived late, and the real lesson for retirement investors lies in what the trade leaves out.",
+    "overview_source": "Yahoo Finance",
+    "stake": "70% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "rs 2027",
+      "quote": "",
+      "source": "Business Insider",
+      "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "$10.7 billion",
+      "quote": "In March, a consortium led by Global Infrastructure Partners and EQT had announced a deal to take AES private for $15 a share in cash, valuing its equity at $10.7 billion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "$15 per share, in cash",
+      "quote": "In March, a consortium led by Global Infrastructure Partners and EQT had announced a deal to take AES private for $15 a share in cash, valuing its equity at $10.7 billion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "91.5 shares",
+      "quote": "Under the agreement, Jetro shareholders are expected to receive $21.6 billion in cash and 91.5 million Sysco shares.",
+      "source": "Business Insider",
+      "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "70% stake",
+      "quote": "The turning point for Kirsh's fortune in 2026 came in March, when American food distribution giant Sysco announced an agreement to acquire Jetro Restaurant Depot, a wholesale food business in which Kirsh holds a 70% stake, in a transaction valued at $29.1 billion, including debt.",
+      "source": "Business Insider",
+      "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Completion",
+      "value": "2026",
+      "quote": "The deal closed on Dec. 2, 2026, and AES common stock stopped trading on the New York Stock Exchange.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Implied value for 100% (calculated)",
+      "value": "$15.29 billion",
+      "quote": "",
+      "source": "Business Insider",
+      "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg",
+      "computed": true,
+      "note": "DealProof calculation: $10.7 billion quoted for a 70% stake, divided by 70% to show 100%."
+     }
+    ],
+    "terms": [
+     {
+      "text": "Soros Fund Management opened a $54 million AES stake weeks before the $15-a-share takeover closed, a merger-arbitrage bet with just $0.10 of spread left.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "That stake appears in the fund's 13F for the quarter ended Sept. 30, which was filed Nov. 13, 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "The SEC filing puts the AES stake at 0.64% of the fund's $8,508,315,961 in reported 13F value.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "The fund's actual purchase price and realized return were never disclosed, and the 13F says nothing about whether it held until the end.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Merger arbitrage pays modest returns that depend on each deal closing, and one broken deal concentrates losses, which is why professional funds spread these positions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "Soros Fund Management, the investment firm founded by billionaire George Soros, opened a new position of 3,627,986 shares in AES (NYSE:AES) during the third quarter of 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "Big funds go after returns this small because the size of the position makes the dollars meaningful, so the result also depends on the deal closing, regardless of what the broader market does.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "In its third-quarter 2025 release, AES reported an 11.1 GW backlog of signed power purchase agreements, including 4 GW with hyperscaler customers.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "The acquisition, expected to close in 2027, represents the largest in Sysco's history and one of the most significant transactions in the American food distribution industry.",
+      "source": "Business Insider",
+      "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg"
+     }
+    ],
+    "details": [
+     {
+      "text": "The remaining spread from the Sept. 30 value to the deal price came to $0.10 a share.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "If the fund kept every share through closing, potential proceeds would total $54,419,790.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "Originally valued at $33.4 billion including debt, the transaction closed at an enterprise value of approximately $35.1 billion.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "When the 13F went public in mid-November, the Sept. 30 spread was already just $0.10 a share, and the deal closed a few weeks later.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "It says little about building a long-term retirement portfolio, because once the deal was announced, the upside was capped at $15.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "text": "The Stock Has Since Fallen 32% as SK Hynix Commits $10 Billion to AI and Chips",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-bought-152705473.html"
+     },
+     {
+      "source": "Business Insider",
+      "url": "https://africa.businessinsider.com/local/leaders/94-year-old-billionaire-from-tiny-african-kingdom-enters-2027-worth-more-than-warner/bnflxmg"
+     }
+    ]
+   }
+  },
+  {
    "id": "4a7d3012c923",
    "title": "Liberty Energy: I'll Buy The Power Story When Someone Pays The Bill",
    "primary_url": "https://seekingalpha.com/article/4981419-liberty-energy-ill-buy-the-power-story-when-someone-pays-the-bill",
@@ -562,7 +1251,6 @@
      "published": "2027-01-01T02:53:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Liberty Energy: I'll",
     "role": "Acquirer / buyer",
@@ -760,7 +1448,8 @@
       "url": "https://seekingalpha.com/article/4981419-liberty-energy-ill-buy-the-power-story-when-someone-pays-the-bill"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "43bebb5d4456",
@@ -770,10 +1459,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T18:48:46Z",
-   "first_seen": "2026-12-31T01:58:00Z",
+   "first_seen": "2026-12-31T01:34:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 2,
+   "news_count": 3,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -788,13 +1477,22 @@
      "published": "2026-12-31T18:48:46Z"
     },
     {
-     "name": "Deadline",
-     "domain": "deadline.com",
+     "name": "Los Angeles Times",
+     "domain": "latimes.com",
+     "tier": "news",
+     "label": "News",
+     "title": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre",
+     "published": "2026-12-31T09:00:00Z"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "A24 Acquires L.A.'s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
-     "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
-     "published": "2026-12-31T01:58:00Z"
+     "title": "A24 Buys Movie Theater in Los Angeles",
+     "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/",
+     "published": "2026-12-31T01:34:00Z"
     }
    ],
    "archived": false,
@@ -1878,7 +2576,6 @@
      "published": "2026-12-30T16:00:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Intelligent Bio Solutions",
     "role": "Acquirer / buyer",
@@ -2014,7 +2711,8 @@
       "url": "https://www.rttnews.com/3726313/intelligent-bio-solutions-to-acquire-smartox.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "3a23396778f5",
@@ -2401,7 +3099,6 @@
      "published": "2026-12-31T01:38:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Samsung SDI",
     "role": "Acquirer / buyer",
@@ -2491,7 +3188,8 @@
       "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "8e7a515301b9",
@@ -2679,7 +3377,6 @@
      "published": "2026-12-30T15:35:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Limoneira Redeems All Outstanding Series B-2 Preferred Stock as WPI-ACP Holdings, LLC",
     "role": "Acquirer / buyer",
@@ -2834,7 +3531,8 @@
       "url": "https://finance.yahoo.com/real-estate/articles/limoneira-redeems-outstanding-series-b-233500124.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "d3c2c29dc4ac",
@@ -4746,6 +5444,7 @@
      "published": "2026-12-29T23:39:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Honasa Consumer",
     "role": "Acquirer / buyer",
@@ -4902,8 +5601,7 @@
       "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "2ce0ea16e7c9",
@@ -5217,10 +5915,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-30T00:00:00Z",
-   "first_seen": "2026-12-29T04:28:00Z",
+   "first_seen": "2026-12-29T03:47:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 1,
+   "news_count": 2,
    "has_sec": true,
    "figures": [
     "$30.7 M"
@@ -5244,6 +5942,15 @@
      "title": "Surf Air Mobility To Acquire Tuvoli In Deal Valued At Up To $30.7 Mln",
      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
      "published": "2026-12-29T04:28:00Z"
+    },
+    {
+     "name": "Seeking Alpha",
+     "domain": "seekingalpha.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Surf Air Mobility to buy Tuvoli for up to ~$30.7M",
+     "url": "https://seekingalpha.com/news/4687139-surf-air-mobility-to-buy-tuvoli-for-up-to-307m",
+     "published": "2026-12-29T03:47:00Z"
     }
    ],
    "archived": false,
@@ -5477,7 +6184,6 @@
      "published": "2026-12-29T22:55:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Mamaearth parent Honasa",
     "role": "Acquirer / buyer",
@@ -5638,7 +6344,8 @@
       "url": "https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "e1b64c7d4023",
@@ -5675,7 +6382,6 @@
      "published": "2026-12-29T22:56:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Wolters Kluwer",
     "role": "Acquirer / buyer",
@@ -5795,7 +6501,8 @@
       "url": "https://www.rttnews.com/3725992/wolters-kluwer-completes-acquisition-of-ai-healthcare-tech-company-agilemd.aspx"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "ab8c18858989",
@@ -5832,6 +6539,7 @@
      "published": "2026-12-29T09:59:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Wolters Kluwer",
     "role": "Acquirer / buyer",
@@ -5951,8 +6659,7 @@
       "url": "https://finance.yahoo.com/healthcare/articles/wolters-kluwer-completes-acquisition-clinical-175900774.html"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "4f6e1ea4e6cc",
@@ -8486,6 +9193,7 @@
      "published": "2026-12-28T01:52:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -8624,8 +9332,7 @@
       "url": "https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "00fff4ac80d0",
