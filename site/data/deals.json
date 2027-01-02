@@ -1,25 +1,25 @@
 {
- "generated_at": "2027-01-02T01:27:29Z",
+ "generated_at": "2027-01-02T08:19:58Z",
  "window_days": 7,
  "recent_window_days": 7,
  "archive_days": 400,
  "stats": {
-  "deals": 268,
-  "recent_deals": 52,
-  "archived_deals": 216,
-  "source_links": 675,
-  "outlets": 85,
+  "deals": 270,
+  "recent_deals": 53,
+  "archived_deals": 217,
+  "source_links": 676,
+  "outlets": 86,
   "official_deals": 97,
-  "news_only_deals": 171,
-  "leads_checked": 928,
-  "relevance_filtered": 191,
-  "queries": 171
+  "news_only_deals": 173,
+  "leads_checked": 939,
+  "relevance_filtered": 194,
+  "queries": 164
  },
  "health": [
   {
    "source": "Bing News search",
    "ok": true,
-   "items": 496,
+   "items": 499,
    "detail": "42/42 queries"
   },
   {
@@ -30,7 +30,7 @@
   {
    "source": "RSS feeds",
    "ok": true,
-   "items": 501,
+   "items": 499,
    "detail": "15/16 feeds"
   },
   {
@@ -48,14 +48,14 @@
   {
    "source": "Relevance filter",
    "ok": true,
-   "items": 191,
-   "detail": "928 leads fetched, 191 M&A-relevant with allowed sources"
+   "items": 194,
+   "detail": "939 leads fetched, 194 M&A-relevant with allowed sources"
   },
   {
    "source": "Corroboration search",
    "ok": true,
-   "items": 106,
-   "detail": "checked 107 single-source leads"
+   "items": 99,
+   "detail": "checked 100 single-source leads"
   },
   {
    "source": "Party completeness",
@@ -65,6 +65,338 @@
   }
  ],
  "deals": [
+  {
+   "id": "5edb4a9c2ad8",
+   "title": "YES Bank EGM on January 23: Merger with SMBC, capital infusion among key agenda items",
+   "primary_url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+   "primary_source": "CNBC-TV18",
+   "status": "announced",
+   "kind": "Merger",
+   "date": "2027-01-01T22:24:00Z",
+   "first_seen": "2026-12-30T02:29:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "₹53,180 cr"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "CNBC-TV18",
+     "domain": "cnbctv18.com",
+     "tier": "news",
+     "label": "News",
+     "title": "YES Bank EGM on January 23: Merger with SMBC, capital infusion among key agenda items",
+     "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+     "published": "2027-01-01T22:24:00Z"
+    },
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%",
+     "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+     "published": "2026-12-30T02:29:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "YES Bank EGM on January 23:",
+    "role": "Acquirer / buyer",
+    "description": "The proposed agreement also provides SMBC with the right to require YES Bank to include a reference to 'SMBC' in its existing name, subject to applicable laws and regulatory approvals, as long as the Japanese lender holds more than 50% of the bank's fully diluted paid-up share capital.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SMBC",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "YES Bank EGM on January 23: and SMBC have agreed to merge.",
+     "price": "Figures quoted in the sources: ₹53,180 cr. Stake covered: 50% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "YES Bank scheduled an EGM for January 23 to seek shareholder approval for its amalgamation with SMBC India branches and a massive capital infusion.",
+    "overview_source": "CNBC-TV18",
+    "stake": "50% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹53,180 cr",
+      "quote": "YES Bank has issued a notice convening an extraordinary general meeting (EGM) on January 23, to seek shareholders' approval for its proposed amalgamation with the India branches of Japan's Sumitomo Mitsui Banking Corporation (SMBC) and a capital infusion of up to ₹53,179.95 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹20.10 per share",
+      "quote": "The issue price includes a premium of ₹20.10 per share.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "20.10 shares",
+      "quote": "The issue price includes a premium of ₹20.10 per share.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "In a stock exchange filing dated January 1, the bank said shareholders will consider five resolutions at the meeting, including approval of the composite scheme of amalgamation and capital infusion, an increase in authorised share capital and special rights proposed to be granted to SMBC.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Separately,YES Bank will issue 757.83 crore equity shares of ₹2 face value each to SMBC as consideration for the amalgamation of its four Indian branches.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "SMBC will also be required to make an open offer to acquire up to 26% of YES Bank's expanded voting share capital from public shareholders, in accordance with SEBI's takeover regulations.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "Above 50% stake: SMBC can nominate all non-independent directors, subject to the provisions relating to nominees of other existing shareholders.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "25% to 50% stake: Right to nominate three non-executive directors.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The approval was followed by a sharp recovery in Yes Bank shares, which surged nearly 1.5% in the last 30 minutes before the stock market close.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "The scheme consists of three major components: a minimum capital infusion, the amalgamation of SMBC's onshore branches, and a mandatory open offer by the Japanese lender to eligible public shareholders for 26% of the expanded Yes Bank capital.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "It will boost the bank's net worth from ₹53,268 crore to ₹1.2 lakh crore and position it as India's fifth-largest private sector bank by total assets upon completion, Yes Bank said.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "Shares of Yes Bank closed 2.40% at ₹21.71 per share with a market capitalisation of ₹68,151.07 crore on Wednesday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "YES Bank scheduled an EGM for January 23 to seek shareholder approval for its amalgamation with SMBC India branches and a massive capital infusion.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "The bank's notice states that the capital infusion and amalgamation share issuance will form part of the composite scheme and will be subject to the required approvals and conditions.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "YES Bank has also sought shareholder approval for special rights to be granted to SMBC under the proposed restated shareholders' agreement.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "The proposed agreement also provides SMBC with the right to require YES Bank to include a reference to 'SMBC' in its existing name, subject to applicable laws and regulatory approvals, as long as the Japanese lender holds more than 50% of the bank's fully diluted paid-up share capital.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "YES Bank has issued a notice convening an extraordinary general meeting (EGM) on January 23, to seek shareholders' approval for its proposed amalgamation with the India branches of Japan's Sumitomo Mitsui Banking Corporation (SMBC) and a capital infusion of up to ₹53,179.95 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "Under the proposed scheme, SMBC will subscribe to up to 2,406.33 crore YES Bank equity shares at ₹22.10 apiece, aggregating up to ₹53,179.95 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "YES Bank proposes to increase authorised share capital to ₹15,200 crore",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "One of the resolutions seeks approval to increase YES Bank's authorised share capital from ₹8,200 crore to ₹15,200 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "The proposed increase will take the bank's authorised equity share count from 4,000 crore to 7,500 crore shares of ₹2 each.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "15% to below 25% stake: Right to nominate two non-executive directors.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bbc972d03081",
+   "title": "Ashok Leyland completes merger of Hinduja Leyland Finance and NDL Ventures",
+   "primary_url": "https://www.financialexpress.com/business/news/ashok-leyland-completes-merger-of-hinduja-leyland-finance-and-ndl-ventures/4422360/",
+   "primary_source": "Financial Express",
+   "status": "completed",
+   "kind": "Merger",
+   "date": "2027-01-01T21:05:00Z",
+   "first_seen": "2026-12-30T04:20:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 3,
+   "has_sec": false,
+   "figures": [],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Mint",
+     "domain": "livemint.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date",
+     "url": "https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html",
+     "published": "2027-01-01T21:05:00Z"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "domain": "thehindubusinessline.com",
+     "tier": "news",
+     "label": "News",
+     "title": "ACC merges with Ambuja Cements in 328:100 share-swap ratio",
+     "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece",
+     "published": "2027-01-01T08:48:04Z"
+    },
+    {
+     "name": "Financial Express",
+     "domain": "financialexpress.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance and NDL Ventures",
+     "url": "https://www.financialexpress.com/business/news/ashok-leyland-completes-merger-of-hinduja-leyland-finance-and-ndl-ventures/4422360/",
+     "published": "2026-12-30T04:20:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Ashok Leyland",
+    "role": "Acquirer / buyer",
+    "description": "Ashok Leyland Limited is an Indian multinational automotive manufacturer headquartered in Chennai and owned by the Hinduja Group. Founded in 1948 as Ashok Motors, it was renamed Ashok Leyland in 1955 following a collaboration with British Leyland.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Ashok_Leyland",
+    "country": "India",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "target": {
+    "name": "Hinduja Leyland Finance and NDL Ventures",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Automotive"
+    ]
+   },
+   "countries": [
+    "India"
+   ],
+   "sectors": [
+    "Automotive"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ashok Leyland has completed its acquisition of Hinduja Leyland Finance and NDL Ventures.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited. Consequently, HLFL stands dissolved without winding up.",
+    "overview_source": "Mint",
+    "stake": "",
+    "numbers": [],
+    "terms": [],
+    "rationale": [],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     },
+     {
+      "text": "In an exchange filing dated December 30, Ashok Leyland said that it has completed the merger of its material subsidiary, Hinduja Leyland Finance Limited, with NDL Ventures Limited.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
+     }
+    ]
+   }
+  },
   {
    "id": "738886e06b33",
    "title": "ACC merges with Ambuja Cements in 328:100 share-swap ratio",
@@ -100,7 +432,6 @@
      "published": "2027-01-01T02:15:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "ACC",
     "role": "Acquirer / buyer",
@@ -193,7 +524,8 @@
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/ambuja-cements-shares-in-focus-after-announcing-record-date-for-acc-and-orient-cement-merger-all-you-need-to-know/articleshow/137215119.cms"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "4a7d3012c923",
@@ -438,10 +770,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T18:48:46Z",
-   "first_seen": "2026-12-31T01:34:00Z",
+   "first_seen": "2026-12-31T01:58:00Z",
    "verification": "Multiple credible outlets",
    "official_count": 0,
-   "news_count": 3,
+   "news_count": 2,
    "has_sec": false,
    "figures": [],
    "figure_conflict": false,
@@ -456,22 +788,13 @@
      "published": "2026-12-31T18:48:46Z"
     },
     {
-     "name": "Los Angeles Times",
-     "domain": "latimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
-     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre",
-     "published": "2026-12-31T09:00:00Z"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
+     "name": "Deadline",
+     "domain": "deadline.com",
      "tier": "news",
      "label": "Trade press",
-     "title": "A24 Buys Movie Theater in Los Angeles",
-     "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/",
-     "published": "2026-12-31T01:34:00Z"
+     "title": "A24 Acquires L.A.'s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
+     "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
+     "published": "2026-12-31T01:58:00Z"
     }
    ],
    "archived": false,
@@ -649,6 +972,7 @@
      "published": "2026-12-28T13:01:00Z"
     }
    ],
+   "archived": false,
    "acquirer": {
     "name": "Insider",
     "role": "Acquirer / buyer",
@@ -804,8 +1128,7 @@
       "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety"
      }
     ]
-   },
-   "archived": false
+   }
   },
   {
    "id": "b7a75917cd1a",
@@ -869,7 +1192,6 @@
      "published": "2026-12-28T13:01:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "MiMedx",
     "role": "Acquirer / buyer",
@@ -1013,7 +1335,8 @@
       "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "c36663e333eb",
@@ -1510,14 +1833,12 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-31T05:55:00Z",
-   "first_seen": "2026-12-29T16:00:00Z",
+   "first_seen": "2026-12-30T16:00:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
    "news_count": 3,
    "has_sec": true,
-   "figures": [
-    "$800,000"
-   ],
+   "figures": [],
    "figure_conflict": false,
    "sources": [
     {
@@ -1539,13 +1860,13 @@
      "published": "2026-12-31T05:55:00Z"
     },
     {
-     "name": "The Globe and Mail",
-     "domain": "theglobeandmail.com",
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
      "tier": "news",
      "label": "News",
-     "title": "Intelligent Bio Solutions Announces $800,000 Smartox Acquisition",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/INBS/pressreleases/9505623/intelligent-bio-solutions-announces-800000-smartox-acquisition/",
-     "published": "2026-12-29T16:00:00Z"
+     "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing-qg1rw0",
+     "published": "2026-12-31T05:30:00Z"
     },
     {
      "name": "BioSpace",
@@ -2039,6 +2360,135 @@
      {
       "source": "Business Insider",
       "url": "https://markets.businessinsider.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2-q6qqxd"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6d47b3c837c6",
+   "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
+   "primary_url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
+   "primary_source": "MarketWatch",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-31T01:38:00Z",
+   "first_seen": "2026-12-30T03:45:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "$811.9M"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "domain": "marketwatch.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
+     "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
+     "published": "2026-12-30T03:45:00Z"
+    },
+    {
+     "name": "Renewables Now",
+     "domain": "renewablesnow.com",
+     "tier": "news",
+     "label": "Trade press",
+     "title": "Samsung SDI inks USD 812m buyout of US battery JV with Stellantis",
+     "url": "https://renewablesnow.com/news/samsung-sdi-inks-usd-812m-buyout-of-us-battery-jv-with-stellantis-1307657/",
+     "published": "2026-12-31T01:38:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Samsung SDI",
+    "role": "Acquirer / buyer",
+    "description": "Samsung SDI Co., Ltd. is a battery and electronic materials manufacturer headquartered in Yongin, Gyeonggi-do, South Korea.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/Samsung_SDI",
+    "country": "South Korea",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "United States",
+    "sectors": [
+     "Industrials & Manufacturing",
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "South Korea",
+    "United States"
+   ],
+   "sectors": [
+    "Industrials & Manufacturing",
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Samsung SDI has agreed to acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture.",
+     "price": "Figures quoted in the sources: $811.9M. Stake covered: 49% equity.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA, 8TI.DE, STLAP.PA, STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
+    "overview_source": "RTTNews",
+    "stake": "49% equity",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "$811.9M",
+      "quote": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Stake acquired",
+      "value": "49% equity",
+      "quote": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA,8TI.DE,STLAP.PA,STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "SAMSUNG SDI noted that, once finalized, StarPlus Energy will become the company's second wholly owned battery manufacturing base in North America, following Synergy Cells.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     },
+     {
+      "text": "SAMSUNG SDI and Stellantis will maintain their strategic partnership, continuing to explore opportunities to work together on battery supply and technical collaboration.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "SAMSUNG SDI shares are trading at 4,73,500 won on Korea Exchange, up 0.64%.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
      }
     ]
    }
@@ -2564,144 +3014,6 @@
      {
       "source": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
-     }
-    ]
-   },
-   "archived": false
-  },
-  {
-   "id": "6d47b3c837c6",
-   "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
-   "primary_url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
-   "primary_source": "MarketWatch",
-   "status": "announced",
-   "kind": "Acquisition",
-   "date": "2026-12-30T16:00:00Z",
-   "first_seen": "2026-12-30T03:45:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 3,
-   "has_sec": false,
-   "figures": [
-    "$811.9M"
-   ],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "MarketWatch",
-     "domain": "marketwatch.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M",
-     "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
-     "published": "2026-12-30T03:45:00Z"
-    },
-    {
-     "name": "The Economic Times",
-     "domain": "economictimes.indiatimes.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Samsung SDI to acquire Stellantis' 49% stake in battery manufacturing JV",
-     "url": "https://auto.economictimes.indiatimes.com/news/auto-components/samsung-sdi-to-acquire-stellantis-49-stake-in-battery-manufacturing-jv/137189178",
-     "published": "2026-12-30T16:00:00Z"
-    },
-    {
-     "name": "Renewables Now",
-     "domain": "renewablesnow.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Samsung SDI inks USD 812m buyout of US battery JV with Stellantis",
-     "url": "https://renewablesnow.com/news/samsung-sdi-inks-usd-812m-buyout-of-us-battery-jv-with-stellantis-1307657/",
-     "published": "2026-12-30T11:38:00Z"
-    }
-   ],
-   "acquirer": {
-    "name": "Samsung SDI",
-    "role": "Acquirer / buyer",
-    "description": "Samsung SDI Co., Ltd. is a battery and electronic materials manufacturer headquartered in Yongin, Gyeonggi-do, South Korea.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Samsung_SDI",
-    "country": "South Korea",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Energy & Utilities"
-    ]
-   },
-   "target": {
-    "name": "Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture",
-    "role": "Target / seller",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "United States",
-    "sectors": [
-     "Industrials & Manufacturing",
-     "Energy & Utilities"
-    ]
-   },
-   "countries": [
-    "South Korea",
-    "United States"
-   ],
-   "sectors": [
-    "Industrials & Manufacturing",
-    "Energy & Utilities"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Samsung SDI has agreed to acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture.",
-     "price": "Figures quoted in the sources: $811.9M. Stake covered: 49% equity.",
-     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
-     "kind_plain": "This is recorded as an acquisition."
-    },
-    "overview": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA, 8TI.DE, STLAP.PA, STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
-    "overview_source": "RTTNews",
-    "stake": "49% equity",
-    "numbers": [
-     {
-      "label": "Figure quoted in headlines",
-      "value": "$811.9M",
-      "quote": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/samsung-sdi-to-acquire-stellantis-s-stake-in-u-s-battery-manufacturing-joint-venture-for-811-9m-e22f6512",
-      "computed": false,
-      "note": ""
-     },
-     {
-      "label": "Stake acquired",
-      "value": "49% equity",
-      "quote": "SAMSUNG SDI (006400.KS) has agreed to acquire Stellantis' (STLA,8TI.DE,STLAP.PA,STLAM.MI) 49% equity stake in StarPlus Energy, a U.S. battery manufacturing joint venture.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx",
-      "computed": false,
-      "note": ""
-     }
-    ],
-    "terms": [],
-    "rationale": [
-     {
-      "text": "SAMSUNG SDI noted that, once finalized, StarPlus Energy will become the company's second wholly owned battery manufacturing base in North America, following Synergy Cells.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
-     },
-     {
-      "text": "SAMSUNG SDI and Stellantis will maintain their strategic partnership, continuing to explore opportunities to work together on battery supply and technical collaboration.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
-     }
-    ],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "SAMSUNG SDI shares are trading at 4,73,500 won on Korea Exchange, up 0.64%.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx"
      }
     ]
    },
@@ -4398,113 +4710,6 @@
    "archived": false
   },
   {
-   "id": "bbc972d03081",
-   "title": "Ashok Leyland completes merger of Hinduja Leyland Finance and NDL Ventures",
-   "primary_url": "https://www.financialexpress.com/business/news/ashok-leyland-completes-merger-of-hinduja-leyland-finance-and-ndl-ventures/4422360/",
-   "primary_source": "Financial Express",
-   "status": "completed",
-   "kind": "Merger",
-   "date": "2026-12-30T04:20:00Z",
-   "first_seen": "2026-12-29T21:21:00Z",
-   "verification": "Multiple credible outlets",
-   "official_count": 0,
-   "news_count": 3,
-   "has_sec": false,
-   "figures": [],
-   "figure_conflict": false,
-   "sources": [
-    {
-     "name": "Financial Express",
-     "domain": "financialexpress.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance and NDL Ventures",
-     "url": "https://www.financialexpress.com/business/news/ashok-leyland-completes-merger-of-hinduja-leyland-finance-and-ndl-ventures/4422360/",
-     "published": "2026-12-30T04:20:00Z"
-    },
-    {
-     "name": "Mint",
-     "domain": "livemint.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
-     "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
-     "published": "2026-12-29T22:48:00Z"
-    },
-    {
-     "name": "Business Standard",
-     "domain": "business-standard.com",
-     "tier": "news",
-     "label": "News",
-     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
-     "url": "https://www.business-standard.com/companies/news/ashok-leyland-hinduja-leyland-finance-ndl-ventures-merger-nclt-126123000250_1.html",
-     "published": "2026-12-29T21:21:00Z"
-    }
-   ],
-   "archived": false,
-   "acquirer": {
-    "name": "Ashok Leyland",
-    "role": "Acquirer / buyer",
-    "description": "Ashok Leyland Limited is an Indian multinational automotive manufacturer headquartered in Chennai and owned by the Hinduja Group. Founded in 1948 as Ashok Motors, it was renamed Ashok Leyland in 1955 following a collaboration with British Leyland.",
-    "description_source": "Wikipedia",
-    "description_url": "https://en.wikipedia.org/wiki/Ashok_Leyland",
-    "country": "India",
-    "sectors": [
-     "Automotive"
-    ]
-   },
-   "target": {
-    "name": "Hinduja Leyland Finance and NDL Ventures",
-    "role": "Merger partner",
-    "description": "",
-    "description_source": "",
-    "description_url": "",
-    "country": "",
-    "sectors": [
-     "Automotive"
-    ]
-   },
-   "countries": [
-    "India"
-   ],
-   "sectors": [
-    "Automotive"
-   ],
-   "brief": {
-    "plain": {
-     "what": "Ashok Leyland has completed its acquisition of Hinduja Leyland Finance and NDL Ventures.",
-     "price": "The verified sources do not quote a deal price yet.",
-     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
-     "kind_plain": "This is recorded as a merger."
-    },
-    "overview": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited. Consequently, HLFL stands dissolved without winding up.",
-    "overview_source": "Mint",
-    "stake": "",
-    "numbers": [],
-    "terms": [],
-    "rationale": [],
-    "next_steps": [],
-    "details": [
-     {
-      "text": "Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
-     },
-     {
-      "text": "In an exchange filing dated December 30, Ashok Leyland said that it has completed the merger of its material subsidiary, Hinduja Leyland Finance Limited, with NDL Ventures Limited.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
-     }
-    ],
-    "pages_read": [
-     {
-      "source": "Mint",
-      "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
-     }
-    ]
-   }
-  },
-  {
    "id": "97925348c768",
    "title": "Honasa Consumer to acquire majority stake in Fang Oral for Rs 85 crore",
    "primary_url": "https://www.financialexpress.com/business/news/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore/4422337/",
@@ -4541,7 +4746,6 @@
      "published": "2026-12-29T23:39:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Honasa Consumer",
     "role": "Acquirer / buyer",
@@ -4698,7 +4902,8 @@
       "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "2ce0ea16e7c9",
@@ -5012,10 +5217,10 @@
    "status": "announced",
    "kind": "Acquisition",
    "date": "2026-12-30T00:00:00Z",
-   "first_seen": "2026-12-29T03:47:00Z",
+   "first_seen": "2026-12-29T04:28:00Z",
    "verification": "SEC filing + news",
    "official_count": 1,
-   "news_count": 2,
+   "news_count": 1,
    "has_sec": true,
    "figures": [
     "$30.7 M"
@@ -5039,15 +5244,6 @@
      "title": "Surf Air Mobility To Acquire Tuvoli In Deal Valued At Up To $30.7 Mln",
      "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx",
      "published": "2026-12-29T04:28:00Z"
-    },
-    {
-     "name": "Seeking Alpha",
-     "domain": "seekingalpha.com",
-     "tier": "news",
-     "label": "Trade press",
-     "title": "Surf Air Mobility to buy Tuvoli for up to ~$30.7M",
-     "url": "https://seekingalpha.com/news/4687139-surf-air-mobility-to-buy-tuvoli-for-up-to-307m",
-     "published": "2026-12-29T03:47:00Z"
     }
    ],
    "archived": false,
@@ -5240,6 +5436,206 @@
      {
       "source": "RTTNews",
       "url": "https://www.rttnews.com/3725848/surf-air-mobility-to-acquire-tuvoli-in-deal-valued-at-up-to-30-7-mln.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "38331a68ef96",
+   "title": "Mamaearth parent Honasa to acquire majority stake in Fang Oral for Rs 85 crore",
+   "primary_url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+   "primary_source": "Moneycontrol",
+   "status": "announced",
+   "kind": "Acquisition",
+   "date": "2026-12-29T23:39:00Z",
+   "first_seen": "2026-12-29T22:55:00Z",
+   "verification": "Multiple credible outlets",
+   "official_count": 0,
+   "news_count": 2,
+   "has_sec": false,
+   "figures": [
+    "Rs 85 crore"
+   ],
+   "figure_conflict": false,
+   "sources": [
+    {
+     "name": "Moneycontrol",
+     "domain": "moneycontrol.com",
+     "tier": "news",
+     "label": "News",
+     "title": "Mamaearth parent Honasa to acquire majority stake in Fang Oral for Rs 85 crore",
+     "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+     "published": "2026-12-29T23:39:00Z"
+    },
+    {
+     "name": "Business Today",
+     "domain": "businesstoday.in",
+     "tier": "news",
+     "label": "News",
+     "title": "Honasa Consumer to buy majority stake in Fang Oral for ₹85 crore; check stock reaction",
+     "url": "https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30",
+     "published": "2026-12-29T22:55:00Z"
+    }
+   ],
+   "archived": false,
+   "acquirer": {
+    "name": "Mamaearth parent Honasa",
+    "role": "Acquirer / buyer",
+    "description": "Its over 10x growth since our initial investment is a strong validation of that belief,\" said Varun Alagh, chairman, CEO and co-founder of Honasa Consumer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Fang Oral",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Mamaearth parent Honasa has agreed to acquire Fang Oral.",
+     "price": "Figures quoted in the sources: Rs 85 crore. Stake covered: majority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Honasa Consumer will increase its stake in the premium oral care startup from 25 percent to 51 percent through a secondary purchase from existing founders, who will continue to lead the business.",
+    "overview_source": "Moneycontrol",
+    "stake": "majority stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 85 crore",
+      "quote": "Honasa to buy 26% more in Fang Oral for Rs 85 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "Rs 16,000 crore",
+      "quote": "Honasa said the Indian oral care market was valued at over Rs 16,000 crore in calendar year 2025, with growing demand for specialised and science-backed products creating opportunities for newer brands.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "Rs 85 crore",
+      "quote": "Since then, the oral care brand has grown more than 10-fold, achieving an annual revenue run rate (ARR) of approximately Rs 85 crore in FY27, according to the company.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Honasa Consumer will increase its stake in the premium oral care startup from 25 percent to 51 percent through a secondary purchase from existing founders, who will continue to lead the business.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Fang will become a subsidiary with 51% total stake.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Honasa Consumer, the parent company of Mamaearth, will acquire an additional 26 percent stake in premium oral care startup Fang Oral for Rs 85 crore, taking its shareholding in the company to 51 percent.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The latest transaction marks a step-up in Honasa's ownership of the brand as it looks to expand beyond its existing beauty and personal care portfolio into adjacent consumer categories.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Fang is positioning itself in the premium oral care segment, with a focus on science-led formulations and ingredient-conscious products.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The company's initial investment in Fang was aimed at expanding its total addressable market through partnerships with emerging consumer brands, while leveraging its existing capabilities in brand building, distribution and consumer acquisition.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Its over 10x growth since our initial investment is a strong validation of that belief,\" said Varun Alagh, chairman, CEO and co-founder of Honasa Consumer.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Our partnership with Honasa has played an important role in accelerating our growth, giving us access to established playbooks and capabilities while allowing us to retain our entrepreneurial independence.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Following the transaction, Fang Oral will become a subsidiary of Honasa Consumer, subject to completion of the deal, as per exchange filings.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Honasa to buy 26% more in Fang Oral for Rs 85 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The acquisition, approved by Honasa's board, will be completed through a secondary transaction with Fang's existing founders.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Sequoia Capital, Peak XV Partners offload 9.8% stake in Honasa Consumer; Motilal Oswal picks up 4.49...",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Going forward, Fang will focus on strengthening its product portfolio and expanding its presence across ecommerce and quick commerce platforms, leveraging Honasa's distribution and operating ecosystem.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Honasa Consumer's portfolio includes Mamaearth, The Derma Co, Aqualogica, Dr Sheth's, BBlunt, Staze Beauty, Lumineve and Reginald Men.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The company has been expanding its portfolio through a combination of in-house brand building and investments in emerging consumer businesses.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30"
      }
     ]
    }
@@ -8090,7 +8486,6 @@
      "published": "2026-12-28T01:52:00Z"
     }
    ],
-   "archived": false,
    "acquirer": {
     "name": "Ares",
     "role": "Acquirer / buyer",
@@ -8229,7 +8624,8 @@
       "url": "https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth"
      }
     ]
-   }
+   },
+   "archived": false
   },
   {
    "id": "00fff4ac80d0",
@@ -9787,7 +10183,7 @@
      }
     ]
    },
-   "archived": false
+   "archived": true
   },
   {
    "id": "58d8db7f7aa1",

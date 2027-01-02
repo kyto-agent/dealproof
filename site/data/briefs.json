@@ -43035,6 +43035,359 @@
     ]
    },
    "_v": 13
+  },
+  "5edb4a9c2ad8": {
+   "acquirer": {
+    "name": "YES Bank EGM on January 23:",
+    "role": "Acquirer / buyer",
+    "description": "The proposed agreement also provides SMBC with the right to require YES Bank to include a reference to 'SMBC' in its existing name, subject to applicable laws and regulatory approvals, as long as the Japanese lender holds more than 50% of the bank's fully diluted paid-up share capital.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "Japan",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "target": {
+    "name": "SMBC",
+    "role": "Merger partner",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "India",
+    "sectors": [
+     "Financial Services"
+    ]
+   },
+   "countries": [
+    "Japan",
+    "India"
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "brief": {
+    "plain": {
+     "what": "YES Bank EGM on January 23: and SMBC have agreed to merge.",
+     "price": "Figures quoted in the sources: ₹53,180 cr. Stake covered: 50% stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as a merger."
+    },
+    "overview": "YES Bank scheduled an EGM for January 23 to seek shareholder approval for its amalgamation with SMBC India branches and a massive capital infusion.",
+    "overview_source": "CNBC-TV18",
+    "stake": "50% stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "₹53,180 cr",
+      "quote": "YES Bank has issued a notice convening an extraordinary general meeting (EGM) on January 23, to seek shareholders' approval for its proposed amalgamation with the India branches of Japan's Sumitomo Mitsui Banking Corporation (SMBC) and a capital infusion of up to ₹53,179.95 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Per share",
+      "value": "₹20.10 per share",
+      "quote": "The issue price includes a premium of ₹20.10 per share.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Exchange ratio",
+      "value": "20.10 shares",
+      "quote": "The issue price includes a premium of ₹20.10 per share.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Approvals",
+      "value": "Shareholder approval",
+      "quote": "In a stock exchange filing dated January 1, the bank said shareholders will consider five resolutions at the meeting, including approval of the composite scheme of amalgamation and capital infusion, an increase in authorised share capital and special rights proposed to be granted to SMBC.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Separately,YES Bank will issue 757.83 crore equity shares of ₹2 face value each to SMBC as consideration for the amalgamation of its four Indian branches.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "SMBC will also be required to make an open offer to acquire up to 26% of YES Bank's expanded voting share capital from public shareholders, in accordance with SEBI's takeover regulations.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "Above 50% stake: SMBC can nominate all non-independent directors, subject to the provisions relating to nominees of other existing shareholders.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "25% to 50% stake: Right to nominate three non-executive directors.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "The approval was followed by a sharp recovery in Yes Bank shares, which surged nearly 1.5% in the last 30 minutes before the stock market close.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "The scheme consists of three major components: a minimum capital infusion, the amalgamation of SMBC's onshore branches, and a mandatory open offer by the Japanese lender to eligible public shareholders for 26% of the expanded Yes Bank capital.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "It will boost the bank's net worth from ₹53,268 crore to ₹1.2 lakh crore and position it as India's fifth-largest private sector bank by total assets upon completion, Yes Bank said.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     },
+     {
+      "text": "Shares of Yes Bank closed 2.40% at ₹21.71 per share with a market capitalisation of ₹68,151.07 crore on Wednesday.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "YES Bank scheduled an EGM for January 23 to seek shareholder approval for its amalgamation with SMBC India branches and a massive capital infusion.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "The bank's notice states that the capital infusion and amalgamation share issuance will form part of the composite scheme and will be subject to the required approvals and conditions.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "YES Bank has also sought shareholder approval for special rights to be granted to SMBC under the proposed restated shareholders' agreement.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "The proposed agreement also provides SMBC with the right to require YES Bank to include a reference to 'SMBC' in its existing name, subject to applicable laws and regulatory approvals, as long as the Japanese lender holds more than 50% of the bank's fully diluted paid-up share capital.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "YES Bank has issued a notice convening an extraordinary general meeting (EGM) on January 23, to seek shareholders' approval for its proposed amalgamation with the India branches of Japan's Sumitomo Mitsui Banking Corporation (SMBC) and a capital infusion of up to ₹53,179.95 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "Under the proposed scheme, SMBC will subscribe to up to 2,406.33 crore YES Bank equity shares at ₹22.10 apiece, aggregating up to ₹53,179.95 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "YES Bank proposes to increase authorised share capital to ₹15,200 crore",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "One of the resolutions seeks approval to increase YES Bank's authorised share capital from ₹8,200 crore to ₹15,200 crore.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "The proposed increase will take the bank's authorised equity share count from 4,000 crore to 7,500 crore shares of ₹2 each.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "text": "15% to below 25% stake: Right to nominate two non-executive directors.",
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "CNBC-TV18",
+      "url": "https://www.cnbctv18.com/market/yes-bank-egm-jan-23-merger-smbc-capital-infusion-key-agenda-items-20064390.htm"
+     },
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "38331a68ef96": {
+   "acquirer": {
+    "name": "Mamaearth parent Honasa",
+    "role": "Acquirer / buyer",
+    "description": "Its over 10x growth since our initial investment is a strong validation of that belief,\" said Varun Alagh, chairman, CEO and co-founder of Honasa Consumer.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "target": {
+    "name": "Fang Oral",
+    "role": "Target / seller",
+    "description": "",
+    "description_source": "",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Consumer & Retail"
+    ]
+   },
+   "countries": [
+    "Global / not stated"
+   ],
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Mamaearth parent Honasa has agreed to acquire Fang Oral.",
+     "price": "Figures quoted in the sources: Rs 85 crore. Stake covered: majority stake.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "Honasa Consumer will increase its stake in the premium oral care startup from 25 percent to 51 percent through a secondary purchase from existing founders, who will continue to lead the business.",
+    "overview_source": "Moneycontrol",
+    "stake": "majority stake",
+    "numbers": [
+     {
+      "label": "Figure quoted in headlines",
+      "value": "Rs 85 crore",
+      "quote": "Honasa to buy 26% more in Fang Oral for Rs 85 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Deal value",
+      "value": "Rs 16,000 crore",
+      "quote": "Honasa said the Indian oral care market was valued at over Rs 16,000 crore in calendar year 2025, with growing demand for specialised and science-backed products creating opportunities for newer brands.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "Rs 85 crore",
+      "quote": "Since then, the oral care brand has grown more than 10-fold, achieving an annual revenue run rate (ARR) of approximately Rs 85 crore in FY27, according to the company.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "Honasa Consumer will increase its stake in the premium oral care startup from 25 percent to 51 percent through a secondary purchase from existing founders, who will continue to lead the business.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Fang will become a subsidiary with 51% total stake.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Honasa Consumer, the parent company of Mamaearth, will acquire an additional 26 percent stake in premium oral care startup Fang Oral for Rs 85 crore, taking its shareholding in the company to 51 percent.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The latest transaction marks a step-up in Honasa's ownership of the brand as it looks to expand beyond its existing beauty and personal care portfolio into adjacent consumer categories.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "Fang is positioning itself in the premium oral care segment, with a focus on science-led formulations and ingredient-conscious products.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The company's initial investment in Fang was aimed at expanding its total addressable market through partnerships with emerging consumer brands, while leveraging its existing capabilities in brand building, distribution and consumer acquisition.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Its over 10x growth since our initial investment is a strong validation of that belief,\" said Varun Alagh, chairman, CEO and co-founder of Honasa Consumer.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Our partnership with Honasa has played an important role in accelerating our growth, giving us access to established playbooks and capabilities while allowing us to retain our entrepreneurial independence.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Following the transaction, Fang Oral will become a subsidiary of Honasa Consumer, subject to completion of the deal, as per exchange filings.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "details": [
+     {
+      "text": "Honasa to buy 26% more in Fang Oral for Rs 85 crore.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The acquisition, approved by Honasa's board, will be completed through a secondary transaction with Fang's existing founders.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Sequoia Capital, Peak XV Partners offload 9.8% stake in Honasa Consumer; Motilal Oswal picks up 4.49...",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Going forward, Fang will focus on strengthening its product portfolio and expanding its presence across ecommerce and quick commerce platforms, leveraging Honasa's distribution and operating ecosystem.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "Honasa Consumer's portfolio includes Mamaearth, The Derma Co, Aqualogica, Dr Sheth's, BBlunt, Staze Beauty, Lumineve and Reginald Men.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "text": "The company has been expanding its portfolio through a combination of in-house brand building and investments in emerging consumer businesses.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/mamaearth-parent-honasa-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore-14113697.html"
+     },
+     {
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
