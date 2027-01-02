@@ -42746,6 +42746,295 @@
     ]
    },
    "_v": 13
+  },
+  "6593a8d523d1": {
+   "acquirer": {
+    "name": "Ares",
+    "role": "Acquirer / buyer",
+    "description": "The agreement also provides for an equity injection of approximately $1.5bn from the Ares fund into XPLR Infrastructure Operating Partners.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "target": {
+    "name": "XPLR Infrastructure",
+    "role": "Target / seller",
+    "description": "XPLR Infrastructure is a publicly traded subsidiary of NextEra Energy, a Juno Beach, Florida-based renewable energy company.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/XPLR_Infrastructure",
+    "country": "United States",
+    "sectors": [
+     "Energy & Utilities"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Energy & Utilities"
+   ],
+   "brief": {
+    "plain": {
+     "what": "Ares has agreed to acquire XPLR Infrastructure.",
+     "price": "Figures quoted in the sources: $1bn.",
+     "status_plain": "Announced means the parties have a deal on paper, but it has not closed yet. It can still be voted down, financed differently or blocked by regulators.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "The deal includes new equity, debt and asset-sale proceeds intended to retire $3.3bn of convertible equity portfolio financings.",
+    "overview_source": "Yahoo Finance",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Transaction value",
+      "value": "$1bn",
+      "quote": "Affiliates of an Ares Infrastructure Equity fund have agreed to acquire XPLR Infrastructure, a US-based owner of renewable energy assets, in an all-cash deal valued at around $1bn.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Premium",
+      "value": "100%",
+      "quote": "This offer is about 100% above the closing price of $5.51 on 23 December 2026 and roughly 79% higher than the 30-day volume-weighted average trading price before the announcement.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Consideration",
+      "value": "All cash",
+      "quote": "Affiliates of an Ares Infrastructure Equity fund have agreed to acquire XPLR Infrastructure, a US-based owner of renewable energy assets, in an all-cash deal valued at around $1bn.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Revenue mentioned",
+      "value": "$29 billion",
+      "quote": "ARES has $174 billion of dry powder, providing a fee-revenue growth runway even if fundraising slows; third-quarter net inflows were $29 billion.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [
+     {
+      "text": "The transaction is expected to accelerate XPLR Infrastructure's objectives to simplify its capital structure and unlocks value for XPLR Infrastructure's unitholders in the form of cash consideration that represents a significant premium to the trading price of XPLR Infrastructure's common units.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     }
+    ],
+    "rationale": [
+     {
+      "text": "XPLR Infrastructure is associated with a nearly 10GW net portfolio of renewable generation and battery storage projects diversified in eight markets across 28 states and managed by NextEra Energy Resources and its affiliates, who will continue in this role.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     },
+     {
+      "text": "ARES offers a 4.1% dividend yield backed by a solid balance sheet and recurring fees, with scope for steady dividend growth.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth"
+     }
+    ],
+    "next_steps": [],
+    "details": [
+     {
+      "text": "XPLR Infrastructure's public unitholders will receive $11 in cash for each common unit.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     },
+     {
+      "text": "The agreement also provides for an equity injection of approximately $1.5bn from the Ares fund into XPLR Infrastructure Operating Partners.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     },
+     {
+      "text": "The combined proceeds will be used to address roughly $3.3bn of existing convertible equity portfolio financings, supporting XPLR Infrastructure's efforts to simplify its capital structure.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     },
+     {
+      "text": "XPLR was created in 2014 by NextEra Energy to manage and operate energy assets and was originally named NextEra Energy Partners.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     },
+     {
+      "text": "After the transaction is completed, the Ares fund is expected to hold approximately 70% of XPLR Infrastructure Operating Partners.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     },
+     {
+      "text": "XPLR Infrastructure, LP is also a Hold: the $11 cash deal has limited closing risk, but approximately 2% upside remains.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ares-acquire-xplr-infrastructure-1bn-092108221.html"
+     },
+     {
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth"
+     }
+    ]
+   },
+   "_v": 13
+  },
+  "b7a75917cd1a": {
+   "acquirer": {
+    "name": "MiMedx",
+    "role": "Acquirer / buyer",
+    "description": "MiMedx is an American biomedical company based in Marietta, Georgia, founded in 2008. Using tissues from birth such as the placenta, amniotic sac, and umbilical cord, MiMedx creates skin for skin grafts for medical use.",
+    "description_source": "Wikipedia",
+    "description_url": "https://en.wikipedia.org/wiki/MiMedx",
+    "country": "United States",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "target": {
+    "name": "Sanara MedTech",
+    "role": "Target / seller",
+    "description": "Building on the combined heritage of MIMEDX and Sanara MedTech, including more than 15 years of leadership in placental-based therapies, the Company delivers evidence-based solutions across a range of surgical subspecialties and in advanced wound care.",
+    "description_source": "Linked sources",
+    "description_url": "",
+    "country": "",
+    "sectors": [
+     "Healthcare & Pharma"
+    ]
+   },
+   "countries": [
+    "United States"
+   ],
+   "sectors": [
+    "Healthcare & Pharma"
+   ],
+   "brief": {
+    "plain": {
+     "what": "MiMedx has completed its acquisition of Sanara MedTech.",
+     "price": "The verified sources do not quote a deal price yet.",
+     "status_plain": "Completed means the deal has closed: the buyer now owns the asset or company.",
+     "kind_plain": "This is recorded as an acquisition."
+    },
+    "overview": "",
+    "overview_source": "",
+    "stake": "",
+    "numbers": [
+     {
+      "label": "Exchange ratio",
+      "value": "0.4735 shares",
+      "quote": "Sanara shareholders received $33.00 in cash and 0.4735 MiMedx shares for each Sanara share, while the cash portion was financed with cash on hand and a new $300 million term loan from Hayfin Capital Management, LLP.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/MDXG/pressreleases/9469181/mimedx-completes-sanara-medtech-acquisition-expanding-surgical-portfolio/",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Financing",
+      "value": "Committed financing",
+      "quote": "MIMEDX has financed the cash portion of the transaction through a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     },
+     {
+      "label": "Advisers",
+      "value": "Named in source quote",
+      "quote": "Exhibit 99.1 Centerview Partners LLC served as exclusive financial advisor for MIMEDX; Greenberg Traurig, P.A. served as legal advisor for MIMEDX.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm",
+      "computed": false,
+      "note": ""
+     }
+    ],
+    "terms": [],
+    "rationale": [
+     {
+      "text": "The acquisition of Sanara fundamentally transforms and enhances our business by accelerating our expansion into the operating room, diversifying our product offering and pipeline, and unlocking sustainable profitability and cash flow,\" stated Joseph H.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "As we now begin the process of integrating the two organizations, I am confident our complementary expertise will benefit all our stakeholders, especially the patients who rely on our products.\" \"Today marks a major milestone, and we are grateful to join MIMEDX in advancing a shared legacy of innovation and patient care,\" said Seth Yon, Sanara Chief Executive Officer.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Together, we are creating a leading regenerative medicine company focused on helping humans heal.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "I look forward to helping drive our success in the operating room.\" Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     }
+    ],
+    "next_steps": [
+     {
+      "text": "Mr. Capper continued, \"We believe the addition of Sanara's innovative product portfolio and pipeline, significant commercial scale, and attractive financial profile will accelerate our ability to create meaningful shareholder value.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     }
+    ],
+    "details": [
+     {
+      "text": "This transaction would combine MIMEDX's high-growth, best-in-class surgical portfolio with Sanara's innovative surgical technologies across collagen particulate, wound irrigation and bone fixation.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "Its portfolio includes AMNIOFIX®, EPIFIX®, CellerateRX® Surgical Powder and BIASURGE® Advanced Surgical Solution.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "text": "MiMedx completed its acquisition of Sanara MedTech on Dec. 28, 2026.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/MDXG/pressreleases/9469181/mimedx-completes-sanara-medtech-acquisition-expanding-surgical-portfolio/"
+     },
+     {
+      "text": "The transaction added Sanara's CellerateRX® Surgical Powder, BIASURGE® Advanced Surgical Solution and other soft-tissue and musculoskeletal products to MiMedx's portfolio.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/MDXG/pressreleases/9469181/mimedx-completes-sanara-medtech-acquisition-expanding-surgical-portfolio/"
+     },
+     {
+      "text": "MiMedx also terminated its Citizens credit agreement and appointed Seth Yon general manager and chief strategy officer, Surgery, effective Dec. 28, 2026.",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/MDXG/pressreleases/9469181/mimedx-completes-sanara-medtech-acquisition-expanding-surgical-portfolio/"
+     },
+     {
+      "text": "MARIETTA, Ga. and FORT WORTH, Texas, Dec. 28, 2026 (GLOBE NEWSWIRE) -- MiMedx Group, Inc. (Nasdaq: MDXG) (\"MIMEDX\" or the \"Company\") today announced that it has completed its previously announced acquisition of Sanara MedTech (\"Sanara\") (Nasdaq: SMTI).",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech"
+     }
+    ],
+    "pages_read": [
+     {
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/ex991-closingpressreleas.htm"
+     },
+     {
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/MDXG/pressreleases/9469181/mimedx-completes-sanara-medtech-acquisition-expanding-surgical-portfolio/"
+     },
+     {
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech"
+     }
+    ]
+   },
+   "_v": 13
   }
  }
 }
